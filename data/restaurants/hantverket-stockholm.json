@@ -1,0 +1,377 @@
+{
+  "restaurant": {
+    "id": "ChIJqz85jUOdX0YRIgo1i08U5wI",
+    "name": "Restaurang Hantverket",
+    "rating": 4.6,
+    "totalReviews": 2176,
+    "address": "Sturegatan 15a, 114 36 Stockholm",
+    "category": "Swedish restaurant",
+    "coordinates": {
+      "latitude": 59.3414578,
+      "longitude": 18.0767585
+    }
+  },
+  "ai": {
+    "summary": "Restaurang Hantverket keeps getting praised for steak, fish dishes in recent reviews. Expect flavor‑forward dishes, warm, attentive staff, and a relaxed, stylish setting. Room feel: design‑forward interior · cozy, intimate room · bustling energy. Guests point out: a busier, noisier room at times; prices that can feel high; generous portions that help value. Occasional feedback calls out service can feel unfriendly and food arrived cold. Gather a few friends and lean into the house favorites.",
+    "positiveKeywords": [
+      "cozy, stylish atmosphere",
+      "great food",
+      "warm, attentive service",
+      "generous portions, good value",
+      "standout signature dishes"
+    ],
+    "negativeKeywords": [
+      "can feel pricey",
+      "busy and noisy at times",
+      "some inconsistency in dishes"
+    ],
+    "negativeDetails": [
+      "service can feel unfriendly",
+      "food arrived cold",
+      "loud room/acoustics"
+    ],
+    "keyLines": [
+      "Fabulous small plates place—and really well priced for this quality of food (and being in Scandinavia).",
+      "Lovely food, drinks, service and atmosphere.",
+      "I had the 4-course menu, and each dish was beautifully crafted, creative, balanced, and full of subtle, thoughtful flavors.",
+      "Their menu is super creative and bringing new twist to flavors.",
+      "Phenomenal dinner, albeit pricey but worth every penny.",
+      "The food was absolutely delicious — every dish was bursting with flavor and beautifully presented in a clean, modern style.",
+      "The cold and hot dishes however were fantastic and made me wish I would have just picked additional items off that menu.",
+      "Salmon tartare and wino de talha were superstars of the evening."
+    ],
+    "avgRatingFromReviews": 4.560975609756097
+  },
+  "reviews": [
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2taTVJtVXpjREZmU0V3MU5YRmFTM0ZtZG10cE1uYxAB",
+      "author": "Robin Andrews",
+      "rating": 5,
+      "text": "Fabulous small plates place—and really well priced for this quality of food (and being in Scandinavia). Very creative combinations that always win on texture, and sometimes can be a little too rich in flavour, but only just. A delight. Looking forward to returning. :)",
+      "date": "a month ago",
+      "helpful": 37
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xOd2VsbzFRVTV1UkZOb1dGOVJSSFZ0Ym5KVFQyYxAB",
+      "author": "Joyce L",
+      "rating": 5,
+      "text": "Lovely food, drinks, service and atmosphere. There was a wedding function there too! We ordered 4 dishes each to share. They are not big portion, hence you will need a bit more to fill up the tummy. The restaurant is nicely decorated and good for groups as well as couples and single dining at the bar seats checking out the kitchen staff in actions! Highly recommended!",
+      "date": "2 months ago",
+      "helpful": 38
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tka2EwUm1WemxVTlhWd05VaHFhV2gzWlc1U0xYYxAB",
+      "author": "Rares Serban",
+      "rating": 5,
+      "text": "Dinner at Restaurant Hantverket was an experience in every sense. I had the 4-course menu, and each dish was beautifully crafted, creative, balanced, and full of subtle, thoughtful flavors. You can tell there’s real attention to detail, not just in the food but in how the entire evening is curated.\n\nThe space itself is elegant but not stiff, modern Scandinavian design with a warm, welcoming feel. The service was excellent: attentive, knowledgeable, and paced perfectly.\n\nIt’s not just a meal here, it’s an experience, and one I’d absolutely return for.",
+      "date": "3 months ago",
+      "helpful": 26
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pWNk1rTlNNRll3V0VGWmVUWlJPRlpmVFV0WVluYxAB",
+      "author": "Rawad",
+      "rating": 5,
+      "text": "One of the best restaurants in Stockholm.\nTheir menu is super creative and bringing new twist to flavors.\n\nEach dish was well presented and explained by the super friendly staff.\n\nThe atmosphere is super cozy",
+      "date": "4 months ago",
+      "helpful": 376
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pWUk5Ib3RVelJsYzJaQlRXbFVVMVp5T0RFd2MxRRAB",
+      "author": "Melanie Freeland",
+      "rating": 5,
+      "text": "Phenomenal dinner, albeit pricey but worth every penny. Our standouts were the flatbread with pork, smoked mackerel and thinly raw sliced steak but you truly can’t go wrong with anything on the menu. Also loved the drinks. You will need a reservation as it is quite busy even in a week night but we were able to book the day before.",
+      "date": "3 months ago",
+      "helpful": 163
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tOdFRFMDFlVVUwVW1OSVkwMHRMVFZtZVRCeVdWRRAB",
+      "author": "Octavian Marius Moldovan",
+      "rating": 5,
+      "text": "A Culinary Gem Worth Discovering\n\nI had a fantastic dining experience at this restaurant. The food was absolutely delicious — every dish was bursting with flavor and beautifully presented in a clean, modern style. What really stood out was the creative combination of ingredients; unexpected pairings that worked brilliantly and added a fresh twist to classic ideas.\n\nThe service was excellent — attentive, friendly, and perfectly paced. From start to finish, we felt genuinely looked after. The atmosphere was warm and inviting, with a stylish yet relaxed vibe that made the whole evening even more enjoyable.\n\nHighly recommended for anyone looking to enjoy high-quality food in a setting that balances innovation with comfort. I'll definitely be coming back.",
+      "date": "4 months ago",
+      "helpful": 18
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnTUNvcTVmVWNBEAE",
+      "author": "Zach H",
+      "rating": 5,
+      "text": "Picked this place on the recommendation of an amalgamation of sources and it delivered in a lot of ways.\nPer the photos, the only things that left me meh were the “snacks”. The cold and hot dishes however were fantastic and made me wish I would have just picked additional items off that menu. The cocktail of the day, an elderflower daiquiri, was my absolute favorite. Our waiter (jovial Swede with a colorful shirt) was fantastic and gave us the best service we had in our stay to Stockholm.",
+      "date": "6 months ago",
+      "helpful": 38
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xndGJqWnZWazU2ZVMxbVZXc3dZV0kzYURKclMxRRAB",
+      "author": "Wiktoria Miller",
+      "rating": 5,
+      "text": "Salmon tartare and wino de talha were superstars of the evening. I strongly recommend trying both.\n\nThe minor issue was the butter cod that in my opinion was a bit blunt.\n\nNevertheless, very good dining experience. One of the best restaurants in Stockholm.",
+      "date": "4 months ago",
+      "helpful": 27
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT201RFRtMXVaeTA1TFVoM1RIRjJXVFpCVGs1aFRHYxAB",
+      "author": "Heinz Ohrt",
+      "rating": 5,
+      "text": "Awesome place!!",
+      "date": "a week ago",
+      "helpful": 5
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25WSGVrWk1OV0ZmVjJ4eGFISlVabEY1VG5WWlpFRRAB",
+      "author": "Per Jonsson",
+      "rating": 5,
+      "text": "Väldigt trevligt , god mat, toppservice och bra läge mitt i stan",
+      "date": "a week ago",
+      "helpful": 323
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xOdlVERTNja2RPWDBSTFZGWjRlbWw2YUVaRWRYYxAB",
+      "author": "Frida Sjöström",
+      "rating": 5,
+      "text": "Fantastisk mat och personlig snabb service. Löjrom med hasselbackspotatis till förrätt var verkligen en höjdare men samtliga rätter vi beställde höll hög klass och var väl genomtänkta. Besöker gärna fler gånger!",
+      "date": "2 weeks ago",
+      "helpful": 34
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2twNmRtTlFkVEI0Y1hacmNqbG1XSFJIVkhwNU9WRRAB",
+      "author": "Oliver",
+      "rating": 5,
+      "text": "Väldigt gott och prisvärt jämfört med restauranger med liknande ambitionsnivå. Tex Lilla Ego. Otroligt vällagade och genomtänkta rätter där alla komponenter bidrar till smakupplevelsen. Tyvärr hade vi en servitris som kändes trött på sitt jobb vilket drog ner lite på upplevelsen. Men kommer definitivt att gå hit igen",
+      "date": "3 weeks ago",
+      "helpful": 35
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tKNFR6VXRkRVpGV0dWQ1VrUkhTR1J6WkVOTlRrRRAB",
+      "author": "Dmitri Tchernykh",
+      "rating": 5,
+      "text": "Det var jättegott! Man blir mätt och glad!",
+      "date": "3 weeks ago",
+      "helpful": 82
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25sRFdGazRjMEZGTkhSc1UxUnNWR3hTV0VkeGNtYxAB",
+      "author": "Elin L",
+      "rating": 4,
+      "text": "Råbiffen är så god!",
+      "date": "a month ago",
+      "helpful": 8
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2t4TFEyZHhObWRmWTJwVGFuYzJVMm95ZWxsMlMxRRAB",
+      "author": "Armands Ozoliņš",
+      "rating": 5,
+      "text": "Tasty food, nice atmosphere and service.",
+      "date": "a month ago",
+      "helpful": 90
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21wUGVGcG5hMHRNWWxad1VGUk9aVTlQWlZoSFJWRRAB",
+      "author": "Marcus Trostek",
+      "rating": 4,
+      "text": "Supertrevligt ställe med god mat och ett fint öppet kök där man kan följa matlagningen. Råbiffen var mycket bra. Gillar inte tiggeriet vid betalningen så där åker sista stjärnan.",
+      "date": "Edited a month ago",
+      "helpful": 199
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT205RlZUSkZNVFJPTWpReFlsaHBNRGRwTVhaRGJWRRAB",
+      "author": "Jonathan Roth",
+      "rating": 5,
+      "text": "Tapas liknande meny. Väldigt gott allt vi åt",
+      "date": "a month ago",
+      "helpful": 12
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21SMFZ5MTJaVWRGY2xSWk5WZzJXVFF5WkdZd2FIYxAB",
+      "author": "Richard Kalmar",
+      "rating": 5,
+      "text": "Incredibly tasty food which is beautifully presented by very friendly and knowledgeable staff. Wort every penny an absolute must in Stockholm! A tad dark and the tables are a little close to each other plus we had to put up with some loudmouth gringos,but still superb!!",
+      "date": "a month ago",
+      "helpful": 296
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21nM2JuQjZTV1ZKU0VReFZsaDZMVmh0WTI1RGNsRRAB",
+      "author": "Wille Olofsson",
+      "rating": 5,
+      "text": "Väldigt bra mat med otrolig service. De kan verkligen menyn och gör allt för att gästen ska få en bra upplevelse. Några av maträtterna är alltid kvar på menyn och de är dem av en bra anledning. T.ex. hasselbackspotatisen är grymt god. Själva lokalen har en lite mörkare stil men uppskattade verkligen atmosfären.",
+      "date": "a month ago",
+      "helpful": 61
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2taTVJtVXpjREZmU0V3MU5YRmFTM0ZtZG10cE1uYxAB",
+      "author": "Robin Andrews",
+      "rating": 5,
+      "text": "Fabulous small plates place—and really well priced for this quality of food (and being in Scandinavia). Very creative combinations that always win on texture, and sometimes can be a little too rich in flavour, but only just. A delight. Looking forward to returning. :)",
+      "date": "a month ago",
+      "helpful": 37
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21WblduRjZkVEpVUWtvdFJrOWpTVGQyTldwV2JYYxAB",
+      "author": "Carolina Tillborg",
+      "rating": 5,
+      "text": "Väldigt gott, kreativt och nytt! Rikligt med mat för mellanrätter. Härlig stämning, trevlig o kunnig personal. Rekommenderas!",
+      "date": "a month ago",
+      "helpful": 2
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT210UGVIZFRYMHd3YVd3eFRqUXlZakkwV2toMVUwRRAB",
+      "author": "Daniela H",
+      "rating": 3,
+      "text": "Optisch sah das Essen wirklich gut aus, ich hatte Lachs Tatar als Vorspeise, und Makkaroni mit Meerestier, beides leider mit jeder Menge Hartkäse drüber, was meiner Meinung nach nicht zu Fisch passt, die Pasta war leider auch verkocht, und nicht nur ein bisschen, das Parfaît zum Abschluss sah wieder top aus, war am Ende aber einfach ein kaltes Mousse und kein Parfaît, echt schade, ich würde nicht noch einmal kommen, dafür hat Stockholm zu viele Restaurants.",
+      "date": "a month ago",
+      "helpful": 82
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xwblVqRm5MVkZyYzIxWmRqaHBVVmd4VDNOUFdHYxAB",
+      "author": "Elona Forsberg",
+      "rating": 5,
+      "text": "Fantastisk matupplevelse 😍",
+      "date": "a month ago",
+      "helpful": 34
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xRNVRFeGFUMEpGWkV0dlJVUkVZVkp4UkhOTWJtYxAB",
+      "author": "SEVIL E.",
+      "rating": 5,
+      "text": "Amazing restaurant,\nExtraordinary food & extraordinary service!\nFood is served indoor,\nNo food outdoors.",
+      "date": "a month ago",
+      "helpful": 227
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xWaVlpMXVUVlZFUWpWd2R6aDJZMDh0TW5WM2EyYxAB",
+      "author": "Arthur Baggenstoss",
+      "rating": 5,
+      "text": "Amazing food!",
+      "date": "a month ago",
+      "helpful": 23
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25Wcll5MTBlbEpQUjJGMFJWazNaM04xUVROVGVFRRAB",
+      "author": "Tahsin Khan",
+      "rating": 2,
+      "text": "I didn’t like this restaurant. Food was mediocre at best. Haddock fish balls didn’t taste great. Beef tartare starter was average. Ambience is good and lots of seating available but substance seems lacking from food and service.\n\nAlso strange the chefs don’t wear caps.",
+      "date": "a month ago",
+      "helpful": 303
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xoeWJXVjRVVjlRYzJSSVlWQnNabEZtWlhOa2IyYxAB",
+      "author": "Luisa",
+      "rating": 5,
+      "text": "Tolles fusion Essen in einer tollen Atmosphäre. Empfehlenswert.",
+      "date": "a month ago",
+      "helpful": 63
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pkVFNWaFFVVFZEYkVod2VuWm5iVkUzVjE5T1JXYxAB",
+      "author": "Nicholas Orsini",
+      "rating": 4,
+      "text": "Good vibes. Food was good (it was good no doubt, same with drinks but I don't know if I could say 5 stars). Service was not good. Server was a bit rude and busy chatting with friends entire time.",
+      "date": "a month ago",
+      "helpful": 102
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25wTlRYWlVSMnhSWW5WemRXSjNVV3RqTTBOR1EwRRAB",
+      "author": "Thomas Lang",
+      "rating": 5,
+      "text": "Wirklich tolles Restaurant. Sehr gutes Essen, aufmerksamer Service. Am Abend wählt man 3-4 Teller aus. Portionen sind darauf abgestimmt. Toller Erfahrung.",
+      "date": "a month ago",
+      "helpful": 107
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tFemIxWlRWbHB2TXpVNFRHNWlTSGhWWTFobldXYxAB",
+      "author": "Kevin Bennaceur",
+      "rating": 5,
+      "text": "Hantverket var en riktigt bra upplevelse när det gäller en kulinarisk och uppfinningsrik upplevelse med samtliga rätter. Varm och välkomnande atmosfär med vänlig och hjälpsam personal. Det enda som var ett minus för min upplevelse var att man blev 60% mätt och fortfarande hungrig eftersom alla rätter var mindre en vanligt, det är min upplevelse. 9 av 10!",
+      "date": "2 months ago",
+      "helpful": 30
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tOQ2JFWndRVWx1WXpOV2FVWlFWbU4yTVZsVWFWRRAB",
+      "author": "esin beste",
+      "rating": 1,
+      "text": "Disappointing. Calling this a very good restaurant suggests never having experienced true fine dining. Two of us even fell ill the same night after eating here with sickness and vomiting. It makes me wonder if many of the glowing reviews come from friends or corporate groups rather than genuine diners. Stockholm has plenty of far better restaurants, and Hantverket would not make my top 20. To make matters worse, the staff was unfriendly.",
+      "date": "2 months ago",
+      "helpful": 1
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25WdVpWVkJjVVY1YzJGbVZETlRUa0o2TVZGYVMzYxAB",
+      "author": "Ben Bren",
+      "rating": 2,
+      "text": "Unfreundlich das Personal, wirkten alle sehr unmotiviert. Das Essen...schmeckt eigentlich nicht schlecht aber VIEL ZU fettig. Man kann es sich sparen hier her zu gehen",
+      "date": "2 months ago",
+      "helpful": 5
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT214QmJ6UTFXbVY0YkhNeVNHcEhTM1phUmpjMk4yYxAB",
+      "author": "U K",
+      "rating": 5,
+      "text": "Unprätentiös, kreativer Genuss\nTolle Atmosphäre, netter unkomplizierter aber aufmerksamer Service. Kreative Gerichte hochwertig präsentiert\nPreis Leistung stimmt",
+      "date": "2 months ago",
+      "helpful": 21
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21WM1NYaFRlVkJXYUUxMGNUaEJlRGhKWDB0a1kyYxAB",
+      "author": "Andy andy",
+      "rating": 5,
+      "text": "前菜很好吃，主菜魚有點鹹",
+      "date": "2 months ago",
+      "helpful": 174
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2w5d1JqVjVSSGx1V2pGZlNXVTNTR0l0YjBaVk4wRRAB",
+      "author": "Niklas Andersson",
+      "rating": 5,
+      "text": "Had a beer, which was nice",
+      "date": "2 months ago",
+      "helpful": 82
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xoaVpVaDBNR05vU0RST2RYTkxWemQ1ZFVaeU5XYxAB",
+      "author": "Kristian svantorp",
+      "rating": 4,
+      "text": "Bra mat, men ikke eksepsjonelt. 4 retters chef meny var ikke nok til å bli mett. Relativt god matching med vin. Hyggelige ansatte.",
+      "date": "2 months ago",
+      "helpful": 145
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25neGRXaGpXblZ1U1RscWEwbDNUbU41YUU5b1YyYxAB",
+      "author": "Patrik Persson",
+      "rating": 5,
+      "text": "Otroligt välsmakande mat i en trevlig atmosfär med bra service.",
+      "date": "2 months ago",
+      "helpful": 12
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2t0d1VUWm1iVUp3VkVsZlgzUjNWbGRVTkZOWmJFRRAB",
+      "author": "Reine Kouagbeu",
+      "rating": 5,
+      "text": "Nous avons passé un bon moment dans ce restaurant.\nLes plats étaient délicieux et le service impeccable.",
+      "date": "2 months ago",
+      "helpful": 90
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xOd2VsbzFRVTV1UkZOb1dGOVJSSFZ0Ym5KVFQyYxAB",
+      "author": "Joyce L",
+      "rating": 5,
+      "text": "Lovely food, drinks, service and atmosphere. There was a wedding function there too! We ordered 4 dishes each to share. They are not big portion, hence you will need a bit more to fill up the tummy. The restaurant is nicely decorated and good for groups as well as couples and single dining at the bar seats checking out the kitchen staff in actions! Highly recommended!",
+      "date": "2 months ago",
+      "helpful": 38
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2sxVmFVWlpZWFJOUlZWTlMwUkpYMFExY0ROMmNXYxAB",
+      "author": "Roos Hordijk",
+      "rating": 3,
+      "text": "Het eten was veel te zout. De borden zijn wel mooi opgemaakt. De cocktails zijn een aanrader. Bijzondere smaken. Het personeel komt vaak aan je vragen of je het naar je zin hebt. Dat is aardig, maar ze kwamen niet altijd even oprecht over.",
+      "date": "2 months ago",
+      "helpful": 10
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tNNFNra3dRa1IyVUhwVlFVcDZXRVYzVlZCRVpsRRAB",
+      "author": "Gabriel",
+      "rating": 5,
+      "text": "Väldigt bra!",
+      "date": "2 months ago",
+      "helpful": 60
+    }
+  ],
+  "scrapedAt": "2025-10-29T19:36:14.767Z",
+  "source": "google_maps_scraper"
+}

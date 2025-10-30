@@ -1,0 +1,328 @@
+{
+  "restaurant": {
+    "id": "ChIJLRt8b3NzX0YR58AtbJJuBbo",
+    "name": "STHLM Brunch Club",
+    "rating": 4.3,
+    "totalReviews": 2307,
+    "address": "Dalagatan 24, 113 24 Stockholm",
+    "category": "Brunch restaurant",
+    "coordinates": {
+      "latitude": 59.3392067,
+      "longitude": 18.0483715
+    }
+  },
+  "ai": {
+    "summary": "STHLM Brunch Club keeps getting praised for eggs Benedict, fish dishes, breakfast burrito in recent reviews. Expect flavor‑forward dishes, warm, attentive staff, and a relaxed, stylish setting. If there’s a rub: queues or slower pacing at peak hours; a busier, noisier room at times; generous portions that help value. Occasional feedback calls out long waits at peak times and tight seating when busy. Great when coffee quality matters as much as brunch.",
+    "positiveKeywords": [
+      "great food",
+      "warm, attentive service",
+      "standout signature dishes",
+      "generous portions, good value",
+      "cozy, stylish atmosphere",
+      "excellent coffee & pastries"
+    ],
+    "negativeKeywords": [
+      "queues / slower service at peak",
+      "busy and noisy at times",
+      "some inconsistency in dishes"
+    ],
+    "negativeDetails": [
+      "long waits at peak times",
+      "tight seating when busy",
+      "service pacing issues"
+    ],
+    "avgRatingFromReviews": 4.666666666666667
+  },
+  "reviews": [
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21KUmFqaGZPVmN0WTNGTVl6ZG5YM2RCTlRsTGMzYxAB",
+      "author": "Irina Calin",
+      "rating": 5,
+      "text": "Worth the hype! We got the house special spicy benedicts (with halloumi) + texas chilli breakfast burrito (from the specials menu). Both were so, so good. Definitely worth queueing. If you manage to arrive before 10:30 I think you’ll actually find little to no queue, but then it gets really crowded - and again, I can see why! 🤌🏼",
+      "date": "2 weeks ago",
+      "helpful": 15
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25kbVNGbFlkVTl4UVRCVVYza3RiVGhJWVZGbmExRRAB",
+      "author": "Vaino Valtonen",
+      "rating": 5,
+      "text": "We had to queue for some time to get in, but it was totally worth it. The dishes were really good, flavorful and well planned. The service was really friendly.",
+      "date": "a week ago",
+      "helpful": 187
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT201TVpFNXRVbTVqV2xWWFIxcHhWWGN4T0dKTFdGRRAB",
+      "author": "Daoud Yosra",
+      "rating": 5,
+      "text": "The food was absolutely delicious! We tried the Red Egg and the Smashed Avocado, both dishes were full of flavor and beautifully prepared. The overall experience was smooth as well; we only had to wait around 10 minutes thanks to the virtual queue system, which made things really convenient. Great service, great food. I’d definitely recommend this place to anyone looking for a tasty and enjoyable brunch.",
+      "date": "Edited 3 months ago",
+      "helpful": 68
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2psS1ZGQlphVXRHTjBkblJWRnJWMVpRWTNscGIwRRAB",
+      "author": "Ali Boyraz",
+      "rating": 5,
+      "text": "We are from London and can confirm the food was very lovely despite attending an hour before closing. The waitresses were amazing and helpful in every aspect.\nThe food was great and good value for money. My friends would agree. I would personally avoid the French toast, too sweet and not really that appealing. Besides that I would come here a lot if I were a local.\nSo a 9/10 for sure. Stick to the savoury options. Another thing to keep in mind, the wait time to enter was about 45 mins. So be prepared to wait a while",
+      "date": "2 weeks ago",
+      "helpful": 37
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT205MVVVeFpPRTV6T0hwaVRrNUZNSEpmVkV4WmVrRRAB",
+      "author": "Karin Lampinen",
+      "rating": 5,
+      "text": "Went for brunch with a friend on a Sunday.\n\nFood was amazing, staff was so so friendly! Special shoutout to Casper who was our waiter, so nice and attentive!\n\nNote that they don’t take bookings and it can be quite a long wait to get a table, but they have a virtual queue system so you don’t have to stand outside and wait, which helps :)\nWe arrived around 12pm and got a table at 1pm, but it seemed like the wait got shorter after 1.30-2pm or so.\n\nDefinitely recommend!",
+      "date": "a week ago",
+      "helpful": 32
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pKWlltZzNiMlZUUXpGeFFXZ3dlVTlpYjNobVdrRRAB",
+      "author": "Lars Klemetsaune",
+      "rating": 5,
+      "text": "I ordered a avocado toast and it came very quickly, My son ordered the eggs Benedict with smoked salmon, would highly recommend. They asked for allergies was very calm and nice. Very nice vibe in there.\nEnjoyed our stay at the STHLM Brunch Club",
+      "date": "3 months ago",
+      "helpful": 15
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tSdFNIRTVZekZDYWpKNGNWbEdkbVpLVTBWSlIwRRAB",
+      "author": "Donnie Bachan",
+      "rating": 5,
+      "text": "Let’s start with what you must do as you arrive. Get on the waiting list! Scan the QR code by the door or speak to a staff member.\n\nI went there for brunch with a friend on Sunday and we had a long wait but it was absolutely worth it. The space is small but a great atmosphere and the food was excellent. We were well taken care of by the amazing staff as well. While all the staff were great big shout out to Kacper who was super helpful.",
+      "date": "a week ago",
+      "helpful": 34
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pRd2VGZzBWa3BSVlVnd1gxOUJRM05FVkRaR1ZtYxAB",
+      "author": "Ella B",
+      "rating": 4,
+      "text": "The food was great, the drinks were alright. My biggest issue was the timing. We ordered coffee and mimosas and somehow our entrées arrived before anything else. When I go to brunch, I want to drink and relax, not get rushed out the door (while common in the US, this is not the experience I've come to expect from Europe).\n\nAnother minor thing - the carafe the orange juice is served in for the mimosa pitcher should really have a spout or some other shape that doesn't make it spill when you pour. Again, the food was great - but it's the lacking details that give it 4 rather than 5 stars.",
+      "date": "2 months ago",
+      "helpful": 125
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25KRk5VcDNiR1pCVUhodFNVZFpVQzFEU214eE1IYxAB",
+      "author": "Annika Larson",
+      "rating": 3,
+      "text": "Det var väldigt god mat men väntetiden var otroligt lång jag behövde vänta i nästan 1 tim och det var helt fullproppat när jag väl var  inne. Om man inte har något emot att vänta var det en bra upplevelse!",
+      "date": "6 hours ago",
+      "helpful": 0
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT201RmQzVnJSRkZHUW1OMU1XOXFaSGgxTW0xblgwRRAB",
+      "author": "chloe capdeville",
+      "rating": 5,
+      "text": "Very nice brunch spot! Everything was really good, from the drinks to the pancakes and Benedict eggs. The sweet and drink of the months were simply perfect. I highly recommend this place ☺️",
+      "date": "20 hours ago",
+      "helpful": 7
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xoSVEwdGZPWFpuTVZGV09UUXhPR1JOVkZKNFNIYxAB",
+      "author": "Anna Nyman",
+      "rating": 5,
+      "text": "Tasty brunch! The place was packed but still good service. We felt a bit stressed by a waiter who needed the table for new guests.",
+      "date": "2 days ago",
+      "helpful": 24
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xwb2JrUXRNRFpOYjJneVRFeG5SakJ5Y21WS2VuYxAB",
+      "author": "gökhan karakoç",
+      "rating": 5,
+      "text": "Delicious.",
+      "date": "2 days ago",
+      "helpful": 178
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xGbFVFRm5aMmd4VFVGQ1UwbHdURUp4WjJWemFGRRAB",
+      "author": "Abdullah H",
+      "rating": 5,
+      "text": "طلبي كان التالي:-\nعصير برتقال\nهاوس سبايسي بيندكت\nبيض بان egg bun\nChopped salmon\nبان كيك\nاكلهم لذيذ لذيذ والبنت الي اخذت مني الطلب متعاونه جداً 😋😍",
+      "date": "4 days ago",
+      "helpful": 207
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tSdFNIRTVZekZDYWpKNGNWbEdkbVpLVTBWSlIwRRAB",
+      "author": "Donnie Bachan",
+      "rating": 5,
+      "text": "Let’s start with what you must do as you arrive. Get on the waiting list! Scan the QR code by the door or speak to a staff member.\n\nI went there for brunch with a friend on Sunday and we had a long wait but it was absolutely worth it. The space is small but a great atmosphere and the food was excellent. We were well taken care of by the amazing staff as well. While all the staff were great big shout out to Kacper who was super helpful.",
+      "date": "a week ago",
+      "helpful": 34
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tvemRuWTJZMXBLWjJkR05rOUNkMHBwZFRsTVVVRRAB",
+      "author": "Heba Alakki",
+      "rating": 5,
+      "text": "Very cute and cozy place, good food. Highly recommended",
+      "date": "a week ago",
+      "helpful": 267
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xCUlF6Um1lbFExUVVsQmVHSmZUM0JtTlVGNVJFRRAB",
+      "author": "Johan Engvall",
+      "rating": 5,
+      "text": "Like an upscale waffle house (in a positive way)",
+      "date": "a week ago",
+      "helpful": 74
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2poNlJGTjJjWFJwTkRkaGMxOVNOV2N4TkRGcVFtYxAB",
+      "author": "Alina Melkonyan",
+      "rating": 1,
+      "text": "Jag fattar verkligen inte varför det här stället är så populärt. Bara för att det ser fint ut på bild, eller? Smutsiga glas (vi fick be 2 gånger om nya), otrevlig personal och maten, snygg men HELT utan smak. Vi beställde burrito, pannkakor och en frukost med ägg. Allt såg jättefint ut, men smakade riktigt illa. Hur kan man misslyckas med att göra en omelett och pannkakor? Omg helt sjukt, jag rekommenderar verkligen inte det här stället, bara en plats för typ fejkad hype.",
+      "date": "a week ago",
+      "helpful": 9
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pBMFNYWlRUWFJLVUdsNU0yZEdWREJyUkdWeFMzYxAB",
+      "author": "Furkan Alagöz",
+      "rating": 5,
+      "text": "Sabah erken gitmekte fayda var, çünkü genelde sıra olabiliyor. İçerisi oldukça hoş, sade ve doğal bir atmosfere sahip. Normalde belirtmem ama garson arkadaş gerçekten çok kibar ve inanılmaz ilgiliydi,o kalabalığa rağmen içeriyi çok güzel idare ediyordu , buradan ona tekrar teşekkür etmek istiyorum. Ben “BC Brekkie Plate” sipariş ettim, tabak sunumu çok güzeldi. Yanına ekstralardan somon füme tercih ettim, kahvaltıda ilk kez denememe rağmen oldukça lezzetliydi. Fiyatlar Stockholm ortalamasında, bence şehre yolunuz düşerse mutlaka kahvaltı için uğrayın.",
+      "date": "a week ago",
+      "helpful": 176
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT214VVZHeEpSVXRqUldsRGNXcEpUV1ZGUmtsU04wRRAB",
+      "author": "Matteo Esposito",
+      "rating": 5,
+      "text": "Be ready to wait but it will be worth it, food is very tasty as well as the drinks. I don’t think you can find this quality at this price around Stockholm, definitely one of the places to hit.",
+      "date": "a week ago",
+      "helpful": 24
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT205MVVVeFpPRTV6T0hwaVRrNUZNSEpmVkV4WmVrRRAB",
+      "author": "Karin Lampinen",
+      "rating": 5,
+      "text": "Went for brunch with a friend on a Sunday.\n\nFood was amazing, staff was so so friendly! Special shoutout to Casper who was our waiter, so nice and attentive!\n\nNote that they don’t take bookings and it can be quite a long wait to get a table, but they have a virtual queue system so you don’t have to stand outside and wait, which helps :)\nWe arrived around 12pm and got a table at 1pm, but it seemed like the wait got shorter after 1.30-2pm or so.\n\nDefinitely recommend!",
+      "date": "a week ago",
+      "helpful": 32
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2psVlVIRk9WMFZIVTNoT1lXUkRaRzUzTlZKVU5XYxAB",
+      "author": "Jane D",
+      "rating": 4,
+      "text": "斯京网红brunch餐厅，很拥挤。周日上午十一点多到，排队一个多小时(只能在室外等，或自行去附近咖啡厅）。食物很出片，味道普普通通，价格偏高。",
+      "date": "a week ago",
+      "helpful": 84
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25kbVNGbFlkVTl4UVRCVVYza3RiVGhJWVZGbmExRRAB",
+      "author": "Vaino Valtonen",
+      "rating": 5,
+      "text": "We had to queue for some time to get in, but it was totally worth it. The dishes were really good, flavorful and well planned. The service was really friendly.",
+      "date": "a week ago",
+      "helpful": 187
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25kMmVFcFBjVE5VZEVJMWEySXpWVmxCTlVRMlpFRRAB",
+      "author": "Craig Nisbet",
+      "rating": 5,
+      "text": "Highly recommend for brunch. The spicy eggs benedict was very tasty",
+      "date": "a week ago",
+      "helpful": 71
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25sWlpVeHpiSEJrTVhWT01GUnhNMnBQZUZGdFlWRRAB",
+      "author": "Olle Jernelöf",
+      "rating": 5,
+      "text": "Awesome service, great food. Lovely, nature inspired atmospere.",
+      "date": "a week ago",
+      "helpful": 6
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2t0RVkwTnVkRkJUTVVsWGJuaHlYMlF5VXpCVmMzYxAB",
+      "author": "Nela",
+      "rating": 5,
+      "text": "Byli jsme zde na snídani v úterý v 9 hodin ráno a žádná fronta nebyla. Je to zdaleka nejlepší snídaně ve Stockholmu, kde jsme byli. Krásné prostředí, skvělá obsluha a výborné jídlo.",
+      "date": "2 weeks ago",
+      "helpful": 12
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21KUmFqaGZPVmN0WTNGTVl6ZG5YM2RCTlRsTGMzYxAB",
+      "author": "Irina Calin",
+      "rating": 5,
+      "text": "Worth the hype! We got the house special spicy benedicts (with halloumi) + texas chilli breakfast burrito (from the specials menu). Both were so, so good. Definitely worth queueing. If you manage to arrive before 10:30 I think you’ll actually find little to no queue, but then it gets really crowded - and again, I can see why! 🤌🏼",
+      "date": "2 weeks ago",
+      "helpful": 15
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25aa2JVNVRaRlJvUWxaWVpUZ3dRelJ5TkV4d1NHYxAB",
+      "author": "Mara 1111",
+      "rating": 4,
+      "text": "This café looks cozy and nice, and overall it has a pleasant atmosphere. Some of the waitresses are kind and welcoming, but unfortunately, one seems unfriendly she serves people without even a small smile and once even threw the invoice onto the table — that kind of attitude really leaves a bad impression. People come to cafés to relax and enjoy themselves, and good service is a big part of that. The business runs because of its customers, and they deserve to be treated with respect.\n\nAnother thing I didn’t like was a sign saying you can only stay for 90 minutes. I find that very strange for a café that seems to be doing well — limiting people’s time doesn’t feel very welcoming.\n\nOn the positive side, they do allow dogs, which I really appreciate. I visited with my small dog and a friend who also had hers, and we enjoyed sitting there together. However, close to closing time, the staff became visibly anxious and started cleaning tables around us, which made us feel rushed and uncomfortable.\n\nOverall, it’s a nice place with potential, but the staff’s attitude and some of the policies really need improvement.",
+      "date": "2 weeks ago",
+      "helpful": 5
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25CSWVuSk5OSEJ3UW1VMWVYZFlaVTg0T0hsWVYwRRAB",
+      "author": "Kalle P.",
+      "rating": 5,
+      "text": "Det är bra här. Roliga och vällagade kreationer. Kunnig utländsk personal. Inte nån osäker svensk så långt ögat når. Betalar gärna för vad det kostar för man märker att det är skapat med finess och omtanke. Rekommenderas.",
+      "date": "2 weeks ago",
+      "helpful": 108
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2s0dFEyOW1PWGx6VEcxTmVqTmpkRzVhYkRnek5YYxAB",
+      "author": "Oliver Löfström",
+      "rating": 3,
+      "text": "Trevligt ställe för en brunch. Inget galet i matväg utan standard. Ingen pang-upplevelse, men heller inget direkt negativt. Rekommenderas för en brunch, men i min mening inget som sticker ut tyvärr.",
+      "date": "2 weeks ago",
+      "helpful": 230
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2psS1ZGQlphVXRHTjBkblJWRnJWMVpRWTNscGIwRRAB",
+      "author": "Ali Boyraz",
+      "rating": 5,
+      "text": "We are from London and can confirm the food was very lovely despite attending an hour before closing. The waitresses were amazing and helpful in every aspect.\nThe food was great and good value for money. My friends would agree. I would personally avoid the French toast, too sweet and not really that appealing. Besides that I would come here a lot if I were a local.\nSo a 9/10 for sure. Stick to the savoury options. Another thing to keep in mind, the wait time to enter was about 45 mins. So be prepared to wait a while",
+      "date": "2 weeks ago",
+      "helpful": 37
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT214RWN6TTNORFpOYzFSdVRreGFURVkzUkhGRmJIYxAB",
+      "author": "M. S.",
+      "rating": 5,
+      "text": "Tolles kleines Café. Sehr nette Bedienung. Essen sehr lecker und wunderhübsch angerichtet. Empfehlenswert beide Variationen von Egg Benedict. OatMeal ist üppig und lecker.",
+      "date": "Edited 3 weeks ago",
+      "helpful": 22
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pVMWNFUjNMVU5ZVDNwYVpGZEtabE5hUjAxT1RIYxAB",
+      "author": "Timo Oehlandt",
+      "rating": 5,
+      "text": "Best brunch I ever had. The service was excellent and child friendly. Highly recommend the place!",
+      "date": "3 weeks ago",
+      "helpful": 43
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25WTVJYSnFha3RpZGkxSFYyVnVWV295V2xCblNuYxAB",
+      "author": "Pouya Bavandpour",
+      "rating": 5,
+      "text": "Everything had high quality.",
+      "date": "3 weeks ago",
+      "helpful": 7
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xCS1VYUk1TV00xWjNsM2MxUTBhMmgxY3pacFgyYxAB",
+      "author": "J C",
+      "rating": 5,
+      "text": "Food is delicious and the staff are friendly. Highly recommend 🥞",
+      "date": "a month ago",
+      "helpful": 131
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21ob1drOTVka0ZOYTFOU1JXeEpablo0ZWtOclVXYxAB",
+      "author": "Krystian Kor",
+      "rating": 4,
+      "text": "Byliśmy około godziny 11. Prawie wszystkie stoliki zajęte, ale był jakiś wolny, więc nie czekaliśmy. W lokalu jest dość ciasno, ciężko przejść pomiędzy stolikami. Zamówienie szybko przyjęte. Obsługa bardzo miła i  pomocna. Jedzenie podane dość szybko. Ogólnie było smacznie, ale tosty naszym zdaniem powinny być bardziej chrupiące, były trochę rozmiękłe od pozostałych składników. Dodatkowo byłoby lepiej gdyby chorizo było jako element tosta a nie podane osobno. W smaku wszystko było dobre, więc ogólne wrażenie z tej wizyty było pozytywne.",
+      "date": "Edited a month ago",
+      "helpful": 34
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tOSFozbHVVM2hQTTJOWWQycEJTbUpHVEdGTlNGRRAB",
+      "author": "Taryn Perkins",
+      "rating": 5,
+      "text": "This is genuinely the best brunch place I’ve ever been to! The employees are so kind, and the food is phenomenal! Pro Tip: You can get a mini version of the pancakes :)",
+      "date": "a month ago",
+      "helpful": 4
+    }
+  ],
+  "scrapedAt": "2025-10-29T18:26:52.392Z",
+  "source": "google_maps_scraper"
+}

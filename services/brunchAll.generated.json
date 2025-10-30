@@ -1,0 +1,1120 @@
+[
+  {
+    "id": "broms-restaurang-bar",
+    "name": "Broms - Restaurang & Bar",
+    "cuisine": "Brunch",
+    "location": "Karlavägen 76, Grevgatan 64, 114 59 Stockholm",
+    "aiRating": 8.628571428571428,
+    "userRating": 4,
+    "priceRange": "$$-$$$",
+    "reviews": 35,
+    "description": "Broms - Restaurang & Bar keeps getting singled out for meatballs, avocado/egg toasts, risotto in recent brunch write‑ups. Expect flavor-forward dishes, warm, attentive staff, and a",
+    "aiDataLoaded": true,
+    "aiSummary": "Broms - Restaurang & Bar keeps getting singled out for meatballs, avocado/egg toasts, risotto in recent brunch write‑ups. Expect flavor-forward dishes, warm, attentive staff, and a relaxed, stylish setting that suits lazy weekends and meetups. Heads‑up: prices that can feel high. Best for groups who like sharing a few standout dishes and trying the house favorites.",
+    "positiveKeywords": [
+      "standout signature dishes",
+      "warm, attentive service",
+      "cozy, stylish atmosphere",
+      "great food"
+    ],
+    "negativeKeywords": [
+      "can feel pricey",
+      "some inconsistency in dishes"
+    ],
+    "negativeDetails": [
+      "smaller portions than expected",
+      "service can feel unfriendly",
+      "price can feel high for what you get"
+    ],
+    "googleMapsReviews": [
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT21SSVlsUXlRV010UVVZMldVcFNPRkJTYURCak5WRRAB",
+        "author": "stavros kissonergis",
+        "rating": 4,
+        "text": "Brooms Restaurant offers impeccable service from start to finish. The team is attentive, professional, and truly elevates the overall experience. The menu is rich and creative, showcasing a clear passion for culinary innovation.\n\nI rated it 4 stars for the food because while everything was very well executed and delicious, many of the classic dishes were heavily “revisited,” to the point where the original character of the dish was changed. It’s still very good, just a different interpretation than expected.\n\nOverall, a memorable dining experience and definitely worth a visit.",
+        "date": "2 weeks ago",
+        "helpful": 25
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT213MFFYaFVhVVJFVUhVeWFESjJXSFkwUkY4MlMzYxAB",
+        "author": "Panayiotis Constantinides",
+        "rating": 4,
+        "text": "This is a nice restaurant on Karlavagen at the heart of Östermalm. Great atmosphere and good service. It tends to get busy so better book in advance. We had a tasty appetiser with mushrooms and melted cheese in a toasted bread. Presentation could have been better but taste was fantastic. We also had the steak and tuna taco. Steak was great and had an option of fries or grilled potatoes. The tuna was a small portion and the presentation and taste was pretty average. The restaurant has a good selection of wines and even for wines by the glass the waiter offered a tasting before serving. The only part that through me off was that there was a really strong smell of gas inside the restaurant and in the end we moved outside. We mentioned this to the reservations manager but he kind of brushed it off. It felt that this is a known issue. Not sure how serious it is but it certainly isn’t pleasant.",
+        "date": "2 months ago",
+        "helpful": 11
+      },
+      {
+        "id": "ChdDSUhNMG9nS0VOYU81N3JSaHFYSG1nRRAB",
+        "author": "Jocke Hindersson",
+        "rating": 4,
+        "text": "We had a nice dinner for four. All did work well, service, delivery of food was fast, tasty food, good winelist. What else do you need. The rest is up to your self I guess😎",
+        "date": "4 months ago",
+        "helpful": 87
+      },
+      {
+        "id": "ChdDSUhNMG9nS0VQUDF5S19XamRMazd3RRAB",
+        "author": "Dionne Chen",
+        "rating": 5,
+        "text": "I was quite surprised by how much I enjoyed my food! I was a little off put by the menu as there’s a lot of different cuisines in one place, but they seem to do a good job with a lot of them which is impressive. I got the risotto and it was perfectly cooked, and very tasty. Loved the white asparagus. A little pricy but we sat outside which was beautiful, and the vibe inside was very cool too.",
+        "date": "4 months ago",
+        "helpful": 212
+      },
+      {
+        "id": "ChZDSUhNMG9nS0VJLWJrZnVqb3FXRmZREAE",
+        "author": "Amelia Geogy",
+        "rating": 5,
+        "text": "The swedish meatballs were absolutely incredible. Was only here for 3 days and came here for two of them. staff were lovely and very helpful, was pretty busy mid day but that cannot be helped. thank you!😊",
+        "date": "5 months ago",
+        "helpful": 19
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2xwRlZrMU9WMjgwYlZkUmJXeFlablZWVDJaMFEzYxAB",
+        "author": "Katrien Devos",
+        "rating": 5,
+        "text": "Great service, great food. We tried the avocado 🥑 toast, the rigatoni pilpil and the tuna taco 🌮. Fresk, lots of flavour, smiles of the serving people!\nIt was a littl chilly outside yet they started the heating lamp and we could use the fleeces and pillows 👌",
+        "date": "3 months ago",
+        "helpful": 54
+      },
+      {
+        "id": "ChZDSUhNMG9nS0VJQ0FnTUNvcGNEWGZ3EAE",
+        "author": "Mihnea Brodeala",
+        "rating": 1,
+        "text": "Food average, service so bad, a lot of free tables but the head waiter decided to place us at a high bar table with another elderly couple. We wanted to sit alone and were placed at another high table but this time at an even worse one with bad chairs. My girlfriend has back problems and we needed chairs that have backrests but only after some arguing did we get one chair thats semi comfortable. While they had a perfectly empty unused table with great chairs for back issues and we were seated right next to the dirty dishes area which was so unpleasant.The head waiter is a smug and arrogant small man and that can be seen even by the first interaction. Meatballs for the people is a much better place. So in conclusion: average food, there are other way better places in sweden, horrible staff and mid atmosphere and its pretty expensive.",
+        "date": "6 months ago",
+        "helpful": 3
+      },
+      {
+        "id": "ChdDSUhNMG9nS0VJQ0FnSUREdHFxQTZRRRAB",
+        "author": "Liu Malory",
+        "rating": 3,
+        "text": "The food here is “Lagom” in Swedish, nothing special. The presentation of the dishes was more beautiful than the flavors. The beef tartar used minced meat and the whole texture was soft and creamy. The extra sauce on the lettuce made the whole dish overpowering creamy though. The other ingredients in the dish were simply there, somehow the whole combination was very plain, lack of layers of flavors.\nThe beef tartar’s portion was pretty good, you could get full from it. However my friend’s egg Benedict was half the size even though with similar pricing.",
+        "date": "a year ago",
+        "helpful": 295
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2xOTWVVTTBjMHMzT1ZWM01ERnpVWE5LZFZGNVEwRRAB",
+        "author": "Per Boström",
+        "rating": 4,
+        "text": "Alltid bra, alltid vänliga, bra service & kvalite. Hit återvänder man !",
+        "date": "a week ago",
+        "helpful": 185
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT201VVVHVXdVV0p4U3pkdFpreHpSalJIYlZoU1NXYxAB",
+        "author": "rosemarie johansson",
+        "rating": 5,
+        "text": "Broms är en pärla på Östermalm.\nMed sin trendiga atmosfär och livliga vibe är detta stället att hänga på, oavsett om du vill njuta av en frukost, brunch eller en middag. Personalen är alltid trevlig trots stressen ibland. Maten är och har alltid varit bra.\n\nBroms är inte bara en restaurang; det är en upplevelse som alltid levererar. Definitivt en klassiker man vill återvända till.",
+        "date": "a week ago",
+        "helpful": 8
+      }
+    ]
+  },
+  {
+    "id": "caf-pom-flora-s-dermalm",
+    "name": "Café Pom & Flora Södermalm",
+    "cuisine": "Brunch",
+    "location": "Bondegatan 64, 116 29 Stockholm",
+    "aiRating": 8.5625,
+    "userRating": 4.4,
+    "priceRange": "$$-$$$",
+    "reviews": 32,
+    "description": "Café Pom & Flora Södermalm keeps getting singled out for avocado/egg toasts, açaí bowls in recent brunch write‑ups. Expect flavor-forward dishes, warm, attentive staff, and a relax",
+    "aiDataLoaded": true,
+    "aiSummary": "Café Pom & Flora Södermalm keeps getting singled out for avocado/egg toasts, açaí bowls in recent brunch write‑ups. Expect flavor-forward dishes, warm, attentive staff, and a relaxed, stylish setting that suits lazy weekends and meetups. If there’s a quibble: queues or slower pacing at peak hours; generous portions that help value. Best for coffee lovers and pastry fans who still want real brunch plates, not just a fika.",
+    "positiveKeywords": [
+      "great food",
+      "cozy, stylish atmosphere",
+      "warm, attentive service",
+      "excellent coffee & pastries",
+      "standout signature dishes",
+      "generous portions, good value"
+    ],
+    "negativeKeywords": [
+      "queues / slower service at peak",
+      "tight seating at rush hours"
+    ],
+    "negativeDetails": [
+      "long waits at peak times"
+    ],
+    "googleMapsReviews": [
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT21kMmRGaFlSVGRvVEZScFMyeHBORWxPUkV0U0xVRRAB",
+        "author": "Jess V.",
+        "rating": 5,
+        "text": "An absolutely wonderful café experience! The place is incredibly beautiful, spotless, and filled with such a calm atmosphere. Every detail feels carefully thought out, from the elegant design to the perfectly clean setting. The breakfast was simply outstanding – fresh, flavorful, and presented with care. What truly made the experience exceptional was the staff: so polite, refined, and genuinely attentive. This café is a rare gem in Stockholm and absolutely worth visiting. Highly recommended!”",
+        "date": "4 weeks ago",
+        "helpful": 20
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT25neGNqSTFkamh0U25CMGFUbHJiRFp2V2pka2MzYxAB",
+        "author": "Daniel-Fiyinfolu",
+        "rating": 4,
+        "text": "It's a great spot for breakfast. The service was fantastic, staff friendly and helpful. Had a brilliant meal that was tasty and filling. The ambiance was fantastic and the environment calm. It's a neat cafe to also meet up with friends",
+        "date": "a month ago",
+        "helpful": 215
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2pSV09GVnhVbGhMUXpKeFRsVnJXVTB4WVZCUlUyYxAB",
+        "author": "Richard Komarzinski",
+        "rating": 5,
+        "text": "A very nice café with reasonable prices, but the best part is the proper, tasty, hearty breakfast.\nThat’s something I really appreciated, because in this city it’s often just a coffee and a pastry in the morning — but here, you can actually choose something more filling. They even offer Italian-style breakfast options, which was a pleasant surprise. The atmosphere is cozy, and the service was friendly. Definitely worth coming back!",
+        "date": "2 months ago",
+        "helpful": 4
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT21walJETjNXWFZuUkdoa0xWTlNXbEJPU2kxRE9HYxAB",
+        "author": "Juulia S",
+        "rating": 4,
+        "text": "I visited the café because I had read a review about good brunch spots in Stockholm.\n\nThe acai bowl was good, but I’ve had better, so the food gets a 4/5. The atmosphere, vibe, and value for money were good, and there were plenty of different healthy options available.\n\nThe service was very good and there were places both inside and at the terrace.",
+        "date": "2 months ago",
+        "helpful": 59
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2pkM2JFTk1ZMFpQYWtGT2RtUjNWMVYxVWtKaGMzYxAB",
+        "author": "Richa Thaper",
+        "rating": 4,
+        "text": "A cute brunch place. In summers they have outside seating which makes it spacious. Otherwise for winters when it’s full it’s a small space. Sandwiches were super yumm with avocado and egg options. There r nice açaí bowls too. I missed a chicken combo in sandwich. Otherwise good",
+        "date": "4 months ago",
+        "helpful": 463
+      },
+      {
+        "id": "ChZDSUhNMG9nS0VJQ0FnSUNUbS1ieVFBEAE",
+        "author": "Khalil Awad",
+        "rating": 5,
+        "text": "Café Pom & Flora in Södermalm is a fantastic choice for breakfast or brunch with family or friends. The atmosphere is cozy and welcoming, with a minimalist yet warm Scandinavian design that makes you feel instantly comfortable. It’s the kind of place where you can relax, enjoy good conversation, and start your day on a high note.\n\nThe food was excellent. Every dish we ordered was well-prepared, fresh, and full of flavor. From the avocado toast to the scrambled eggs and sandwiches, everything was made with care and attention to detail. There were absolutely no mistakes in our order, which is always appreciated when dining in a group.\n\nThe only downside is that the café is quite small, and given its popularity, you should expect to wait for a table — especially on weekends or during busy breakfast hours. That said, the wait was entirely worth it. Once seated, service was friendly and efficient, and the quality of the food more than made up for the delay.\n\nAll in all, Café Pom & Flora offers a wonderful breakfast experience. If you're looking for a reliable, stylish spot to enjoy a great morning meal in Södermalm, this place is well worth a visit — just come early or plan to wait.",
+        "date": "Edited 2 months ago",
+        "helpful": 132
+      },
+      {
+        "id": "ChZDSUhNMG9nS0VJQ0FnSURIaEplclF3EAE",
+        "author": "Gita",
+        "rating": 5,
+        "text": "We found this place in a blog about the good breakfast spots in Stockholm so we immediately decided to walk to it and I'm glad we did. We ordered,\n1. Italian Eggs - Delicious\n2. 100% Eggs on Toast - Delicious\n3. Hot Chocolate - was more like \"warm\" chocolate so not good\nWe asked if they'd add a side salad to both dishes so they added a little extra to the bill.\n\nDefinitely going back.",
+        "date": "a year ago",
+        "helpful": 152
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT21SRWRYZEdUVXhuY0RFMlZsZzFUemhKU0VKWWEzYxAB",
+        "author": "M. C.",
+        "rating": 5,
+        "text": "Worths visiting and absolutely recommended. Friendly staff, flavorful breakfast/brunch options and a cozy atmosphere\n\nPs. The photo shows Italian foccaccia and eggs option, sorry cant temember the full name 🙈",
+        "date": "3 weeks ago",
+        "helpful": 93
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT21SRWRYZEdUVXhuY0RFMlZsZzFUemhKU0VKWWEzYxAB",
+        "author": "M. C.",
+        "rating": 5,
+        "text": "Worths visiting and absolutely recommended. Friendly staff, flavorful breakfast/brunch options and a cozy atmosphere\n\nPs. The photo shows Italian foccaccia and eggs option, sorry cant temember the full name 🙈",
+        "date": "3 weeks ago",
+        "helpful": 93
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT21kMmRGaFlSVGRvVEZScFMyeHBORWxPUkV0U0xVRRAB",
+        "author": "Jess V.",
+        "rating": 5,
+        "text": "An absolutely wonderful café experience! The place is incredibly beautiful, spotless, and filled with such a calm atmosphere. Every detail feels carefully thought out, from the elegant design to the perfectly clean setting. The breakfast was simply outstanding – fresh, flavorful, and presented with care. What truly made the experience exceptional was the staff: so polite, refined, and genuinely attentive. This café is a rare gem in Stockholm and absolutely worth visiting. Highly recommended!”",
+        "date": "4 weeks ago",
+        "helpful": 20
+      }
+    ]
+  },
+  {
+    "id": "restaurang-nytorget-6",
+    "name": "Restaurang Nytorget 6",
+    "cuisine": "Brunch",
+    "location": "Nytorget 6, 114 56 Stockholm",
+    "aiRating": 8.4,
+    "userRating": 4.2,
+    "priceRange": "$$-$$$",
+    "reviews": 35,
+    "description": "Restaurang Nytorget 6 keeps getting singled out for meatballs, eggs Benedict, avocado/egg toasts in recent brunch write‑ups. Expect flavor-forward dishes, warm, attentive staff, an",
+    "aiDataLoaded": true,
+    "aiSummary": "Restaurang Nytorget 6 keeps getting singled out for meatballs, eggs Benedict, avocado/egg toasts in recent brunch write‑ups. Expect flavor-forward dishes, warm, attentive staff, and a relaxed, stylish setting that suits lazy weekends and meetups. Guests often mention: queues or slower pacing at peak hours; a busier, noisier room at times; generous portions that help value. Best for groups who like sharing a few standout dishes and trying the house favorites.",
+    "positiveKeywords": [
+      "standout signature dishes",
+      "great food",
+      "warm, attentive service",
+      "cozy, stylish atmosphere",
+      "generous portions, good value",
+      "good vegan/veggie options"
+    ],
+    "negativeKeywords": [
+      "queues / slower service at peak",
+      "busy and noisy at times",
+      "some inconsistency in dishes"
+    ],
+    "negativeDetails": [
+      "loud room/acoustics",
+      "tight seating when busy",
+      "sauces can feel heavy"
+    ],
+    "googleMapsReviews": [
+      {
+        "id": "ChdDSUhNMG9nS0VNdlJsTDZNbHNDb2hnRRAB",
+        "author": "julie kramer",
+        "rating": 5,
+        "text": "The calamari was the best we ever eaten. It had the perfect amount of crunch-salt-dill.it was heaven !   The tenderloin mushroom pasta was bursting with flavor and texture, the toasted chicken was moist and cooked perfectly, surrounded by a garlic onion light sauce. Unfortunately the vegan dumplings had no flavor whatsoever it was so bland a little salt or citrus would have been nice. Almost a perfect meal- get the calamari you will not be disappointed",
+        "date": "4 months ago",
+        "helpful": 6
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2tJNGRUTm9lUzFPVG5OSldWRnRSREEzVTNNNVdVRRAB",
+        "author": "Rafał Danek",
+        "rating": 5,
+        "text": "Delicious food and fantastic service!\nEverything was fresh and full of flavor. The waiter with earrings was especially kind and attentive – super friendly and welcoming. Would definitely come back!",
+        "date": "4 months ago",
+        "helpful": 11
+      },
+      {
+        "id": "ChZDSUhNMG9nS0VJQ0FnSURuaDlHaWNnEAE",
+        "author": "Adam Kozlowski",
+        "rating": 5,
+        "text": "Been there on a busy saturday night and i had the best meatballs ever in my life, crazy food cod, and exquisite salmon taco. All the dishes were top notch, really high level cuisine. Thanks! I will be back!",
+        "date": "a year ago",
+        "helpful": 52
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2tsNGIwNXdNMU52YzFNMk5YUmFNemx5YmtoQlZWRRAB",
+        "author": "Don Ingal",
+        "rating": 5,
+        "text": "Love this place! Highly recommend the boquerones and calamari👌🏻 and the cocktails!",
+        "date": "2 months ago",
+        "helpful": 127
+      },
+      {
+        "id": "ChZDSUhNMG9nS0VJQ0FnTURncTdfOVRnEAE",
+        "author": "mag huang",
+        "rating": 4,
+        "text": "Recommend:\n- jalapina cocktail is a must try! Zesty and refreshing! Second time back just to try this :) - duck with risotto was really interesting too\n\nDon’t recommend\n- meatballs were not a favourite, the balls were a little too big / too much flour - tasted artificial.\n\nBeef tartare was pretty good too. The combination of ingredients worked well",
+        "date": "8 months ago",
+        "helpful": 141
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2xWNVZHSXpabFE0U1MwNVlsOXlka3BrVVhGYU9IYxAB",
+        "author": "Julie Stanford",
+        "rating": 5,
+        "text": "This place is fantastic. I am traveling alone for work and came here for dinner at the bar. Sat next to the DJ who was off the hook and everyone in the bar was signing along, dancing, meeting friends and strangers. It was so lively and the perfect neighborhood place to be if you want a fun night out and don't know anyone. Oh and the food was great too but I literally forgot what I ate because i was having too much fun.",
+        "date": "a month ago",
+        "helpful": 36
+      },
+      {
+        "id": "ChZDSUhNMG9nS0VJQ0FnSUN2ajd1c1N3EAE",
+        "author": "Anna Joo",
+        "rating": 3,
+        "text": "Many seatings available, but also very popular for brunch and crowded. Recommend booking. We sat downstairs. Could be cozy, but it was very loud that it was hard to have a decent conversation.\n\nGenerous portion of food. Standard flavours.",
+        "date": "10 months ago",
+        "helpful": 1275
+      },
+      {
+        "id": "ChZDSUhNMG9nS0VJQ0FnSUMzaE5UTVlREAE",
+        "author": "Chrysoula Gkana",
+        "rating": 5,
+        "text": "We found the restaurant through ChatGPT, and we can say that IT ROCKS! Amazing food and big portions (huge plus), the signature cocktail was very well put and so smooth on taste, the people here are very kind and want to help you and the atmosphere of the bar is so friendly, the music is uplifting without being too loud and the people are smiling! When we come to Stockholm again we will definitely visit it!",
+        "date": "11 months ago",
+        "helpful": 17
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2xvNVJrbFZlbkZOT0ROTFpFVlRja2wyUzFwQk5rRRAB",
+        "author": "B. Ashley Freeman",
+        "rating": 5,
+        "text": "We picked this restaurant randomly after completing a boat tour nearby that ran later into the evening. The ambience was amazing, food was fresh and tasty :-)\n\nThe ARANCINI WAS THE HIGHLIGHT OF THE NIGHT FOR ME AND MY FRIEND; WE EQUALLY ENJOYED THAT.  My chicken was also fresh/ cooked perfectly and seasoned well. :-) I’d definitely recommend to all international travelers. Our waiter was also friendly & very helpful in explaining and helping us select certain options from the menu.",
+        "date": "a week ago",
+        "helpful": 86
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2tsdGEwRm5VRWR5WWs1dVdHczNXRGhzYlRsSGRGRRAB",
+        "author": "Al Cappone",
+        "rating": 5,
+        "text": "Bel posto ,vivace. Ottimo servizio. Consiglio le polpette erano staordinarie.\nPrezzi in linea con stoccolma  piu' cara dell'italia",
+        "date": "a week ago",
+        "helpful": 27
+      }
+    ]
+  },
+  {
+    "id": "sthlm-brunch-club",
+    "name": "STHLM Brunch Club",
+    "cuisine": "Brunch",
+    "location": "Dalagatan 24, 113 24 Stockholm",
+    "aiRating": 9.333333333333334,
+    "userRating": 4.3,
+    "priceRange": "$$-$$$",
+    "reviews": 36,
+    "description": "STHLM Brunch Club keeps getting singled out for eggs Benedict, breakfast burrito, avocado/egg toasts in recent brunch write‑ups. Expect flavor-forward dishes, warm, attentive staff",
+    "aiDataLoaded": true,
+    "aiSummary": "STHLM Brunch Club keeps getting singled out for eggs Benedict, breakfast burrito, avocado/egg toasts in recent brunch write‑ups. Expect flavor-forward dishes, warm, attentive staff, and a relaxed, stylish setting that suits lazy weekends and meetups. Guests often mention: queues or slower pacing at peak hours; a busier, noisier room at times; generous portions that help value. Best for coffee lovers and pastry fans who still want real brunch plates, not just a fika.",
+    "positiveKeywords": [
+      "great food",
+      "warm, attentive service",
+      "standout signature dishes",
+      "generous portions, good value",
+      "cozy, stylish atmosphere",
+      "excellent coffee & pastries"
+    ],
+    "negativeKeywords": [
+      "queues / slower service at peak",
+      "busy and noisy at times",
+      "some inconsistency in dishes"
+    ],
+    "negativeDetails": [
+      "long waits at peak times",
+      "tight seating when busy",
+      "service pacing issues"
+    ],
+    "googleMapsReviews": [
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT21KUmFqaGZPVmN0WTNGTVl6ZG5YM2RCTlRsTGMzYxAB",
+        "author": "Irina Calin",
+        "rating": 5,
+        "text": "Worth the hype! We got the house special spicy benedicts (with halloumi) + texas chilli breakfast burrito (from the specials menu). Both were so, so good. Definitely worth queueing. If you manage to arrive before 10:30 I think you’ll actually find little to no queue, but then it gets really crowded - and again, I can see why! 🤌🏼",
+        "date": "2 weeks ago",
+        "helpful": 15
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT25kbVNGbFlkVTl4UVRCVVYza3RiVGhJWVZGbmExRRAB",
+        "author": "Vaino Valtonen",
+        "rating": 5,
+        "text": "We had to queue for some time to get in, but it was totally worth it. The dishes were really good, flavorful and well planned. The service was really friendly.",
+        "date": "a week ago",
+        "helpful": 187
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT201TVpFNXRVbTVqV2xWWFIxcHhWWGN4T0dKTFdGRRAB",
+        "author": "Daoud Yosra",
+        "rating": 5,
+        "text": "The food was absolutely delicious! We tried the Red Egg and the Smashed Avocado, both dishes were full of flavor and beautifully prepared. The overall experience was smooth as well; we only had to wait around 10 minutes thanks to the virtual queue system, which made things really convenient. Great service, great food. I’d definitely recommend this place to anyone looking for a tasty and enjoyable brunch.",
+        "date": "Edited 3 months ago",
+        "helpful": 68
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2psS1ZGQlphVXRHTjBkblJWRnJWMVpRWTNscGIwRRAB",
+        "author": "Ali Boyraz",
+        "rating": 5,
+        "text": "We are from London and can confirm the food was very lovely despite attending an hour before closing. The waitresses were amazing and helpful in every aspect.\nThe food was great and good value for money. My friends would agree. I would personally avoid the French toast, too sweet and not really that appealing. Besides that I would come here a lot if I were a local.\nSo a 9/10 for sure. Stick to the savoury options. Another thing to keep in mind, the wait time to enter was about 45 mins. So be prepared to wait a while",
+        "date": "2 weeks ago",
+        "helpful": 37
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT205MVVVeFpPRTV6T0hwaVRrNUZNSEpmVkV4WmVrRRAB",
+        "author": "Karin Lampinen",
+        "rating": 5,
+        "text": "Went for brunch with a friend on a Sunday.\n\nFood was amazing, staff was so so friendly! Special shoutout to Casper who was our waiter, so nice and attentive!\n\nNote that they don’t take bookings and it can be quite a long wait to get a table, but they have a virtual queue system so you don’t have to stand outside and wait, which helps :)\nWe arrived around 12pm and got a table at 1pm, but it seemed like the wait got shorter after 1.30-2pm or so.\n\nDefinitely recommend!",
+        "date": "a week ago",
+        "helpful": 32
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2pKWlltZzNiMlZUUXpGeFFXZ3dlVTlpYjNobVdrRRAB",
+        "author": "Lars Klemetsaune",
+        "rating": 5,
+        "text": "I ordered a avocado toast and it came very quickly, My son ordered the eggs Benedict with smoked salmon, would highly recommend. They asked for allergies was very calm and nice. Very nice vibe in there.\nEnjoyed our stay at the STHLM Brunch Club",
+        "date": "3 months ago",
+        "helpful": 15
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2tSdFNIRTVZekZDYWpKNGNWbEdkbVpLVTBWSlIwRRAB",
+        "author": "Donnie Bachan",
+        "rating": 5,
+        "text": "Let’s start with what you must do as you arrive. Get on the waiting list! Scan the QR code by the door or speak to a staff member.\n\nI went there for brunch with a friend on Sunday and we had a long wait but it was absolutely worth it. The space is small but a great atmosphere and the food was excellent. We were well taken care of by the amazing staff as well. While all the staff were great big shout out to Kacper who was super helpful.",
+        "date": "a week ago",
+        "helpful": 34
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2pRd2VGZzBWa3BSVlVnd1gxOUJRM05FVkRaR1ZtYxAB",
+        "author": "Ella B",
+        "rating": 4,
+        "text": "The food was great, the drinks were alright. My biggest issue was the timing. We ordered coffee and mimosas and somehow our entrées arrived before anything else. When I go to brunch, I want to drink and relax, not get rushed out the door (while common in the US, this is not the experience I've come to expect from Europe).\n\nAnother minor thing - the carafe the orange juice is served in for the mimosa pitcher should really have a spout or some other shape that doesn't make it spill when you pour. Again, the food was great - but it's the lacking details that give it 4 rather than 5 stars.",
+        "date": "2 months ago",
+        "helpful": 125
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT25KRk5VcDNiR1pCVUhodFNVZFpVQzFEU214eE1IYxAB",
+        "author": "Annika Larson",
+        "rating": 3,
+        "text": "Det var väldigt god mat men väntetiden var otroligt lång jag behövde vänta i nästan 1 tim och det var helt fullproppat när jag väl var  inne. Om man inte har något emot att vänta var det en bra upplevelse!",
+        "date": "6 hours ago",
+        "helpful": 0
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT201RmQzVnJSRkZHUW1OMU1XOXFaSGgxTW0xblgwRRAB",
+        "author": "chloe capdeville",
+        "rating": 5,
+        "text": "Very nice brunch spot! Everything was really good, from the drinks to the pancakes and Benedict eggs. The sweet and drink of the months were simply perfect. I highly recommend this place ☺️",
+        "date": "20 hours ago",
+        "helpful": 7
+      }
+    ]
+  },
+  {
+    "id": "kaferang-nytorget",
+    "name": "Kaferang Nytorget",
+    "cuisine": "Brunch",
+    "location": "Skånegatan 81, 116 35 Stockholm",
+    "aiRating": 8.235294117647058,
+    "userRating": 4.3,
+    "priceRange": "$$-$$$",
+    "reviews": 34,
+    "description": "Kaferang Nytorget keeps getting singled out for açaí bowls in recent brunch write‑ups. Expect flavor-forward dishes, warm, attentive staff, and a relaxed, stylish setting that suit",
+    "aiDataLoaded": true,
+    "aiSummary": "Kaferang Nytorget keeps getting singled out for açaí bowls in recent brunch write‑ups. Expect flavor-forward dishes, warm, attentive staff, and a relaxed, stylish setting that suits lazy weekends and meetups. Worth noting: queues or slower pacing at peak hours; a busier, noisier room at times. Best for coffee lovers and pastry fans who still want real brunch plates, not just a fika.",
+    "positiveKeywords": [
+      "great food",
+      "excellent coffee & pastries",
+      "cozy, stylish atmosphere",
+      "warm, attentive service",
+      "standout signature dishes"
+    ],
+    "negativeKeywords": [
+      "queues / slower service at peak",
+      "busy and noisy at times",
+      "some inconsistency in dishes"
+    ],
+    "negativeDetails": [
+      "service pacing issues"
+    ],
+    "googleMapsReviews": [
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT25Wa1NFMDBMV3h6UzJoMWIyMTJUVXMxYkZWcVVIYxAB",
+        "author": "Michael Realview",
+        "rating": 3,
+        "text": "Ordered two matchas — tasty. Only downside: they weren’t brought to the table. Lots of tiny birds around, which was cute. There’s only one toilet shared by men and women.",
+        "date": "2 months ago",
+        "helpful": 2
+      },
+      {
+        "id": "ChZDSUhNMG9nS0VJQ0FnTUNnMXNXTUJREAE",
+        "author": "Sofia B.",
+        "rating": 5,
+        "text": "The cafe that we regularly visit. I love their healthy bowls, salads, grilled sandwiches and lentil soup. They serve their latte in huge, elegant glasses. Friendly staff, delicious food! I strongly recommend!\n\nUppdate: Last week the lentil soup we ate was extremely spicy. We asked for extra cream in order to not to complaint. However, we later got sick.\n\nWe have been eating this soup for years, it has never been so.\n\nI was directed to the manager who  sorted the issue out & even encouraged us to inform them in case something is wrong.\n\nI am glad that our constructive feedback will be of help, as this place tries to keep the high standard they have had for many years.\n\nYet, please be careful about the lentil soup :)",
+        "date": "Edited 2 weeks ago",
+        "helpful": 128
+      },
+      {
+        "id": "ChZDSUhNMG9nS0VJQ0FnSUMtd2FpR093EAE",
+        "author": "Vinay Kumar",
+        "rating": 5,
+        "text": "Good ambience.. Though you have to walk a distance from Skanstull station.. If not you can take the bus 66 to alight about 150-200 metres from this Cafe. Tasty treats await you. The coffee mugs were themselves special large and had a unique touch to them.. Small seating area can seat about 30 to 40 at anytime.. Has washrooms as well.",
+        "date": "2 years ago",
+        "helpful": 484
+      },
+      {
+        "id": "ChZDSUhNMG9nS0VJQ0FnTURvak1MckpREAE",
+        "author": "Joanna Ro",
+        "rating": 3,
+        "text": "Nice and busy cafe. We came for breakfast which was good. Service was a bit confused, but young.",
+        "date": "6 months ago",
+        "helpful": 190
+      },
+      {
+        "id": "ChZDSUhNMG9nS0VJQ0FnSUNUd2JyNE1REAE",
+        "author": "Enrique DC-",
+        "rating": 5,
+        "text": "Great food! We stopped by when they had just opened. The place has a great atmosphere inside with their decorations and stuff. The food was delicious!! I got the lox for breakfast and I loved all the veggies that came with it. Their coffee was great too. The food took some time but it didn’t disappoint at all!",
+        "date": "a year ago",
+        "helpful": 217
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2t4V1dHbGhMVEJqUjNFMmQwbHZlV05UYjBrMk5XYxAB",
+        "author": "Allan Robison",
+        "rating": 5,
+        "text": "Only tried their food and it was very good.",
+        "date": "2 months ago",
+        "helpful": 617
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2podFpUTlNVWEJCYmtodVFWSmlSRUZQTFMxU05sRRAB",
+        "author": "Vanessa Akesson",
+        "rating": 1,
+        "text": "Nothing stands out about this place.\nCame here because of the great reviews.\nIt’s about 15 minutes till noon\nPerhaps one would say brunch or lunch would be the busiest time\nThis place was not packed\nAnd I’ve been waiting to order for 17 minutes\nThe slowest service ever, server was nice out of the 2 that are here working.\nI definitely think it’s weird the make everyone in line wait to order until the person before them drinks are done. Inefficient and my first impression would be NOT IMPRESSED.",
+        "date": "3 months ago",
+        "helpful": 2
+      },
+      {
+        "id": "ChdDSUhNMG9nS0VJQ0FnSUNwNUk2ZjNnRRAB",
+        "author": "Travelingswede",
+        "rating": 4,
+        "text": "I have been here several times and the food, drinks and baked goods never dissapoint me, it is always delicious!! I think after the renovations the coffee brand/roast might have changed? It is super good now anyways which made me very happy :)\n\nService is usually also very good, sometimes it could be a bit better, like if you are serving food to people outside it could be nice to bring them a fork and knife since otherwise they have to go back in for it themselves and risk birds getting to their food - but these are just small details!\n\nI will for sure be coming back again <3",
+        "date": "2 years ago",
+        "helpful": 41
+      },
+      {
+        "id": "ChZDSUhNMG9nS0VJQ0FnTUNnMXNXTUJREAE",
+        "author": "Sofia B.",
+        "rating": 5,
+        "text": "The cafe that we regularly visit. I love their healthy bowls, salads, grilled sandwiches and lentil soup. They serve their latte in huge, elegant glasses. Friendly staff, delicious food! I strongly recommend!\n\nUppdate: Last week the lentil soup we ate was extremely spicy. We asked for extra cream in order to not to complaint. However, we later got sick.\n\nWe have been eating this soup for years, it has never been so.\n\nI was directed to the manager who  sorted the issue out & even encouraged us to inform them in case something is wrong.\n\nI am glad that our constructive feedback will be of help, as this place tries to keep the high standard they have had for many years.\n\nYet, please be careful about the lentil soup :)",
+        "date": "Edited 2 weeks ago",
+        "helpful": 128
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT25VME1WTlVOMmRQVkU5RWIyOHljRUZoUWw5d05sRRAB",
+        "author": "Stéphane",
+        "rating": 5,
+        "text": "Boire un coup en terrasse au soleil. Le café est bon. La barmaid est serviable et très gentille : \" le vert bouton s'il wu plééé...\" 😁",
+        "date": "3 weeks ago",
+        "helpful": 54
+      }
+    ]
+  },
+  {
+    "id": "pascal-kaffebar",
+    "name": "Pascal Kaffebar",
+    "cuisine": "Brunch",
+    "location": "Sturegatan 8, 114 35 Stockholm",
+    "aiRating": 9.210526315789474,
+    "userRating": 4.6,
+    "priceRange": "$$-$$$",
+    "reviews": 38,
+    "description": "Pascal Kaffebar keeps getting singled out for cardamom buns in recent brunch write‑ups. Expect flavor-forward dishes, warm, attentive staff, and a relaxed, stylish setting that sui",
+    "aiDataLoaded": true,
+    "aiSummary": "Pascal Kaffebar keeps getting singled out for cardamom buns in recent brunch write‑ups. Expect flavor-forward dishes, warm, attentive staff, and a relaxed, stylish setting that suits lazy weekends and meetups. Guests often mention: a busier, noisier room at times. Best for coffee lovers and pastry fans who still want real brunch plates, not just a fika.",
+    "positiveKeywords": [
+      "excellent coffee & pastries",
+      "great food",
+      "warm, attentive service",
+      "cozy, stylish atmosphere",
+      "standout signature dishes"
+    ],
+    "negativeKeywords": [
+      "busy and noisy at times"
+    ],
+    "negativeDetails": [
+      "tight seating when busy",
+      "loud room/acoustics"
+    ],
+    "googleMapsReviews": [
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2tVdGRFTjBNbVppYTNoYVdGUnlTVTVJVFZKNVUyYxAB",
+        "author": "Peter Grostøl",
+        "rating": 5,
+        "text": "We stopped by for a cup of coffee and some sweet pastry to recharge our batteries. I had a Ethiopian pour-over Heirloom coffee which was absolutely excellent.  My wife had a warm cup of chocolate which was good without being amazing. We also had a cardamom bun which has a citrusy flavor which went well q the sweet taste. They roast their own coffee and have a wide selection. I bought three bags. One heirloom, one geisha and a bourbon variety. Looking forward to brewing at home. There isn’t much room but we found a place to sit and the tables clear out fast. They can hold two cups and a small plate but do not invite you to sit for a long time. No possibility to sit and work on a laptop. I like that. This place is all about the coffee.",
+        "date": "a week ago",
+        "helpful": 299
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT21kVGJrNDRSMGh1WWpGVWJEZFRRVk5EYUVsb2RtYxAB",
+        "author": "Ibrahim",
+        "rating": 5,
+        "text": "One of the trendy coffee shops in Stockholm central areas, with some really good coffee. The pastries are really good as well, all made in store daily so they are fresh and taste delicious. Definitely recommend it to try it out. They have some bench seating inside but not big enough for big groups.",
+        "date": "2 months ago",
+        "helpful": 453
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT25CYVYxTnZiR1JWWDBweGRUbDZaRlF4Tm1OaU1HYxAB",
+        "author": "Petra Vilímková",
+        "rating": 4,
+        "text": "Pascal Café was on our list even before we arrived in Stockholm.\nThe café itself is lovely, but quite crowded, so you might not get a seat, though standing is an option if you don’t mind. The coffee was average; my flat white was a bit burnt. But the pastries… oh wow, absolutely heavenly!",
+        "date": "a week ago",
+        "helpful": 10
+      },
+      {
+        "id": "ChdDSUhNMG9nS0VJQ0FnTUNvbGFYVW5BRRAB",
+        "author": "Melodi Turkes",
+        "rating": 5,
+        "text": "I had searched for the highest rated cafes around the area and came across this gem. Such a modern chic little cafe. Coffee was done 10/10. I drink espresso on a daily basis and only go for fine espresso which is hard to find but this place knows how to do it right. We shared the cardamom bun which was delicious. We visited on the 17th of April and sat outside without freezing",
+        "date": "6 months ago",
+        "helpful": 96
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2taM09IQlpiR2hHVEUxVVkxQlpPQzFhYVZRemRtYxAB",
+        "author": "Aimilianos Giortsos",
+        "rating": 5,
+        "text": "Amazing coffee with a wide variety of beans, you can even buy some to take home! The sandwiches are super fresh, the pastries are delicious, and the grilled cheese is to die for. Cozy atmosphere and super friendly staff, definitely one of the best cafés I have been to!",
+        "date": "3 weeks ago",
+        "helpful": 18
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT21oSWMwdFNZMkpoUzJ0bFdsUkpOM1IyZVMxS2MzYxAB",
+        "author": "Joyce L",
+        "rating": 5,
+        "text": "The flat white is great with acidic flavor and strong aroma. Good coffee place to hang out with friends or just do your own thing. There are seats inside and outside.",
+        "date": "2 months ago",
+        "helpful": 38
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2tORWExWlZNWHBJZVZONk5YRTNNWGhsVUdWTWQyYxAB",
+        "author": "Benjamin Baile",
+        "rating": 5,
+        "text": "Coffee roasters that know how to roast! Exceptional coffee and a great variety of beans to shop for. Food is really nice too and the coffee shop classy albeit a little small.",
+        "date": "3 months ago",
+        "helpful": 26
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT21jMUxVUktiR1JzWjFOWVJVTXRjMWswU0VZMlMwRRAB",
+        "author": "Jessika",
+        "rating": 5,
+        "text": "The pistachio croissant is AMAZING 😭 I came for the matcha affogato but it is out of the season (summer), but still super happy ☺️",
+        "date": "a week ago",
+        "helpful": 11
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT25sVFdtWkNWa2RoYlV4M2JuRldNekZpWlhaWFkyYxAB",
+        "author": "Müge",
+        "rating": 5,
+        "text": "Best coffee place in Stockholm!",
+        "date": "21 hours ago",
+        "helpful": 22
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2swdFNYTnBaRmRQZGtaVGVVYzJObXAzYVVReGQwRRAB",
+        "author": "Tuğçe Ataç",
+        "rating": 4,
+        "text": "Kahveleri güzeldi. İnek sütlü Flat white ve yulaf sütlü cappuccino içtik. Flat white olması gerektiği gibiydi. Oturma yerlerinde priz yoktu.",
+        "date": "3 days ago",
+        "helpful": 85
+      }
+    ]
+  },
+  {
+    "id": "kaffeverket",
+    "name": "Kaffeverket",
+    "cuisine": "Brunch",
+    "location": "Sankt Eriksgatan 88, 113 62 Stockholm",
+    "aiRating": 8.324324324324325,
+    "userRating": 4.2,
+    "priceRange": "$$-$$$",
+    "reviews": 37,
+    "description": "Kaffeverket has the kind of signatures people return for. Expect flavor-forward dishes, warm, attentive staff, and a relaxed, stylish setting that suits lazy weekends and meetups. ",
+    "aiDataLoaded": true,
+    "aiSummary": "Kaffeverket has the kind of signatures people return for. Expect flavor-forward dishes, warm, attentive staff, and a relaxed, stylish setting that suits lazy weekends and meetups. If there’s a quibble: prices that can feel high. Best for coffee lovers and pastry fans who still want real brunch plates, not just a fika.",
+    "positiveKeywords": [
+      "excellent coffee & pastries",
+      "cozy, stylish atmosphere",
+      "great food",
+      "warm, attentive service",
+      "good vegan/veggie options",
+      "standout signature dishes"
+    ],
+    "negativeKeywords": [
+      "some inconsistency in dishes",
+      "can feel pricey",
+      "tight seating at rush hours"
+    ],
+    "negativeDetails": [
+      "service can feel unfriendly",
+      "doneness issues on some dishes",
+      "food arrived cold"
+    ],
+    "googleMapsReviews": [
+      {
+        "id": "ChdDSUhNMG9nS0VJQ0FnSUNKN3F5amhBRRAB",
+        "author": "C S",
+        "rating": 5,
+        "text": "Beautiful! 🥰\nI loved the inside seating area. It is very spacious! The pastries looked really fresh and delicious 😋 the staff was super nice and they have a great selection of drinks.\nCake was super good and the iced latte too!\nDefinitely a recommendation! ❤️🤝🏼",
+        "date": "2 years ago",
+        "helpful": 432
+      },
+      {
+        "id": "ChZDSUhNMG9nS0VJQ0FnSUN1Nl9lZkl3EAE",
+        "author": "Nuchnalin Leerasantana",
+        "rating": 4,
+        "text": "Nice house blend bean and yummy cake :)\n\nI found this café on google and decide to give it a try. The atmosphere is nice especially hanging outside. A cup of coffee is pretty well-made and good blend of coffee. The cold-press juice is highly recommend. Lemon cake is refreshing as well. The service is very nice. Price is slightly expensive but acceptable.",
+        "date": "Edited 3 years ago",
+        "helpful": 893
+      },
+      {
+        "id": "ChdDSUhNMG9nS0VJQ0FnSURPc1lUbl93RRAB",
+        "author": "Michael Greenberg",
+        "rating": 5,
+        "text": "Great coffee with pastries on offer, with lots of places to sit. Strong WiFi, water on tap, multiple bathrooms, located just a couple blocks from the metro station. Definitely recommend this cafe!",
+        "date": "3 years ago",
+        "helpful": 293
+      },
+      {
+        "id": "ChZDSUhNMG9nS0VJQ0FnSUNtZzhHSURnEAE",
+        "author": "Pyrognats",
+        "rating": 3,
+        "text": "The place fills up fast late morning. Overall, nice place to hang out for a drink and to meet friends but would skip the food.\n\nWe visited for breakfast and found a welcoming café close to St Eriksplan's metro.\n\nWe found crossiant, cakes, hardboiled eggs with Kalles kaviar and Scandinavian styled sandwiches laid out on the counter and looking delicious.\n\nThe staff was friendly and helped warmed up our orders of crossiant, banana cake on request. We also ordered cortado and cappuccino. The food and drinks were brought to our table.\n\nFood wise, we found both crossiant and cake nice to look at. Taste wise was artificially sweet and unencouraging. After taking some bites, the palate refuses to continue.\n\nThe espresso for our drinks were brewed dark and aromatic. Milk was frothy and warm. It provided a satisfactory caffeine kick for the morning.",
+        "date": "3 years ago",
+        "helpful": 1325
+      },
+      {
+        "id": "ChZDSUhNMG9nS0VJQ0FnSUNobDh1Y2ZnEAE",
+        "author": "Christian Sailor",
+        "rating": 5,
+        "text": "What a great experience! I went here yesterday and was greeted by the most friendly barista EVER!!  I did not catch her name but she was from Poland and made excellent food recommendations.   Please thank her for me.  See you next time!",
+        "date": "2 years ago",
+        "helpful": 186
+      },
+      {
+        "id": "ChdDSUhNMG9nS0VJQ0FnSUNRNUlMZ3N3RRAB",
+        "author": "Alden Conant",
+        "rating": 5,
+        "text": "This place had me at the mismatched floral dishes, but I come back for the cozy atmosphere (great in any season), the pastries, and the reliably good food / coffee. It's also dog friendly.",
+        "date": "Edited 7 years ago",
+        "helpful": 140
+      },
+      {
+        "id": "ChdDSUhNMG9nS0VJQ0FnSURRMHRfS3J3RRAB",
+        "author": "Kyle Neiswender",
+        "rating": 5,
+        "text": "Quick service, friendly staff, delicious food. Asian salmon bowl was fresh and fun for this warm day. Very happy to sit outside under their awning.\n\nHighly suggested!",
+        "date": "7 years ago",
+        "helpful": 89
+      },
+      {
+        "id": "ChdDSUhNMG9nS0VJQ0FnSUM2eU0yWXZ3RRAB",
+        "author": "Sebastian Deka",
+        "rating": 5,
+        "text": "The best coffee place in Stockholm. The best coffee, the best vibe and decor, great food and pastry. Super nice staff as it's only a standard in Sweden.",
+        "date": "4 years ago",
+        "helpful": 14
+      },
+      {
+        "id": "ChZDSUhNMG9nS0VJQ0FnSUNwd3ViNVJBEAE",
+        "author": "J. P.",
+        "rating": 4,
+        "text": "Ein besonderes Erlebnis in Bezug auf das Essen. Sehr lecker und die Preise sind wirklich angebracht. Durch das Ambiente ist im Café eine angenehme Grundstimmung.",
+        "date": "2 years ago",
+        "helpful": 31
+      },
+      {
+        "id": "ChdDSUhNMG9nS0VJQ0FnSURKd2Jlb2hnRRAB",
+        "author": "Devy Kartika Ratnasari",
+        "rating": 5,
+        "text": "I like the atmosphere. This is actually a good place to study or work. They have WiFi and toilet, but lack of electrical outlets. Though the place is spacious, I could only find an electrical outlet in the room next to the counter. You better bring full-charged laptop if you plan to study or work with your laptop.\n\nI got myself the coconut brownie and green tea. The coconut brownie is really good!!! It is chocolatey, more cakey than fudgy, and pairs well with shredded coconut over the top of the brownies. Highly recommended!!!",
+        "date": "2 years ago",
+        "helpful": 30
+      }
+    ]
+  },
+  {
+    "id": "mahalo-odengatan",
+    "name": "Mahalo Odengatan",
+    "cuisine": "Brunch",
+    "location": "Odengatan 26, 113 51 Stockholm",
+    "aiRating": 8.125,
+    "userRating": 4.3,
+    "priceRange": "$$-$$$",
+    "reviews": 32,
+    "description": "Mahalo Odengatan keeps getting singled out for açaí bowls in recent brunch write‑ups. Expect flavor-forward dishes, warm, attentive staff, and a relaxed, stylish setting that suits",
+    "aiDataLoaded": true,
+    "aiSummary": "Mahalo Odengatan keeps getting singled out for açaí bowls in recent brunch write‑ups. Expect flavor-forward dishes, warm, attentive staff, and a relaxed, stylish setting that suits lazy weekends and meetups. Minor gripes: queues or slower pacing at peak hours; a busier, noisier room at times; prices that can feel high; generous portions that help value. Best for coffee lovers and pastry fans who still want real brunch plates, not just a fika.",
+    "positiveKeywords": [
+      "good vegan/veggie options",
+      "great food",
+      "warm, attentive service",
+      "cozy, stylish atmosphere",
+      "excellent coffee & pastries",
+      "generous portions, good value"
+    ],
+    "negativeKeywords": [
+      "some inconsistency in dishes",
+      "can feel pricey",
+      "queues / slower service at peak",
+      "busy and noisy at times"
+    ],
+    "negativeDetails": [
+      "doneness issues on some dishes",
+      "long waits at peak times",
+      "price can feel high for what you get"
+    ],
+    "googleMapsReviews": [
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2tkd2RGRkVRMFF6WW5GWk56VkdOMGRsZEV4M09IYxAB",
+        "author": "Amir Mehrpanah",
+        "rating": 4,
+        "text": "It was a very hot day in Stockholm, I enjoyed the frozen smoothie. The desert was delicious but the muesli toppings were dry and really hard to eat. I'd also suggest putting better hints on how much sugar each bowl contains.\nIn general a nice place for a pit stop!",
+        "date": "3 months ago",
+        "helpful": 266
+      },
+      {
+        "id": "ChdDSUhNMG9nS0VQckN5Tk9tN3Z2SmhBRRAB",
+        "author": "Dario J",
+        "rating": 5,
+        "text": "Really good café with a wide variety of healthy, energy packed food.\nThe café is spacious, with cozy decor and a warm, welcoming atmosphere, and the option of outdoor seating, which is great on a nice day.\n\nTheir smoothies are excellent fresh, flavorful, and perfect for a boost of energy.\n\nA nice touch is that they offer free tampons, which shows attention to guests needs.\n\nThe only downside is that it’s a bit pricey, but overall, I really like this place. It’s a great option if you want to stay energized throughout the day without feeling too bloated.",
+        "date": "5 months ago",
+        "helpful": 233
+      },
+      {
+        "id": "ChdDSUhNMG9nS0VPLVFnSV9RbU92eDhBRRAB",
+        "author": "Lucie Richardson",
+        "rating": 5,
+        "text": "Very tasty vegan food, generous portions and very fair prices. Lots of options for savoury food, we had a hard time deciding - so great to find a place like this. Will be back again soon!",
+        "date": "5 months ago",
+        "helpful": 61
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2psT2REUk5NVFJzTVRFelUyMVNhVFZJUTFSalFWRRAB",
+        "author": "Erica Forest",
+        "rating": 5,
+        "text": "Gotta say I met the nicest young man working there when I visited Mahalo yesterday, so incredibly charming and helpful. I got recommended an amazing smoothie bowl called pink haze with the topping “Venice” that had fresh Swedish strawberries in it. Best place I visited so far during my 5 days in Stockholm!!",
+        "date": "3 months ago",
+        "helpful": 1
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2pOWGNtaHZVQzA1Wkc5dmFrOVNRbEJrU0dWWFZXYxAB",
+        "author": "m",
+        "rating": 4,
+        "text": "best baked oats of my life although matcha leaves something to be desired . spacious",
+        "date": "a month ago",
+        "helpful": 20
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT21SWWEyNVhVMmxSVkVOelVWWm1TSGRJWkVWRWQzYxAB",
+        "author": "KV",
+        "rating": 3,
+        "text": "Unfortunately the acai bowl tasted overwhelmingly icey, with minuscule taste of the actual acai which was very disappointing. On a more positive note, I did like the granola and almond butter.",
+        "date": "3 months ago",
+        "helpful": 106
+      },
+      {
+        "id": "ChZDSUhNMG9nS0VJQ0FnSUQ3enVXWWJ3EAE",
+        "author": "Ammar Madi",
+        "rating": 3,
+        "text": "The food was good, service wasn’t the best\nNot sure why the order taker and her colleague had to leave the queue and come to check on me if I got a coffee that I didn’t pay for!! Al thought it was paid but I was waiting for the food to arrive to pour my coffee. We also received a wrong order.\nReally disappointing!\nIn the end the cashier has done her best to satisfy us but I guess it was already late.",
+        "date": "a year ago",
+        "helpful": 46
+      },
+      {
+        "id": "ChZDSUhNMG9nS0VJQ0FnSURKN3B2UFBREAE",
+        "author": "Devy Kartika Ratnasari",
+        "rating": 5,
+        "text": "I was looking for work-friendly restaurant and found one! Mahalo Odengatan has WiFi, electrical outlets, and toilet. The place is also cozy. I was comfortable to stay working the whole afternoon today.\n\nI am not a vegan but the Burger Queen tastes really good! It's better than I expected it to be. The staff is warm and friendly both when they took my order or delivered it to my table. I truly had a good experience at Mahalo Odengatan.",
+        "date": "2 years ago",
+        "helpful": 30
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT205RWVqQnBjRkJPZFZsRmIyNWlZMmxXTkhBM01WRRAB",
+        "author": "Carl T",
+        "rating": 3,
+        "text": "Blivit sämre med tiden",
+        "date": "2 weeks ago",
+        "helpful": 5
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2xSSFREVmtVV2hsUVUxNExXUnJjRjk1VjFkVFZVRRAB",
+        "author": "Norbert Frank",
+        "rating": 5,
+        "text": "das essen war exzellent; alles vegan!\nund deswegen fanden wir es. und darum fanden wir es gut.\nessen allerdings lustlos hingestellt… („was ist mit ihr bloß los?“)… zudem: personal in leerlaufzeiten sehr mit sich beschäftigt, unruhig .. … .\nkaffee sehr gut und sehr stark; wer es mag ;)\nambiente: global austauschbar [#insta_inspiriert]",
+        "date": "3 weeks ago",
+        "helpful": 26
+      }
+    ]
+  },
+  {
+    "id": "gast-caf",
+    "name": "Gast Café",
+    "cuisine": "Brunch",
+    "location": "Rådmansgatan 57, 113 60 Stockholm",
+    "aiRating": 7.722222222222222,
+    "userRating": 4.3,
+    "priceRange": "$$-$$$",
+    "reviews": 36,
+    "description": "Gast Café keeps getting singled out for pancakes, eggs Benedict, avocado/egg toasts in recent brunch write‑ups. Expect flavor-forward dishes, warm, attentive staff, and a relaxed, ",
+    "aiDataLoaded": true,
+    "aiSummary": "Gast Café keeps getting singled out for pancakes, eggs Benedict, avocado/egg toasts in recent brunch write‑ups. Expect flavor-forward dishes, warm, attentive staff, and a relaxed, stylish setting that suits lazy weekends and meetups. If there’s a quibble: queues or slower pacing at peak hours; a busier, noisier room at times; prices that can feel high. Best for coffee lovers and pastry fans who still want real brunch plates, not just a fika.",
+    "positiveKeywords": [
+      "cozy, stylish atmosphere",
+      "great food",
+      "standout signature dishes",
+      "warm, attentive service",
+      "excellent coffee & pastries",
+      "good vegan/veggie options"
+    ],
+    "negativeKeywords": [
+      "can feel pricey",
+      "queues / slower service at peak",
+      "busy and noisy at times",
+      "some inconsistency in dishes"
+    ],
+    "negativeDetails": [
+      "price can feel high for what you get",
+      "tight seating when busy",
+      "loud room/acoustics"
+    ],
+    "googleMapsReviews": [
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT21zMU4zSjJSMmRqTmtOUVpERTVNMW93VDBSTVpXYxAB",
+        "author": "Seboek Ethan",
+        "rating": 5,
+        "text": "Super popular brunch spot with a great vibe and lots of customers. Even though there was a long line, we didn’t have to wait for a table because there’s plenty of seating. The food was really tasty, drinks came out fast, and the lady at the counter was very kind, making it overall a great experience!",
+        "date": "a month ago",
+        "helpful": 47
+      },
+      {
+        "id": "ChdDSUhNMG9nS0VNQzVvWjJtaUtpVjN3RRAB",
+        "author": "May J.",
+        "rating": 3,
+        "text": "Matcha: 4/10, there were clumps and it tasted milky. Left a bit to be desired. Had higher expectations and needs to be whisked or sifted better\n\nCheesecake: 7,10 good but its a little expensive 62 sek\n\noverall had a good atmosphere and the other food sounds delicious",
+        "date": "4 months ago",
+        "helpful": 31
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2pKTVV6RmFNbTVzU201cVowRm9jR3hxY2xwbVUwRRAB",
+        "author": "Tatiana R",
+        "rating": 5,
+        "text": "Nice place, good food, very busy on the weekends, a bit hard to find a table. Service could be a bit more welcoming :) Still came here a couple of times, as all was good and tasty. Coconut brownies - to die for!",
+        "date": "4 months ago",
+        "helpful": 232
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2sxM2RsUjViemhGYkcxUVJTMXhiR1Z3UkZSR1kyYxAB",
+        "author": "Jessika",
+        "rating": 5,
+        "text": "Worth the walk! We walked from the ship terminal to Gast and i'm glad we did. They had really nice friendly staff, easy to use English, cozy inside, great accomodating for allergies and could swap in and out ingredients. I enjoyed my matcha and eggs benedict and got inspired to poach eggs in the future. What could be better would be bigger gluten free toast or to double that portion, also the toilet seat was a little dirty and no hand soap.",
+        "date": "3 months ago",
+        "helpful": 6
+      },
+      {
+        "id": "ChZDSUhNMG9nS0VNUzYzSW52NGJYQkhnEAE",
+        "author": "Hana Vrhovšek",
+        "rating": 5,
+        "text": "Sooooo good! Went there 3 days in a row. Lunch and brunch were both amazing. Crispy chicken bowl is spicy, so you know. Avocado toast was crazy good. Matcha was the best I had in a while. Prices are normal for Stockholm. Greetings from Slovenia. 🤎",
+        "date": "5 months ago",
+        "helpful": 8
+      },
+      {
+        "id": "ChZDSUhNMG9nS0VJYU14YUMxajYyNkhREAE",
+        "author": "Vahid Geraeinejad",
+        "rating": 5,
+        "text": "Delicious food. One of the best American pancakes I had in Sweden. Nice and friendly staff. The place is not too cozy but great for hanging out, working or studying.",
+        "date": "5 months ago",
+        "helpful": 11
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2t0VGVWaHFVRVZqTFVnM2VqbDNNbkkxTFhaTVozYxAB",
+        "author": "Faye Lam",
+        "rating": 3,
+        "text": "Conclusion: not worth the hype.\nThe pancake itself is good, but way too little banana and way too much Nutella, not a good balance, makes you feel too heavy very soon.\nGood interior but the tables are way too close, therefore way too crowded and noisy, not chill at all.",
+        "date": "2 months ago",
+        "helpful": 10
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2pWU01rRjVhell0VFVGS2FscGhOak0zVEZRMldXYxAB",
+        "author": "Britt",
+        "rating": 5,
+        "text": "Beautiful cafe with delicious buns and coffee. I was pleasantly impressed by the quality of their coffee. The interior is a dream and so well curated.",
+        "date": "3 weeks ago",
+        "helpful": 164
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2pGTE9GcHdVVEphT0ZGV2NEVldWR1pIU0RZeFZuYxAB",
+        "author": "Ryan Staples",
+        "rating": 5,
+        "text": "Nice interior. Tasty American pancakes. Smooth flat white. Like the best coffees in Stockholm, very smooth",
+        "date": "a day ago",
+        "helpful": 26
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT21SVmNXTmFjRmM0TUU0eE1tTlVaMjFKVDNoaFYwRRAB",
+        "author": "Alex L. (Alex)",
+        "rating": 1,
+        "text": "I’m a big fan of specialty coffee, and unfortunately, this café didn’t quite meet my expectations in that regard. I ordered a cappuccino with oat milk (56kr), which tasted more like warm milk than coffee and took a bit longer than expected to arrive. I didn’t try any of the food, so I can’t comment on that aspect.\n\nThe service felt somewhat impersonal — the young staff seemed busy and focused on delivering orders, but there wasn’t much interaction or warmth. The space itself was crowded and quite noisy, which may appeal to those who enjoy a lively atmosphere, but it wasn’t really for me.\n\nOverall, it’s probably a better spot for people looking for a bustling café environment rather than a specialty coffee experience.",
+        "date": "3 days ago",
+        "helpful": 109
+      }
+    ]
+  },
+  {
+    "id": "vete-katten",
+    "name": "Vete-Katten",
+    "cuisine": "Brunch",
+    "location": "Kungsgatan 55, 111 22 Stockholm",
+    "aiRating": 8.871794871794872,
+    "userRating": 4.4,
+    "priceRange": "$$-$$$",
+    "reviews": 39,
+    "description": "Vete-Katten keeps getting singled out for avocado/egg toasts in recent brunch write‑ups. Expect flavor-forward dishes, warm, attentive staff, and a relaxed, stylish setting that su",
+    "aiDataLoaded": true,
+    "aiSummary": "Vete-Katten keeps getting singled out for avocado/egg toasts in recent brunch write‑ups. Expect flavor-forward dishes, warm, attentive staff, and a relaxed, stylish setting that suits lazy weekends and meetups. Heads‑up: queues or slower pacing at peak hours; a busier, noisier room at times; prices that can feel high; generous portions that help value. Best for coffee lovers and pastry fans who still want real brunch plates, not just a fika.",
+    "positiveKeywords": [
+      "excellent coffee & pastries",
+      "great food",
+      "cozy, stylish atmosphere",
+      "generous portions, good value",
+      "warm, attentive service"
+    ],
+    "negativeKeywords": [
+      "busy and noisy at times",
+      "queues / slower service at peak",
+      "can feel pricey"
+    ],
+    "negativeDetails": [
+      "tight seating when busy",
+      "long waits at peak times",
+      "service can feel unfriendly"
+    ],
+    "googleMapsReviews": [
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2twRmVXRmxRVVZ3YmtwaU1WOVNkRVJDVFRCTVRsRRAB",
+        "author": "Isobel Tan",
+        "rating": 5,
+        "text": "I was told that one cannot visit Sweden without experiencing good fika, and that Vete-Katten was the place to go to try authentic Swedish fika.\n\nSo of course, this is where we had to go to, and given how busy this cafe was, particularly with the locals, and how many people continued to stream in during our visit, clearly a lot of people agree.\n\nWe got the most traditional desserts, the Princess cake and the Budapest, and I also got the open-faced shrimp toast, as well as coffee.\n\nThe food was amazing. The cakes are made with fresh cream, and I appreciated how the sweetness of the fresh cream and marzipan in the Princess cake contrasted with the tartness of the berry compote. But I adored the Budapest and the nuttiness of the hazelnuts amidst the fresh cream. The shrimp toast comprised a generous portion of fresh shrimp cocktail, a whole boiled egg and vegetables on bread. It was delicious as well.\n\nCoffee was definitely one of the better ones we’ve had here as well.\n\nService-wise, you queue to order at counter and collect your food and coffee when ready. But it’s fast and efficient and I really can’t complain.\n\nThis is definitely a place I would recommend for the quintessential Swedish fika experience.",
+        "date": "Edited a month ago",
+        "helpful": 228
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2t0UVNHOVhRWGxRVFVaeFZ6RkpNR1J1TkRGeFMzYxAB",
+        "author": "Julia Iskra",
+        "rating": 5,
+        "text": "Not many cafes open at 9:00 on Sundays, and luckily this is one of them. Very charming place with good coffee and wide variety of cakes and pastries. If you are not into sweets there are also sandwiches. Cappuccino and Princess cake = 118 SEK",
+        "date": "a week ago",
+        "helpful": 192
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2xaWGVHVXpSVU41VEdOMGFsZFFWMHQwVlUxSmQwRRAB",
+        "author": "Karen Liu",
+        "rating": 5,
+        "text": "Lovely bakery chain in the city of Stockholm. Service was lovely, just like the atmosphere inside the restaurant. There was AMPLE seating inside the cutely-decorated interior. We ordered two desserts, and both of them tasted delicious. The raspberry custard bun especially exceeded our expectations, it was soft and lightly sweet, with a hint of raspberry throughout. The chocolate cake was light with the chocolate mousse, and not too rich.\n\nMy one note would be that there can be a long line for the bathrooms as there’s only two stalls in total. Other than that, we had an amazing experience dining here in the morning, before we got to the rest of our plans for the day.",
+        "date": "3 months ago",
+        "helpful": 179
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2pCYWJtNW5XSFE0Um1sRmNETm9NMTlMU1dWNFJYYxAB",
+        "author": "Gülhan Karahasanoğlu",
+        "rating": 5,
+        "text": "I think it's Stockholm's most popular and touristy cafe. The coffee was a bit strong, but the desserts were delicious. The atmosphere is beautifully designed. It's a great place to relax while exploring the heart of the city.",
+        "date": "4 weeks ago",
+        "helpful": 67
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT21sa05GbElSWEp5TTJsS05uSlZiRk4xT0RGaWJHYxAB",
+        "author": "Abdullah Alsunaidi",
+        "rating": 4,
+        "text": "✨ The place is beautiful with a unique historical touch.\n🌿 I sat in the outdoor garden seating, and the atmosphere was wonderful.\n🥪 I ordered a cheese sandwich, and the bread was very delicious.\n🍓 I tried the strawberry cinnamon roll, and it was tasty.\n☕ The coffee came with free refills.",
+        "date": "2 months ago",
+        "helpful": 96
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2pCcFJVcE5VWE53VVZaMlgyVjRNbXR5VG5VMmFIYxAB",
+        "author": "Pui Yu Chan",
+        "rating": 5,
+        "text": "A pleasant bakery that is worth the hype. This patisserie offers a range of pastries, ranging from bread to cakes. The Princess Cake is particularly popular, and I could see why. It tasted refreshing and moderately sweet. The drinks were not bad, either.",
+        "date": "2 months ago",
+        "helpful": 140
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2w4MU5sVnlXWFJCWDJKSlNVWXlhaTFzWDFrd1JYYxAB",
+        "author": "Kasia Prus",
+        "rating": 5,
+        "text": "Absolutely divine - soft, perfectly spiced, with just the right amount of sweetness. I’ve tried a lot of cinnamon buns in different places, but honestly? Nothing compares to these. The flavor, the texture, the freshness… just unbeatable. If you’re in town and only have one pastry to try, make it this one. Total cinnamon bun supremacy.",
+        "date": "3 months ago",
+        "helpful": 86
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT21ZM1puTXhNV3RuUkU1TlptRktNbWx3ZDBsWWJrRRAB",
+        "author": "Mostafa Adibian",
+        "rating": 5,
+        "text": "Really enjoyed the visit! The cinnamon fika had a nice traditional taste and even reminded me of Persian recipes (though I still think the Iranian ones are a bit better 😊). Still, it’s a lovely spot and definitely worth checking out.",
+        "date": "2 months ago",
+        "helpful": 6
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2tJeloySkdRa2RNVjFjelNVNUJVazlmTVZwMGVXYxAB",
+        "author": "Aslıhan Şeremet",
+        "rating": 5,
+        "text": "Herşey çok lezzetli👌",
+        "date": "a day ago",
+        "helpful": 48
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT21KTFZsRmpSVkkxWmpaR2RsaElXREZIUlZOdmJGRRAB",
+        "author": "Laila R.Sornkarn",
+        "rating": 3,
+        "text": "We especially came to this branch because of the reviews and kind of disappointment.. Place is crowd but that's ok, cake tastes fine.. which they have many branches.. but service absolutely nothing.. as there is no service and the counter staffs are not very welcome.. always angry face or busy.. seem like they are not in the mood to work.. or because it was a busy day, so all of them are not really appreciated the visitors",
+        "date": "4 days ago",
+        "helpful": 20
+      }
+    ]
+  }
+]

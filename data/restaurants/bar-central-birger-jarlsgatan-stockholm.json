@@ -1,0 +1,286 @@
+{
+  "restaurant": {
+    "id": "ChIJh_jzpEKdX0YRZvT0s1VEHQg",
+    "name": "Bar Central",
+    "rating": 4.3,
+    "totalReviews": 1273,
+    "address": "Hornsgatan 72, 118 21 Stockholm",
+    "category": "Restaurant",
+    "coordinates": {
+      "latitude": 59.318494699999995,
+      "longitude": 18.058376799999998
+    }
+  },
+  "ai": {
+    "summary": "Bar Central earns repeat shout‑outs for signature plates regulars recommend. Expect flavor‑forward dishes, warm, attentive staff, and a relaxed, stylish setting. Room feel: bustling energy · classic, historic feel. If there’s a rub: generous portions that help value. Some diners note doneness issues on some dishes and smaller portions than expected. Best for sharing: order a couple of signatures and pass plates.",
+    "positiveKeywords": [
+      "great food",
+      "warm, attentive service",
+      "cozy, stylish atmosphere",
+      "standout signature dishes",
+      "generous portions, good value"
+    ],
+    "negativeKeywords": [
+      "some inconsistency in dishes"
+    ],
+    "negativeDetails": [
+      "doneness issues on some dishes",
+      "smaller portions than expected"
+    ],
+    "keyLines": [
+      "Once seated, it was as if the staff entirely forgot about us.",
+      "Lovely atmosphere and friendly staff, overall a nice dining experience 👌",
+      "The place is lovely and the waiter was super nice",
+      "My first time here and I wad actually really surprised by the place, I thought it was gonna be more like a pub.",
+      "The best and most authentic czech pilsner in Stockholm!",
+      "Welcoming watering hole with a wide selection of beer and dishes.",
+      "The atmosphere is inviting and vibrant, making it a go-to for those who appreciate a classic watering hole in a classy setting.",
+      "Rekommenderas för maten även om atmosfären var lite stökig, högljudd och trång."
+    ],
+    "avgRatingFromReviews": 4.433333333333334
+  },
+  "reviews": [
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21od1owdEpPR1JXT1dOUldWRk5VamQ0UlU5VGNrRRAB",
+      "author": "Elisabeth Solberg",
+      "rating": 3,
+      "text": "We visited Bar Central to try their popular schnitzel and were pleased to be greeted warmly and given the option to dine indoors or outdoors. We chose outdoors seating, which unfortunately was not great because it is located right next to a very busy and unpleasant street. But that was only an appetizer for a bit of an overall downer.\n\nOnce seated, it was as if the staff entirely forgot about us. We were ignored when trying to seek eye contact with staff and had to yell for them to get to order food. And sure, the cordon bleu was a creamy treat while the wienerschnitzel came off a bit dry next to similarly dry sides - the salad was a well-needed refresher. After having been served food, we were still struggling to call for both drink refills and the tab. In the end, we felt we had to physically move indoors to the cash register to be able pay our tab. This inattention by the staff, compared to the price point, put a damper on an otherwise delicious meal.\n\nBar Central may rival other Stockholm locations when it comes to schnitzel, but good service is critical if you want me to come back.\n\nEdit: According to the venue's response, even with a reservation I am supposed to expect poor service at the same price point if I choose to be seated outdoors, an option suggested to me by the staff themselves without mentioning this particular caveat. The joke's on me, I guess?",
+      "date": "Edited 3 months ago",
+      "helpful": 34
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25sZlUyTnhia3BTWnpWWVVEaE5aVkZKYWkxaGRFRRAB",
+      "author": "Behnoosh Beheshti",
+      "rating": 5,
+      "text": "Tried Bar Central at Hornsgatan 72, Stockholm\nI had the schnitzel, served with potatoes and a side salad.\nThe small portion was just enough for me!\nLovely atmosphere and friendly staff, overall a nice dining experience 👌",
+      "date": "2 months ago",
+      "helpful": 273
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25oeVEzSjRkVEZFTnkxUVkxWlliV05LZFcweWFVRRAB",
+      "author": "MC CA",
+      "rating": 5,
+      "text": "I ordered the Jerusalem artichoke soup, and the Spätzle, and my friend the cordon bleu with fries. It was all very good. The place is lovely and the waiter was super nice",
+      "date": "a month ago",
+      "helpful": 109
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VMeU56NmYxOTZfYU5REAE",
+      "author": "Alexia Sterling",
+      "rating": 5,
+      "text": "Good food and nice staff! My first time here and I wad actually really surprised by the place, I thought it was gonna be more like a pub. We were a big company and had dinner and we were seated in a dining area which is a separate part upstairs.\n\nTry the schnitzel, it’s really yummy!",
+      "date": "5 months ago",
+      "helpful": 5
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VQYjR2UGl2clppZE1BEAE",
+      "author": "N",
+      "rating": 5,
+      "text": "The best and most authentic czech pilsner in Stockholm! Amazing staff as well",
+      "date": "4 months ago",
+      "helpful": 6
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUNBLWRHcHdnRRAB",
+      "author": "Cliff Lilja",
+      "rating": 4,
+      "text": "Welcoming watering hole with a wide selection of beer and dishes. If your looking for a quick bite or a full course dinner it's available.\n\nGood:\nTasty food\nBig portions\nWide selection of beer\n\nBad:\nThe seats were covered with breadcrumbs",
+      "date": "8 years ago",
+      "helpful": 70
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tnM1pIVldOWEJVWmtSSVUzSjViVEpzTkVwWk9XYxAB",
+      "author": "Andreas Linnuste",
+      "rating": 5,
+      "text": "Best winer schnitzel in Stockholm 👍",
+      "date": "2 months ago",
+      "helpful": 2
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUNWM1lMWVp3EAE",
+      "author": "Alex",
+      "rating": 4,
+      "text": "Bar Central, taking the reins from the beloved Folkoperan, has managed to not only preserve but enhance the essence of this classic spot. With its thoughtfully retained theatrical ambiance, it offers a seamless blend of tradition and contemporary style. The atmosphere is inviting and vibrant, making it a go-to for those who appreciate a classic watering hole in a classy setting. It's a commendable successor that does justice to its heritage while carving out its own unique identity.",
+      "date": "a year ago",
+      "helpful": 131
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pGVVIwY3RTRnBFV1hSZlRXcENXV0U1VW5NM2MyYxAB",
+      "author": "Sandra Zivanic",
+      "rating": 3,
+      "text": "Rekommenderas för maten även om atmosfären var lite stökig, högljudd och trång. Pickles, Langos och Wienerscnitzeln rekommenderas starkt trots att det saknades salt på mer eller mindre all mat. Efterrätterna var inget särskilt och kan lika gärna skippas. Utöver det var personalen himla trevlig, maten kom relativt snabbt och vi skulle kunna gå hit igen.",
+      "date": "2 weeks ago",
+      "helpful": 8
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tGSFNWOWhXUzB0TkRkdllsOWFSVmxYVWxwUE9HYxAB",
+      "author": "Viktor Käll",
+      "rating": 5,
+      "text": "Utmärkt. Bästa schnitzeln i stan (bättre än Moldau och Soldaten Svjek).",
+      "date": "4 weeks ago",
+      "helpful": 44
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25ndFEyTnZUbGwyZEhCc1ZXdFNSVzl0YTJSRFdXYxAB",
+      "author": "John Johnsson",
+      "rating": 4,
+      "text": "Lite lång väntetid på maten annars bra.",
+      "date": "4 weeks ago",
+      "helpful": 98
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21SeVYwOVVkRWhpUm1RekxYWkxMWEZPVm5KTFJGRRAB",
+      "author": "Daniel Ochirosi",
+      "rating": 5,
+      "text": "Top notch!! Pilsner Urquel på fat tankovna stil och schnitzel sandwich, a match made in heaven!!",
+      "date": "a month ago",
+      "helpful": 260
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25wRExURkpUalF4VFU1TGR6Y3hRbVJZVEhnNFZtYxAB",
+      "author": "ivan axelsson",
+      "rating": 5,
+      "text": "De har den rätta s(ch)nitsen",
+      "date": "Edited a month ago",
+      "helpful": 59
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2podk9GOUJVR2hsYWtobU0wNVpiRTl3YkU5YVpVRRAB",
+      "author": "ChaNo",
+      "rating": 5,
+      "text": "Très joli bar avec un back bar sympa.\nTrès bon cocktail, je recommande !",
+      "date": "a month ago",
+      "helpful": 115
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pZd05uUnVYekkxYTFOUVltWTBkMHR6WWxGd1NIYxAB",
+      "author": "Mikael van de Leur",
+      "rating": 5,
+      "text": "Väldigt basic, men sååå cool bar. Smårätter är grymma",
+      "date": "a month ago",
+      "helpful": 11
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xCWE9UTTNWMlJHYUc1UlQwaDJlRVZrTUZaS1IwRRAB",
+      "author": "Claes Svensson",
+      "rating": 4,
+      "text": "Schnitzel. Perfekt. 4 av 5. Pommes drog ner betyget. För en femma bör de va varm potatissallad.",
+      "date": "a month ago",
+      "helpful": 102
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25oeVEzSjRkVEZFTnkxUVkxWlliV05LZFcweWFVRRAB",
+      "author": "MC CA",
+      "rating": 5,
+      "text": "I ordered the Jerusalem artichoke soup, and the Spätzle, and my friend the cordon bleu with fries. It was all very good. The place is lovely and the waiter was super nice",
+      "date": "a month ago",
+      "helpful": 109
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21SMFFsQmhXRFkyT0VOVlVIVnpXRWhJVFRGc1lsRRAB",
+      "author": "Andreas Iwarsson",
+      "rating": 5,
+      "text": "Underbar tysk/centraleuropeisk meny där du hittar supergod Wienerschnitzel, Thüringer bratwurst och förstås Schweinhaxe mm. Allt detta i väldigt finfin miljö med mycket uppmärksam och trevlig service.  Kan verkligen rekommenderas.",
+      "date": "2 months ago",
+      "helpful": 102
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tnM1pIVldOWEJVWmtSSVUzSjViVEpzTkVwWk9XYxAB",
+      "author": "Andreas Linnuste",
+      "rating": 5,
+      "text": "Best winer schnitzel in Stockholm 👍",
+      "date": "2 months ago",
+      "helpful": 2
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xOcWNGRXlha3RsTTI5TWNXNTBlbmg1V1dOR1NFRRAB",
+      "author": "Carmillelsa",
+      "rating": 5,
+      "text": "Jättebra och trevlig personal som var otroligt snälla och hjälpsamma. Rekommenderar starkt!",
+      "date": "2 months ago",
+      "helpful": 7
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tWNFpHSkpTMk56VW1odGVYWkxTRTVrUVVGR1YwRRAB",
+      "author": "Nils Alm",
+      "rating": 5,
+      "text": "Bästa ölen i Stockholm, personalen är super härlig och lokalen är super super mysig!",
+      "date": "2 months ago",
+      "helpful": 14
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pjNFdXUnZiR0pIT1UxcVVqSk5XVWgzWVRCMWRuYxAB",
+      "author": "Gunilla",
+      "rating": 5,
+      "text": "Stora portioner och god mat, även om det hade kunnat vara lite mer salt. Snabb service och bra ölsortiment. Mycket att välja på, inklusive stora glas. Mysigt att sitta ute i sommaren. Härlig Södermalm stämning, men en mer polerad version man hitta inga riktiga hippies direkt",
+      "date": "2 months ago",
+      "helpful": 13
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25sZlUyTnhia3BTWnpWWVVEaE5aVkZKYWkxaGRFRRAB",
+      "author": "Behnoosh Beheshti",
+      "rating": 5,
+      "text": "Tried Bar Central at Hornsgatan 72, Stockholm\nI had the schnitzel, served with potatoes and a side salad.\nThe small portion was just enough for me!\nLovely atmosphere and friendly staff, overall a nice dining experience 👌",
+      "date": "2 months ago",
+      "helpful": 273
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2w5blJEZHJlRGszUkRrNFdUWmlUazl0Ukc1T1gzYxAB",
+      "author": "Heinz-Werner Pieh",
+      "rating": 1,
+      "text": "Ein Bier - mehr aber auch nicht.\nDer Tomatensalat war zu dem Preis fast eine Frechheit.",
+      "date": "3 months ago",
+      "helpful": 38
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25KVE1sUmhOaTAwZFRCbFZsOXROMll0ZUVGV1VYYxAB",
+      "author": "Peter Cowles (Peter C)",
+      "rating": 5,
+      "text": "Great place for a beer and schnitzel, Pilsner Urquel was never this good. Very friendly service staff.",
+      "date": "3 months ago",
+      "helpful": 41
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21od1owdEpPR1JXT1dOUldWRk5VamQ0UlU5VGNrRRAB",
+      "author": "Elisabeth Solberg",
+      "rating": 3,
+      "text": "We visited Bar Central to try their popular schnitzel and were pleased to be greeted warmly and given the option to dine indoors or outdoors. We chose outdoors seating, which unfortunately was not great because it is located right next to a very busy and unpleasant street. But that was only an appetizer for a bit of an overall downer.\n\nOnce seated, it was as if the staff entirely forgot about us. We were ignored when trying to seek eye contact with staff and had to yell for them to get to order food. And sure, the cordon bleu was a creamy treat while the wienerschnitzel came off a bit dry next to similarly dry sides - the salad was a well-needed refresher. After having been served food, we were still struggling to call for both drink refills and the tab. In the end, we felt we had to physically move indoors to the cash register to be able pay our tab. This inattention by the staff, compared to the price point, put a damper on an otherwise delicious meal.\n\nBar Central may rival other Stockholm locations when it comes to schnitzel, but good service is critical if you want me to come back.\n\nEdit: According to the venue's response, even with a reservation I am supposed to expect poor service at the same price point if I choose to be seated outdoors, an option suggested to me by the staff themselves without mentioning this particular caveat. The joke's on me, I guess?",
+      "date": "Edited 3 months ago",
+      "helpful": 34
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21VelZsTmtiMVk1VUdkdk5ISmthbVJTU2s1S1UzYxAB",
+      "author": "j liddin",
+      "rating": 4,
+      "text": "Bra Aura",
+      "date": "3 months ago",
+      "helpful": 7
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25WNWFVSmtiM3BtWVRSRVpuUmhUVUUyWnpaWldYYxAB",
+      "author": "nova losman",
+      "rating": 5,
+      "text": "Vi var här och tog en drink. Fantastisk atmosfär, mycket snygga killar men det absolut bästa av allt var nog bar personalen. Främst Theo!",
+      "date": "4 months ago",
+      "helpful": 1
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VQYjR2UGl2clppZE1BEAE",
+      "author": "N",
+      "rating": 5,
+      "text": "The best and most authentic czech pilsner in Stockholm! Amazing staff as well",
+      "date": "4 months ago",
+      "helpful": 6
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VOM1Y1NldyZ19XMzh3RRAB",
+      "author": "Leonard Frimert",
+      "rating": 3,
+      "text": "Det här har länge varit ett favoritställe, med stans bästa dryck och otroligt god mat. Maten och atmosfären förtjänar mer än fem stjärnor, men tyvärr dras helhetsbetyget ner på grund av ett dåligt bemötande av en i servisen. En kvinnlig servis med kortare hår uppträdde väldigt spydigt och oprofessionellt, vilket var högst chockerande då övrig personal i servisen alltid har skött sitt jobb över förväntan. Stor eloge till (nästan) alla i servisen. Bättre kan ni! Gör om och gör rätt! Hjälp mig att återfinna kärleken för detta ställe.",
+      "date": "5 months ago",
+      "helpful": 2
+    }
+  ],
+  "scrapedAt": "2025-10-29T19:27:48.592Z",
+  "source": "google_maps_scraper"
+}

@@ -1,0 +1,320 @@
+{
+  "restaurant": {
+    "id": "ChIJM_eXhfd3X0YRrKe1oS1PDvE",
+    "name": "Restaurang Nytorget 6",
+    "rating": 4.2,
+    "totalReviews": 2224,
+    "address": "Nytorget 6, 114 56 Stockholm",
+    "category": "Swedish restaurant",
+    "coordinates": {
+      "latitude": 59.3120743,
+      "longitude": 18.0828004
+    }
+  },
+  "ai": {
+    "summary": "Restaurang Nytorget 6 keeps getting praised for meatballs, steak, risotto in recent reviews. Expect flavor‑forward dishes, warm, attentive staff, and a relaxed, stylish setting. Minor drawbacks: queues or slower pacing at peak hours; a busier, noisier room at times; generous portions that help value. Some diners note loud room/acoustics and tight seating when busy. Gather a few friends and lean into the house favorites.",
+    "positiveKeywords": [
+      "standout signature dishes",
+      "great food",
+      "warm, attentive service",
+      "cozy, stylish atmosphere",
+      "generous portions, good value",
+      "good vegan/veggie options"
+    ],
+    "negativeKeywords": [
+      "queues / slower service at peak",
+      "busy and noisy at times",
+      "some inconsistency in dishes"
+    ],
+    "negativeDetails": [
+      "loud room/acoustics",
+      "tight seating when busy",
+      "sauces can feel heavy"
+    ],
+    "avgRatingFromReviews": 4.2
+  },
+  "reviews": [
+    {
+      "id": "ChdDSUhNMG9nS0VNdlJsTDZNbHNDb2hnRRAB",
+      "author": "julie kramer",
+      "rating": 5,
+      "text": "The calamari was the best we ever eaten. It had the perfect amount of crunch-salt-dill.it was heaven !   The tenderloin mushroom pasta was bursting with flavor and texture, the toasted chicken was moist and cooked perfectly, surrounded by a garlic onion light sauce. Unfortunately the vegan dumplings had no flavor whatsoever it was so bland a little salt or citrus would have been nice. Almost a perfect meal- get the calamari you will not be disappointed",
+      "date": "4 months ago",
+      "helpful": 6
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tJNGRUTm9lUzFPVG5OSldWRnRSREEzVTNNNVdVRRAB",
+      "author": "Rafał Danek",
+      "rating": 5,
+      "text": "Delicious food and fantastic service!\nEverything was fresh and full of flavor. The waiter with earrings was especially kind and attentive – super friendly and welcoming. Would definitely come back!",
+      "date": "4 months ago",
+      "helpful": 11
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSURuaDlHaWNnEAE",
+      "author": "Adam Kozlowski",
+      "rating": 5,
+      "text": "Been there on a busy saturday night and i had the best meatballs ever in my life, crazy food cod, and exquisite salmon taco. All the dishes were top notch, really high level cuisine. Thanks! I will be back!",
+      "date": "a year ago",
+      "helpful": 52
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tsNGIwNXdNMU52YzFNMk5YUmFNemx5YmtoQlZWRRAB",
+      "author": "Don Ingal",
+      "rating": 5,
+      "text": "Love this place! Highly recommend the boquerones and calamari👌🏻 and the cocktails!",
+      "date": "2 months ago",
+      "helpful": 127
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnTURncTdfOVRnEAE",
+      "author": "mag huang",
+      "rating": 4,
+      "text": "Recommend:\n- jalapina cocktail is a must try! Zesty and refreshing! Second time back just to try this :) - duck with risotto was really interesting too\n\nDon’t recommend\n- meatballs were not a favourite, the balls were a little too big / too much flour - tasted artificial.\n\nBeef tartare was pretty good too. The combination of ingredients worked well",
+      "date": "8 months ago",
+      "helpful": 141
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xWNVZHSXpabFE0U1MwNVlsOXlka3BrVVhGYU9IYxAB",
+      "author": "Julie Stanford",
+      "rating": 5,
+      "text": "This place is fantastic. I am traveling alone for work and came here for dinner at the bar. Sat next to the DJ who was off the hook and everyone in the bar was signing along, dancing, meeting friends and strangers. It was so lively and the perfect neighborhood place to be if you want a fun night out and don't know anyone. Oh and the food was great too but I literally forgot what I ate because i was having too much fun.",
+      "date": "a month ago",
+      "helpful": 36
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUN2ajd1c1N3EAE",
+      "author": "Anna Joo",
+      "rating": 3,
+      "text": "Many seatings available, but also very popular for brunch and crowded. Recommend booking. We sat downstairs. Could be cozy, but it was very loud that it was hard to have a decent conversation.\n\nGenerous portion of food. Standard flavours.",
+      "date": "10 months ago",
+      "helpful": 1275
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUMzaE5UTVlREAE",
+      "author": "Chrysoula Gkana",
+      "rating": 5,
+      "text": "We found the restaurant through ChatGPT, and we can say that IT ROCKS! Amazing food and big portions (huge plus), the signature cocktail was very well put and so smooth on taste, the people here are very kind and want to help you and the atmosphere of the bar is so friendly, the music is uplifting without being too loud and the people are smiling! When we come to Stockholm again we will definitely visit it!",
+      "date": "11 months ago",
+      "helpful": 17
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xvNVJrbFZlbkZOT0ROTFpFVlRja2wyUzFwQk5rRRAB",
+      "author": "B. Ashley Freeman",
+      "rating": 5,
+      "text": "We picked this restaurant randomly after completing a boat tour nearby that ran later into the evening. The ambience was amazing, food was fresh and tasty :-)\n\nThe ARANCINI WAS THE HIGHLIGHT OF THE NIGHT FOR ME AND MY FRIEND; WE EQUALLY ENJOYED THAT.  My chicken was also fresh/ cooked perfectly and seasoned well. :-) I’d definitely recommend to all international travelers. Our waiter was also friendly & very helpful in explaining and helping us select certain options from the menu.",
+      "date": "a week ago",
+      "helpful": 86
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tsdGEwRm5VRWR5WWs1dVdHczNXRGhzYlRsSGRGRRAB",
+      "author": "Al Cappone",
+      "rating": 5,
+      "text": "Bel posto ,vivace. Ottimo servizio. Consiglio le polpette erano staordinarie.\nPrezzi in linea con stoccolma  piu' cara dell'italia",
+      "date": "a week ago",
+      "helpful": 27
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21WUk5GcGxka0ppYURCVlNWWktYMnBGV1dVdGJIYxAB",
+      "author": "Ersoy tınas",
+      "rating": 5,
+      "text": "Beğendim",
+      "date": "a week ago",
+      "helpful": 142
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21KTlVHOW1VbFpTYVVGNmJrcFhOMU4yUjNKUGFrRRAB",
+      "author": "Paola García",
+      "rating": 4,
+      "text": "Fun vibe, good food, love DJ.",
+      "date": "2 weeks ago",
+      "helpful": 187
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pWWloweEdRekJoYkdab1UzbFpOMUV4Y2tsV1lVRRAB",
+      "author": "elena giusti",
+      "rating": 5,
+      "text": "Finally a place with professional staff - a rarity in Sweden",
+      "date": "2 weeks ago",
+      "helpful": 11
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pWMlpGcE1OalZSWWkxQ05XaHVWMVZ3UjA0dFdYYxAB",
+      "author": "Anders Brant",
+      "rating": 4,
+      "text": "God mat, trevlig personal. Sen kan de göra goda drinkar också, speciellt de med kaffe. 😉",
+      "date": "3 weeks ago",
+      "helpful": 91
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xWNVZHSXpabFE0U1MwNVlsOXlka3BrVVhGYU9IYxAB",
+      "author": "Julie Stanford",
+      "rating": 5,
+      "text": "This place is fantastic. I am traveling alone for work and came here for dinner at the bar. Sat next to the DJ who was off the hook and everyone in the bar was signing along, dancing, meeting friends and strangers. It was so lively and the perfect neighborhood place to be if you want a fun night out and don't know anyone. Oh and the food was great too but I literally forgot what I ate because i was having too much fun.",
+      "date": "a month ago",
+      "helpful": 36
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xWUFRYRlJRVkpDY0ZjeE4zcDFNekZrVUZSblQyYxAB",
+      "author": "rubbadub22",
+      "rating": 4,
+      "text": "Bra mat, härlig atmosfär",
+      "date": "a month ago",
+      "helpful": 12
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xBelZ6RXRlWFZqTUd4T1RXSk1abGRNVTBJM04xRRAB",
+      "author": "Matti Jääaro",
+      "rating": 3,
+      "text": "Har besökt N6 massa gånger under åren, maten är alltid stabil och prisvärd och jag bryr mig inte personligen om överdriven service så länge den är proffsig. Den här gången hade vi dock en kypare som hade noll tålamod med minsta osäkerhet eller frågor, suckade och himlade med ögonen så fort nån inte direkt kunde leverera en order som en robot. Stressigt. Det tar en stund att ta en order av åtta pers, deal with it.\n\nMat och drinkar var stabila som vanligt, köket vet vad de pysslar med!\n\nKvällen slutade med att vi blev avhysta efter två timmar precis som vi ställt ner efterätten och folk fortfarande hade glasen halvfulla. Två timmar.. kanske fine om man är två pers, men helt orealistiskt för åtta personer som ska ta en fördrink, beta av en trerätters middag, enas om vinflaskor som ska delas etc. Ska sägas också att vi hade efterfrågat och blivit erbjudna ett större bord men tackat nej just för det behövde tömmas efter 1.5h, så att sen ändå åka ut 30min senare gjorde samtliga i följet på dåligt humör efter besöket. Fattar i efterhand varför kyparen agerade svinstressad så fort vi frågade om en rekommendation.\n\nKyparen lät oss inte splitta notan, lite awkward att jag behövde ta en nota på fem papp och begära in Swish av folk som var kursare och jag knappt känner. Försökte dessutom att bara jämna av notan, men maskinen lät mig inte ange totalbelopp, orkade inte räkna matte så det fick bli tio procent. Inte för att nån var värd det.\n\nHar som sagt varit här hur många gånger som helst, och kommer helt säkert tillbaka, men aldrig inte som en större grupp, och kommer kolla nästa gång om tanken är att jag ska bli avhyst innan jag ätit upp, dealbreaker.",
+      "date": "a month ago",
+      "helpful": 43
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xKS2FWaGtaMUpMTFZGcmNFWm9VMUZOVWsweFNrRRAB",
+      "author": "Anna Andersson",
+      "rating": 4,
+      "text": "Väldigt bra, trevlig och snabb service men maten lämnade lite att önska.\n\nPimientos och arancini t förrätt var  gott och smakrikt så hade förväntningar på huvudrätt. Hade beställt grillad tonfisk vilket är en chansning ibland. Det var helt ok, tonfisken var lite torr och det kändes fel med smulad fetaost ovanpå. Sällskapet ,som beställde moule ,röding och kroppkaka, kände samma med sin mat: Helt ok.\n\nDet var inget större fel men det finns restauranger som serverar bättre husman/klassiska rätter . Kanske är det läget som gör att de behöver ha en bred meny och inte riktigt ha något som sticker ut smakmässigt.",
+      "date": "a month ago",
+      "helpful": 47
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT214eldFZG9ZVWs1ZUVNeldFMTNSV0ZRYkVrMlVsRRAB",
+      "author": "Σωτηρης Φωτοπουλος",
+      "rating": 5,
+      "text": "Φάγαμε ένα καθαρά νορβηγικό πιάτο παρά πολύ νόστιμο",
+      "date": "a month ago",
+      "helpful": 60
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21Sa1gybFljMEUxYUdFNExUbG5iMTlmTVZjMVJrRRAB",
+      "author": "Mehmet Poyraz",
+      "rating": 5,
+      "text": "Biraz sıkışık içerisi.",
+      "date": "a month ago",
+      "helpful": 577
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21kVVNGVnZTa3hoTlVKb1FXbENOMmRUV0VSU2QzYxAB",
+      "author": "Anton Untiedt",
+      "rating": 5,
+      "text": "Een typisch Zweeds restaurant, met snelle bediening en smaakvolle gerechten.",
+      "date": "Edited 2 months ago",
+      "helpful": 17
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tsNGIwNXdNMU52YzFNMk5YUmFNemx5YmtoQlZWRRAB",
+      "author": "Don Ingal",
+      "rating": 5,
+      "text": "Love this place! Highly recommend the boquerones and calamari👌🏻 and the cocktails!",
+      "date": "2 months ago",
+      "helpful": 127
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pKNWJuQlZRMFJXTmxCRFEyaGxTemRSVXpOVWQzYxAB",
+      "author": "Richard Lefebvre",
+      "rating": 4,
+      "text": "Seul le prix est un sujet mais nous sommes en Suède...",
+      "date": "2 months ago",
+      "helpful": 49
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tzNWFWZ3pVR3RUWW05ek1YUk1TRE41V2preVNuYxAB",
+      "author": "Magnus lidström",
+      "rating": 4,
+      "text": "Lite lång väntetid för beställning men maten var kanonbra, tog en råbiff med pommes, fick bra vin som rekommenderas till.\nHamnade i källaren men bra en varm dag som denna, annars hade jag nog valt övervåning.",
+      "date": "2 months ago",
+      "helpful": 314
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pWdE1tSXpWazh3TFY5MFRWTmtaSGhhVlhGTVFYYxAB",
+      "author": "Kia Kinnunen",
+      "rating": 1,
+      "text": "Maten var i överpris. Ägg benedictus kunde varit fylligare, mer sallad. Väninnas omelett blev inte fylld med skinka som beställts. Lite nonchalant attityd när vi påtalade smakupplevelserna. Kanske funkar för ett glas vin för bra vinmeny har de.",
+      "date": "2 months ago",
+      "helpful": 11
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21aS2JrSXpTME5hVjJoWlNIQjRUVTVJUVVWc1JsRRAB",
+      "author": "Joacim Sprung",
+      "rating": 4,
+      "text": "Nytorget 6 är en klassisk bistro med trevliga och traditionella rätter. Maten är vällagad och mer än god men saknar den lilla extra touchen för att det skall bli en full poängare. Exempelvis handskurna Pommes Frites eller hemmavevad majonäs. Servicen är fantastisk, snabb och vänlig. Priserna är bra med tanke på matens kvalité och restaurangens omsorg om gästerna. Nytorget är ett ställa som vi gärna vill besöka igen.",
+      "date": "2 months ago",
+      "helpful": 9
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tOSE4wSjVlR1ZNUlROd1RXdHFRMUF0UzNoSWMwRRAB",
+      "author": "chiara barutta",
+      "rating": 2,
+      "text": "Very disappointing experience. I meant to write this review two weeks ago, but I didn’t have time until now. The food was truly poor in quality. One friend was served fish that was bad and smelled unpleasant, my boyfriend’s meatballs were practically inedible, and another friend got sick the day after eating here. Definitely not a place I would recommend.",
+      "date": "2 months ago",
+      "helpful": 12
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25RNE1tbFZTekZNZGs1VFdqTjBZa2R1Um0xVVRsRRAB",
+      "author": "Hampus Arvidsson",
+      "rating": 5,
+      "text": "Bra mat och trevlig atmosfär",
+      "date": "2 months ago",
+      "helpful": 62
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2twS2VqRkxTVWRCYm1kRFZtbGtlbTVYU2tGM2MxRRAB",
+      "author": "angelo pennello",
+      "rating": 4,
+      "text": "Ristorante che si affaccia su un piccolo parco nella zona della movida di Stoccolma\nCibo buono (ottima entrecote)\nBuono il servizio\nIl prezzo allineato con il costo della vita nella capitale svedese (abbastanza elevato)\nBuona esperienza",
+      "date": "2 months ago",
+      "helpful": 61
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25wUFVYWlBaa3h2WkRkNGJHNHdSa2xWVkZOemVVRRAB",
+      "author": "Michael Lingh",
+      "rating": 5,
+      "text": "Utmärkt..",
+      "date": "3 months ago",
+      "helpful": 93
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xKc2VscHdWVWxvVFVsTFpFSkJaamxmY2tkTGVIYxAB",
+      "author": "Zetha Chan",
+      "rating": 1,
+      "text": "Blev matförgiftad",
+      "date": "3 months ago",
+      "helpful": 1
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tWbk1FYzBhM05JYkZwTU1XSkJNVWhpTlhGVlNWRRAB",
+      "author": "Munia El Marhoum",
+      "rating": 5,
+      "text": "Really nice service and the food was really good with a very filling portion size",
+      "date": "3 months ago",
+      "helpful": 2
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2twbWVGSTNhVmwzV1dnMFpHeHVaR05yUlVWYVRXYxAB",
+      "author": "Anders Helsén",
+      "rating": 5,
+      "text": "Bra mat och service. Trevligt att sitta ute på sommaren med de avstängda gatorna flr biltrafik.",
+      "date": "3 months ago",
+      "helpful": 46
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2t0TGRWOVFjazVMWHpaSVh6UjRWV3RIVjIxM05tYxAB",
+      "author": "Lotta Dimert",
+      "rating": 1,
+      "text": "Tyvärr blev jag/vi besvikna på allt! Har varit där så många gånger och alltid varit väldigt nöjd. Hade bokat bord (långt innan) för tre personer, när vi kom fanns inget bord för oss utan fick ett bord för två pers. Beställde musslor, och fick vänta väldigt länge!! När vi ifrågasatte det, blev vi serverade strax efter. Musslorna var då övergjorda små, torra och hade ramlat ur sina skal. Svaret från servitören var, de ligger nog på botten i grytan. En av mina favoriträtter, men aldrig mer på Nytorget 6!",
+      "date": "3 months ago",
+      "helpful": 3
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT201dlNtaEpUalJMTjBsdmMyUTBjVTAxVFhOeExVRRAB",
+      "author": "Chelsea Ireland",
+      "rating": 5,
+      "text": "Food was excellent. Staff was extremely attentive and friendly. We stayed until they closed and we were (very politely) asked to leave :)",
+      "date": "3 months ago",
+      "helpful": 61
+    }
+  ],
+  "scrapedAt": "2025-10-29T18:27:08.751Z",
+  "source": "google_maps_scraper"
+}

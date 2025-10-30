@@ -1,0 +1,472 @@
+{
+  "restaurant": {
+    "id": "ChIJk3aGEmadX0YRvjUbL0oedgk",
+    "name": "Rolfs Kök",
+    "rating": 4.5,
+    "totalReviews": 2852,
+    "address": "Tegnérgatan 41, 111 61 Stockholm",
+    "category": "Restaurant",
+    "coordinates": {
+      "latitude": 59.338704299999996,
+      "longitude": 18.057052199999998
+    }
+  },
+  "ai": {
+    "summary": "Rolfs Kök keeps getting praised for ox cheeks, oysters, pancakes in recent reviews. Expect flavor‑forward dishes, warm, attentive staff, and a relaxed, stylish setting. Room feel: bustling energy · rooftop views · expect a queue at peak. Guests point out: queues or slower pacing at peak hours; prices that can feel high; generous portions that help value. Occasional feedback calls out sauces can feel heavy and price can feel high for what you get. Best for sharing: order a couple of signatures and pass plates.",
+    "positiveKeywords": [
+      "great food",
+      "standout signature dishes",
+      "cozy, stylish atmosphere",
+      "warm, attentive service",
+      "good vegan/veggie options",
+      "generous portions, good value"
+    ],
+    "negativeKeywords": [
+      "queues / slower service at peak",
+      "can feel pricey"
+    ],
+    "negativeDetails": [
+      "sauces can feel heavy",
+      "price can feel high for what you get"
+    ],
+    "keyLines": [
+      "I could have wanted more options in the menu chicken wise, the only item I found was fried chicken.",
+      "Amazing dining experience and our waiter was incredible.",
+      "We were seated promptly by a very polite staff.",
+      "Pleasant bar service, delicious vinaigrette salad, and superb fish stew.",
+      "Our first visit to Stockholm was greeted by this delightful surprise—an amazing restaurant that served incredibly tasty and presentable food.",
+      "Our server, Linnea was an absolute queen, so friendly and helpful!",
+      "I sat at the bar, which gave me a great view of the kitchen.",
+      "Recs - gratinee oysters, double fried chicken, braised oxtail."
+    ],
+    "avgRatingFromReviews": 4.76
+  },
+  "reviews": [
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2sxWk5WQnBlRm8zYlhGZlZGQmFOamRzU1d0WlQzYxAB",
+      "author": "Richa Thaper",
+      "rating": 4,
+      "text": "Quite nice Swedish food. Mainly meats and all. Tried oysters in starters which were one of the best oysters I have tried. Meat was tender and came with perfect sauce.\nI could have wanted more options in the menu chicken wise, the only item I found was fried chicken. But great flavours and nice place. Penacotta was to die for, almost licked the plate",
+      "date": "3 months ago",
+      "helpful": 463
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2poblVWbzJiaTFKVFcxaGRHRm5VRUYzWTNwbFpWRRAB",
+      "author": "Stef St",
+      "rating": 5,
+      "text": "Amazing dining experience and our waiter was incredible. They really cared about the customer and made sure everyone was happy. The menu doesn’t list it, but when enquired the chef was able to turn a starter and main dishes they have on the menu to vegan ones, and that was amazing. I had the mushroom brioche for starter and then the potato pancake with vegan seaweed caviar for main - perfection!!",
+      "date": "a month ago",
+      "helpful": 174
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xoUmNVcFBUMnh4VVV0MGVsRlNjbFJrVHpnMmVXYxAB",
+      "author": "Michelle McKeown",
+      "rating": 5,
+      "text": "One of the best dining experiences I've ever had. We were seated promptly by a very polite staff. Immediately we were given some delicious bread and butter.\n\nI ordered red wine braised ox cheeks and my friend order the pork dish.  We also had a beef tartar starter. Everything tastes absolutely elavated in flavor and the meal was extremely satisfying.\nEach item had depth of flavor with perfected seasoning.  The pork was cooked perfectly without being overdone whatsoever.\n\nThe chefs here really know what they are doing.",
+      "date": "2 months ago",
+      "helpful": 84
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25KV1ZGSlBRM28yTW5wU1pXeFZXVEZNV0ZaRGVXYxAB",
+      "author": "James Kittleson",
+      "rating": 5,
+      "text": "I had an outstanding experience. Busy on a  Wednesday evening, but I was seated immediately. Pleasant bar service, delicious vinaigrette salad, and superb fish stew. The ice cream for dessert was also excellent. So glad I found this gem.",
+      "date": "a month ago",
+      "helpful": 87
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VMeURvLTdfbjZITGtBRRAB",
+      "author": "Foodie Traveler",
+      "rating": 5,
+      "text": "Our first visit to Stockholm was greeted by this delightful surprise—an amazing restaurant that served incredibly tasty and presentable food. No wonder they received Michelin stars in 2024!\n\nWe always savor every delectable bite, but the service was incredibly slow. It took us almost two hours just for dinner!",
+      "date": "4 months ago",
+      "helpful": 273
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2todFoycDRNVFl3Y25GcWJWZDNSbVpJWTIwdGQyYxAB",
+      "author": "Laura Silina",
+      "rating": 5,
+      "text": "Amazing meal to die for! Our server, Linnea was an absolute queen, so friendly and helpful! My hamachi was incredible and the ox cheeks melt in your mouth. The wine was the best I have ever had!",
+      "date": "3 weeks ago",
+      "helpful": 28
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT201NVdXSTVVems1WDNFemJsUlZXVU5mY3pSc1ZYYxAB",
+      "author": "David Lazar",
+      "rating": 5,
+      "text": "This was my final meal on my Europe trip and it did not disappoint! Rolfs Kök is seemingly a lively bar restaurant with a handful of regulars. There were people celebrating birthdays and having dinner with friends.\n\nI sat at the bar, which gave me a great view of the kitchen. The staff was attentive but not overbearing. They recommended the Braised Ox Cheeks and said they’d been on the menu since 2001. Very delicious.\n\nI also got the Swedish pancake as a starter and three Madeline’s as a dessert. Both of these items were on the menu but they made them to a smaller portion size for me, which I appreciated.\n\nI had a really great time at Rolfs and would recommend it to anyone passing through town! It seemed reasonably priced too",
+      "date": "2 months ago",
+      "helpful": 487
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25wa1VXMTJVRnBKTjNSUVJrWXpOMk5zZW05WlRrRRAB",
+      "author": "Michael Straky",
+      "rating": 5,
+      "text": "Perfect meal from start to finish.\n\nRecs - gratinee oysters, double fried chicken, braised oxtail. You can’t pass the warm Madelines for dessert!",
+      "date": "a month ago",
+      "helpful": 232
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT214amJEVkJPVFkyZURSSWJFbDZhMDU2UzFWc1pVRRAB",
+      "author": "Antonis Vlavogelakis",
+      "rating": 5,
+      "text": "Cozy, modern and delicious!",
+      "date": "a day ago",
+      "helpful": 12
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2s4elltcHpWMU5rV0VSTlpIVnlXWGRZVUUxcFdFRRAB",
+      "author": "Klára Vohlídková",
+      "rating": 5,
+      "text": "Amazing place,loved every single dish I tried!",
+      "date": "5 days ago",
+      "helpful": 28
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2paSFZsQjFSa1EzYTNwTlRtaDRaV2xyTFVWWlpHYxAB",
+      "author": "Ch Huff",
+      "rating": 5,
+      "text": "Great atmosphere, nice wines, good service.",
+      "date": "5 days ago",
+      "helpful": 3
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnTUNRbkxmQ1pnEAE",
+      "author": "Anders Nygren",
+      "rating": 4,
+      "text": "Vi var ett större sällskap och jag åt entrecote, vilken var bra storlek och bra tillagad. Alla var nöjda med sin mat. Servicen var däremot lite slarvig. Torka rent bordet efter att det spilts från en drink var inte en självklarhet och då det lades ut menyn för desert så släppte man den i princip. Hon tappade en desert sked som hamnade snett på bordet men ändå på \"plats\" så rättade hon inte till den. Små saker men viktiga saker på en restaurang där man förväntar sig det bättre.",
+      "date": "Edited 5 days ago",
+      "helpful": 157
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21oNWFIZEdkVE5uWkdSdVlXMW5RVEF3WjJ4V1kzYxAB",
+      "author": "Patricia Källberg",
+      "rating": 5,
+      "text": "Bara trevligt helt enkelt. God och bra mat utan krusiduller. Trevlig personal",
+      "date": "5 days ago",
+      "helpful": 43
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pKYVUxWkJRVTl0Vm1aMlIwbE1TSEp4VUdjME5IYxAB",
+      "author": "Michael Oxer",
+      "rating": 5,
+      "text": "Absolutely beautiful meal. Had the ox cheeks. Just melted in my mouth. Best ever! Service was also second to none!",
+      "date": "a week ago",
+      "helpful": 10
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tsd2MyUjZhMHd3ZUdselJuZHFiRmxFVVdKYWVFRRAB",
+      "author": "Johan Valkeapää",
+      "rating": 5,
+      "text": "Great traditional Restaurant with wonderful food.\nThe chantarelle toast is probably the best I've had, savoury and great texture.\nThe mashed/pureed potato with truffle is sublime, perfectly balanced.\nTried a couple of meat dishes and all were great",
+      "date": "a week ago",
+      "helpful": 343
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21KeE4xTk1UV0pQZEdrd2QzRjVhREZIUzBWQlNsRRAB",
+      "author": "Lucas Jushinski",
+      "rating": 5,
+      "text": "Absolutely amazing experience. I was seated at the bar right next to the kitchen so I was fortunate to watch the chefs work their magic. Each of the dishes I tried were delicious and perfectly prepared. The bread and butter were to die for. But hands down the most incredible creation I tried were the Madeline cakes with the Carmel cream. Perfect!!",
+      "date": "a week ago",
+      "helpful": 137
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25CbmVUWlRMVU56VDBGMlMyOHRWbUl4TmpFM1dHYxAB",
+      "author": "Susanne Mjösberg",
+      "rating": 5,
+      "text": "Så god mat och fantastisk service.",
+      "date": "a week ago",
+      "helpful": 65
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21aRkxVVm1TVUYzZEc4MFlsRkZjVkZtUlRnM2NtYxAB",
+      "author": "Jennifer Barelias",
+      "rating": 4,
+      "text": "Väldigt god mat! Vi beställde in varsin oxkind med potatispuré med tryffel i - extremt gott! Köttet var otroligt mört och fint, och passade bra med purén.\nPersonalen var väldigt trevlig, men det är en väldigt tajt och trång lokal med mycket folk i, vilket gjorde att det var svårt att få deras uppmärksamhet. Lokalen i sig är helt ok. Borden är väldigt nära varandra vilket gör att man inte få någon som helst enskildhet. Rekommenderar detta ställe mer för en utekväll med vänner och inte en dejt med sin respektive.",
+      "date": "a week ago",
+      "helpful": 10
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21rM1JXbHZjMUJxTVZOWFUwSlBTbFk1Tm1VMVVYYxAB",
+      "author": "Kata Shecter",
+      "rating": 5,
+      "text": "Second time visiting and enjoyed it again!",
+      "date": "a week ago",
+      "helpful": 19
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xGcVZHNUhUMU5OUWpkcE9FRmFUV2t0UlROMlpGRRAB",
+      "author": "Arzu Tuncer",
+      "rating": 3,
+      "text": "Doğum günüm için oğlumla gittim şarap çok iyiydi getirilen ön atıştırmalıklar harikaydı ama seçtiğiniz iki ana yemeği de hiç sevmedim benim damak zevkime hiç uymuyor yarım bıraktık ikimiz de oğlum da ben de doğum günüm olduğunu duyunca sürpriz bir puding üstü mum gibi bir şey getirmiş sağ olsunlar jest yaptılar",
+      "date": "a week ago",
+      "helpful": 141
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUNnMFB1ZGlBRRAB",
+      "author": "Max Persson",
+      "rating": 5,
+      "text": "En klassiker.  Bra råvaror, välvalda viner, allert och vänligt personal.  Aldrig besviken",
+      "date": "Edited 2 weeks ago",
+      "helpful": 163
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2s1eVdsSkhiM1pxZW5CZmNYcEpja1p0TW5NNVFWRRAB",
+      "author": "David Krüger",
+      "rating": 5,
+      "text": "Haben das Restaurant über Google gefunden und sind absolut begeistert 🤩\nVorspeise. Hauptspeise. Nachspeise , alles Mega Mega lexker. Service ausgezeichnet, alle ein Lächeln im Gesicht trotz 100% Auslastung,\nWir kommen wieder beim nächsten Besuch in der Stadt",
+      "date": "2 weeks ago",
+      "helpful": 28
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xKeE1sWlNhR2x5UzNwVlFrbFFRVVJCUlhaYVRXYxAB",
+      "author": "Björn Ericsson",
+      "rating": 1,
+      "text": "Har inte varit där så jag kan inte uttala mig",
+      "date": "3 weeks ago",
+      "helpful": 6
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xBMlVrWlhkVkZLUjFaemRUWm1Xa294UzFGWVRXYxAB",
+      "author": "H.H Kim",
+      "rating": 4,
+      "text": "비주얼은 진짜 별로였지만 맛은 있었음.\n테이블이 너무 좁아 상대방 말이 안들릴 정도로 시끄러움.\n차분한 점심 식사를 원한다면 비추.\n저녁 식사를 먹어봐야 제대로 평가할 수 있을듯.",
+      "date": "3 weeks ago",
+      "helpful": 117
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2todFoycDRNVFl3Y25GcWJWZDNSbVpJWTIwdGQyYxAB",
+      "author": "Laura Silina",
+      "rating": 5,
+      "text": "Amazing meal to die for! Our server, Linnea was an absolute queen, so friendly and helpful! My hamachi was incredible and the ox cheeks melt in your mouth. The wine was the best I have ever had!",
+      "date": "3 weeks ago",
+      "helpful": 28
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xvemNDMHdRbmxLVUVkM04wVkdUbmRhTWpCbmJuYxAB",
+      "author": "歐陽冠冠",
+      "rating": 5,
+      "text": "平日的晚上一進去店裡，果然人爆炸多，不過很幸運的，因為一個人所以馬上有位子。\n一開始上菜的是麵包....超硬！！！😂\n點了焗生蠔和燉魚湯，\n這兩道菜非常棒，魚湯裡面的魚非常鮮且嫩，很好吃~\n店家也不會因為客人很多生意很好，態度高傲或是很差，人也是非常nice\n如果可以給10顆星，我願意給~",
+      "date": "3 weeks ago",
+      "helpful": 181
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pScGNIaFlORGRrTFhORWVVZENRMHhmT0d3eGNuYxAB",
+      "author": "Alex Burgos",
+      "rating": 5,
+      "text": "Comida: tienen una carta interesante en términos de entradas y fondos, diferentes proteínas, repensando un poco los platos típicos de Suecia, tienen una carta importante de vinos blancos, sus postres son muy sabrosos.\nServicio: son muy atentos y quienes te atienden se manejan bien con recomendaciones de la comida y los bebestibles.\nAmbiente: el local es acogedor, tiene diferentes espacios y alturas, una barra larga y mesas modulares para utilizar de buena forma cada recoveco.",
+      "date": "4 weeks ago",
+      "helpful": 250
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pjdGFVdDZUWE01T0dVNWVXcDRUM3BWZDFKcFRXYxAB",
+      "author": "Alex Yang",
+      "rating": 5,
+      "text": "Amazing food! Felt really lucky we managed to get a spot on Saturday night without a booking! The service and restaurant atmosphere was immaculate",
+      "date": "4 weeks ago",
+      "helpful": 20
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2paWVRuRnllSFV5YTNwWGVVWmFUV1F3TkdsV2RuYxAB",
+      "author": "Shavasp Quillen",
+      "rating": 5,
+      "text": "This place is as authentic as you can get. Low-key, not a tourist trap or overpriced \"classic swedish food\" experience. Just genuinely good without boasting about it. Michelin taste in an understated and cozy bar bistro environment with great portions and drinks! I was blown away by how good the experience was.",
+      "date": "a month ago",
+      "helpful": 14
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25SeU4zRlNWQzFvUW1OUlEzZFBaM1UzUWtsSFQwRRAB",
+      "author": "G R",
+      "rating": 5,
+      "text": "Excellent meal,  stylish setting, popular and busy. Generally booking would be required.",
+      "date": "a month ago",
+      "helpful": 394
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25odFJGTnFiSE00Wm10YVVYUnZielZmUkhKUVlXYxAB",
+      "author": "Marion Lindh",
+      "rating": 4,
+      "text": "Mycket trevlig personal! Gravade laxen som huvudrätt underpresterade helt klart. Den såg tråkig och ogenerös ut. Rätt lite lax i förhållande till en stabbig, tjock vit smaklös brödskiva som var svår att skära igenom med kniven. Brödet kändes inte fräscht. Det finns ju oändligt många godare brödsorter. Saknade ställets råraka som tyvärr inte gick att få till lunch.",
+      "date": "a month ago",
+      "helpful": 179
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2taemJtOHpYMjlHV1hsalZucGpkRXhVZG1WS2RtYxAB",
+      "author": "Mikael Lindroth",
+      "rating": 5,
+      "text": "Fortfarande en klassiker",
+      "date": "a month ago",
+      "helpful": 175
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2t4NVZ6UkZRa3d6YzJsME1EaHBPWEpFTUVJdFdVRRAB",
+      "author": "Erman S",
+      "rating": 5,
+      "text": "The food was absolutely amazing. I had the ox, and wow, it was very unique and tasty. The only complaint I could have is that our food arrived late in comparison to others. Not sure if there was a mix up but the service was still pretty awesome.",
+      "date": "a month ago",
+      "helpful": 48
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21wS1VGa3paV1I1UVRaUGVVdDBZMnRGT1RBNFNVRRAB",
+      "author": "Mónica Boada Gmail",
+      "rating": 5,
+      "text": "Cenamos en la terraza, arropadas con las mantitas y estuvimos muy a gusto. Los escargots deliciosos y las huevas de corégono sorprendentes. Nos quedamos con ganas de probar sus magdalenas! Tendremos que volver.",
+      "date": "a month ago",
+      "helpful": 60
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tWRk4xQXdUMW8yTTBKRFREWkxObUZVU201S2RYYxAB",
+      "author": "Elin Zaulich",
+      "rating": 4,
+      "text": "Vi tog veckans lunchrätt, den var väldigt god men tyvärr inte helt mättande (och då är jag inte generellt stor i maten). Väldigt gott bröd och smör som tillbehör!",
+      "date": "a month ago",
+      "helpful": 33
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2taa1JrTnNhVkJ6VGw5bVJsaFRUbTl3TVZoU2RGRRAB",
+      "author": "Shirley Abq Oricchio",
+      "rating": 5,
+      "text": "I’ve been here twice and have not been disappointed!! The wine pairings, the food, the staff the atmosphere is really  a place to have an amazing meal. We enjoyed the oysters, beef tartar as staters the had the fish stew and pork confit. Paired w Alvarinho and Brunello wines.",
+      "date": "a month ago",
+      "helpful": 68
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pNeFNTMXhjWFpMWTBOaE1WcFBSMUpTTmtWbE5IYxAB",
+      "author": "Jorge Gonzalez",
+      "rating": 5,
+      "text": "Uno de los mejores restaurantes a los que he ido. Definitivamente vale la pena si estás en Estocolmo",
+      "date": "a month ago",
+      "helpful": 66
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25KV1ZGSlBRM28yTW5wU1pXeFZXVEZNV0ZaRGVXYxAB",
+      "author": "James Kittleson",
+      "rating": 5,
+      "text": "I had an outstanding experience. Busy on a  Wednesday evening, but I was seated immediately. Pleasant bar service, delicious vinaigrette salad, and superb fish stew. The ice cream for dessert was also excellent. So glad I found this gem.",
+      "date": "a month ago",
+      "helpful": 87
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2poblVWbzJiaTFKVFcxaGRHRm5VRUYzWTNwbFpWRRAB",
+      "author": "Stef St",
+      "rating": 5,
+      "text": "Amazing dining experience and our waiter was incredible. They really cared about the customer and made sure everyone was happy. The menu doesn’t list it, but when enquired the chef was able to turn a starter and main dishes they have on the menu to vegan ones, and that was amazing. I had the mushroom brioche for starter and then the potato pancake with vegan seaweed caviar for main - perfection!!",
+      "date": "a month ago",
+      "helpful": 174
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25kZldtOUJXRTVQVURNeVNVOHlZbkpvWmpFM1pWRRAB",
+      "author": "MarcelA Purice",
+      "rating": 5,
+      "text": "Am luat cina in acest restaurant. Foarte compacy, dar interesant setting. Am ales obrajorii din menu, serviti cu un pireu de cartofi senzational. Deservire fără cusur, prețuri adecvate și gust ireproșabil!.",
+      "date": "a month ago",
+      "helpful": 17
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21rMldFZFBOa2t4ZWxCVFJ6QkpZVmw1VVRkRGMwRRAB",
+      "author": "Michael R",
+      "rating": 5,
+      "text": "Großartiges Restaurant das schwedische Küche mit einem modern-internationalen Kniff anbietet. Die Lage am nördlichen Ende der Fußgängerzone in Vasastan ist günstig und der Service absolut in Ordnung. Einzig die etwas enge Bestuhlung ist ein kleines Manko, das aber keinen abhalten sollte.",
+      "date": "a month ago",
+      "helpful": 19
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2toVE0zUnlkVlJvU20wMVMwaEVORUo1U21oU1kwRRAB",
+      "author": "Rob Romaniw",
+      "rating": 5,
+      "text": "I come here every time I’m in Stockholm! It’s delicious!!",
+      "date": "a month ago",
+      "helpful": 4
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21kS1kzVmtiVmsyUXpOd1gxQmpWRE0wUkRkdE1YYxAB",
+      "author": "Berkin Sili",
+      "rating": 5,
+      "text": "We were so lucky to be able to find a table last minute walking in, the oxkind is an absolute delicacy",
+      "date": "a month ago",
+      "helpful": 91
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pRdE4zbHJPREpFYW1WdlNrbDZUVWRhZFVOblowRRAB",
+      "author": "Paul Hunt",
+      "rating": 5,
+      "text": "This delightful restaurant was everything one could hope for! Friendly helpful staff, amazing food, great atmosphere. There were 5 of us dining so we ordered a lot of the main dishes and shared, they were all excellent. Thoroughly recommended.",
+      "date": "a month ago",
+      "helpful": 13
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21sNk9VUlhOazltZVZwVWNqaFBTMjlVVERCclVIYxAB",
+      "author": "Magnus Ström",
+      "rating": 5,
+      "text": "Ett stensäkert kort vad gäller både mat, atmosfär och service. Första besöket gjorde jag redan i mitten på nittiotalet när det var nytt. Har aldrig blivit besviken under mina besök. Helst sitter jag i baren och äter samtidigt som det smått kaotiska men välfungerande samspelet mellan personalen håller mig sällskap.",
+      "date": "a month ago",
+      "helpful": 16
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25wa1VXMTJVRnBKTjNSUVJrWXpOMk5zZW05WlRrRRAB",
+      "author": "Michael Straky",
+      "rating": 5,
+      "text": "Perfect meal from start to finish.\n\nRecs - gratinee oysters, double fried chicken, braised oxtail. You can’t pass the warm Madelines for dessert!",
+      "date": "a month ago",
+      "helpful": 232
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xsS2N6ZDRabWgyWmpNMVgzSlBXR3RaYTJRNFlXYxAB",
+      "author": "Alexia Daphnis",
+      "rating": 5,
+      "text": "Ein sehr besonderes Restaurant mit einer Küche, die sich deutlich von Standard abhebt, hier wird auf sehr hohem Niveau gekocht. Wir waren an 2 aufeinanderfolgenden Abenden dort. Einmal spontan. Wir hatten Glück und haben für 1,5 Stunden einen Tisch bekommen. Für den 2. Abend haben wir reserviert. Eine Reservierung ist zu empfehlen. Ich hatte Ochsenbäckchen mit Trüffel- Kartoffel-Stampf. Das Essen war ein Traum.  Das Fleisch war derart zart und der Kartoffel-Stampf mit dem Trüffel war ein absoluter Genuss. Die Sauce zum Fleisch war ein Gedicht. Ich kann mich nicht erinnern, jemals eine bessere Sauce gegessen zu haben. Der Eintrag in den Guide Michelin ist mehr als berechtigt. Als Dessert hatte ich Früchte mit Crumble und Weißer Schokolade und Vanille Eis. Das Dessert brachte exzellente Geschmacksnoten hervor. Am 2. Abend hatte ich das Deep Fried Chicken, ebenfalls sehr zu empfehlen.  Der Service ist sehr aufmerksam und die sehr freundlichen Mitarbeiterinnen und Mitarbeiter fragen immer wieder nach, ob alles passt. Ich kann das Restaurant wärmstens empfehlen. Es lohnt sich.",
+      "date": "a month ago",
+      "helpful": 4
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21WMVJXTlVNRlZKZDI5RlZuUjJPR3hpVTNCNU0xRRAB",
+      "author": "Ian E",
+      "rating": 5,
+      "text": "Had an amazing lunch here.  Was served by the lovely Osa the meal was worth a small journey to visit this amazing restaurant!  A must visit on your trip if you’re a tourist.",
+      "date": "2 months ago",
+      "helpful": 6
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tKcFgwNDNWbFJHUVdweE0xQjVORXMwVW5STlowRRAB",
+      "author": "Doğada bir adam",
+      "rating": 5,
+      "text": "The truffle puree was wonderful and the veal in wine was excellent, we really liked all the meal",
+      "date": "2 months ago",
+      "helpful": 48
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xCelJVTm1ZMGt4ZUdOWFVVbHVXV3B0VVRCQlNWRRAB",
+      "author": "Raquel Robredo",
+      "rating": 5,
+      "text": "Todo muy rico, buena calidad, preparado con gusto. Buen servicio y buen ambiente.",
+      "date": "2 months ago",
+      "helpful": 100
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tkQ1EzQlZlRlppZFRCcGFIUTFXVUpWUVZObmJXYxAB",
+      "author": "Jen X",
+      "rating": 5,
+      "text": "The bone marrow special was one of the most amazing things I've ever eaten! All the other dishes we tried were tasty as well. Friendly service and in a cool space. Highly recommend.",
+      "date": "2 months ago",
+      "helpful": 29
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xZNVUxWkVURVI0ZFU1S1ptOVRhbFZzUTFkVGFIYxAB",
+      "author": "Dolly Ye",
+      "rating": 4,
+      "text": "The white chocolate pana cotta is out of this world. The oyster is also extremely tasty.",
+      "date": "2 months ago",
+      "helpful": 104
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSURrMGZETzB3RRAB",
+      "author": "Antonis Vassiliou the",
+      "rating": 5,
+      "text": "En riktigt klassiker! Oxkinden är ett måste, även Madeleines.",
+      "date": "Edited 2 months ago",
+      "helpful": 35
+    }
+  ],
+  "scrapedAt": "2025-10-29T19:33:57.521Z",
+  "source": "google_maps_scraper"
+}

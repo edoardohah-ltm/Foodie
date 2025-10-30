@@ -1,0 +1,425 @@
+{
+  "restaurant": {
+    "id": "ChIJJ5UKU9edX0YR-Y9I5eJwonM",
+    "name": "MISSHUMASSHU",
+    "rating": 4.3,
+    "totalReviews": 722,
+    "address": "Smålandsgatan 10, 111 46 Stockholm",
+    "category": "Restaurant",
+    "coordinates": {
+      "latitude": 59.3338445,
+      "longitude": 18.0739605
+    }
+  },
+  "ai": {
+    "summary": "MISSHUMASSHU keeps getting praised for fish dishes in recent reviews. Expect flavor‑forward dishes, warm, attentive staff, and a relaxed, stylish setting. Guests point out: prices that can feel high; generous portions that help value. Some diners note doneness issues on some dishes and sauces can feel heavy. Great when coffee quality matters as much as brunch.",
+    "positiveKeywords": [
+      "great food",
+      "warm, attentive service",
+      "cozy, stylish atmosphere",
+      "good vegan/veggie options",
+      "excellent coffee & pastries",
+      "generous portions, good value"
+    ],
+    "negativeKeywords": [
+      "some inconsistency in dishes",
+      "can feel pricey"
+    ],
+    "negativeDetails": [
+      "doneness issues on some dishes",
+      "sauces can feel heavy",
+      "price can feel high for what you get"
+    ],
+    "keyLines": [
+      "I’ve been with small groups, big parties, different seasons - food and service are always consistently good.",
+      "We would recommend this restaurant as it open late and the food is great!",
+      "The food here is amazing, one of the best restaurant in Stockholm.",
+      "We chose to take the Omakase menu and every dish was an explosion of flavour.",
+      "I feel impressed with the atmosphere and service.",
+      "This Japanese-influence hangout offers delightful small dishes rooted in real Japanese food.",
+      "Serving was prompt and the food did not take long to arrive.",
+      "Food was delish with all the right flavors."
+    ],
+    "avgRatingFromReviews": 3.978723404255319
+  },
+  "reviews": [
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xORWVWY3dTWEJsUjBKVlJYUTVVMlpIUTBoTVJtYxAB",
+      "author": "Erika",
+      "rating": 5,
+      "text": "Been coming here for years and always look forward to coming back. I’ve been with small groups, big parties, different seasons - food and service are always consistently good. They recently did a beautiful expansion and the space is really unique in this protected old shopping arcade. Best in any season, though I’d say summer is less ideal since it’s all indoors with no outdoor seating. Staff are super attentive, especially with intolerances and allergies. And of course, always order the guacamasshu.. it’s just fun to mix yourself and so delicious.",
+      "date": "a month ago",
+      "helpful": 30
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUNMX3N2c3JBRRAB",
+      "author": "Bar Nguyen",
+      "rating": 4,
+      "text": "We came in for lunch, there were plenty to seating in this outdoor/indoor restaurant. It is located in a shopping mall with the table set up along the sides of the walkway. The restroom is upstairs behind a set of glass door by the entrance. It was hard to find if this is your first time dining here.\n\nWe ordered the Ramen, shrimp skewers, and the papaya salad. We thought the broth and flavor of the ramen were excellent. The pork belly however had a very strong smell to it. We actually couldn’t eat it and just had the noodles and broth. The salad was super fresh and delicious. And we thoroughly enjoyed the shrimp as well. We would recommend this restaurant as it open late and the food is great! 👍",
+      "date": "a year ago",
+      "helpful": 148
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSURMbmIzTm1BRRAB",
+      "author": "Antonella Marra",
+      "rating": 5,
+      "text": "The food here is amazing, one of the best restaurant in Stockholm. Is a perfect mix of Asian and western cuisine and the dishes are absolutely delicious. We were two people, we shared two small plates and one main course and it was enough food. Recommended!",
+      "date": "a year ago",
+      "helpful": 31
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUN0NE5TQUx3EAE",
+      "author": "Tea Druskovic",
+      "rating": 5,
+      "text": "One of the nicest restaurants I have tried in Stockholm! We chose to take the Omakase menu and every dish was an explosion of flavour. The guacamasshu is a must if you don't  wanna go for the menu. The cocktails are great as well! Great service & atmosphere! Highly recommended!",
+      "date": "a year ago",
+      "helpful": 37
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUNkMjRLVnJRRRAB",
+      "author": "My SISStories",
+      "rating": 5,
+      "text": "I booked a table in advance for a month for Valentine's Day. I feel impressed with the atmosphere and service. I ordered 3 dishes which are  Little Ramen (spicy miso ramen), Hoisin Grazed Chicken Thigh and Hoisin Beef Cheek. I love everything, especially chicken thigh and Hoisin Beef Cheek. They know how to choose ingredients that work together so well. Cocktails are delicious as well. The price is reasonable and affordable. I love this place. It's in my top 5 Asian and Japanese fusion restaurants in Stockholm for me.",
+      "date": "a year ago",
+      "helpful": 211
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSURwN0xtdVVBEAE",
+      "author": "Mary Vidal",
+      "rating": 5,
+      "text": "An unexpected gem for super casual dining. This Japanese-influence hangout offers delightful small dishes rooted in real Japanese food. Nothing is authentic Japanese to be clear, but it is so much fun who cares?!\n\nEvery dish was really yummy. From the papaya salad (great fish-sauce based dressing), the steamed greens tossed with herbs & fresh greens under a sesame dressing, to the Iberico pork yaki tori coated in hoisin - just delish.\n\nAs much as we enjoyed the savory dishes, it was the dessert chawanmushi that blew us away. Chawanmushi is normally an egg custard savory dish - but this team turned it into a dessert with berries and roasted buckwheat joining a vanilla-maple syrup background. We should have ordered two!  Sooo good.",
+      "date": "2 years ago",
+      "helpful": 36
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSURWb082NHFnRRAB",
+      "author": "Pyrognats",
+      "rating": 4,
+      "text": "We came by for lunch on a weekend. Our seating was in the gallerian walkway under a sea of beautifully lit orange bulbs and koinobori (carp flags).\n\nOur last visit was a few years ago and this restaurant has improved while retaining its signature Japanese fusion theme.\n\nServing was prompt and the food did not take long to arrive.\n\nOUR MEAL:\n🔸️ Garlic butter fried red shell prawns, onion, coriander, breadcrumbs, ponzu\n🤩🤩🤩🤩🤩\n\nThis side dish delights with its savoury sauce that has a light hint of yuzu tanginesss. The red Argentinian prawns were firm and sweet. The breadcrumbs when soaked with the sauce was a clever touch that added a crunchy bite.\n\n🔸️ Tonkatsu pork schnitzel, rice, mayo, coriander, kimchi, togarashi, lime\n🤩🤩🤩🤩\nGenerous bowl of steamed rice, topped with chopped kimchi and breaded pork fillet. The flavour of the tonkatsu was good, cripsy on the outside and tender, fresh meat on the inside.\n\nIt was a little dry on its own but the mayo helped.\n\n🔸️ Crunchy turbot “Tonkatsu style”, kimchi, soy mayo, coriander and lime\n😪\nA relatively small serving of a medium cut of turbot on a bed of kimchi. Tonkatsu style didn't work to bring out the dish. The fish was bland and dry. As the meat of this fish is also firm, the style of cooking- breading, deep frying and serving it with mostly kimchi was unappetising. Given it's high price at 345 SEK, it is not a dish I would order again.",
+      "date": "a year ago",
+      "helpful": 1325
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUR4dFp6QjFBRRAB",
+      "author": "Richa Thaper",
+      "rating": 4,
+      "text": "Great food for sharing. The concept is small plates. So you order 3-4 per person. Food was delish with all the right flavors. Servers were very polite n humble n were smiling. Felt welcomed",
+      "date": "2 years ago",
+      "helpful": 463
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21GVGRrcG5YMUJwY1dGS1NUSnZPV2hqYzFNM1VHYxAB",
+      "author": "Marcus Danielsson",
+      "rating": 4,
+      "text": "Bra mat och trevlig personal i härlig atmosfär.",
+      "date": "4 days ago",
+      "helpful": 158
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xWclN6VjBjWFp1UmxGd016ZDFkV3czTTJsbFNsRRAB",
+      "author": "Tjabba Nordanfjäll",
+      "rating": 5,
+      "text": "Underbar restaurang!",
+      "date": "2 weeks ago",
+      "helpful": 186
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT20xa1IzTnVXV1JsTW1GaVQxVjNTbFZYYWxSMGJHYxAB",
+      "author": "Michelle",
+      "rating": 4,
+      "text": "Edit: vi fick möjligheten att ge denna restaurering en ny chans. Vi åt omakasen och var nöjda med mängden mat och variationen. Sashimin var otrolig men tyckte ändå vissa rätter saknar en balans i smakerna. Blir lätt att bara sältan framhävs. Servicen var betydligt bättre denna gång! Överlag var vi väldigt nöjda med vår kväll 🙏\n\nFör den prisnivå er restaurang ligger i så förväntar man sig mer som gäst hos er. Servicen var inte inte speciellt tillmötesgående och fick oss inte känna oss välkomna. Vi hade sett fram emot att få äta er omakase som vi hört mycket gott om. Tyvärr så går er personal ut med att den inte rekommenderas för den är väldigt ”matig” och att det är bättre att välja förrätter separat istället så man får det man vill ha. Jättekonstigt upplägg? Är inte omakase restaurangens esse? Vi frågade även om malbec vinet var gott och fick till svar ”man får det man betalar för”. Efter all övertygelse kring maten så tog vi tyvärr inte omakasen och vart jättebesvikna över att vi lät oss övertalas. Maten mättade inte och vi behövde beställa en varmrätt till. Frågade även om någon rätt hade lite syra i sig för att bryta av all sälta men fick till svar ”att det är mer lunchigt inte under middagen”.. återigen, besviken över service, maten(väldigt salt) och att vi lät oss övertalas att inte ta omakasen. Överlag väldigt ung personal som inte kändes välkomnande och verkade sakna kompetens. Plus för fin lokal annars.",
+      "date": "Edited a month ago",
+      "helpful": 93
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25aS2RURkhRamxPU1ZaalVGb3pWbWhFVW5oUlFXYxAB",
+      "author": "Alva Sjöberg",
+      "rating": 5,
+      "text": "Trevlig, skön personal! God mat!",
+      "date": "a month ago",
+      "helpful": 3
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pCMk9HTmxaaTFaYjFOcGMyWklRa3hKY1ZaYWIzYxAB",
+      "author": "Monica Karlsson",
+      "rating": 5,
+      "text": "Skönt ställe, skön atmosfär och trevlig personal, redan där känns det bra!\nTestade några smårätter innan bio med några vänner.  Jag gillade alla, blev en guacamole med asiatisk touch, en smashed cucumbers med fårost, en lobsterskagen och en kyckling lårfile med aioli och pommes,,, fanns många smårätter på menyn som måste testas nästa gång",
+      "date": "a month ago",
+      "helpful": 365
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xORWVWY3dTWEJsUjBKVlJYUTVVMlpIUTBoTVJtYxAB",
+      "author": "Erika",
+      "rating": 5,
+      "text": "Been coming here for years and always look forward to coming back. I’ve been with small groups, big parties, different seasons - food and service are always consistently good. They recently did a beautiful expansion and the space is really unique in this protected old shopping arcade. Best in any season, though I’d say summer is less ideal since it’s all indoors with no outdoor seating. Staff are super attentive, especially with intolerances and allergies. And of course, always order the guacamasshu.. it’s just fun to mix yourself and so delicious.",
+      "date": "a month ago",
+      "helpful": 30
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT214bllUbFBVSFpWY2xNMWN6aElVemM0TWxwWVRGRRAB",
+      "author": "Annika",
+      "rating": 1,
+      "text": "Fruktansvärd lunch! Räkor i lake blandade med majonäs och wasabi. Denna feta röra över sushiris och toppat med gurkskivor. Oätligt!",
+      "date": "a month ago",
+      "helpful": 5
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tOZmMydERWekI0U1ZSYVYxQXdTak5IVEdsc1gyYxAB",
+      "author": "Filip Bonnevier",
+      "rating": 2,
+      "text": "This is a great place for lunch usually. Well made and beautiful dishes. Their ”wasabi shrimp” dish was awful though. Rice, shrimp and a tonne of mayo. No taste except mayo. Need to shape up!",
+      "date": "a month ago",
+      "helpful": 5
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xGcFVrTllOekpuTUdsd05HSTRaVlpFY2xBNU1WRRAB",
+      "author": "jonas ingerstedt",
+      "rating": 3,
+      "text": "Detta  ambitiösa projektet göra om hela passagen till en krog är beundransvärt .\nMen när all mat man får serverad är som olika asiatiska varianter på norrlandspölsa\nSå undrar man ändå , hur hamnade Adam och albin här ?",
+      "date": "2 months ago",
+      "helpful": 4
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2s1MlVHSmlVR3QyTFhOeWFrNVNabFJUUTNKaFJtYxAB",
+      "author": "Pippi Langstrumpf",
+      "rating": 4,
+      "text": "Misshumasshu in Stockholm ist definitiv einen Besuch wert, wenn man Lust auf asiatische Küche hat. Das Essen ist wirklich ausgesprochen lecker, die Portionen sind großzügig bemessen und man geht satt und zufrieden nach Hause – auch wenn die Preise eher im oberen Bereich liegen.\n\nDie Location selbst ist klassisch schön gestaltet und passt perfekt zum besonderen Flair des Restaurants. Auch die Lage mitten in der Stadt ist fantastisch, ideal für einen Stopp nach dem Shopping oder Sightseeing.\n\nEinziger Kritikpunkt: Der Service war sehr gemischt. Wir hatten zwei Bedienungen – die eine war unglaublich freundlich und aufmerksam, während die andere eher unhöflich wirkte und auf einen kleinen Extra-Wunsch nur mit einem irritierten Blick reagierte. Das hat die Erfahrung etwas getrübt.\n\nInsgesamt aber ein tolles Restaurant mit großartigem Essen und wunderschöner Atmosphäre! Ich würde es empfehlen, auch wenn man für den Besuch etwas tiefer in die Tasche greifen muss.",
+      "date": "Edited 2 months ago",
+      "helpful": 218
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21KU1ptUkRTMkpGV0VkT2IzUktkRFpIVVhWSmEzYxAB",
+      "author": "Louise Larsson",
+      "rating": 5,
+      "text": "Min absoluta favoritrestaurang i Stockholm! Återkommit många gånger och ikväll första gången sedan nyöppningen. Varenda rätt var super, och servicen och atmosfären detsamma. Rekommenderar starkt!",
+      "date": "2 months ago",
+      "helpful": 21
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21SdVVHSTFhbmMzT1VsdWF6WmtYMFV6ZDFkTFltYxAB",
+      "author": "Otto Dyberg",
+      "rating": 3,
+      "text": "I had higher expectations going in. While the atmosphere was pleasant and the staff genuinely friendly, the food itself fell short. The flavors didn’t quite come together, and considering the price point, the overall value just wasn’t there. It’s not that it was bad, just not memorable enough to justify a return visit.",
+      "date": "2 months ago",
+      "helpful": 46
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25CZlluSjZkbmxSVW05dGVWQnFiMUZsVVdvNU9WRRAB",
+      "author": "H",
+      "rating": 5,
+      "text": "Delicious food, stunning building and great service. Also a special Coeliac menu for gluten free diners which was amazing. Highly recommend.",
+      "date": "2 months ago",
+      "helpful": 15
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2sxcE1ISlNjM0pTWjBOZllYVklNMGxIUmxsWGQwRRAB",
+      "author": "Susann Myrberg",
+      "rating": 4,
+      "text": "Riktigt god asiatisk-inspirerad mat med spännande smakkombinationer. Vi åt lunch och för oss var det stora portioner. Rekommenderas varmt!",
+      "date": "2 months ago",
+      "helpful": 35
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tObVYyMU9URlJ6TldoUFJsOWtRMVJTUVVkWVJXYxAB",
+      "author": "Dan Allard",
+      "rating": 3,
+      "text": "Okej. Men inte för priset.",
+      "date": "2 months ago",
+      "helpful": 161
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2toV1NpMDBhRXhqYkdaQlJrcHpkbUkwYkVoS2MwRRAB",
+      "author": "J S",
+      "rating": 5,
+      "text": "Vi åt omakase-menyn där alla rätter var väldigt bra i smak. Vinrekomendationen också riktigt bra",
+      "date": "2 months ago",
+      "helpful": 1
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21GRGNFRjJjRmR5YkZKTGJuUTBhM3B1UkcxaVltYxAB",
+      "author": "Fredrik Häfker",
+      "rating": 2,
+      "text": "Väldigt märkligt att koriander listas i vissa rätter men inte andra. Det är en dealbreaker för många, och man kan inte vara nonchalant med en sån sak som restaurang. Riktigt vidriga pommes som var ofärdiga samt oätliga. Blandad servicenivå, en del personal var dryga och kändes trötta på sitt arbete, samt okunniga medans andra var väldigt tillmötesgående. Spicy Margerita var inte speciellt Spicy. Inte ett ställe att rekommendera i en stad som Stockholm med oändligt mycket bättre alternativ.",
+      "date": "2 months ago",
+      "helpful": 2
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25GRVZXZDJaMmxPZFhCdmJIQm9UekZ5UW5oaWExRRAB",
+      "author": "Erika Björn",
+      "rating": 2,
+      "text": "Dom la koriander i maträtter som inte ens skulle innehålla det. Pommesen var inte klara och dom hade bovete på creme bruleen?",
+      "date": "2 months ago",
+      "helpful": 1
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25Wd01IcHpkazFYWVhSdU1HVkJhR2RFTm1wRVpXYxAB",
+      "author": "Kfkfrkfkf Qodkackehkrlwss",
+      "rating": 1,
+      "text": "Varje gång våra glass inte var fulla hälldes vatten upp och nya flaskor kom in. Behövde betala 140 enbart för vatten. Kändes riktigt oskönt",
+      "date": "3 months ago",
+      "helpful": 2
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2w5Q1UwdENhbHBqZG01R2VWOVhhM2xZVWtsa1EyYxAB",
+      "author": "Guillermo Vazquez",
+      "rating": 3,
+      "text": "We visited Misshumasshu again tonight, after almost a year. It used to be one of our favorite restaurants in Stockholm. They had been closed for some time (we're not sure why), so we were really looking forward to returning. Once again, we ordered the Omakase menu, just like we did on our first visit.\n\nBack then, the experience was fantastic: generous portions, high-quality dishes, and outstanding service. This time, however, we were quite disappointed, especially considering that the price has increased by nearly 300 SEK per person.\n\nWe were four people and ordered four Omakase menus. To our surprise, we received almost the same amount of food as we did a year ago when we were only two. The menu included 2 tartars, 1 small salad, 4 shrimps with asparagus, 8 small dumplings, and one larger dish (fried squid with pork belly and kimchi), all to share between four people. We each received one scoop of ice cream for dessert. While everything tasted great and was nicely prepared, the quantity simply didn’t match the price or the number of guests.\n\nTo be clear, the food was delicious, the ingredients were of good quality, and the staff was friendly and professional. But for what we paid, the overall value was very disappointing, and we left feeling unsatisfied. It’s the first time we've had this kind of experience in Stockholm when it comes to portion size and pricing.\n\nFor now, we won’t be returning, but we genuinely hope the restaurant finds a better balance in the future, so we can one day return and enjoy it again as much as we did on our first visit.",
+      "date": "3 months ago",
+      "helpful": 26
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25GNVowdHNNM2g2Vm5WZlRITjZkSFpwTmpGSmJtYxAB",
+      "author": "Magnus",
+      "rating": 3,
+      "text": "Vi såg fram emot första besöket efter renoveringen, tyvärr höll inte helhetsupplevelsen den här gången. Härlig lokal och trevlig service, om än något oerfaren. Maten levde däremot inte upp till förväntningarna. Vi valde Omakase och fick några fina mellanrätter, men helheten kändes splittrad och flera rätter saknade balans. Huvudrätten imponerade inte. Bra ambition och magisk atmosfär, men maten och servicen står inte i relation till prislappen.",
+      "date": "3 months ago",
+      "helpful": 4
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25Sa1RqWmtabEpXVWpCUVIwUlNYek5YTVVwVGJsRRAB",
+      "author": "jeanett halvorsen",
+      "rating": 5,
+      "text": "En fantastisk restaurant. God service og god mat",
+      "date": "3 months ago",
+      "helpful": 56
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xaVFNESk5VMFl6V25aQ1VtOWFNbGxOWm5aZlpXYxAB",
+      "author": "Johan Wamme",
+      "rating": 3,
+      "text": "Åt Omakase. 7 serveringar där det är ok men inte mer. Det är obalanserade och spretiga smaker som inte flyger. Tyvärr, för förväntningarna var höga. Servicen är bra utan det där lilla extra. Kanske lite butter. Det känns inte som att personalen tycker att det är roligt att vi är där.\nMiljön är helt fantastisk men kommer sannolikt inte att gå dit igen. En i sällskapet var riktigt missnöjd.",
+      "date": "3 months ago",
+      "helpful": 1
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT214MVRrVlRXamRsYVROWGJWQllVSEpYTFhKRFdrRRAB",
+      "author": "Giuseppe Bertozzo",
+      "rating": 5,
+      "text": "Ottima cucina fusion servizio accogliente ottima qualità prezzo",
+      "date": "3 months ago",
+      "helpful": 130
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xCUFIxWkNZek5oTm1aaU5VbHdWbEZYWDBvMFVtYxAB",
+      "author": "Martin Sahlberg",
+      "rating": 5,
+      "text": "Adam & Albin har öppnat upp igen i Birger Jarls passagen och gjort det med bravur. Trevlig personal, härligt stökig atmosfär och magiskt god mat. Värt många besök!",
+      "date": "3 months ago",
+      "helpful": 12
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xwWVpuUlZYMmMzUm1oTlFWSlNhVU00WkMxNlYzYxAB",
+      "author": "Chris Ruberg",
+      "rating": 5,
+      "text": "We had just entrees and desserts. Delicate and delicious. And strangely the best cappuccino in Europe.",
+      "date": "4 months ago",
+      "helpful": 81
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25aVGRGWXdUVll5Wkdvd2FFVnRiRTFZV0ZRNFgwRRAB",
+      "author": "Víctor Martín",
+      "rating": 4,
+      "text": "Very nice place and great service but the food is a bit overpriced, still a good experience overall!",
+      "date": "4 months ago",
+      "helpful": 104
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VKcUxuN25xaDczZnJ3RRAB",
+      "author": "Yasmine",
+      "rating": 2,
+      "text": "Ok mat, dålig sevice, rätt dyrt och drinkar som var tråkiga. Tyvärr ej toppen",
+      "date": "4 months ago",
+      "helpful": 25
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VOMlVzdW5zeFAyMW13RRAB",
+      "author": "Svante Ljunggren",
+      "rating": 5,
+      "text": "Fantastiska dumplings, gott vin, trevlig personal i unika lokaler, besök asap!",
+      "date": "4 months ago",
+      "helpful": 30
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VOT0E0b1RJMWR2Zk5nEAE",
+      "author": "Elis",
+      "rating": 5,
+      "text": "Mmmm det var jättegott",
+      "date": "4 months ago",
+      "helpful": 6
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VOUDg3WnYtbnREWFB3EAE",
+      "author": "chaitri a",
+      "rating": 2,
+      "text": "TLDR: Poor service, didn’t wait to try the food after being ignored for 10mins+.\nWalked in and asked the bartender if they seat us or if it was free seating. He just waved us down saying “keep moving”, not that’s the reception desk or they’ll seat you…just “keep moving”.\nWe asked for a table, got seated and had made up our minds on what to order but the waitress kept ignoring us even after she came to the tables right next to us!! I said excuse me after she kept walking by us to other tables and she didn’t even turn around or come by later to check on us 😒 We left after that, no point giving business to a place that doesn’t want it",
+      "date": "5 months ago",
+      "helpful": 35
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VMX1VrcFhwbElUUktREAE",
+      "author": "Staffan",
+      "rating": 4,
+      "text": "Äntligen har Birger Jarlspassagen uppstått i sin forna glans och är inte en genväg igenom kvarteret. BJ är som en liten rar variant av det förnäma arkaderna ute i Europa. Men ändå känns det på plats att klä upp sig lite, nyöppningen av Misshumasshu bjuder på stilfull interiör och det är bara att luta sig tillbaka för personalen är proffs.Tack för det! Köket blandar och ger, ibland blir det lite överstaplat med ingredienser som inte alltid tillför så mycket mer än att det ser spännande ut på menyn. Undantaget Crusted squid , krispigt på rätt sätt , Iberic skinka kunde utelämnas och rätt blev med ens billigare- Pork Kebab  skewers ett under av mörhet. Five Spice Duck Dumplings , precis så gott som det låter. Inte heller något ont över cocktail snacks. Varmrätten Stir friend prawns får på trynet av många asiatiska restauranger i stan. Seabass a la plancha visar på gott hantverk både i presentation och smak. Sorgebarnet var Roasted cauliflower som fick mig att tänka på överkokta blomkåls garnityr i gamla England. Kimchi skrämmer ingen korean, och det brända kålbladen gör ingen lycklig.\nPommes m Aunori må låta kul, men det är det inte. Ta med ditt gastronomiska lexikon eller fråga personalen,det är mycket att hålla reda på.Ljudnivån i passagen blir lätt påfrestande om du är ute efter en behaglig samtalston. Men totalt sett får man räkna Miss som en Stockholmsförbättrare.",
+      "date": "5 months ago",
+      "helpful": 882
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUQzN2MzQ2VREAE",
+      "author": "Helena Mischel",
+      "rating": 5,
+      "text": "Fantastisk god vegetarisk/vegansk mat!",
+      "date": "Edited 7 months ago",
+      "helpful": 31
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUNmNXNUdFJ3EAE",
+      "author": "Carl Lindecrantz",
+      "rating": 5,
+      "text": "Häftig med Nybroplan utanför",
+      "date": "10 months ago",
+      "helpful": 5
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUMzXzdyaHlBRRAB",
+      "author": "jesper mohlin",
+      "rating": 2,
+      "text": "Ett ställe som egentligen har alla förutsättningar, med Adam o Albin i ryggen så förväntade vi oss verkligen mer gällande service och kvalité. Maten överlag var bra, spännande smaker och modernt serverat. Den första missen var att servera kyckling med rå kärna. När vi påtalade det så möttes vi av lätt ointresse och ett ”hoppsan” det här är under all kritik. Vi erbjöds då en ny tallrik med kycklingspett. Vi tackade nej och avslutade middagen. Att de sen bjöd på efterrätten var en skral ursäkt för hanteringen innan. Miljön var lätt stökig och väldigt trångt vid borden då man beställde fler rätter vilket är vanligt idag och som också rekommederades av servicen. Vi imponerades inte av Misshumasshu.",
+      "date": "11 months ago",
+      "helpful": 34
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUNYdzV5WDR3RRAB",
+      "author": "Joe Cooper",
+      "rating": 5,
+      "text": "Love that they serve some dishes on Studio Arhoj ceramics. ♥️",
+      "date": "a year ago",
+      "helpful": 106
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSURuaHF6ZzNRRRAB",
+      "author": "Sylvia",
+      "rating": 5,
+      "text": "Jättetrevlig atmosfär och god mat fint presenterad.",
+      "date": "a year ago",
+      "helpful": 400
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSURyMzdmZFpBEAE",
+      "author": "Linnea",
+      "rating": 4,
+      "text": "Vi beställde in smårätter och drinkar som var goda! Härlig atmosfär och livlig stämning. 🌟",
+      "date": "a year ago",
+      "helpful": 96
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSURMbmIzTm1BRRAB",
+      "author": "Antonella Marra",
+      "rating": 5,
+      "text": "The food here is amazing, one of the best restaurant in Stockholm. Is a perfect mix of Asian and western cuisine and the dishes are absolutely delicious. We were two people, we shared two small plates and one main course and it was enough food. Recommended!",
+      "date": "a year ago",
+      "helpful": 31
+    }
+  ],
+  "scrapedAt": "2025-10-29T19:38:56.492Z",
+  "source": "google_maps_scraper"
+}

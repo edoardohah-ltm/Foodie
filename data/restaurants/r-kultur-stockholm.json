@@ -1,0 +1,311 @@
+{
+  "restaurant": {
+    "id": "ChIJvW1NCXmdX0YRbQCHzmobfvk",
+    "name": "Rawbata",
+    "rating": 4.2,
+    "totalReviews": 634,
+    "address": "Rörstrandsgatan 15, 113 41 Stockholm",
+    "category": "Japanese restaurant",
+    "coordinates": {
+      "latitude": 59.340141499999994,
+      "longitude": 18.0324968
+    }
+  },
+  "ai": {
+    "summary": "Rawbata keeps getting praised for steak, fish dishes in recent reviews. Expect flavor‑forward dishes, warm, attentive staff, and a relaxed, stylish setting. Room feel: cozy, intimate room · bustling energy. Worth noting: a busier, noisier room at times. Occasional feedback calls out food arrived cold and tight seating when busy. Ideal for caffeine die‑hards who still want a proper meal.",
+    "positiveKeywords": [
+      "great food",
+      "warm, attentive service",
+      "cozy, stylish atmosphere",
+      "standout signature dishes",
+      "excellent coffee & pastries"
+    ],
+    "negativeKeywords": [
+      "busy and noisy at times",
+      "some inconsistency in dishes"
+    ],
+    "negativeDetails": [
+      "food arrived cold",
+      "tight seating when busy"
+    ],
+    "keyLines": [
+      "Bao bun was interesting too, except that chicken didn’t feel quite like chicken.",
+      "My Swedish boyfriend loves ramen and we went to many places in Stockholm.",
+      "Treat yourself to great food and AMAZING service.",
+      "My boyfriend and I booked for a dinner to try the Omakase menu that they offered and it didn’t disappoint.",
+      "Despite having to wait a bit upon arrival, the food was fantastic.",
+      "Japanese inspired \"tapas-style\" dishes mainly from the grill.",
+      "The patio area is super cozy and well thought out.",
+      "They were very accommodating & the service given by the one who attended to us was superb."
+    ],
+    "avgRatingFromReviews": 3.909090909090909
+  },
+  "reviews": [
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUR6MVB1R01BEAE",
+      "author": "Richa Thaper",
+      "rating": 4,
+      "text": "Food was kinda very nice. Small bite size with all flavors. Love the shrimp dimsums. Bao bun was interesting too, except that chicken didn’t feel quite like chicken.\nNice outside seating for summer. N would be cozy for winters inside.",
+      "date": "a year ago",
+      "helpful": 463
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSURSeXEtTm1nRRAB",
+      "author": "My SISStories",
+      "rating": 5,
+      "text": "I love food here! I like their ramen and Izakaya (Japanese BBQ) in fine dining style with several options and all of them are so delicious. My Swedish boyfriend loves ramen and we went to many places in Stockholm. He said this is one of the best restaurants he had visited. I still have many dishes I wanna try. I will come again for sure. I like their cocktails as well!",
+      "date": "2 years ago",
+      "helpful": 211
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2psZmVURmFjV2xzTnkwMlVrSTJkbUZ3ZW1Kdk0zYxAB",
+      "author": "Dulce Salazar",
+      "rating": 5,
+      "text": "Treat yourself to great food and AMAZING service. Federico gave me and a friend the best experience, guiding us through food and cocktails. Can’t recommend enough.",
+      "date": "a month ago",
+      "helpful": 11
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUN4dnB6b3RRRRAB",
+      "author": "Lala Z.",
+      "rating": 4,
+      "text": "My boyfriend and I booked for a dinner to try the Omakase menu that they offered and it didn’t disappoint. We came for an early dinner at 6pm and sat indoors since we wanted to have a more private dining experience. The outdoor area was nice when the weather was so sunny and warm, though, but crowded.\n\nThe service we received were good and efficient. The dishes came really fast - we wish they would have taken their time to bring out the dishes and pace them better.\n\nSome of the star dishes that we really enjoyed were the grilled salmon, prawn skewers, grilled duck breast, and the grilled beef. The passion fruit cheesecake to end the dinner, was so delicious and light on the palate too. Just the right amount of sourness to balance the creaminess of the cake.\n\nWe had a great experience and could definitely recommend this restaurant to others who like to try Japanese tapas.",
+      "date": "2 years ago",
+      "helpful": 105
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSURqMXByd21nRRAB",
+      "author": "Exclusive Oyster",
+      "rating": 5,
+      "text": "Situated in an alive street of the city, this place is always busy, so we were glad we made a reservation. Despite having to wait a bit upon arrival, the food was fantastic. We especially enjoyed the scallops \"KAMMUSSLA\" and ended up ordering them again! You can see the chefs in the background putting all their love and hard work into it 🔥",
+      "date": "a year ago",
+      "helpful": 53
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSURPMnFPQkdnEAE",
+      "author": "Ioannis Pantziaras",
+      "rating": 4,
+      "text": "Japanese inspired \"tapas-style\" dishes mainly from the grill. We were recommended 3-4 dishes per person and it turned out right. Very decent quality and nice cocktails. Pleasant vibe as well as friendly, quick and effective service.",
+      "date": "Edited 3 years ago",
+      "helpful": 51
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSURwcFBUQ1pBEAE",
+      "author": "Sarah A.",
+      "rating": 4,
+      "text": "This is an incredibly beautiful restaurant with pretty good ramen.\n\nI came at 1pm on a Wednesday and was able to sit outside. The patio area is super cozy and well thought out. The waitress serving me was super friendly and attentive.\n\nThe menu is available in both Swedish and English. I ordered the Gyoza Ramen. It was pretty good. I just wish the broth had a fuller flavor. Otherwise, I really enjoyed this restaurant and would definitely come back.",
+      "date": "2 years ago",
+      "helpful": 198
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSURDMkxpUlhBEAE",
+      "author": "Lordele Trinidad",
+      "rating": 4,
+      "text": "One of the best ramen in Stockholm. Ordered the Yamamoto (Miso ramen) with pork & Kamo (Shoyu ramen) supposedly with duck but requested have it changed to pork. They were very accommodating & the service given by the one who attended to us was superb. Even tipped us of another ramen place when we told him we’re always on a hunt for a good ramen.",
+      "date": "5 years ago",
+      "helpful": 95
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21oQldUUldTVmhoT0RCTE16SkxWRkIwVDNGVlNHYxAB",
+      "author": "Sophie Basyouny",
+      "rating": 4,
+      "text": "Nice little Japanese restaurant. Went in for a drink and small bites which was fantastic. The service is outstanding and the staff takes time to explain everything. The bartender Fredrik is super passionate and knowledgable in making cocktails ( like a mixologist) . Make sure you try his Thai Basil drink which is exquisite! Very friendly and personalised atmosphere. Will be back for a bar hang or a good meal",
+      "date": "3 days ago",
+      "helpful": 6
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xSUU5tOVlUVjlDWkZGemIydGhjalJpV1d4ekxXYxAB",
+      "author": "Anis H",
+      "rating": 4,
+      "text": "Nice little Japanese restaurant on rörstrandsgatan. The Tuna Tartar is worth a try for such. Bartender with a passion to push the boundaries.  Highly recommended.",
+      "date": "3 days ago",
+      "helpful": 91
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT20xaWVXc3lZVEZwWTFWc1ZtWnlNMUU1Tm5WUWRtYxAB",
+      "author": "Anna Gustafsson",
+      "rating": 5,
+      "text": "Väldigt god mat som var omsorgsfullt tillagad och presenterad. Vi åt två olika menyer, en kött och en fisk och skaldjur och allt smakade fantastiskt. Vi drack också tre olika drinkar som överraskade i elegans och smakade ljuvligt. Trevlig och uppmärksam personal",
+      "date": "3 days ago",
+      "helpful": 1
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25aalJDMUlUMlpWWHpVMUxWQnpUV2hhUWtSTWIzYxAB",
+      "author": "Wilma Jonsson",
+      "rating": 3,
+      "text": "En estetiskt fin resturang alltigenom, däremot brister det på andra fronter. Maten från delen av menyn som kallades ”not form the grill” var bra. Tyvärr var det en besvikelse med rätterna från ”from the grill”, smaklös, salt och karaktärslös. Inledningsvis var personalen trevlig, när de senare upptäckte att vi inte gillade delar av menyn så brydde de inte mycket om oss. Ingen kompensation eller frågor om de kan förbättra något, utan ett enkelt ”du är den första som säger det”. Smårätterna var bra - edamame och små paprikorna.",
+      "date": "4 days ago",
+      "helpful": 1
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25ScGRERkVVWE5KUTBobllWTXlOalZQUVRKck1tYxAB",
+      "author": "Robin Krig",
+      "rating": 2,
+      "text": "Trevlig miljö. Allt som var ”off the grill” var toppen. Men köttet var inte bra. Entrecoten smakade INGENTING utöver såsen som mer var som en utsmyckning.otroligt lite mat, två små rullar av entrecote, som en liten sushibar. Inget salt på bordet, inga extra servetter framme, nonchalant personal, och inga wetwipes att torka av händerna med när man käkat med händerna. Dyrt för vad man får. Dock käkat lunch där innan, den var faktiskt bra! De kan jobba på att fråga om maten faktiskt var god. De tar inte kritiken speciellt bra heller dessvärre.",
+      "date": "4 days ago",
+      "helpful": 2
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUNpdmRQZXNBRRAB",
+      "author": "Richard Johansson",
+      "rating": 2,
+      "text": "use to be best japanese place in stockholm. sadly now terrible",
+      "date": "Edited 4 weeks ago",
+      "helpful": 11
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tKRmNsZExPRlJpZEdsMFgwTnVlVzFGVkdVM1duYxAB",
+      "author": "Lauri Veracierta",
+      "rating": 5,
+      "text": "Bästa kvällen någonsin på denna restaurang! Efter en supergod middag fick vi smaka fantastiska drinkar från Federico ✨ som inte bara passionerat förklarade våra drinkar, utan också överraskade oss med egna kreationer och ett riktigt trevligt snack på perfekt spanska. Stort tack till honom! 🙌 Och ett särskilt shoutout till Oskar, mannen som får kvinnor att glömma resten av männen. En riktig Casanova! 😉",
+      "date": "Edited a month ago",
+      "helpful": 3
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2psZmVURmFjV2xzTnkwMlVrSTJkbUZ3ZW1Kdk0zYxAB",
+      "author": "Dulce Salazar",
+      "rating": 5,
+      "text": "Treat yourself to great food and AMAZING service. Federico gave me and a friend the best experience, guiding us through food and cocktails. Can’t recommend enough.",
+      "date": "a month ago",
+      "helpful": 11
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tsZllubGhOa1JrTlZORFIycFJSRFZtWW5kMmFrRRAB",
+      "author": "Per Grundström",
+      "rating": 1,
+      "text": "En av de absolut sämsta matupplevelserna på väldigt länge. Beställde Omakase som är fyra smårätter för 555kr.\n\nFörst kommer en tonfisktartar som är helt okej smak med ett sjögräschips som är friterat så sjögrässmaken i princip försvunnit.\n\nAndra rätten är en friterad softshellkrabba som knappt smakar krabba då frityrsmeten är för tjock, även väldigt undersaltad. Kommer med två såser som är helt okej men inget som lyfte upp krabban.\n\nSen kommer det in en ”iberico”-köttbit skivad som är kolgrillad och helt osaltad och smakar bränt kol såpass att det är jobbigt att äta för den beska smaken tar över helt. Kommer med nån slags ”japansk” tomatsås och potatischips som också är helt osaltade.\n\nSist men inte minst får vi in en flankstek i misosmör och till allas förvåning… osaltad! Under steken ligger några vårlökskivor och badar i olja.\n\nHelt ogenomtänkt meny, dåligt utfört, osaltat och inte särskilt japanskt.\n\nMysig lokal och ingen otrevlig personal så vill man ta en öl här så ska man nog komma därifrån nöjd!",
+      "date": "a month ago",
+      "helpful": 3
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21seFJuSlBjWGRZVkhoZlMyRm1kR1JXYVVWNWJXYxAB",
+      "author": "Renée",
+      "rating": 5,
+      "text": "Upplev japansk cool atmosfär med underbar och kunnig service. Vi åt meny med fisk/ skaldjur resp kött. Så vällagat och gott! Missa inte drinkarna- ung men så duktig bartender som verkligen kan sin sak. Övrig service så vänlig och duktig.",
+      "date": "2 months ago",
+      "helpful": 5
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xNeFNYcHBWRkF6YkZOaGRFWm9lbXBoU1hOTVkxRRAB",
+      "author": "Alexander Le",
+      "rating": 5,
+      "text": "This place has delicious food and excellent service.\n\nThey also make a fantastic Japanese Cold Noodle mocktail.",
+      "date": "2 months ago",
+      "helpful": 7
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2s5WFZGZFJUamRIYkUxVFoyZE9hbEZSU2taVmQzYxAB",
+      "author": "Jamie Logan",
+      "rating": 5,
+      "text": "I loved my meal here, every dish was delicious- very satisfied customer!",
+      "date": "3 months ago",
+      "helpful": 113
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT201MlYwaEVOVTlDTUhrMlNuYzJXSE5IWjNveE5FRRAB",
+      "author": "Mats Eskner",
+      "rating": 5,
+      "text": "Fantastiskt ställe. God  service och mat o h trevlig stämning vid uteplats.",
+      "date": "3 months ago",
+      "helpful": 1
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT20wNWVsTnhiRXR6VTFKVmNIVXRSSGxLUWtKT1VrRRAB",
+      "author": "Mimmi Lagerström",
+      "rating": 5,
+      "text": "Typ stockholm bästa musslor?? Var här med min väninna för precis 1 år sedan och då var vi nöjda och glada, men i år så va vi som helt fascinerade. Var och varannan tugga varvades med en ”omg vad gott”. Verkligen så kul upplevelse😊⭐️",
+      "date": "3 months ago",
+      "helpful": 2
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pkaVMwbG1hRkpYUjJOTlZGRm1VbmxQTkhOTVNFRRAB",
+      "author": "Phu Huynh",
+      "rating": 2,
+      "text": "Food was good. Service was dreadful. We booked a table, when arrived it was inside. And then said that outside tables were only drop in. Then said would fix us an outside  table when free. Several were then available which was then given to more drop in guest.\n\nThe wait staff were miserable and inattentive\n\nWouldn’t go back which is a shame since 4-5 of the restaurant along that street are owned by the same restaurant group!",
+      "date": "3 months ago",
+      "helpful": 9
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25KWmFtTnlWVFJQYkdKM1h6aFhiRjlpWnpkTWVWRRAB",
+      "author": "Görre Mörre",
+      "rating": 1,
+      "text": "I feel completely ripped off. The menu does not indicate that the dishes (costing 175sek each) are tiny! Apparently you are expected to order 4 dishes per person (that's 700sek per person).\n\nAlso, their fries were incredibly salty. I've eaten a lot of fries in my life, but I've never had  anything as salty as that.",
+      "date": "4 months ago",
+      "helpful": 2
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tFdGNXZDRZM1pOYXpOQmVUbGxZMFpWYzFvMmVFRRAB",
+      "author": "Yongtao Franzen",
+      "rating": 4,
+      "text": "En restaurang med bra atmosphere. Många små rätter gör det perfekt för gruppmiddag med stora sällskap.  Vi uppskattar personal Fredrik som är supertrevlig, han engerserade sig och gjord bra introduktion för alla rätter, svarade alla frågor med bra humör. Vi hade jättetrevligt.\nMaten är 4 av 5 men den är prisvärd.",
+      "date": "4 months ago",
+      "helpful": 14
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pCallsQlBURlpOU2tnMVpXaDBVbEZxUlZobFVFRRAB",
+      "author": "Kenth Andersson",
+      "rating": 5,
+      "text": "God mat och väldigt bra service. Fick en drink med fernet branca som jag inte visste att den fanns! Jättegod. 😋👍",
+      "date": "4 months ago",
+      "helpful": 213
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VQdnQ3b3lPM2Ztd1hnEAE",
+      "author": "Evgeniya Mickols",
+      "rating": 5,
+      "text": "delicious",
+      "date": "5 months ago",
+      "helpful": 12
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnTURJeGRIVU93EAE",
+      "author": "Jonatan Wallin",
+      "rating": 5,
+      "text": "Grym personal. Grymt häftig mat! Grym meny! Detta måste ni testa! Dedikerade drinkar med bra priser! Luktar ljuvligt när man kliver in!",
+      "date": "6 months ago",
+      "helpful": 21
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTURJMVBYNTRnRRAB",
+      "author": "Bora Öztürk",
+      "rating": 2,
+      "text": "Rawbata var en av mina favoritrestauranger under en lång period – god mat, bra priser och härlig atmosfär. Men när jag åt där nyligen och vi beställde in minst tio olika rätter, var det faktiskt bara en (!) som smakade riktigt bra.\n\nServicen var toppen, men maten höll tyvärr inte alls samma nivå som förr. Trist när ett favoritställe tappar så mycket i kvalitet.",
+      "date": "6 months ago",
+      "helpful": 14
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnTUNJcXFiRFZ3EAE",
+      "author": "邹永聃",
+      "rating": 4,
+      "text": "Yamamoto Ramen kändes lite vattnig och hade knappt någon misosmak, trots att det var en miso ramen. Däremot var personalen trevlig – och hunden som höll mig sällskap var otroligt söt!",
+      "date": "6 months ago",
+      "helpful": 441
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTURRbkpXUDVnRRAB",
+      "author": "Jorge CP",
+      "rating": 5,
+      "text": "El mejor Edamame que hemos probado, el tartar de atún impresionante, los calamares muy ricos y un sabor muy original, la ternera estaba riquísima al igual que la merluza, la pluma de ibérico fue lo más flojo, aún así también estaba muy bueno. El servicio genial, Santiago un paisano gallego nos recomendó muy bien y fue muy amable con nosotros, como el resto del personal. Recomendado 100%.",
+      "date": "7 months ago",
+      "helpful": 6
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTURBdFp1dzh3RRAB",
+      "author": "G W",
+      "rating": 2,
+      "text": "Trevlig personal och bra atmosfär. Maten är däremot inget att hurra för. Ingen av rätterna som var särskilt smakrik och känns fantasilöst. Många av rätterna smakar i princip likadant & har samma tillbehör. Avråder å det starkaste från laxen som var direkt otrevlig. Finns alltför många restauranger i området för att besöka Rawbata igen.",
+      "date": "8 months ago",
+      "helpful": 132
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnTURBbGJTZ1VREAE",
+      "author": "Emmy W",
+      "rating": 3,
+      "text": "Alldeles för fet mat utan vidare mycket smak eller finess. God tteokbokki dock!",
+      "date": "8 months ago",
+      "helpful": 82
+    }
+  ],
+  "scrapedAt": "2025-10-29T19:27:57.910Z",
+  "source": "google_maps_scraper"
+}

@@ -1,0 +1,292 @@
+{
+  "restaurant": {
+    "id": "ChIJSyW-aPh3X0YRWZLitRp59SU",
+    "name": "Café Pom & Flora Södermalm",
+    "rating": 4.4,
+    "totalReviews": 628,
+    "address": "Bondegatan 64, 116 29 Stockholm",
+    "category": "Cafe",
+    "coordinates": {
+      "latitude": 59.3137141,
+      "longitude": 18.0865527
+    }
+  },
+  "ai": {
+    "summary": "Café Pom & Flora Södermalm keeps getting praised for açaí bowls in recent reviews. Expect flavor‑forward dishes, warm, attentive staff, and a relaxed, stylish setting. Guests point out: queues or slower pacing at peak hours; generous portions that help value. A few reviews specifically mention long waits at peak times. Great when coffee quality matters as much as brunch.",
+    "positiveKeywords": [
+      "great food",
+      "cozy, stylish atmosphere",
+      "warm, attentive service",
+      "excellent coffee & pastries",
+      "standout signature dishes",
+      "generous portions, good value"
+    ],
+    "negativeKeywords": [
+      "queues / slower service at peak"
+    ],
+    "negativeDetails": [
+      "long waits at peak times"
+    ],
+    "avgRatingFromReviews": 4.28125
+  },
+  "reviews": [
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21kMmRGaFlSVGRvVEZScFMyeHBORWxPUkV0U0xVRRAB",
+      "author": "Jess V.",
+      "rating": 5,
+      "text": "An absolutely wonderful café experience! The place is incredibly beautiful, spotless, and filled with such a calm atmosphere. Every detail feels carefully thought out, from the elegant design to the perfectly clean setting. The breakfast was simply outstanding – fresh, flavorful, and presented with care. What truly made the experience exceptional was the staff: so polite, refined, and genuinely attentive. This café is a rare gem in Stockholm and absolutely worth visiting. Highly recommended!”",
+      "date": "4 weeks ago",
+      "helpful": 20
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25neGNqSTFkamh0U25CMGFUbHJiRFp2V2pka2MzYxAB",
+      "author": "Daniel-Fiyinfolu",
+      "rating": 4,
+      "text": "It's a great spot for breakfast. The service was fantastic, staff friendly and helpful. Had a brilliant meal that was tasty and filling. The ambiance was fantastic and the environment calm. It's a neat cafe to also meet up with friends",
+      "date": "a month ago",
+      "helpful": 215
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pSV09GVnhVbGhMUXpKeFRsVnJXVTB4WVZCUlUyYxAB",
+      "author": "Richard Komarzinski",
+      "rating": 5,
+      "text": "A very nice café with reasonable prices, but the best part is the proper, tasty, hearty breakfast.\nThat’s something I really appreciated, because in this city it’s often just a coffee and a pastry in the morning — but here, you can actually choose something more filling. They even offer Italian-style breakfast options, which was a pleasant surprise. The atmosphere is cozy, and the service was friendly. Definitely worth coming back!",
+      "date": "2 months ago",
+      "helpful": 4
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21walJETjNXWFZuUkdoa0xWTlNXbEJPU2kxRE9HYxAB",
+      "author": "Juulia S",
+      "rating": 4,
+      "text": "I visited the café because I had read a review about good brunch spots in Stockholm.\n\nThe acai bowl was good, but I’ve had better, so the food gets a 4/5. The atmosphere, vibe, and value for money were good, and there were plenty of different healthy options available.\n\nThe service was very good and there were places both inside and at the terrace.",
+      "date": "2 months ago",
+      "helpful": 59
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pkM2JFTk1ZMFpQYWtGT2RtUjNWMVYxVWtKaGMzYxAB",
+      "author": "Richa Thaper",
+      "rating": 4,
+      "text": "A cute brunch place. In summers they have outside seating which makes it spacious. Otherwise for winters when it’s full it’s a small space. Sandwiches were super yumm with avocado and egg options. There r nice açaí bowls too. I missed a chicken combo in sandwich. Otherwise good",
+      "date": "4 months ago",
+      "helpful": 463
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUNUbS1ieVFBEAE",
+      "author": "Khalil Awad",
+      "rating": 5,
+      "text": "Café Pom & Flora in Södermalm is a fantastic choice for breakfast or brunch with family or friends. The atmosphere is cozy and welcoming, with a minimalist yet warm Scandinavian design that makes you feel instantly comfortable. It’s the kind of place where you can relax, enjoy good conversation, and start your day on a high note.\n\nThe food was excellent. Every dish we ordered was well-prepared, fresh, and full of flavor. From the avocado toast to the scrambled eggs and sandwiches, everything was made with care and attention to detail. There were absolutely no mistakes in our order, which is always appreciated when dining in a group.\n\nThe only downside is that the café is quite small, and given its popularity, you should expect to wait for a table — especially on weekends or during busy breakfast hours. That said, the wait was entirely worth it. Once seated, service was friendly and efficient, and the quality of the food more than made up for the delay.\n\nAll in all, Café Pom & Flora offers a wonderful breakfast experience. If you're looking for a reliable, stylish spot to enjoy a great morning meal in Södermalm, this place is well worth a visit — just come early or plan to wait.",
+      "date": "Edited 2 months ago",
+      "helpful": 132
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSURIaEplclF3EAE",
+      "author": "Gita",
+      "rating": 5,
+      "text": "We found this place in a blog about the good breakfast spots in Stockholm so we immediately decided to walk to it and I'm glad we did. We ordered,\n1. Italian Eggs - Delicious\n2. 100% Eggs on Toast - Delicious\n3. Hot Chocolate - was more like \"warm\" chocolate so not good\nWe asked if they'd add a side salad to both dishes so they added a little extra to the bill.\n\nDefinitely going back.",
+      "date": "a year ago",
+      "helpful": 152
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21SRWRYZEdUVXhuY0RFMlZsZzFUemhKU0VKWWEzYxAB",
+      "author": "M. C.",
+      "rating": 5,
+      "text": "Worths visiting and absolutely recommended. Friendly staff, flavorful breakfast/brunch options and a cozy atmosphere\n\nPs. The photo shows Italian foccaccia and eggs option, sorry cant temember the full name 🙈",
+      "date": "3 weeks ago",
+      "helpful": 93
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21SRWRYZEdUVXhuY0RFMlZsZzFUemhKU0VKWWEzYxAB",
+      "author": "M. C.",
+      "rating": 5,
+      "text": "Worths visiting and absolutely recommended. Friendly staff, flavorful breakfast/brunch options and a cozy atmosphere\n\nPs. The photo shows Italian foccaccia and eggs option, sorry cant temember the full name 🙈",
+      "date": "3 weeks ago",
+      "helpful": 93
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21kMmRGaFlSVGRvVEZScFMyeHBORWxPUkV0U0xVRRAB",
+      "author": "Jess V.",
+      "rating": 5,
+      "text": "An absolutely wonderful café experience! The place is incredibly beautiful, spotless, and filled with such a calm atmosphere. Every detail feels carefully thought out, from the elegant design to the perfectly clean setting. The breakfast was simply outstanding – fresh, flavorful, and presented with care. What truly made the experience exceptional was the staff: so polite, refined, and genuinely attentive. This café is a rare gem in Stockholm and absolutely worth visiting. Highly recommended!”",
+      "date": "4 weeks ago",
+      "helpful": 20
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25sTWFqWlBTWE5NTVRNek56TTNhMEZQUWxaUVVFRRAB",
+      "author": "Natalia Ivanova",
+      "rating": 5,
+      "text": "Cute place with really nice food options for breakfast/brunch.",
+      "date": "a month ago",
+      "helpful": 1
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25neGNqSTFkamh0U25CMGFUbHJiRFp2V2pka2MzYxAB",
+      "author": "Daniel-Fiyinfolu",
+      "rating": 4,
+      "text": "It's a great spot for breakfast. The service was fantastic, staff friendly and helpful. Had a brilliant meal that was tasty and filling. The ambiance was fantastic and the environment calm. It's a neat cafe to also meet up with friends",
+      "date": "a month ago",
+      "helpful": 215
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pNMWMyMWZkUzFXVG5ZMU1raEdSVFp1V2pONFJIYxAB",
+      "author": "Alfie Amro",
+      "rating": 3,
+      "text": "It was okay, just didn't like the fact that if you ordered \"food\" you could not set outside. The \"food\" I ordered was a crossiant and coffee.",
+      "date": "a month ago",
+      "helpful": 277
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUR1OWZYRkt3EAE",
+      "author": "Stef St",
+      "rating": 5,
+      "text": "Great place for breakfast and brunch, with vegan options available. The porridge is nice and so is the açai bowl, to kick start your morning the proper way.",
+      "date": "Edited a month ago",
+      "helpful": 174
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xReGNqTTRlR1ptZFVobVRuUkZjRXBMYjBzd1JWRRAB",
+      "author": "rubbadub22",
+      "rating": 1,
+      "text": "Solen sken och värmen var påtaglig denna söndag tidigt i september. Möjligt att det var en av sommarens sista varma helgmornar. Döm om min förvåning när jag nekades att sitta på deras uteservering om jag ville ha en macka till frukost. Croissant gick bra däremot. Den unga servitören var helt oförstående till mitt önskemål, mumlade nått om det var bäst service för alla om \"riktig\" frukost intogs inomhus.",
+      "date": "a month ago",
+      "helpful": 12
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25CVU5rZzJiR3d0T0VWVldWcFhXV3RRVVVWSWJHYxAB",
+      "author": "Möbius",
+      "rating": 5,
+      "text": "An ideal place for a healthy brunch. Wide range selections on bowls and sandwiches, I had the 100% Ågg open sandwich, the scrambled eggs are really fluffy and creamy  Coffee is good as well. Outdoor seatings available. The café is really popular and no reservations are available so expect a short 10 mins queue. Staffs are friendly and efficient. They also have their own cookbook available for sale, you could get one if you're really into breakfast and brunch food.",
+      "date": "a month ago",
+      "helpful": 165
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tweGRHWm5hVjgxTlVVMFNEQnVUalIwYmpsV1ozYxAB",
+      "author": "Russ Debenport",
+      "rating": 5,
+      "text": "Excellent breakfast and brunch options here. Really enjoyed it!",
+      "date": "a month ago",
+      "helpful": 21
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25OSllqQkthVzVTWjFKRVMySTFRV294UlZaTGRWRRAB",
+      "author": "Derek Y.",
+      "rating": 5,
+      "text": "We loved everything about this place. Small but cozy. The fresh food and attention to detail made each experience wonderful. The staff is super friendly and outgoing. I loved my avacado on toast with egg.",
+      "date": "2 months ago",
+      "helpful": 56
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tsT2FsWlNWbWQwYW5VNFZHcHFNVlpRYnkxYVZGRRAB",
+      "author": "Talha Duralı",
+      "rating": 5,
+      "text": "Gerçekten hoş bir mekan, biz iki kişi geldik bir tane bowl ve bir tane de avokadolu tost ile bir tane todays juice aldık. 277 SEK ödedik.",
+      "date": "2 months ago",
+      "helpful": 3
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21walJETjNXWFZuUkdoa0xWTlNXbEJPU2kxRE9HYxAB",
+      "author": "Juulia S",
+      "rating": 4,
+      "text": "I visited the café because I had read a review about good brunch spots in Stockholm.\n\nThe acai bowl was good, but I’ve had better, so the food gets a 4/5. The atmosphere, vibe, and value for money were good, and there were plenty of different healthy options available.\n\nThe service was very good and there were places both inside and at the terrace.",
+      "date": "2 months ago",
+      "helpful": 59
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUNUbS1ieVFBEAE",
+      "author": "Khalil Awad",
+      "rating": 5,
+      "text": "Café Pom & Flora in Södermalm is a fantastic choice for breakfast or brunch with family or friends. The atmosphere is cozy and welcoming, with a minimalist yet warm Scandinavian design that makes you feel instantly comfortable. It’s the kind of place where you can relax, enjoy good conversation, and start your day on a high note.\n\nThe food was excellent. Every dish we ordered was well-prepared, fresh, and full of flavor. From the avocado toast to the scrambled eggs and sandwiches, everything was made with care and attention to detail. There were absolutely no mistakes in our order, which is always appreciated when dining in a group.\n\nThe only downside is that the café is quite small, and given its popularity, you should expect to wait for a table — especially on weekends or during busy breakfast hours. That said, the wait was entirely worth it. Once seated, service was friendly and efficient, and the quality of the food more than made up for the delay.\n\nAll in all, Café Pom & Flora offers a wonderful breakfast experience. If you're looking for a reliable, stylish spot to enjoy a great morning meal in Södermalm, this place is well worth a visit — just come early or plan to wait.",
+      "date": "Edited 2 months ago",
+      "helpful": 132
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2trMlduSlZhVUU0YzNkSVJtcDNibmxtVWpOTU9XYxAB",
+      "author": "D Y",
+      "rating": 5,
+      "text": "The best breakfast in town! Great staff, fresh and unique food, cozy spot.",
+      "date": "2 months ago",
+      "helpful": 32
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pSV09GVnhVbGhMUXpKeFRsVnJXVTB4WVZCUlUyYxAB",
+      "author": "Richard Komarzinski",
+      "rating": 5,
+      "text": "A very nice café with reasonable prices, but the best part is the proper, tasty, hearty breakfast.\nThat’s something I really appreciated, because in this city it’s often just a coffee and a pastry in the morning — but here, you can actually choose something more filling. They even offer Italian-style breakfast options, which was a pleasant surprise. The atmosphere is cozy, and the service was friendly. Definitely worth coming back!",
+      "date": "2 months ago",
+      "helpful": 4
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25BMFJtbEJNMmRvU2pFMVUxRjNSVk5QWVMwNVExRRAB",
+      "author": "Aleksandra Blauberga",
+      "rating": 3,
+      "text": "Had high expectations for this place as it was really hyped up, but we were rather disappointed, yogurt bowls lacked flavor and weren't really enjoyable, as well as the avocado toast and croissant. Omlette with burratta was excellent on the other hand, but sadly the rest of dishes were a flop.",
+      "date": "3 months ago",
+      "helpful": 5
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tOaE1IUmpTSFpwYmxSSFpsRlNNRWw1Vm10MlRFRRAB",
+      "author": "Annika Mäkelä",
+      "rating": 5,
+      "text": "Tiny but great all day breakfast place near the Viking Line harbour. Gluten free and milk and soy- free options! The only negative thing was that there is only one toilet.",
+      "date": "3 months ago",
+      "helpful": 473
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21aUlVuTlNhMEZNZDJaalRXbHZSalZXZVVGT1MwRRAB",
+      "author": "A Blom",
+      "rating": 1,
+      "text": "Otrevlig personal",
+      "date": "3 months ago",
+      "helpful": 5
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pOdGEyNXRPV1V0Wm1WRWJFNVpTRzlNUjA1S1ZGRRAB",
+      "author": "Nelly Dahl",
+      "rating": 1,
+      "text": "Är inte alls imponerad av detta ställe såsom många andra verkar vara. Trång, och omysigt inomhus. Uteserveringen var gullig dock. Personalen var väldigt ohjälpsam. Mitt sällskap var där vid 12 på en söndag (vilket såklart är den sämsta tiden) men trots att vi ställde oss på väntelista och gav personalen våra namn för att de skulle säga till oss när ett bord blev ledigt så kom folk och satte sig så fort ett bord blev ledigt utan att personalen hjälpte till. Detta hände flera gånger. Förvisso stod det utanför på en skylt ”Först till kvarn gäller” ungefär, men vad är då poängen med att ta våra namn samt säga att de ska ge oss nästa lediga bord om de ändå inte hjälpte till med detta överhuvudtaget? Till slut tog vi vårt eget bord efter lång tid (och utan hjälp från personalen). Priserna var dock höga och utbudet var litet, plus att efter denna initiala dåliga upplevelse tappade vi fullkomligt feeling för att spendera mer tid på detta stället. Hoppas de skaffar ett bättre system för att hantera deras många gäster. Rekommenderar istället Caffeine & Cravings längre ner på gatan om man vill ha mer matig brunch med större utbud och lägre priser!",
+      "date": "3 months ago",
+      "helpful": 3
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pkM2JFTk1ZMFpQYWtGT2RtUjNWMVYxVWtKaGMzYxAB",
+      "author": "Richa Thaper",
+      "rating": 4,
+      "text": "A cute brunch place. In summers they have outside seating which makes it spacious. Otherwise for winters when it’s full it’s a small space. Sandwiches were super yumm with avocado and egg options. There r nice açaí bowls too. I missed a chicken combo in sandwich. Otherwise good",
+      "date": "4 months ago",
+      "helpful": 463
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT201NlIwTlROa0ptUms1Zk9GTlBUMFZGZEZOVU5WRRAB",
+      "author": "Roland Nyberg",
+      "rating": 4,
+      "text": "Jäklar va gottigt detta va, bussiga mänskor som jobbar här",
+      "date": "4 months ago",
+      "helpful": 138
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21seVpFTndSMUpGU0MxR1pqbHpTM0p0WDBJeVVIYxAB",
+      "author": "Britt",
+      "rating": 5,
+      "text": "Came here on a Tuesday morning shortly after they opened for the day. There was no wait which was nice. I had the Italian Eggs and an Americano. Highly recommend!",
+      "date": "4 months ago",
+      "helpful": 54
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUNxZ1puYXB3RRAB",
+      "author": "delphine daggfeldt",
+      "rating": 5,
+      "text": "Fin upplevelse på det årliga besök.",
+      "date": "Edited 4 months ago",
+      "helpful": 472
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VMbmR3NDd6eDhmVjZBRRAB",
+      "author": "Marta Loceniece",
+      "rating": 5,
+      "text": "Perfect, delicious, and very satisfying brunch. They have both delicious sweet and savory dishes. Staff were incredibly friendly and positive. I highly recommend!",
+      "date": "4 months ago",
+      "helpful": 164
+    }
+  ],
+  "scrapedAt": "2025-10-29T18:26:12.217Z",
+  "source": "google_maps_scraper"
+}

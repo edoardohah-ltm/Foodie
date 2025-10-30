@@ -1,0 +1,263 @@
+{
+  "restaurant": {
+    "id": "ChIJb2cxvUWdX0YRH2COz-M9QMo",
+    "name": "Halv Grek Plus Turk",
+    "rating": 4.1,
+    "totalReviews": 275,
+    "address": "Jungfrugatan 33, 114 44 Stockholm",
+    "category": "Restaurant",
+    "coordinates": {
+      "latitude": 59.3398926,
+      "longitude": 18.084017199999998
+    }
+  },
+  "ai": {
+    "summary": "Halv Grek Plus Turk keeps getting praised for fish dishes, steak in recent reviews. Expect flavor‑forward dishes, warm, attentive staff, and a relaxed, stylish setting. Room feel: cozy, intimate room · rooftop views. Heads‑up: a busier, noisier room at times. Some diners note doneness issues on some dishes and food arrived cold. Ideal for caffeine die‑hards who still want a proper meal.",
+    "positiveKeywords": [
+      "great food",
+      "warm, attentive service",
+      "cozy, stylish atmosphere",
+      "excellent coffee & pastries",
+      "standout signature dishes"
+    ],
+    "negativeKeywords": [
+      "some inconsistency in dishes",
+      "busy and noisy at times"
+    ],
+    "negativeDetails": [
+      "doneness issues on some dishes",
+      "food arrived cold"
+    ],
+    "keyLines": [
+      "It offers a variety of cold, warm and grilled meze greek style (small dishes to share).",
+      "The cozy atmosphere, groovy music, good food, and nice, attentive staff make this restaurant a must-visit.",
+      "What a perfect blend of Greek and Turkish cuisine!",
+      "We had dinner which was ok but ordered one glass of ouzo each for which they charged us over 80 EUR (for the alcohol alone) and refused to admit that they calculated wrongly (this is more than a 5x markup).",
+      "I looked for one in Stockholm and came across this greatly reviewed establishment.",
+      "Halloumi in crispy thin dough, and lamb chops will fill your mouth with happiness.",
+      "The waitors could not comprehend to lower the music during speeches and in general very ignorant.",
+      "Maybe a good idea to put on your website (or elsewhere) that you’re closed (for the month of July?)."
+    ],
+    "avgRatingFromReviews": 3.4444444444444446
+  },
+  "reviews": [
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUMxMHM2b2d3RRAB",
+      "author": "Costas Pom",
+      "rating": 4,
+      "text": "We were happy with our choice. It offers a variety of cold, warm and grilled meze greek style (small dishes to share). However, it is not your typical greek/turkish restaurant, the dishes have their own character. It was two of us and had 8 different meze, i think it was the right amount. Some were great like the lamb meat balls, the chicken and the almond/raisin panacota. The ones that we liked less still had a good standard. Fresh ingredients.The atmosphere and decoration is also contemporary yet cosy. Great service, friendly and well informed waiter. Would visit again!",
+      "date": "a year ago",
+      "helpful": 246
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUNJMDh5bGZREAE",
+      "author": "Niko",
+      "rating": 5,
+      "text": "The cozy atmosphere, groovy music, good food, and nice, attentive staff make this restaurant a must-visit. I personnaly reccomend the steak, as for around 100 Swedish kroner it is a nice, satisfying, teander cut of meat served with herb butter and thyme. I enjoyed myself thoroughly here, and will definitly be visiting again soon.",
+      "date": "6 years ago",
+      "helpful": 68
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUNKb1lxQmNBEAE",
+      "author": "Fabian Ringwald",
+      "rating": 5,
+      "text": "What a perfect blend of Greek and Turkish cuisine! A pleasure served with a wonderfully friendly spirit. We felt very welcomed and enjoyed a perfect evening with very tasty mezze (sharing plates) - you have to try the Aubergine mouse!",
+      "date": "2 years ago",
+      "helpful": 43
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSURtNEpha1dnEAE",
+      "author": "Isabelle Lindgren",
+      "rating": 1,
+      "text": "We had dinner which was ok but ordered one glass of ouzo each for which they charged us over 80 EUR (for the alcohol alone) and refused to admit that they calculated wrongly (this is more\nthan a 5x markup). We didn’t want to create a fight so we paid and left but would because of this never recommended this place to anyone.",
+      "date": "3 years ago",
+      "helpful": 6
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSURnbnRpbWR3EAE",
+      "author": "Blaine Grapsas",
+      "rating": 1,
+      "text": "My husband and I have a tradition in which we find a Greek or Greek influenced Mediterranean restaurant on every vacation. I looked for one in Stockholm and came across this greatly reviewed establishment.  The only thing I can take from my experience is that the reviews are fake, or were published by individuals with little experience with great Greek food.\n\nI should have known better when we entered at 6:30 pm on a Sunday and it was completely empty. Especially when the surrounding restaurants were packed. However,  I was determined.\n\nThe food was just terrible. Overcooked, doughy,  and flat out bad.  The menu definitely favored Turkish culture and also contained items that do not exist in Mediterranean cuisine.\n\nI am a lover of all food especially Greek. I will never eat here again and strongly advise those considering this restaurant to pass this option.",
+      "date": "10 years ago",
+      "helpful": 9
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUNseHJXRjdnRRAB",
+      "author": "Ahmet Hasim Gokceoglu",
+      "rating": 5,
+      "text": "Halloumi in crispy thin dough, and lamb chops will fill your mouth with happiness.  All the mezes are great and at gourmet level. And if you are a real person, you would order Raki!",
+      "date": "a year ago",
+      "helpful": 35
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSURRek02T1NnEAE",
+      "author": "Håkan Carlsson",
+      "rating": 1,
+      "text": "We went as large group and planned some speeches during the evening. The waitors could not comprehend to lower the music during speeches and in general very ignorant. Additionally, they wanted to move us from our table due to overlapping bookings.\n\nThe food was not better than mediocre, and far away from Turkish authentic food.",
+      "date": "8 years ago",
+      "helpful": 174
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUNybGZmSThRRRAB",
+      "author": "Bertrand",
+      "rating": 1,
+      "text": "Maybe a good idea to put on your website (or elsewhere) that you’re closed (for the month of July?). That will avoid turning up and getting a bad surprise…",
+      "date": "a year ago",
+      "helpful": 32
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tkS2FYWnhNbmswTkZoQ1NsTXlUa1Z3V0RKbVFWRRAB",
+      "author": "Jon Boetzkes",
+      "rating": 5,
+      "text": "Heerlijk gegeten! Menu van de chef gekozen (500 kr per persoon) en een goede fles wijn, geslaagde avond!",
+      "date": "3 days ago",
+      "helpful": 29
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xObmVGVkhaMkpuVkV0WUxYaEZjbVJWWVhGNVJIYxAB",
+      "author": "Elif Vurucular",
+      "rating": 1,
+      "text": "Atmosfer guzel, yemeklerin miktarı aşırı az, doymak için giderseniz aç kalabilirsiniz, nitekim aç kalktık ve buna rağmen yuksek bi ücret odedik.",
+      "date": "a month ago",
+      "helpful": 4
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tJdGJsZFNVbFp3UTBWU1NuaDZNRGQ0Vld4VVRtYxAB",
+      "author": "Sarah Böhlmark",
+      "rating": 2,
+      "text": "Så god mat, fruktansvärt dålig service .. personalen satt på en stol. Såg besvärad ut.\nGlömde det mesta men kom\nMed det man frågade efter. Servicen är verkligen A o O. Lite folk vilket för lokalen tråkigt tom. Vi hade dock trevligt sällskap så vi hade en trevlig kväll trots det.",
+      "date": "a month ago",
+      "helpful": 2
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21wWVlrbEJOSEp5V0hWUVZVWnVSekIxWTFKMWNXYxAB",
+      "author": "Jonathan Strandberg",
+      "rating": 4,
+      "text": "Mycket god mat, mysig atmosfär dock men väldigt varmt inomhus. Trevlig personal men ganska oaktsamma då vi fick vänta länge flera gånger.",
+      "date": "a month ago",
+      "helpful": 11
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xGUFRFOUhhMVZtUjNCMlZHbGxaMVYwV0UxZk4wRRAB",
+      "author": "Марта Гнатюк",
+      "rating": 5,
+      "text": "Просто вау! Смак — неймовірний, кожна страва як витвір мистецтва. Не хотілося йти! Ще й інтер’єр — окрема любов ❤️",
+      "date": "3 months ago",
+      "helpful": 4
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xNNVdHbHpVV0pqY0dJd2FISTVUMWx6WDJ4SFJIYxAB",
+      "author": "Reidar Thomassen",
+      "rating": 5,
+      "text": "Kom på en ukedag og fikk masse god mat. Vi fikk god stemning",
+      "date": "4 months ago",
+      "helpful": 29
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTUNZMmFfNHB3RRAB",
+      "author": "Jessica Conrah",
+      "rating": 5,
+      "text": "Ett av mina favoritställen i stan, tröttnar aldrig på maten! Skön service, atmosfär och  vällagad mat. Finns så många favoriter bland meze rätterna som går att variera i olika kombinationen. Åker från Södermalm till Östermalm minst en gång i månaden för att äta här.",
+      "date": "5 months ago",
+      "helpful": 1
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTUNJcU52M3N3RRAB",
+      "author": "Gyllis Recensioner",
+      "rating": 3,
+      "text": "Medelmåttig service, mysigt bord. God mat, men endast en 3:a 👍🏻. 220kr för ett glas rött är sjukt dyrt, 50 kr för ett glas juice är också galet. Men gott och medelmåttigt helt enkelt",
+      "date": "Edited 6 months ago",
+      "helpful": 129
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUR6eXZfd0x3EAE",
+      "author": "Per Danielsson",
+      "rating": 4,
+      "text": "En mysig liten lugn restaurang på Östermalm som serverade en massa små läckerheter. Öl i karaff var lite annorlunda men trevligt. God mat. Goda smaker och bra service. Hit kommer jag att gå igen.",
+      "date": "Edited 7 months ago",
+      "helpful": 109
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnTUNnck1QcEF3EAE",
+      "author": "Walter K",
+      "rating": 2,
+      "text": "Hela upplevelsen började med att man inte visste vad man skulle göra eller vem man skulle prata med.\n\nSedan vart vi placerade vid ett bord där kön till varje sittning stod så att man hade 10 gäster framför sig i timmen, samt att personalen hade noll möjlighet att ha uppsyn över bordet.\n\nDet tog 25 minuter att ens få beställa mat, trots att vi lagt ifrån oss menyn efter en minut, troligtvis på grund av bordets placering.\n\nEfter vi hade varit där i två timmar fick vi får ”sista” rätt enligt personalen, då hade man missat en av våra rätter samt glömt bort att vi också skulle ha dessert.",
+      "date": "8 months ago",
+      "helpful": 16
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTUNBNW9hRXlBRRAB",
+      "author": "Linus Liljegren",
+      "rating": 4,
+      "text": "Vi var ett större sällskap som njöt av maten. Väldigt god mat, trevlig presentation och ett överlag mysigt ställe. Minuset var nog servicen, som bitvis var väldigt kaosartad. Vi beställde mat i flera omgångar och saker och ting tappades bort, och vi fick vänta en del.",
+      "date": "8 months ago",
+      "helpful": 9
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSURQdFlTWE9BEAE",
+      "author": "sami Östman",
+      "rating": 4,
+      "text": "Väldigt trevligt atmosfär i deras Chambre Separée. Hög kvalitet på både mat och dryck. 15 personer i sällskapet vilket var lagom för lokalen.",
+      "date": "10 months ago",
+      "helpful": 20
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUNIcXNmM0ZnEAE",
+      "author": "Therese A",
+      "rating": 5,
+      "text": "Precis som förr, otroligt fina smaker. Perfekt för en middag med kompisgänget.",
+      "date": "a year ago",
+      "helpful": 1
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUNybGZmSThRRRAB",
+      "author": "Bertrand",
+      "rating": 1,
+      "text": "Maybe a good idea to put on your website (or elsewhere) that you’re closed (for the month of July?). That will avoid turning up and getting a bad surprise…",
+      "date": "a year ago",
+      "helpful": 32
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUM5ck1XcHlnRRAB",
+      "author": "Ola Sköld",
+      "rating": 4,
+      "text": "Supertrevlig kvarterskrog på Jungfrugatan. En kul meny med flera små rätter att välja bland.\nJag tog in några stycken som lät gott och spännande, och jag blev inte besviken!\nTrevlig personal och atmosfären känns in- bjudande och ombonad!",
+      "date": "a year ago",
+      "helpful": 188
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUM5OUtiWTZBRRAB",
+      "author": "MrExponera",
+      "rating": 4,
+      "text": "En jättemysig kvarterskrog på Jungfrugatan/Östermalm. Supertrevlig personal i en avspänd och ombonad miljö. Meyn bygger på flera mindre rätter så att det blir lite som en smakmeny. Trevligt att beställa några rätter som låter lockande och bara njuta, för gott är det!\nJag rekommenerar solklart ett besök till denna lilla pärla. Perfekt för en date eller ett besök med sin käresta! 🤗",
+      "date": "a year ago",
+      "helpful": 19
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUNkcUs3V1V3EAE",
+      "author": "Milad Shamoun",
+      "rating": 5,
+      "text": "God mat med mysig lokal. Bra service",
+      "date": "a year ago",
+      "helpful": 20
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUR0dnJEeUt3EAE",
+      "author": "Ingrid Berg",
+      "rating": 5,
+      "text": "Absolut den bästa restaurangen på Östermalm. Varit där otroligt många gånger, och tröttnar aldrig! Funkar perfekt för alla tillfällen - från en mysig dejt till familjemiddag eller drinks på kvällen i baren. Varit där så många gånger med tjejkompisar också och haft så kul. Ifall ni är ett större sällskap kan jag ju absolut också rekommendera att boka chambre separen också!",
+      "date": "a year ago",
+      "helpful": 3
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUR0NHMyY0NBEAE",
+      "author": "Susann Gerdin",
+      "rating": 2,
+      "text": "Verkade trevligt först men vi kände att det var rätt dyrt för den lilla mat som dök upp på Kockens val. Det, plus att min partner blev våldsamt magsjuk, gör att jag inte kan rekommendera någon att gå dit.",
+      "date": "a year ago",
+      "helpful": 31
+    }
+  ],
+  "scrapedAt": "2025-10-30T08:31:21.944Z",
+  "source": "google_maps_scraper"
+}

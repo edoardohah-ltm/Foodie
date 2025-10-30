@@ -1,0 +1,305 @@
+{
+  "restaurant": {
+    "id": "ChIJW9Ka1medX0YRF9l88Qzy3O4",
+    "name": "Restaurang Allegrine",
+    "rating": 4.3,
+    "totalReviews": 434,
+    "address": "Kammakargatan 22, 111 40 Stockholm",
+    "category": "Restaurant",
+    "coordinates": {
+      "latitude": 59.3390345,
+      "longitude": 18.061143899999998
+    }
+  },
+  "ai": {
+    "summary": "Restaurang Allegrine keeps getting praised for fish dishes, oysters, steak in recent reviews. Expect flavor‑forward dishes, warm, attentive staff, and a relaxed, stylish setting. Room feel: classic, historic feel · cozy, intimate room. Guests point out: prices that can feel high; generous portions that help value. Some diners note price can feel high for what you get and doneness issues on some dishes. Ideal for caffeine die‑hards who still want a proper meal.",
+    "positiveKeywords": [
+      "cozy, stylish atmosphere",
+      "great food",
+      "warm, attentive service",
+      "standout signature dishes",
+      "excellent coffee & pastries",
+      "generous portions, good value"
+    ],
+    "negativeKeywords": [
+      "can feel pricey",
+      "some inconsistency in dishes"
+    ],
+    "negativeDetails": [
+      "price can feel high for what you get",
+      "doneness issues on some dishes",
+      "sauces can feel heavy"
+    ],
+    "keyLines": [
+      "The one dish however that I would say was really fantastic was the truffle ravioli, and my partner loved the fresh bread with lemon butter.",
+      "Creative and delicious food and a nice environment to dine in!",
+      "We (6 friends) loved the ”conversational-friendly” atmosphere (low noise level).",
+      "The Food – Refined, Memorable, and Almost Spotless Allegrine delivers on what matters most: flavor, finesse, and attention to detail.",
+      "Great food, sizes are on the smaller side but the taste and quality of preparing is would class.",
+      "Food is excellent, smart and well balanced.",
+      "Had dinner with a large group (fixed price) during a recent trip to Stockholm.",
+      "staff were helpful with food and wine pairing."
+    ],
+    "avgRatingFromReviews": 4.3125
+  },
+  "reviews": [
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xGVFpXUnBVWEJKZW5oSVExbFhjbkF0VlVSNFRIYxAB",
+      "author": "Audrey Bruce",
+      "rating": 4,
+      "text": "Food was very good! Great wine list. Wonderful presentation!\n\nI think we went in with a bit too high expectations, since we had heard it was on the Michelin guide. All was definitely good but not always ‘wow’ per se. The one dish however that I would say was really fantastic was the truffle ravioli, and my partner loved the fresh bread with lemon butter. It was delivered fresh out of the oven.\n\nThe calamari, oysters, and boquerones, were good but felt very similar to something you could get elsewhere quite easily. The tartar was great but we both felt like there was a bit too much of the shaved pate on top, 1/2 the amount would have been perfect.\n\nThe Pavlova, I was a bit disappointed by. The presentation was completely beautiful, but found the meringue dry, and not really worth ordering.\n\nThe wine list was comprehensive, and we both had excellent wine.\n\nOur server was amazing. And everyone working there was lovely. Overall found the food to be varied, but always with excellent presentation. The price was very reasonable for the food we ordered. I think perhaps we were just expecting a different experience. Thanks for having us!",
+      "date": "a week ago",
+      "helpful": 7
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21FNGNISkdWMDVuVURacmJFOWpaVzEzZVZjM1NWRRAB",
+      "author": "Vicki",
+      "rating": 4,
+      "text": "Creative and delicious food and a nice environment to dine in! Mostly small plates so more fun to share with a group, but definitely doable for just 1-2 people as well.",
+      "date": "2 months ago",
+      "helpful": 572
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tkbWRIUk5iRFZNVlVOUldtdHlMVWRQVTJKVmJWRRAB",
+      "author": "Maria Pekkari",
+      "rating": 5,
+      "text": "Fantastic food!\n\nWe (6 friends) loved the ”conversational-friendly” atmosphere (low noise level).\n\nLooking forward to the next visit and to try the set 5-course ”Danyel’s choice”.",
+      "date": "4 weeks ago",
+      "helpful": 84
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21KNVQwbHhhbTVxUmtkVlRGRjRTRTl3TjJNeGNVRRAB",
+      "author": "Fabrice G",
+      "rating": 4,
+      "text": "1. The Food – Refined, Memorable, and Almost Spotless\n\nAllegrine delivers on what matters most: flavor, finesse, and attention to detail. Every dish is thoughtfully composed and beautifully plated. The Pulpo Picante stood out as a bold and brilliant starter, deeply flavorful, with a subtle fire that lingers (though not a crowd-pleaser). The frog legs, generously portioned and aromatic, were slightly over-salted and may benefit from a lighter touch next time.\n\nThe main courses—the turbot with champagne sauce and the corn-fed chicken with morel and black garlic were both excellent, with sauces so good they deserved to be mopped up with bread (which, surprisingly, had to be requested). A minor bémol: the cheese plate consisted of only one variety (Tête de Moine), well-served but a bit underwhelming for a place of this caliber.\n\nDesserts brought the meal to a strong finish. The theatrical Omelette Norvégienne was visually stunning and satisfying, though slightly on the sweet side perhaps best balanced in future iterations. On the other hand, the lemon sorbet was simplistically great: pure, bright, and refreshing, offering the perfect palate cleanser.\n\n2. The Wine - A Burgundy That Delivered\n\nThe meal was complemented by a 2022 Fixin from Domaine Berthaut-Gerbet. A supple, structured Burgundy that paired smoothly across courses. The sommelier’s approach was appreciated: thoughtful, never pushy, and able to adapt to both taste and budget. The wine itself showed elegance, with enough personality to anchor the meal.\n\n3. The Price – Bib Gourmand or Something Else?\n\nHere’s the puzzle: while the food was undoubtedly high quality, the final bill landed at €300 for two with roughly €150 on the meal and €150 on wine, including water and à la carte selections. That level of pricing edges well beyond the spirit of the Michelin Bib Gourmand, which traditionally celebrates approachable excellence typically .\n\nIn short, Allegrine is well worth visiting for a refined, flavor-driven meal with polished service and a confident kitchen. Just know: it’s not a quiet spot when full (as it was tonight), and after a full day exploring Stockholm, the noise level did catch up with us. A special meal, yes but one that sits closer to fine dining than the “friendly value” Michelin’s Bib Gourmand usually promises.",
+      "date": "4 months ago",
+      "helpful": 53
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTUR3X3NIRW5RRRAB",
+      "author": "Yavor Adel",
+      "rating": 5,
+      "text": "My favorite restaurant in Stockholm for 2025.\nGreat food, sizes are on the smaller side but the taste and quality of preparing is would class. Price/performance is out of this world, especially during lunch, but you have to book, as more people like me have discovered Allegrine. Hope it stays lovely like this for a long time.\nOnly word of caution is that during the day the selection is limited - check the menu in advance!",
+      "date": "7 months ago",
+      "helpful": 47
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tNMWRFTTVPRVl6WkVOb2NtcHlRMjl2YWxORmRHYxAB",
+      "author": "H L",
+      "rating": 5,
+      "text": "Umami heaven! Food is excellent, smart and well balanced. Modern take on French classics. Seeing straight into the kitchen is such a fun experience and the staff are very knowledgeable. Highly highly recommend!",
+      "date": "a week ago",
+      "helpful": 12
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSURULXZmdjBBRRAB",
+      "author": "Keith Richman",
+      "rating": 5,
+      "text": "Had dinner with a large group (fixed price) during a recent trip to Stockholm. Overall, it is a bit of a hipster spot, but they did a great job in creating unique and tasty dishes during the course of a 7 course meal.  They were really helpful in that they worked around a number of dietary restrictions to create a suitable menu for all.  Everything I had was unique, well presented, and well thought out. Highly recommend.",
+      "date": "a year ago",
+      "helpful": 99
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSURXN00tTzdRRRAB",
+      "author": "Rohini Deokhile",
+      "rating": 5,
+      "text": "The Restaurant’s offers cozy ambiance.\nstaff were helpful with food and wine pairing. The food was extraordinary, texture, smell was amazing.\nFood was so creative and flavorful. Loved it Service was great too.\nThe place is bit pricey.",
+      "date": "Edited 4 months ago",
+      "helpful": 82
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pVMlJFNXVZV00xYkVzNGMyaFVSbTlHVlY5blJsRRAB",
+      "author": "Carina Sundberg",
+      "rating": 4,
+      "text": "Väldigt trevligt och gott\nSmårätter, liten starter och dessert",
+      "date": "Edited a week ago",
+      "helpful": 44
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xGVFpXUnBVWEJKZW5oSVExbFhjbkF0VlVSNFRIYxAB",
+      "author": "Audrey Bruce",
+      "rating": 4,
+      "text": "Food was very good! Great wine list. Wonderful presentation!\n\nI think we went in with a bit too high expectations, since we had heard it was on the Michelin guide. All was definitely good but not always ‘wow’ per se. The one dish however that I would say was really fantastic was the truffle ravioli, and my partner loved the fresh bread with lemon butter. It was delivered fresh out of the oven.\n\nThe calamari, oysters, and boquerones, were good but felt very similar to something you could get elsewhere quite easily. The tartar was great but we both felt like there was a bit too much of the shaved pate on top, 1/2 the amount would have been perfect.\n\nThe Pavlova, I was a bit disappointed by. The presentation was completely beautiful, but found the meringue dry, and not really worth ordering.\n\nThe wine list was comprehensive, and we both had excellent wine.\n\nOur server was amazing. And everyone working there was lovely. Overall found the food to be varied, but always with excellent presentation. The price was very reasonable for the food we ordered. I think perhaps we were just expecting a different experience. Thanks for having us!",
+      "date": "a week ago",
+      "helpful": 7
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25ZeVFYbExUMHBvUjE5NVVuZExhMko1Y0daWU1GRRAB",
+      "author": "Erik Willhammar",
+      "rating": 2,
+      "text": "Tog kvällens chefs menu. God mat men inte prisvärd.\nStressad personal som arbetade för att vi skulle försvinna så fort som möjligt. En rätt var på väg in innan vi hade avslutat den som stod framför oss.",
+      "date": "a week ago",
+      "helpful": 1
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tNMWRFTTVPRVl6WkVOb2NtcHlRMjl2YWxORmRHYxAB",
+      "author": "H L",
+      "rating": 5,
+      "text": "Umami heaven! Food is excellent, smart and well balanced. Modern take on French classics. Seeing straight into the kitchen is such a fun experience and the staff are very knowledgeable. Highly highly recommend!",
+      "date": "a week ago",
+      "helpful": 12
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25oQmFWSjZSRkpuU0dsaVpFSjFNMkprYlhWU2RrRRAB",
+      "author": "jonas ingerstedt",
+      "rating": 2,
+      "text": "Danyel Couet,  om\nMan nu är född fransman och driver fransk restaurang och  vill odla det franska arvet , hur kan det då komma sig att man anställer personal som inte har en susning om vad en veille prune är ? Och inte känner till drinken vesper ( förvisso inte fransk )  kunskapsnivån är inte hög .\nJag hade förväntat mig bättre.\nMen grodlåren som du typ är ensam om att servera var fantastiska !\n\nJonas",
+      "date": "a week ago",
+      "helpful": 4
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tkbWRIUk5iRFZNVlVOUldtdHlMVWRQVTJKVmJWRRAB",
+      "author": "Maria Pekkari",
+      "rating": 5,
+      "text": "Fantastic food!\n\nWe (6 friends) loved the ”conversational-friendly” atmosphere (low noise level).\n\nLooking forward to the next visit and to try the set 5-course ”Danyel’s choice”.",
+      "date": "4 weeks ago",
+      "helpful": 84
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21Jd1NURnpVMjFRYW5jM1lqUnBkMjlOYTBWVmVIYxAB",
+      "author": "H.H Kim",
+      "rating": 5,
+      "text": "3주 후 재방문.\n오마이갓 두번째 왔는데 더 맛있다니.\n역대급 맛집 등극.\n음식이 다 창의적이고 맛도 있고 양도 적당 서비스 베리굿.\n흠 잡을곳 없는 최고 식당.\n\n----------------------\n최근에 찾은 보석 같은 맛집.\n깜짝 놀라게 맛있다.\n일단 식전빵과 버터 너무 맛있음.\n토마토 소스를 곁들여 나온 돼지고기 구이 정말 가장 맛있었음.\n고기 굽기가 예술임. 여기에 토마토 소스와 땅콩, 고수가 아주 묘하게 조화로움.\n\n참치 샐러드 완전 베리굿.\n홍합스튜도 아는 맛이지만 신선하고 맛있었음.\n후식으로 주문한 티와 크림뷔릴레.\n너무 큰 그릇에 나와서 깜짝 놀랐으나 두그릇 다 먹음.\n\n직원분들 너무 프로페셔널 하게 친절하고 나이스함.\n완전 100프로 디너 재방문 예정임.\n여긴 런치도 완전 추천 👍",
+      "date": "Edited a month ago",
+      "helpful": 117
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pSaGMwdFhjREpEWkd4YU9FdzVjMWRUVDBSTFFYYxAB",
+      "author": "G L",
+      "rating": 5,
+      "text": "Pure bliss. Very high level cooking without breaking the bank.",
+      "date": "a month ago",
+      "helpful": 4
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21aRWRITldkVGhVZUdOTVRrWlpSRmRUZEc0MGJXYxAB",
+      "author": "Siv Erna",
+      "rating": 2,
+      "text": "Høye forhåpninger, men skuffende. Ekstremt uoppmerksom service, på tross av halvfull restaurant. Ok mat, men ikke noe spesielt. Cote de boeuf seig, men godt tilbehør. Satt med tomme glass flere ganger. Fikk ikke biffkniv. Kun desserten ble presentert. Kommer ikke tilbake.",
+      "date": "a month ago",
+      "helpful": 2
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21wcFVrOUhiSFJoVG5VME1sbExWbmhPZFZKUVRuYxAB",
+      "author": "Wang Zhinan",
+      "rating": 5,
+      "text": "Good place for lunch.",
+      "date": "2 months ago",
+      "helpful": 55
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xrdGR6bDZUelZDVHpBNWRtTnZSRkZ6WWs5R2NrRRAB",
+      "author": "Halvor Lukerstuen",
+      "rating": 3,
+      "text": "I went here for dinner with a colleague and we decided to share the côte de bœuf. The restaurant itself has a really nice interior and gave a good first impression. The staff were also excellent—attentive and very welcoming.\n\nThe food, however, didn’t quite live up to expectations. The steak was quite chewy, and with the dull steak knife it made eating a bit of a struggle. The side that came with it looked great but lacked in flavor. At this price point I expect more, which gives the 3 stars.\n\nThat said, I get the feeling the kitchen shines more in their smaller dishes, which I’d be curious to try on a future visit.",
+      "date": "2 months ago",
+      "helpful": 8
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21FNGNISkdWMDVuVURacmJFOWpaVzEzZVZjM1NWRRAB",
+      "author": "Vicki",
+      "rating": 4,
+      "text": "Creative and delicious food and a nice environment to dine in! Mostly small plates so more fun to share with a group, but definitely doable for just 1-2 people as well.",
+      "date": "2 months ago",
+      "helpful": 572
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2sxclVEbDNieTFWYUZSVFFqWkRlV1pRZDFKQ09IYxAB",
+      "author": "Jacob Varneson",
+      "rating": 5,
+      "text": "Ett av de bättre restaurangerna i Stockholm!",
+      "date": "3 months ago",
+      "helpful": 12
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xwdlRVZDBXRUp4WDNZMmFVbDJaa3R2UlU5b1dGRRAB",
+      "author": "T “Fedorov” Fieldgroove",
+      "rating": 5,
+      "text": "For me, this is a top tier restaurant. French influenced, simply wonderful food. Very nice and calm atmosphere inside and professional waitering. My compliments to the amazing cooks also!\n\nReally hoping to be able to visit Allegrine soon again.",
+      "date": "3 months ago",
+      "helpful": 57
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2poelQzaGFOMlpTZUUxSE1tRmFURXBqZUVvd09XYxAB",
+      "author": "Tommy Nilsson",
+      "rating": 3,
+      "text": "Det började väldigt bra. med fylliga goda ostron och en krustad som platsat på Franzen. men sen så blev det sämre. tartar m anklever var alldeles gör kall. wagukött m anklever m för mycket syra sen kom pluman som var lite för mycket torrostad chili i. vinet champagnen och espresson var toppenhott allt",
+      "date": "4 months ago",
+      "helpful": 3
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25SM1MzVm1kamt4VUhGSVZETnBRVmRSYlZveGVrRRAB",
+      "author": "Paolo D'Alfonso",
+      "rating": 5,
+      "text": "Vale il viaggio anche solo per l'omelette norvegese (dessert)",
+      "date": "4 months ago",
+      "helpful": 29
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21KNVQwbHhhbTVxUmtkVlRGRjRTRTl3TjJNeGNVRRAB",
+      "author": "Fabrice G",
+      "rating": 4,
+      "text": "1. The Food – Refined, Memorable, and Almost Spotless\n\nAllegrine delivers on what matters most: flavor, finesse, and attention to detail. Every dish is thoughtfully composed and beautifully plated. The Pulpo Picante stood out as a bold and brilliant starter, deeply flavorful, with a subtle fire that lingers (though not a crowd-pleaser). The frog legs, generously portioned and aromatic, were slightly over-salted and may benefit from a lighter touch next time.\n\nThe main courses—the turbot with champagne sauce and the corn-fed chicken with morel and black garlic were both excellent, with sauces so good they deserved to be mopped up with bread (which, surprisingly, had to be requested). A minor bémol: the cheese plate consisted of only one variety (Tête de Moine), well-served but a bit underwhelming for a place of this caliber.\n\nDesserts brought the meal to a strong finish. The theatrical Omelette Norvégienne was visually stunning and satisfying, though slightly on the sweet side perhaps best balanced in future iterations. On the other hand, the lemon sorbet was simplistically great: pure, bright, and refreshing, offering the perfect palate cleanser.\n\n2. The Wine - A Burgundy That Delivered\n\nThe meal was complemented by a 2022 Fixin from Domaine Berthaut-Gerbet. A supple, structured Burgundy that paired smoothly across courses. The sommelier’s approach was appreciated: thoughtful, never pushy, and able to adapt to both taste and budget. The wine itself showed elegance, with enough personality to anchor the meal.\n\n3. The Price – Bib Gourmand or Something Else?\n\nHere’s the puzzle: while the food was undoubtedly high quality, the final bill landed at €300 for two with roughly €150 on the meal and €150 on wine, including water and à la carte selections. That level of pricing edges well beyond the spirit of the Michelin Bib Gourmand, which traditionally celebrates approachable excellence typically .\n\nIn short, Allegrine is well worth visiting for a refined, flavor-driven meal with polished service and a confident kitchen. Just know: it’s not a quiet spot when full (as it was tonight), and after a full day exploring Stockholm, the noise level did catch up with us. A special meal, yes but one that sits closer to fine dining than the “friendly value” Michelin’s Bib Gourmand usually promises.",
+      "date": "4 months ago",
+      "helpful": 53
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21sV2FuQnhTbm95UVVzNU9XTlJjVzlDY1RNemFsRRAB",
+      "author": "Alex O.",
+      "rating": 5,
+      "text": "Allegrine – understated charm and quietly excellent food\n\nTucked away in a small side street not far from central Stockholm, Allegrine offers a quiet, intimate atmosphere that’s hard to come by. I visited in late winter, off-season, and found it wonderfully calm — both inside and out.\n\nThe service was warm and attentive. My server really listened, and it made the entire experience feel personal, not transactional.\n\nThe food? Definitely above average — thoughtful, well-executed, and served without unnecessary fuss. It’s the kind of cooking that leaves you satisfied and quietly impressed.\n\nYes, it was a bit dark inside — but that could be seen as a plus, especially if you’re looking for a place with a touch of romance.\n\nAllegrine is perfect for those who want good food, cozy ambiance, and kind service — all at a reasonable price. A place that doesn’t shout, but gently earns your respect",
+      "date": "4 months ago",
+      "helpful": 26
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSURXN00tTzdRRRAB",
+      "author": "Rohini Deokhile",
+      "rating": 5,
+      "text": "The Restaurant’s offers cozy ambiance.\nstaff were helpful with food and wine pairing. The food was extraordinary, texture, smell was amazing.\nFood was so creative and flavorful. Loved it Service was great too.\nThe place is bit pricey.",
+      "date": "Edited 4 months ago",
+      "helpful": 82
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VNTGxnZG1KZ3JEaEtnEAE",
+      "author": "Mio",
+      "rating": 5,
+      "text": "Liten mysig restaurang. Alla maträtter var vackra och goda. Utmärkt vin.",
+      "date": "4 months ago",
+      "helpful": 602
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VOTDBvUDZZOG8yMG5BRRAB",
+      "author": "Martin Gontovnikas",
+      "rating": 5,
+      "text": "Best dinner in Stockholm.\n\nGreat flavors, good combinations, good mix.\n\nPlates are small and expensive but worth it",
+      "date": "5 months ago",
+      "helpful": 13
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTURvMlpua3pnRRAB",
+      "author": "Ted S",
+      "rating": 5,
+      "text": "Väldigt trevligt ställe med mat i absoluta toppklass, i nivå med Michelin fine-dining men lite mindre pretentiöst och mer fokus på gott. Skön atmosfär och mycket bra service.",
+      "date": "6 months ago",
+      "helpful": 128
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTUNvX1BtampRRRAB",
+      "author": "Kirstine Thers",
+      "rating": 5,
+      "text": "Helt vidunderlig mad og cocktails✨💫",
+      "date": "6 months ago",
+      "helpful": 23
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTUNJcl9EQ3lRRRAB",
+      "author": "Linela",
+      "rating": 3,
+      "text": "Tried this place for lunch to see if it might be worth coming back for dinner, but unfortunately the food was subpar and almost completely lacking in flavour. Won’t be returning.",
+      "date": "6 months ago",
+      "helpful": 297
+    }
+  ],
+  "scrapedAt": "2025-10-29T18:46:21.028Z",
+  "source": "google_maps_scraper"
+}

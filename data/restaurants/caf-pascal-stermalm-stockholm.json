@@ -1,0 +1,341 @@
+{
+  "restaurant": {
+    "id": "ChIJWxgvl3CdX0YR6-74rgGOhjU",
+    "name": "Pascal Kaffebar",
+    "rating": 4.6,
+    "totalReviews": 405,
+    "address": "Sturegatan 8, 114 35 Stockholm",
+    "category": "Coffee shop",
+    "coordinates": {
+      "latitude": 59.336886299999996,
+      "longitude": 18.073757999999998
+    }
+  },
+  "ai": {
+    "summary": "Pascal Kaffebar keeps getting praised for fish dishes, cardamom buns in recent reviews. Expect flavor‑forward dishes, warm, attentive staff, and a relaxed, stylish setting. Minor drawbacks: a busier, noisier room at times. A few reviews specifically mention tight seating when busy and loud room/acoustics. Ideal for caffeine die‑hards who still want a proper meal.",
+    "positiveKeywords": [
+      "excellent coffee & pastries",
+      "great food",
+      "warm, attentive service",
+      "cozy, stylish atmosphere",
+      "standout signature dishes"
+    ],
+    "negativeKeywords": [
+      "busy and noisy at times",
+      "some inconsistency in dishes"
+    ],
+    "negativeDetails": [
+      "tight seating when busy",
+      "loud room/acoustics"
+    ],
+    "avgRatingFromReviews": 4.605263157894737
+  },
+  "reviews": [
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tVdGRFTjBNbVppYTNoYVdGUnlTVTVJVFZKNVUyYxAB",
+      "author": "Peter Grostøl",
+      "rating": 5,
+      "text": "We stopped by for a cup of coffee and some sweet pastry to recharge our batteries. I had a Ethiopian pour-over Heirloom coffee which was absolutely excellent.  My wife had a warm cup of chocolate which was good without being amazing. We also had a cardamom bun which has a citrusy flavor which went well q the sweet taste. They roast their own coffee and have a wide selection. I bought three bags. One heirloom, one geisha and a bourbon variety. Looking forward to brewing at home. There isn’t much room but we found a place to sit and the tables clear out fast. They can hold two cups and a small plate but do not invite you to sit for a long time. No possibility to sit and work on a laptop. I like that. This place is all about the coffee.",
+      "date": "a week ago",
+      "helpful": 299
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21kVGJrNDRSMGh1WWpGVWJEZFRRVk5EYUVsb2RtYxAB",
+      "author": "Ibrahim",
+      "rating": 5,
+      "text": "One of the trendy coffee shops in Stockholm central areas, with some really good coffee. The pastries are really good as well, all made in store daily so they are fresh and taste delicious. Definitely recommend it to try it out. They have some bench seating inside but not big enough for big groups.",
+      "date": "2 months ago",
+      "helpful": 453
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25CYVYxTnZiR1JWWDBweGRUbDZaRlF4Tm1OaU1HYxAB",
+      "author": "Petra Vilímková",
+      "rating": 4,
+      "text": "Pascal Café was on our list even before we arrived in Stockholm.\nThe café itself is lovely, but quite crowded, so you might not get a seat, though standing is an option if you don’t mind. The coffee was average; my flat white was a bit burnt. But the pastries… oh wow, absolutely heavenly!",
+      "date": "a week ago",
+      "helpful": 10
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTUNvbGFYVW5BRRAB",
+      "author": "Melodi Turkes",
+      "rating": 5,
+      "text": "I had searched for the highest rated cafes around the area and came across this gem. Such a modern chic little cafe. Coffee was done 10/10. I drink espresso on a daily basis and only go for fine espresso which is hard to find but this place knows how to do it right. We shared the cardamom bun which was delicious. We visited on the 17th of April and sat outside without freezing",
+      "date": "6 months ago",
+      "helpful": 96
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2taM09IQlpiR2hHVEUxVVkxQlpPQzFhYVZRemRtYxAB",
+      "author": "Aimilianos Giortsos",
+      "rating": 5,
+      "text": "Amazing coffee with a wide variety of beans, you can even buy some to take home! The sandwiches are super fresh, the pastries are delicious, and the grilled cheese is to die for. Cozy atmosphere and super friendly staff, definitely one of the best cafés I have been to!",
+      "date": "3 weeks ago",
+      "helpful": 18
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21oSWMwdFNZMkpoUzJ0bFdsUkpOM1IyZVMxS2MzYxAB",
+      "author": "Joyce L",
+      "rating": 5,
+      "text": "The flat white is great with acidic flavor and strong aroma. Good coffee place to hang out with friends or just do your own thing. There are seats inside and outside.",
+      "date": "2 months ago",
+      "helpful": 38
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tORWExWlZNWHBJZVZONk5YRTNNWGhsVUdWTWQyYxAB",
+      "author": "Benjamin Baile",
+      "rating": 5,
+      "text": "Coffee roasters that know how to roast! Exceptional coffee and a great variety of beans to shop for. Food is really nice too and the coffee shop classy albeit a little small.",
+      "date": "3 months ago",
+      "helpful": 26
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21jMUxVUktiR1JzWjFOWVJVTXRjMWswU0VZMlMwRRAB",
+      "author": "Jessika",
+      "rating": 5,
+      "text": "The pistachio croissant is AMAZING 😭 I came for the matcha affogato but it is out of the season (summer), but still super happy ☺️",
+      "date": "a week ago",
+      "helpful": 11
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25sVFdtWkNWa2RoYlV4M2JuRldNekZpWlhaWFkyYxAB",
+      "author": "Müge",
+      "rating": 5,
+      "text": "Best coffee place in Stockholm!",
+      "date": "21 hours ago",
+      "helpful": 22
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2swdFNYTnBaRmRQZGtaVGVVYzJObXAzYVVReGQwRRAB",
+      "author": "Tuğçe Ataç",
+      "rating": 4,
+      "text": "Kahveleri güzeldi. İnek sütlü Flat white ve yulaf sütlü cappuccino içtik. Flat white olması gerektiği gibiydi. Oturma yerlerinde priz yoktu.",
+      "date": "3 days ago",
+      "helpful": 85
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xNdFpTMVFZVmRTZFVoSlFVaGlRV3BDVHpWemFYYxAB",
+      "author": "Alina Arnelle",
+      "rating": 5,
+      "text": "Great coffee",
+      "date": "a week ago",
+      "helpful": 12
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT210U05saHdRbmMxVkVRNWEwbFlhRFJZYW05a1ZrRRAB",
+      "author": "Michał Łącki",
+      "rating": 5,
+      "text": "Bardzo dobre cynamonki i kardamonki. Jednakże americano jest wyjątkowo obrzydliwe. Lokal bardzo malutki w środku",
+      "date": "a week ago",
+      "helpful": 23
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xWbVRGRTBRM1p2V0cxSmNubHhNRlZmUTFCTlJFRRAB",
+      "author": "ester bengtsson",
+      "rating": 2,
+      "text": "De kunde inte göra varm choklad. Torra bullar",
+      "date": "a week ago",
+      "helpful": 1
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25CYVYxTnZiR1JWWDBweGRUbDZaRlF4Tm1OaU1HYxAB",
+      "author": "Petra Vilímková",
+      "rating": 4,
+      "text": "Pascal Café was on our list even before we arrived in Stockholm.\nThe café itself is lovely, but quite crowded, so you might not get a seat, though standing is an option if you don’t mind. The coffee was average; my flat white was a bit burnt. But the pastries… oh wow, absolutely heavenly!",
+      "date": "a week ago",
+      "helpful": 10
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tVdGRFTjBNbVppYTNoYVdGUnlTVTVJVFZKNVUyYxAB",
+      "author": "Peter Grostøl",
+      "rating": 5,
+      "text": "We stopped by for a cup of coffee and some sweet pastry to recharge our batteries. I had a Ethiopian pour-over Heirloom coffee which was absolutely excellent.  My wife had a warm cup of chocolate which was good without being amazing. We also had a cardamom bun which has a citrusy flavor which went well q the sweet taste. They roast their own coffee and have a wide selection. I bought three bags. One heirloom, one geisha and a bourbon variety. Looking forward to brewing at home. There isn’t much room but we found a place to sit and the tables clear out fast. They can hold two cups and a small plate but do not invite you to sit for a long time. No possibility to sit and work on a laptop. I like that. This place is all about the coffee.",
+      "date": "a week ago",
+      "helpful": 299
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21jMUxVUktiR1JzWjFOWVJVTXRjMWswU0VZMlMwRRAB",
+      "author": "Jessika",
+      "rating": 5,
+      "text": "The pistachio croissant is AMAZING 😭 I came for the matcha affogato but it is out of the season (summer), but still super happy ☺️",
+      "date": "a week ago",
+      "helpful": 11
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xKalRVWmxTMHhrV0Y5S01XNU5ZbVprVHpaME1tYxAB",
+      "author": "Alexandru Pavel",
+      "rating": 5,
+      "text": "My favorite café in Stockholm – top-quality coffee and an excellent selection of pastries!",
+      "date": "a week ago",
+      "helpful": 30
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xFMFNIYzVORXRQWmpWSGRtMHdRVlY2WVdsSlpWRRAB",
+      "author": "SANDESH",
+      "rating": 5,
+      "text": "Great coffee.",
+      "date": "a week ago",
+      "helpful": 178
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2swMVowRnBTSGR3VXpob1dVcElOek5oTVV4ME9IYxAB",
+      "author": "Frederik Kruse Hannibal",
+      "rating": 5,
+      "text": "Best coffee in the area by far",
+      "date": "a week ago",
+      "helpful": 4
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT201aWMycGpRVGg0UVZWQ01XOVFOMGt5VVhWSk5HYxAB",
+      "author": "Mykola Harboziuk",
+      "rating": 5,
+      "text": "Great brew coffee, a bit small place though",
+      "date": "2 weeks ago",
+      "helpful": 17
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21GUWVGVk1TSFYzVjAxS09GUnRObUZNWkhSdFVWRRAB",
+      "author": "Nataly Balazova",
+      "rating": 5,
+      "text": "Mindblowing specialty coffee and pastry as well!",
+      "date": "2 weeks ago",
+      "helpful": 7
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2s1bVFubGhaVlpaVUVrMFdFOVJVa1ZvUVVsalpXYxAB",
+      "author": "Olivier Cali",
+      "rating": 5,
+      "text": "Excellent coffee beans and trained baristas.",
+      "date": "2 weeks ago",
+      "helpful": 747
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21OT09IUnBSRjkzVURaWVdsSkZURU0zWTJGdVJsRRAB",
+      "author": "nox 1us",
+      "rating": 2,
+      "text": "Endroit sah pas mal, service excellent mais le matcha latte saveur gazon et le café acide m'ont pas mal déçu",
+      "date": "2 weeks ago",
+      "helpful": 1
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pSaVpFWmZMVnBLYzJjNVZ6aDVhblF3Wm01a2JXYxAB",
+      "author": "Martina Vojtková",
+      "rating": 5,
+      "text": "One of the best Kenya batch brews I have ever had. Staff is so nice and professional, we even got a little presentation of the coffees we ordered when served.",
+      "date": "2 weeks ago",
+      "helpful": 18
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25waFUyNVFWazVNUnpSVWNHbFBURkl5VDFJNVpHYxAB",
+      "author": "Ozan Gumusoglu",
+      "rating": 5,
+      "text": "Very good coffe it is a small but beautiful",
+      "date": "2 weeks ago",
+      "helpful": 150
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pNNVZYRjZURzUxZW5kWFVTMU9abTV6YUdGQldWRRAB",
+      "author": "Matthijs Germs",
+      "rating": 5,
+      "text": "Great coffee and pastries",
+      "date": "3 weeks ago",
+      "helpful": 19
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2taM09IQlpiR2hHVEUxVVkxQlpPQzFhYVZRemRtYxAB",
+      "author": "Aimilianos Giortsos",
+      "rating": 5,
+      "text": "Amazing coffee with a wide variety of beans, you can even buy some to take home! The sandwiches are super fresh, the pastries are delicious, and the grilled cheese is to die for. Cozy atmosphere and super friendly staff, definitely one of the best cafés I have been to!",
+      "date": "3 weeks ago",
+      "helpful": 18
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25WbWRuTkVXR2QzUTJVd1JXWTFSMHhUWjE4elNFRRAB",
+      "author": "Élise Depaz",
+      "rating": 5,
+      "text": "Très sympa, mais prix un peu élevé",
+      "date": "4 weeks ago",
+      "helpful": 7
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tOYVoydFFka1ZHUkdKUU5WRlJablZoWlVKWE0yYxAB",
+      "author": "Nicklas Jonsson",
+      "rating": 1,
+      "text": "Espresson var inte god, aldrig mer.",
+      "date": "a month ago",
+      "helpful": 9
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xGek9FTXpkMlJvUkRSUExWVjBZbmMxTUVOUlJVRRAB",
+      "author": "IkinikI IkinikI",
+      "rating": 5,
+      "text": "Very good cappuccino and they have great pain au chocolats",
+      "date": "a month ago",
+      "helpful": 60
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT205bGJIWmFlbW8xYnpSTlNEZFNjVFZqYm1ONmVsRRAB",
+      "author": "Johanna Schwarz",
+      "rating": 5,
+      "text": "Superb specialty coffee and pastries!",
+      "date": "a month ago",
+      "helpful": 15
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pGV1pITnpRV1J2U3kxRFoyMW5PRTA1VUMxaWEzYxAB",
+      "author": "M. Afif",
+      "rating": 5,
+      "text": "コーヒードリップをいただきました。美味しかったです。軽食も色々種類があって試しにシナモンロールを買ってみたらものすごく美味しかったです！\n混んでいたので席には座れなかったのですが、立ちながら飲食できるスペースがあります。\n観光客より現地の人が多い印象で雰囲気いいです。スタッフも気さくで好印象です。\n今度はラテとコーヒー豆を買いに行きたいです。\nあとあのシナモンロールまた食べたい。",
+      "date": "a month ago",
+      "helpful": 10
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xOVmNEbFhiSEpoV1Y5T09HbDFVamszTFZSak0xRRAB",
+      "author": "Vik",
+      "rating": 5,
+      "text": "These guys have the best pastries that I’ve tried in Stockholm! 🙌 I came back a couple of times for fika and got addicted to their sweet pastries. 😄\nThe sandwiches are very good too. I also ordered coffee and sparkling water, but im not a huge fan of Swedish coffee due to chicory root taste, although they do make a good cappuccino.\nThe place is small with narrow seats on the side so maybe not the most comfortable but you do get to sit down and relax with coffee and sweets.\nAlso, depending on the customers it can get loud and annoying, as one of the times I was sitting by two US college students and they were talking so loudly it was making everyone around uncomfortable. Other times it was peaceful and enjoyable.\nDefinitely my number one spot for fika in Stockholm.❤️",
+      "date": "a month ago",
+      "helpful": 97
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25GblNFRXhSMUF0TldZd1lqVk9XVW94WWpsRFNYYxAB",
+      "author": "Serhat sumeli",
+      "rating": 5,
+      "text": "Tercih edilebilir sandviçleri ve kahveleri gerçekten güzel keyifli vakit geçirebileceğiniz bir yer",
+      "date": "a month ago",
+      "helpful": 16
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25jeE1UZDJNekl6VG5jdGFuQjVNVEpMWDBGcGNIYxAB",
+      "author": "Gustav N",
+      "rating": 5,
+      "text": "Bästa kaffet i Stockholm",
+      "date": "a month ago",
+      "helpful": 25
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tsNVgxVjJaMjV0YzNCNWEwWndOMWRrTlVsU2EyYxAB",
+      "author": "Leon Daly",
+      "rating": 5,
+      "text": "Amazing coffee, amazing cinnamon bun",
+      "date": "a month ago",
+      "helpful": 9
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2s5TlF6ZE1kR3BhTVhwU0xWQkJabmgxV25wUVowRRAB",
+      "author": "Berrin Dönmez",
+      "rating": 4,
+      "text": "Very cute coffee shop and I liked both the pour over coffees that I have tried (I bought one as a souvenir) and matcha latte. The place is clean and cozy. Staff are helpful and kind.",
+      "date": "a month ago",
+      "helpful": 10
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2psblEyOUhUekZDWnpGeFNUa3daMHBxV0ZWUmIwRRAB",
+      "author": "Maximilian Schüldt",
+      "rating": 4,
+      "text": "Mysigt ställe, väldigt \"hip\", kanske lite för pretto för min smak, men kan definitivt se charmen. Fantastiskt gott kaffe, inte allt för dyrt. Trevlig personal. Fina koppar och assietter.",
+      "date": "a month ago",
+      "helpful": 5
+    }
+  ],
+  "scrapedAt": "2025-10-29T18:27:27.715Z",
+  "source": "google_maps_scraper"
+}

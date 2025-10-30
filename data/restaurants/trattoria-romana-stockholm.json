@@ -1,0 +1,293 @@
+{
+  "restaurant": {
+    "id": "ChIJOWPFkU6dX0YR4zlp5Rmx44A",
+    "name": "Trattoria Villa Romana",
+    "rating": 4.1,
+    "totalReviews": 645,
+    "address": "Kungsbroplan 1, 112 26 Stockholm",
+    "category": "Italian restaurant",
+    "coordinates": {
+      "latitude": 59.33173,
+      "longitude": 18.049419999999998
+    }
+  },
+  "ai": {
+    "summary": "Trattoria Villa Romana keeps getting praised for risotto, meatballs, steak in recent reviews. Expect flavor‑forward dishes, warm, attentive staff, and a relaxed, stylish setting. Room feel: cozy, intimate room · rooftop views · classic, historic feel. Some diners note sauces can feel heavy and doneness issues on some dishes. Best for sharing: order a couple of signatures and pass plates.",
+    "positiveKeywords": [
+      "great food",
+      "warm, attentive service",
+      "standout signature dishes",
+      "cozy, stylish atmosphere"
+    ],
+    "negativeKeywords": [
+      "some inconsistency in dishes"
+    ],
+    "negativeDetails": [
+      "sauces can feel heavy",
+      "doneness issues on some dishes"
+    ],
+    "keyLines": [
+      "Additionally, there was too much oregano, peperoncino, and oil in our dishes.",
+      "After the waitress said the garlic bread as a side is very big, we didn’t want it anymore.",
+      "The waitress was very nice and attentive.",
+      "Both the dishes were good, especially the Pizza.",
+      "I ordered the Ravioli Della Nonna, and let me tell you, it’s hands-down the best dish I’ve ever had.",
+      "The waitress, Sofia was very polite, friendly and her service was excellent.",
+      "I don't usually write negative reviews except if I must.",
+      "Not sure if they tried being fancy by adding a lot of cheese to it, because the pasta quickly turned too heavy and cheesy to eat."
+    ],
+    "avgRatingFromReviews": 4.161290322580645
+  },
+  "reviews": [
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2twc1gzUnlSMG93ZG1WS1pVbERNakV3VjE5Vk1YYxAB",
+      "author": "Martina Sora",
+      "rating": 3,
+      "text": "Probably not the best Italian restaurant in Stockholm. Pasta noodles were fresh but overall flavour felt store-bought, e.g. didn’t use fresh tomato sauce. Additionally, there was too much oregano, peperoncino, and oil in our dishes.\n\nWould recommend if you’re hungry and needing something quick. Just don’t expect the best pasta in town.",
+      "date": "2 months ago",
+      "helpful": 16
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJdjh1dlBGcU1EZ0NBEAE",
+      "author": "Rebekah Feng",
+      "rating": 1,
+      "text": "I do not recommend this restaurant. After the waitress said the garlic bread as a side is very big, we didn’t want it anymore. And then she still served the bread. We wanted to cancel cos it’s too much to eat. She brought it back and then said it’s not possible. She said her English is not good. But we do have to pay for what we don’t want. Plus, the seafood pasta is undercooked. Salad is taste less.\n\nDo not enter this restaurant if you’re visiting Stockholm. For sure there is better Italian food.",
+      "date": "5 months ago",
+      "helpful": 12
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25CNFVWRkViM0JaVEhKdFowcDRVWFJQYTJZNVlrRRAB",
+      "author": "Ivy",
+      "rating": 5,
+      "text": "We got three pastas, the bucatini villa romana, bucatini al frutti di mare, and vitello tartufo\n\nBoth were really nice in different ways. The villa romana was really flavorful from the garlic fired scampi, the al frutti di mare was more on the fresh light side, and the vitello  tartuffo was creamy and the trufflocream was very delicious.\n\nThe waitress was very nice and attentive. I recommend this place!",
+      "date": "4 months ago",
+      "helpful": 11
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUN6b1BiRUtBEAE",
+      "author": "Chinmoy Paranjape",
+      "rating": 5,
+      "text": "We had the Pizza Margherita and Scampi Pasta. Both the dishes were good, especially the Pizza. The base was really soft and the tomato sauce was amazingly tasty. We had Tiramisu for dessert, it was delicious. Definitely worth a visit while in Stockholm.",
+      "date": "Edited a year ago",
+      "helpful": 69
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSURYX2JMbUFREAE",
+      "author": "Kaveri Chaudhari",
+      "rating": 5,
+      "text": "A Must-Visit Italian Gem!\n\nI can’t say enough about how fantastic this place is! I ordered the Ravioli Della Nonna, and let me tell you, it’s hands-down the best dish I’ve ever had. It’s filled with chèvre, mascarpone, Parmesan, and ricotta, creating this rich, melt-in-your-mouth experience that I can’t get enough of—I’ve actually ordered it six times now!\n\nWe also had the Caprino Pizza, and it was a revelation. The pizza crust is soft and wonderfully fluffy, baked to perfection in their wood-fired oven. Honestly, it might just be the best pizza I’ve had in my entire life.\n\nThe ambiance is lovely and cozy, though it’s popular enough that getting a table on weekends can be a challenge. We paired our meal with a Pinot Noir, which complemented the ravioli beautifully. If you’re in Stockholm and love Italian food, this place is a must-try. Don’t miss out on the ravioli—it’s simply unforgettable.",
+      "date": "11 months ago",
+      "helpful": 104
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25nNFZrVlhaVko0UWpsUlFWVktSR3hQU1UxUWMwRRAB",
+      "author": "Mick Galvin",
+      "rating": 5,
+      "text": "We are in Stockholm to go on a cruise and decided to eat at trattoria Villa Romana the night before the cruise. My wife had the veal lasagna and I had the lobster ravioli. Both meals were very tasty and well presented. The waitress, Sofia was very polite, friendly and her service was excellent. I can recommend this restaurant to anyone staying in Stockholm. Thanks so much Sofia.",
+      "date": "3 months ago",
+      "helpful": 7
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUN4emJfWVVBEAE",
+      "author": "marios anthis",
+      "rating": 1,
+      "text": "I don't usually write negative reviews except if I must. We came for lunch and ordered lasagna and pasta carbonara. The Lasagna were dry, it was obvious that they were kept in warm for many hours. The carbonara had blue cheese and it looked like a soup (see photos). It was a very unfortunate lunch!",
+      "date": "2 years ago",
+      "helpful": 26
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUNEaXFtLWR3EAE",
+      "author": "Jane Reviews Places",
+      "rating": 3,
+      "text": "The server was friendly. Not the best carbonara I have had. Not sure if they tried being fancy by adding a lot of cheese to it, because the pasta quickly turned too heavy and cheesy to eat. The meatballs were okay, but not amazing.",
+      "date": "a year ago",
+      "helpful": 53
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21ZdE1tbHRUbTluUTFneFkydHhNM3BhYzNaVVUxRRAB",
+      "author": "Stridsmusen",
+      "rating": 4,
+      "text": "Mycket god mat! Man får stora portioner  vilket uppskattades. Trevlig personal  och rustik  inredning.",
+      "date": "21 hours ago",
+      "helpful": 7
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21GT1NqbGZUVlZoVUhOSWN6TXhWVXgwVTNWU1JtYxAB",
+      "author": "Jonas Håkansson",
+      "rating": 2,
+      "text": "Lunchade här tidigare, blev besviken. Lasagne nästintill oätlig. Kom tillbaka halvåret senare och samma uppfattning. Carbonara med bacon?! Kom igen. Smakade salt och surt. Pastan hade klumpat ihop vilket tyder på att den var gjord för länge sedan. Allt täcks med ett berg av riven ost. Inte fräscht, inte gott. En stackars servitris som skulle sköta hela restaurangen. Fick vänta 15 minuter i kö till baren bara för att kunna beställa.",
+      "date": "2 days ago",
+      "helpful": 178
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25GME0xQjRXbmhTYVd4dmRVZ3hSVnBoTm5SMmNVRRAB",
+      "author": "Kristina Klasson",
+      "rating": 5,
+      "text": "Såå god pasta och passande vin till. Trevlig atmosfär och personal. Kan verkligen rekommendera och kommer gärna tillbaka. Gillar man pasta är detta restaurangen man ska besöka.",
+      "date": "3 days ago",
+      "helpful": 8
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT20xTll6SktOR2hJTVZCd1R6TkVVaTFHWmtKa2VrRRAB",
+      "author": "Kristian Antonsson",
+      "rating": 4,
+      "text": "Riktigt bra italiensk restaurang. Erbjuder goda förrätter, huvudrätter och bra efterrätter. Kan rekommendera denna restaurang.",
+      "date": "5 days ago",
+      "helpful": 112
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tGR1J6SjRTVmxaTW1ZNWJXcEVReTFOUVhsUGJsRRAB",
+      "author": "Sezen Yenipazarlı",
+      "rating": 5,
+      "text": "Rezervasyon yaptırarak 7 yetişkin 1 çocuk gittik. Yediğimiz herşey çok lezzetliydi. Yetişkinler dana eti, risotto ve pizza deneyinledik. Çocuk menüsünden de köttbullarlı makarna tercih ettik. Hem yemekler hem de şaraplar, grappa çok lezzetliydi, doymamıza rağmen yine de tiramisuda denemek istedik ve paylaşarak yedik. Mutlaka yine geleceğiz.",
+      "date": "5 days ago",
+      "helpful": 54
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pSQ1VHSlVkREpaVW5ad2VWQndRV1F6UmxGbFFuYxAB",
+      "author": "Bulli Schrauber",
+      "rating": 5,
+      "text": "Sehr schönes Lokal mit angemessenen landestypischen Preisen. Qualität und Menge des Essen waren überdurchschnittlich. Service zuvorkommend und unaufdringlich.",
+      "date": "5 days ago",
+      "helpful": 11
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21KRFZYbGlUbWxxYVZKc1lrb3RZM0F4YUZwNFYxRRAB",
+      "author": "Lennart Blomberg",
+      "rating": 5,
+      "text": "Jättegott och fint upplagt. Service vänlig och välkomnande. Ligger nära t centralen",
+      "date": "2 weeks ago",
+      "helpful": 3
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tWa2JqUmxjVlpSTFVwT2RrRnJia1JMWDFSU09WRRAB",
+      "author": "Juan To",
+      "rating": 5,
+      "text": "Uno de los innumerables restaurantes de Estocolmo, este italiano. Cenamos en la terraza cerrada en un ambiente inmejorable.  Buen servicio y comida razonable.\nRecomendable.",
+      "date": "3 weeks ago",
+      "helpful": 35
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21Sb1NGY3RTV3B2TXpJMlZIVkVXVzlhWm1wWGRtYxAB",
+      "author": "Inger Olsson",
+      "rating": 5,
+      "text": "Mycket prisvärd god pasta. Vänlig, snabb betjäning. Satt ute.",
+      "date": "a month ago",
+      "helpful": 24
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tSS04zbEZla05qYm1ZMlpVdzBhbEo0YkhZdGNuYxAB",
+      "author": "Abir Chakraborty",
+      "rating": 5,
+      "text": "We had an fantastic experience there for the dinner.",
+      "date": "a month ago",
+      "helpful": 140
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25Zek9GQm5OVXhCY0d0dmNGUlBValZ0VEhCRGJrRRAB",
+      "author": "Thorsten La.",
+      "rating": 5,
+      "text": "Die beste Pizza die ich bis jetzt hatte und dann mit Schere serviert einzigartig.",
+      "date": "a month ago",
+      "helpful": 107
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xkVU9URklNVE5PVTJFeFZFUndTMUZRVjBodU4xRRAB",
+      "author": "Ingela Jeleff",
+      "rating": 4,
+      "text": "Jag var där igår kväll. Jättemysig restaurang och väldigt trevlig personal.\nÅt stora fina oliver, pasta carbonara och ett glas god ripasso. Vällagad god mat och så stor portion att jag inte orkade äta upp. Kommer definitivt besöka restaurangen igen vid besök i Stockholm.",
+      "date": "a month ago",
+      "helpful": 6
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT210d1JXUjNkV2hSUm1RMGEzSndOVkpKY2xGS1NrRRAB",
+      "author": "Max Burckhardt",
+      "rating": 3,
+      "text": "food was really good, but unfortumately, the waitress was quite aggressive and in a bad mood.",
+      "date": "2 months ago",
+      "helpful": 9
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pGZlVERnRlbEp4TUZGbGREWndSWEo1WjJkdmRYYxAB",
+      "author": "Matthew Sjölin",
+      "rating": 5,
+      "text": "Jag och min fästmö har varit på en liten minisemester i Stockholm nu över helgen. Söndagskväll 24/08-25 var vi väldigt sugna på pasta. Vi var väldigt sent ute och ganska hungriga. Majoriteten av restauranger var stängda eftersom ja... Det var Söndagskväll och klockan var runt 20. Till slut kom denna diamanten upp som förslag och vi bokade bord kl. 21(de stänger kl. 22). Vi tog en rask promenad dit. Kommer ner på gatan där restaurangen ska ligga. Nedsläckt gata. Fanns ingenting där. Sedan kom vi längst ner på gatan och där låg det. Mysig uteservering, men vi ville sitta inomhus pga. Vädret. Öppnade den fina ytterdörren som knarrande en hel del. Gick in till en väldigt vacker miljö. Väldigt fint dekorerat. Såg väldigt gammaldagst ut, vilket var en bidragande faktor till charmen!\nVi får snabbt ut bord med meny. Jag beställde en Polpette och min fästmö beställde Vitello Tartufo samt ett varsitt glas  Riesling.\nMaten kom ändå väldigt snabbt och serverades i en liten gryta, skulle jag kalla det.\nMycket mat för pengarna tyckte jag!\nPastan var perfekt al dente, smakade helt fantastiskt och av de fem dagarna vi spenderade i Stockholm så var denna måltid det godaste vi åt.\nVäldigt mysigt, bra pris, bra service och maten var EXTREMT god!",
+      "date": "2 months ago",
+      "helpful": 6
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21JeVJGTlRiSFpSVW5OTVptaEJiVmh5UW5SYWRtYxAB",
+      "author": "Micaela “Mica” Lönnquist",
+      "rating": 5,
+      "text": "Fantastiskt god mat och härlig personal",
+      "date": "2 months ago",
+      "helpful": 11
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2s0NFQwTnZSVEZrYTBFNFgxTlNWbU52T1VjNVNuYxAB",
+      "author": "Silvia Baldo Chiaron",
+      "rating": 5,
+      "text": "Pizza ottima, con ingredienti di qualità. Originale il metodo suggerito per tagliarla.  Piccola nota: il prosciutto secondo me dovrebbe essere servito con il classico taglio italiano. Vi consiglio caldamente la pizza! Prendete anche il tiramisù.",
+      "date": "2 months ago",
+      "helpful": 3
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2twc1gzUnlSMG93ZG1WS1pVbERNakV3VjE5Vk1YYxAB",
+      "author": "Martina Sora",
+      "rating": 3,
+      "text": "Probably not the best Italian restaurant in Stockholm. Pasta noodles were fresh but overall flavour felt store-bought, e.g. didn’t use fresh tomato sauce. Additionally, there was too much oregano, peperoncino, and oil in our dishes.\n\nWould recommend if you’re hungry and needing something quick. Just don’t expect the best pasta in town.",
+      "date": "2 months ago",
+      "helpful": 16
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21wMlMxbDNRMlJNU1cxdlJYbGZNekZ0Um5oMFNIYxAB",
+      "author": "Viktor Evén",
+      "rating": 4,
+      "text": "Otrolig gelato",
+      "date": "2 months ago",
+      "helpful": 10
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tVNWRHWllVMUJ2VUU5VVJFZGFNa2h0ZVdWWWJXYxAB",
+      "author": "Mateus luis Cavalcanti Vuolas",
+      "rating": 5,
+      "text": "Jag och min tjej kom hit för att fira våran årsdag och det var jätte trevligt, vi beställde skaldjurs risotto och entrecote. Det var nog det godaste vi någonsin har ätit. Servitriserna var jätte snälla och restaurangen var väldigt fint inrett, vi kommer 100% tillbaka!",
+      "date": "2 months ago",
+      "helpful": 3
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21KM2RWbHZVekExUTBaQldFcHpkV2hpYVdSQlRrRRAB",
+      "author": "Christopher Brand",
+      "rating": 5,
+      "text": "Fantastic pizza and great service.",
+      "date": "2 months ago",
+      "helpful": 42
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25selFrdDBVVmxzZERjNFFtWldjVzEyTW5GWlJXYxAB",
+      "author": "Alois Leitner",
+      "rating": 5,
+      "text": "Perfect  and best Pizza in Stockholm ..",
+      "date": "2 months ago",
+      "helpful": 17
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xKVVVsWkZTa0o0WkU5d2J5MXVUVVIxVVdwUWVVRRAB",
+      "author": "Joakim Rosén",
+      "rating": 2,
+      "text": "Maten var god och bemötandet från personalen var som förväntat, absolut inga anmärkningar. Fick dock en chock när vi i sällskapet skulle göra upp vår nota och såg att de tog 420SEK för en 6cl limoncello. Det var nästan lika mycket som en öl + huvudrätt + dessert. Helt makalöst överpris för en digestif, bara av den anledningen kommer jag inte gå dit igen.",
+      "date": "3 months ago",
+      "helpful": 1
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21VMU9TMDJiWEZvU0hVelYwSllTekZHYlZsTFRsRRAB",
+      "author": "Jens Carlsson",
+      "rating": 5,
+      "text": "Bedste hvidløgsbrød et måltid i sig selv. Pizza og lagsagne varme og meget velsmagende",
+      "date": "3 months ago",
+      "helpful": 2
+    }
+  ],
+  "scrapedAt": "2025-10-30T07:50:06.233Z",
+  "source": "google_maps_scraper"
+}

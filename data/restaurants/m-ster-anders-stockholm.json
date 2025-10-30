@@ -1,0 +1,406 @@
+{
+  "restaurant": {
+    "id": "ChIJjQLUkNh3X0YRhaKYUH2Y5NU",
+    "name": "Mäster Anders",
+    "rating": 4.2,
+    "totalReviews": 600,
+    "address": "Pipersgatan 1, 112 24 Stockholm",
+    "category": "Restaurant",
+    "coordinates": {
+      "latitude": 59.328879799999996,
+      "longitude": 18.0447372
+    }
+  },
+  "ai": {
+    "summary": "Mäster Anders keeps getting praised for steak, oysters, fish dishes in recent reviews. Expect flavor‑forward dishes, warm, attentive staff, and a relaxed, stylish setting. Room feel: cozy, intimate room · classic, historic feel. Occasional feedback calls out service can feel unfriendly and doneness issues on some dishes. Ideal for caffeine die‑hards who still want a proper meal.",
+    "positiveKeywords": [
+      "great food",
+      "warm, attentive service",
+      "cozy, stylish atmosphere",
+      "standout signature dishes",
+      "excellent coffee & pastries"
+    ],
+    "negativeKeywords": [
+      "some inconsistency in dishes"
+    ],
+    "negativeDetails": [
+      "service can feel unfriendly",
+      "doneness issues on some dishes"
+    ],
+    "keyLines": [
+      "When we arrived the waitress said that they do not have any kids chairs and was rather rude.",
+      "The entrecôte was delicious and so were the fries 👌🏻 Service very warm and accommodating",
+      "Nice evening, sidewalk sitting, tasty food and great service.",
+      "We just sat down the staff kept hurrying us up to order wine and first dish (we didn't even finish reading the menu).",
+      "After waiting for quite some time to dine at Mäster Anders, we finally visited on a quiet Monday evening at 19:00.",
+      "The place has a cosy atmosphere and the food is nice.",
+      "Very nice people , especially Lambros and chef Theo .",
+      "Underbar mat, otroligt trevlig personal."
+    ],
+    "avgRatingFromReviews": 3.9555555555555557
+  },
+  "reviews": [
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xGWlNtaDNhVlpIUW5aWFFqbGFPVk5aYkRBMlRIYxAB",
+      "author": "Sebastian R",
+      "rating": 1,
+      "text": "Booked at table at 17:15 for me, my wife and our 1 year old. Left a comment in the booking that we were bringing a 1 year old and needed a kids chair. When we arrived the waitress said that they do not have any kids chairs and was rather rude. She also said that we should have left a comment about brining a kid, which we did. She checked our booking again and saw the comment.\nShe gave no apology for missing our comment, told us there was nothing she could do and asked us to leave.\nHorrible service and they obviously don’t want kids there.",
+      "date": "a week ago",
+      "helpful": 2
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25KUVpGRlljWFYxT1ZoWk5saHlSbkZOUjBSUllrRRAB",
+      "author": "Teodora Mechea",
+      "rating": 4,
+      "text": "Pretty solid.\nThe entrecôte was delicious and so were the fries 👌🏻\nService very warm and accommodating",
+      "date": "a month ago",
+      "helpful": 153
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pVNFlTMU9VRUpwWkdWaU1rSnVYM1JNVVVoNVJVRRAB",
+      "author": "Ander Kazmerski",
+      "rating": 4,
+      "text": "Nice evening, sidewalk sitting, tasty food and great service. Highly recommend the shrimp and toast.",
+      "date": "a month ago",
+      "helpful": 63
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUNqOVpTUGZREAE",
+      "author": "Ming Cheng (Ernest)",
+      "rating": 2,
+      "text": "Great dishes, great environment. But the staff has been quite rude. We just sat down the staff kept hurrying us up to order wine and first dish (we didn't even finish reading the menu).\n\nDuring the meal, without consent, the staff took away the food that we haven't finished, didn't bother to ask, and the staff just flew away immediately.\n\nEverything is in the rush, seemed that they want us to finish the food quickly. Very unpleasant and unfriendly.\n\nDespite they have nice food, with such vintage trattoria kind of vibe, they do not trattano bene(treat well) the customers. Won't dine here again.",
+      "date": "a year ago",
+      "helpful": 22
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUM3XzktbXB3RRAB",
+      "author": "Jonatan Sanderovich",
+      "rating": 4,
+      "text": "After waiting for quite some time to dine at Mäster Anders, we finally visited on a quiet Monday evening at 19:00. The restaurant was spacious, pleasant, and calm—a great atmosphere for an evening out.\n\nOur waiter was exceptionally friendly and attentive, taking the time to explain the menu and highlight the day’s special dishes. We started our meal with oysters, which were fresh and flavorful—a promising start.\n\nFor the main course, I opted for the French seafood soup, while my partner chose the steak tartare. Unfortunately, the soup fell short of my expectations. As a main course, I anticipated a richer variety of seafood, but it was fairly standard. The soup was very dark color and had a dominant flavor that overwhelmed the palate, making it difficult to enjoy more than a few spoonfuls. A touch of cream or a balancing element could have made it more enjoyable. Given its price, I expected more value and depth in flavor.\n\nOn the other hand, my partner’s steak tartare was well-prepared and enjoyable. To finish, we shared a crème brûlée, which was quite good, ending the meal on a sweeter note.\n\nThe total bill came to 1600 SEK, which included oysters, seafood soup, steak tartare, two glasses of white wine, one glass of red wine, and a beer.\n\nOverall, while the ambiance and service were excellent, the meal itself was a bit hit or miss. I would recommend Mäster Anders for its atmosphere and service, but perhaps with some caution regarding the menu selections.",
+      "date": "a year ago",
+      "helpful": 198
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSURJcTZla1dREAE",
+      "author": "Rebecca Lagerkvist",
+      "rating": 4,
+      "text": "Came for lunch and I liked it. The place has a cosy atmosphere and the food is nice. We had great service but we also came a bit later than the lunch rush hour. I think this is a good place if you want to have a more intimate lunch were you can discuss important matters.",
+      "date": "6 years ago",
+      "helpful": 138
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUNsOC1Eenp3RRAB",
+      "author": "Roger Eriksson",
+      "rating": 5,
+      "text": "Very good French/New York fusion place in Stockholm, food has always been excellent, served in bistro style, not always top service, but it’s still safe card for any celebration of classic restaurant dishes, charcoal grilled meat and others.",
+      "date": "a year ago",
+      "helpful": 32
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VQN2lzN2JaZ0tTMm5RRRAB",
+      "author": "Σταυρος Φρανκε",
+      "rating": 5,
+      "text": "Good food good service.  Very nice people , especially Lambros and chef Theo .",
+      "date": "5 months ago",
+      "helpful": 19
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xreldXMHpTMmRVY25Sb2JsTlVaR2x6YXpOMlEyYxAB",
+      "author": "Henrik Zetterholm",
+      "rating": 5,
+      "text": "Underbar mat, otroligt trevlig personal.",
+      "date": "Edited 4 minutes ago",
+      "helpful": 115
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2w5dk1uSTVhVUZ3YURScmQzYzNOVFF0TkVONlFVRRAB",
+      "author": "Sylvia",
+      "rating": 5,
+      "text": "Stimmig, anrik lokal. 10/10 service för vårt sällskap på 10 personer. Maten var god och klassisk. Rekommenderar äppelpajen!",
+      "date": "3 days ago",
+      "helpful": 400
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tReWJERlBRblo2VTJ3eE5scERPRTl0TjNGelIxRRAB",
+      "author": "Elton Åström",
+      "rating": 4,
+      "text": "Väldigt trevligt ställe med trevlig personal. God mat, goda förrätter med bröd som serveras. Några maträtter kanske var lite lite för pengarna. Härlig miljö och mysig ljudnivå, men ändå lite högljutt",
+      "date": "4 days ago",
+      "helpful": 45
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xGWlNtaDNhVlpIUW5aWFFqbGFPVk5aYkRBMlRIYxAB",
+      "author": "Sebastian R",
+      "rating": 1,
+      "text": "Booked at table at 17:15 for me, my wife and our 1 year old. Left a comment in the booking that we were bringing a 1 year old and needed a kids chair. When we arrived the waitress said that they do not have any kids chairs and was rather rude. She also said that we should have left a comment about brining a kid, which we did. She checked our booking again and saw the comment.\nShe gave no apology for missing our comment, told us there was nothing she could do and asked us to leave.\nHorrible service and they obviously don’t want kids there.",
+      "date": "a week ago",
+      "helpful": 2
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnTUR3ME1iZ0tnEAE",
+      "author": "lennart lindkvist",
+      "rating": 5,
+      "text": "Mycket bra tre rätters av det råa slaget.\nHelt nöjd och kommer säkert tillbaka",
+      "date": "Edited 3 weeks ago",
+      "helpful": 225
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pVNFlTMU9VRUpwWkdWaU1rSnVYM1JNVVVoNVJVRRAB",
+      "author": "Ander Kazmerski",
+      "rating": 4,
+      "text": "Nice evening, sidewalk sitting, tasty food and great service. Highly recommend the shrimp and toast.",
+      "date": "a month ago",
+      "helpful": 63
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21WMmVYbEZXa3RFU210aFVYTTFVV3BGWlZGU00xRRAB",
+      "author": "Ia",
+      "rating": 2,
+      "text": "Mat: Översaltad fisk, oätlig.\nDryck: Vin med någon form av bottensats.\nTjänst & atmosfär: Mycket trevlig.\nMen trots allt är mat och dryck inte oviktigt vid restaurangbesök så det blir inga fler besök",
+      "date": "Edited a month ago",
+      "helpful": 15
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25KUVpGRlljWFYxT1ZoWk5saHlSbkZOUjBSUllrRRAB",
+      "author": "Teodora Mechea",
+      "rating": 4,
+      "text": "Pretty solid.\nThe entrecôte was delicious and so were the fries 👌🏻\nService very warm and accommodating",
+      "date": "a month ago",
+      "helpful": 153
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tKNFFuVkRVMWRvYURVM1NsTjFNRmxNTUU5dVVHYxAB",
+      "author": "L",
+      "rating": 5,
+      "text": "Perfekta köttbullar, supertrevlig servitör!",
+      "date": "a month ago",
+      "helpful": 207
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSURrMGFpdUJREAE",
+      "author": "Björn Laestadius",
+      "rating": 5,
+      "text": "Allt var perfekt: från första mötet i dörren, köttet var så mört att det smälte i munnen. Personalen var så omtänksam, man kände att dom ville göra våran upplevelse hos dom så bra som möjligt. Synd att man inte kan ge fler stjärnor\nRekommenderas...",
+      "date": "Edited 2 months ago",
+      "helpful": 7
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xNeWJVODFValJwYmxJeFpIQlFWa2xwYVZVd1ZVRRAB",
+      "author": "Johan Sterner",
+      "rating": 5,
+      "text": "Såååå trevligt och gott som vanligt! Hade en fin kväll med familj och maten o servicen kanon som vanligt. 🤩",
+      "date": "3 months ago",
+      "helpful": 81
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xwQlZsVTNUVlpHVG5veFF6VkVhbmxVYW5ObVNGRRAB",
+      "author": "Anette Larson",
+      "rating": 5,
+      "text": "Äkta kvaterskrogskänsla, superb service, fantastiskt god mat. Rekommenderas!!",
+      "date": "4 months ago",
+      "helpful": 7
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VQZXQ0ZUx3OVk2czBnRRAB",
+      "author": "Björn Svalling",
+      "rating": 5,
+      "text": "Traditionell svensk restaurang med bra mat och service. Härlig atmosfär!",
+      "date": "4 months ago",
+      "helpful": 212
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VQN2lzN2JaZ0tTMm5RRRAB",
+      "author": "Σταυρος Φρανκε",
+      "rating": 5,
+      "text": "Good food good service.  Very nice people , especially Lambros and chef Theo .",
+      "date": "5 months ago",
+      "helpful": 19
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTURJaF9Ta2t3RRAB",
+      "author": "Lars Sjögren",
+      "rating": 3,
+      "text": "Nice, nothing special",
+      "date": "6 months ago",
+      "helpful": 94
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUQ1aUlicE93EAE",
+      "author": "Fredrik Hovland",
+      "rating": 4,
+      "text": "Good food and drinks.",
+      "date": "Edited 6 months ago",
+      "helpful": 163
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnTUNJeU1ELURnEAE",
+      "author": "Tony Wahlström",
+      "rating": 4,
+      "text": "Bra mat. Dock lite dyrt.... Då menar jag du ska köpa till tex gratäng, sås samt lite sallad.",
+      "date": "6 months ago",
+      "helpful": 639
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTUR3M18zZXF3RRAB",
+      "author": "Per Thelin",
+      "rating": 5,
+      "text": "Vällagad lunch i en trevlig bistro atmosfär",
+      "date": "7 months ago",
+      "helpful": 60
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTUR3NmRMc2dBRRAB",
+      "author": "Sunethra Samuelsson",
+      "rating": 5,
+      "text": "Va inte där för matens skull utan drack gott vin å drinkar. Servicen va toppen",
+      "date": "7 months ago",
+      "helpful": 13
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTUNBOS1fVnNRRRAB",
+      "author": "Jessica Myren",
+      "rating": 4,
+      "text": "Bokade chambre separeé för en klassträff. Så fint dukat och förträfflig service av vår alldeles egna servitör Hugo och god vällagad mat. Dessutom väldigt flexibel hantering kopplat till bokningen. Tack!",
+      "date": "8 months ago",
+      "helpful": 7
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUNmaTVqX013EAE",
+      "author": "Johan Eklund",
+      "rating": 5,
+      "text": "Otroligt bra mat och kunnig personal,  men kanske lite för små portioner i min smak. Inte direkt gratis men det var det värt. Tyvärr väldigt hög ljudnivå som gjorde det svårt att höra vad mina bordsvänner sa!",
+      "date": "9 months ago",
+      "helpful": 241
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUNmaGZHc193RRAB",
+      "author": "Rune Brautaset",
+      "rating": 5,
+      "text": "Prova deras private dining i eget rum",
+      "date": "9 months ago",
+      "helpful": 16
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUR2bWFTc3Z3RRAB",
+      "author": "Agnes Le Blanc",
+      "rating": 2,
+      "text": "Personalen är otrevlig och det är omotiverat dyrt!",
+      "date": "10 months ago",
+      "helpful": 41
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUN2M1o3RkhREAE",
+      "author": "Neil Coghlan",
+      "rating": 1,
+      "text": "Ah yes, the pinnacle of Stockholm fine dining: $30 for a slice of goat cheese lounging on a bed of sad iceberg lettuce, rebranded as ‘chèvre gratang.’ Bold move to charge Michelin prices for cafeteria ambition.\n\nSave your money—and your dignity—and avoid this place like it’s a bad Tinder date with crabs.",
+      "date": "10 months ago",
+      "helpful": 20
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSURQMnBUemtBRRAB",
+      "author": "Jessica Bergholm",
+      "rating": 1,
+      "text": "Underbemannade, sura och riktigt usel service.\nMaten bra som vanligt men att vänta 1 timme och 40 minuter innan varmrätten står på bordet är inte ens värt en stjärna.",
+      "date": "10 months ago",
+      "helpful": 25
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUNQdUtqR093EAE",
+      "author": "Axel Wikström",
+      "rating": 5,
+      "text": "Var och käkade med mina två bästa vänner igår på restaurang Mäster Anders och vi är super nöjda! Maten omgivningen och lokalen är 10/10. Men det som lyfte vårat restaurangbesök var servitören Oskar! Vi har blivit serverade av honom innan och blev igår super glada när han vart våran servitör. Han är den bästa servitören vi träffat och Oskar är i våra ögon en idealisk servitör som är utmärkt på sitt jobb! Han lyfte besöket från 10/10 till 11/10!\n\nOm ni ska ut och äta i Stockholm och ni vill ha en god middag med bra atmosfär och god mat är det till Mäster Anders ni ska gå! I min mening en av de bästa restaurangerna i Stockholm!",
+      "date": "11 months ago",
+      "helpful": 1
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUMzanVURHhRRRAB",
+      "author": "Michael Willumsen",
+      "rating": 5,
+      "text": "Råbiff älskare detta ställe får ni inte missa.\nVärldsklass på maten och att man fick in ett rull ställ med fyra olika tillbehör så man fick ta det man gillar till sin Råbiff. Till detta så tog jag en god Bitburger och till desert blev det en god kaffekarlsson. Miljön var väldigt mysig och man blev uppvaktad av servitrisen så 5/5",
+      "date": "11 months ago",
+      "helpful": 195
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSURYa3BibGhBRRAB",
+      "author": "Virpi Granroth",
+      "rating": 1,
+      "text": "Åt lunch,Schnitzel och pommes. Det sämsta jag ätit. Köttet var torrt och smaklöst och pommes var torra och smala Strips. Försökte ta betalt för kaffet fast de hade sagt att det ingår. Aldrig mer. Personalen",
+      "date": "a year ago",
+      "helpful": 45
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSURuNzdMVmx3RRAB",
+      "author": "Viktor Ingemarsson",
+      "rating": 5,
+      "text": "Schnitzeln på ben är en av de bästa rätterna jag ätit i mitt liv. Varit här ett par gånger",
+      "date": "a year ago",
+      "helpful": 19
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSURuenVycmR3EAE",
+      "author": "Stefan Rydeborn",
+      "rating": 4,
+      "text": "Bra ställe, men att sätt oss i ett hörn,\ndär ingen blev placerad, blir minus,\nNär vi gick var det ganska fullt, men den platsen  var inte någon som satt på, en sån plats kan vara sista minuten plats,",
+      "date": "a year ago",
+      "helpful": 87
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUNubHI2Y1RREAE",
+      "author": "Olga Lopushanska",
+      "rating": 3,
+      "text": "Смачно, проте дуже повільне обслуговування.",
+      "date": "a year ago",
+      "helpful": 535
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSURIaVAtTWJnEAE",
+      "author": "Bengt-Göran Martinsson",
+      "rating": 4,
+      "text": "En utmärkt kvarterskrog med välkomponerad meny.",
+      "date": "a year ago",
+      "helpful": 73
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUQ3M3FPYTZBRRAB",
+      "author": "G",
+      "rating": 5,
+      "text": "Steaks perfectly cooked also impressed by execution on other dishes. High standard will be back.",
+      "date": "a year ago",
+      "helpful": 41
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUM3XzktbXB3RRAB",
+      "author": "Jonatan Sanderovich",
+      "rating": 4,
+      "text": "After waiting for quite some time to dine at Mäster Anders, we finally visited on a quiet Monday evening at 19:00. The restaurant was spacious, pleasant, and calm—a great atmosphere for an evening out.\n\nOur waiter was exceptionally friendly and attentive, taking the time to explain the menu and highlight the day’s special dishes. We started our meal with oysters, which were fresh and flavorful—a promising start.\n\nFor the main course, I opted for the French seafood soup, while my partner chose the steak tartare. Unfortunately, the soup fell short of my expectations. As a main course, I anticipated a richer variety of seafood, but it was fairly standard. The soup was very dark color and had a dominant flavor that overwhelmed the palate, making it difficult to enjoy more than a few spoonfuls. A touch of cream or a balancing element could have made it more enjoyable. Given its price, I expected more value and depth in flavor.\n\nOn the other hand, my partner’s steak tartare was well-prepared and enjoyable. To finish, we shared a crème brûlée, which was quite good, ending the meal on a sweeter note.\n\nThe total bill came to 1600 SEK, which included oysters, seafood soup, steak tartare, two glasses of white wine, one glass of red wine, and a beer.\n\nOverall, while the ambiance and service were excellent, the meal itself was a bit hit or miss. I would recommend Mäster Anders for its atmosphere and service, but perhaps with some caution regarding the menu selections.",
+      "date": "a year ago",
+      "helpful": 198
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSURiaWV2S3lnRRAB",
+      "author": "Carin von Weisz",
+      "rating": 5,
+      "text": "Jättegott och fantastiskt bemötande!",
+      "date": "a year ago",
+      "helpful": 376
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSURXa2U2akN3EAE",
+      "author": "Monica Karlsson",
+      "rating": 4,
+      "text": "Ännu rört besök på Mäster Anders nu i Juni 2024\nAllt super och fantastiskt gott\nVFlrrötter som vi testade var :  Ostron, gaspacho, chips med löjrom, friterad blomkål, till varmrätt blev det ryggbiff grillad perfekt, oxfilén likaså. Till det blev det bearnaise vitlökssmör tomatsallad och pommes.\nEn grillad hummer även den superbra. Avslutade med en citrontartelett, den saknade lite syrlighet tyckte vi men annars allt toppen!\n\nAugusti 2022\nVar här igen för att testa\nFantastiskt gott👌🏼\nSkagen till förrätt\nRyggbiff med Bea, pommes och tomatsallad, superbra, perfekt stekt, sen jorgubbar med glass och en espresso till dessert.\nUppmärksam och supertrevlig  service!\nFår betrakta förra besöket i år som en tillfällig svacka.\n\nApril 2022\nMåste säga att detta ställa har chanserat, vi har ätit där många gånger genom åren men tycker inte riktigt att maten lever upp till prisnivån!\nAtt ta uppåt 300 för en köttbit utan tillbehör känns magstarkt, förr dick man två tillbehör och kunde sen beställa till ytterligare.\nAtt sen få in kall pommes och ljummen biff känns inget vidare.....",
+      "date": "Edited a year ago",
+      "helpful": 365
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUN6dGFTY2tnRRAB",
+      "author": "Thomas Zimmermann",
+      "rating": 5,
+      "text": "Sehr gutes Essen mit freundlichem, aufmerksamen Personal in schönem, klassischen Ambiente.",
+      "date": "a year ago",
+      "helpful": 4
+    }
+  ],
+  "scrapedAt": "2025-10-29T19:40:28.068Z",
+  "source": "google_maps_scraper"
+}

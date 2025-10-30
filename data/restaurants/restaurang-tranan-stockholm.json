@@ -1,0 +1,433 @@
+{
+  "restaurant": {
+    "id": "ChIJe-HG22-dX0YRulYI9y_psKA",
+    "name": "Tranan",
+    "rating": 4.2,
+    "totalReviews": 1856,
+    "address": "Karlbergsvägen 14, 113 27 Stockholm",
+    "category": "Swedish restaurant",
+    "coordinates": {
+      "latitude": 59.3431687,
+      "longitude": 18.0490372
+    }
+  },
+  "ai": {
+    "summary": "Tranan keeps getting praised for meatballs, steak, chanterelle toast in recent reviews. Expect flavor‑forward dishes, warm, attentive staff, and a relaxed, stylish setting. Room feel: classic, historic feel · cozy, intimate room · loud acoustics. If there’s a rub: queues or slower pacing at peak hours; a busier, noisier room at times; prices that can feel high. A few reviews specifically mention sauces can feel heavy and loud room/acoustics. Best for sharing: order a couple of signatures and pass plates.",
+    "positiveKeywords": [
+      "standout signature dishes",
+      "great food",
+      "warm, attentive service",
+      "cozy, stylish atmosphere"
+    ],
+    "negativeKeywords": [
+      "can feel pricey",
+      "busy and noisy at times",
+      "some inconsistency in dishes",
+      "queues / slower service at peak"
+    ],
+    "negativeDetails": [
+      "sauces can feel heavy",
+      "loud room/acoustics",
+      "price can feel high for what you get"
+    ],
+    "keyLines": [
+      "Recommend if you wanna taste authentic Scandinavian food with a bit of French touch !",
+      "Note: it is not available on the menu, you need to ask them for it (I don't know why).",
+      "Very nice place, I truly loved the service, everyone was very sweet and friendly.",
+      "A fantastic final meal in Stockholm with traditional Swedish dishes!",
+      "Their dishes have a good balance of flavours.",
+      "This is almost a landmark at the Stockholm restaurant scene and the food does not disappoint.",
+      "Now, the \"husmanskost\" (Swedish comfort food) is legit.",
+      "Fantastic traditional Swedish food (Husmanskost)  in a stylish and warm venue."
+    ],
+    "avgRatingFromReviews": 4.083333333333333
+  },
+  "reviews": [
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21KYVFtVjNMVEJKYVRsUlNGSlVkbTFrZWpOMlZFRRAB",
+      "author": "Grigoris Z",
+      "rating": 5,
+      "text": "Probably the best dinner we had in Stockholm!\nRecommend if you wanna taste authentic Scandinavian food with a bit of French touch !",
+      "date": "a week ago",
+      "helpful": 95
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25obVJVZERXV1pJUWpoSE1GcE5SMjFtYzNnMlUwRRAB",
+      "author": "Nicolas Cairon",
+      "rating": 5,
+      "text": "The best köttbullar I've ever had!\nNote: it is not available on the menu, you need to ask them for it (I don't know why).",
+      "date": "a month ago",
+      "helpful": 43
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tJMUxWOHRPRlZSY0RjNFV6bFFaVWhqZUZOa1pIYxAB",
+      "author": "Rita Kuçi",
+      "rating": 5,
+      "text": "Very nice place, I truly loved the service, everyone was very sweet and friendly. I had the steak tartare, it tasted very good, I just found it a bit heavy and couldn’t finish it. Otherwise I would say perfect place to have a good meal. If you want to sit outside I would recommend making a reservation as it was full when I went around 3-4pm",
+      "date": "2 months ago",
+      "helpful": 7
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xkck1FSTNRa1ZTVVdOQk5qRlFXRmhCUlZBNGEzYxAB",
+      "author": "Emily Tam",
+      "rating": 4,
+      "text": "A fantastic final meal in Stockholm with traditional Swedish dishes! My guest and I visited Tranan and tried a variety of dishes. Some standout dishes were:\n\nStarters (all great for sharing):\n- Matjes herring (WOW!!! the herring, with potatoes, sour cream, dill, brown butter, egg all in one bite, easily the best dish tonight)\n- Toast Skagen with lavaret roe (roe had a very subtle flavor)\n- Chanterelle toast (I am a huge mushroom fan so this dish was right up my alley)\n\nMains:\n- Swedish pork sausage, served with potatoes (eh, frankly not impressed. Nothing really stood out here)\n- Biff Rydberg (second favorite dish of the night!! Perfectly cooked steak in a tasty sauce/gravy served with horseradish and an egg yolk\n\nService: started really well until we got the check and the server got a bit aggressive about splitting the bill so that was quite a turn off at the end",
+      "date": "2 months ago",
+      "helpful": 6
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2paNExWcDZhVXBZVUZaSlJ6TXdSbmxqVmtGVFEwRRAB",
+      "author": "Joanna Carab",
+      "rating": 4,
+      "text": "Their dishes have a good balance of flavours. I really recommend the meatballs, they are delicious!",
+      "date": "a month ago",
+      "helpful": 1064
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xvMlNFaE9hVW96TUdKYVMwTlFlVVJUTkVkelZHYxAB",
+      "author": "Victor Cedervall",
+      "rating": 4,
+      "text": "This is almost a landmark at the Stockholm restaurant scene and the food does not disappoint. High quality ”husmanskost” and some snazzier options too. A bit expensive but well worth a visit.",
+      "date": "2 months ago",
+      "helpful": 30
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xkMVRGWnlhMkpIV25CMmEwcFdjMHd5ZUdWSFEzYxAB",
+      "author": "J.F. Sebastian",
+      "rating": 5,
+      "text": "Time-travel, sausage, and a snappsgumma 🕰️🌭🥃\n\nEating at Tranan is like crashing a 1930s dinner party - one where the acoustics were designed by someone who hated silence. It’s not that people are screaming, it’s just that the space seems engineered to bounce every clink, laugh, and knife-on-plate sound straight into your brain 🧠🔊. And weirdly... it kind of works. It’s loud, it’s chaotic, and it somehow makes the meatballs taste better.\n\nNow, the \"husmanskost\" (Swedish comfort food) is legit. But the isterband? That’s a revelation. A traditional, slightly sour smoked sausage made with pork, barley, and potatoes. It arrives looking rustic and unassuming, then casually blows your mind 🤯. Who knew fermented sausage could be this good?\n\nAnd then... the snappsgumma. No, not a singing lady with a tray (though we wouldn’t say no to that either). At Tranan, the snappsgumma is a tiny glass decanter 🧊🥃 nestled on a bed of crushed ice - just enough for one perfect shot of aquavit. Cold, sharp, and elegant. Like if a glacier got into the liquor business ❄️🍸.\n\nSo yes, it’s loud. Yes, your elbows will be close to your neighbor’s. But it’s also cozy, iconic, and proudly old-school in a way that feels rare and refreshing. Come for the isterband. Stay for the snappsgumma. Leave feeling like you’ve just had dinner in another century — and loved every minute of it. 🇸🇪❤️",
+      "date": "3 months ago",
+      "helpful": 189
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xoVGNrVTVXR0pvYUZobVltaDBOVXRQYUVwcVpXYxAB",
+      "author": "Peter Eisenberg",
+      "rating": 5,
+      "text": "Fantastic traditional Swedish food (Husmanskost)  in a stylish and warm venue. A real Stockholm classic, not to miss.",
+      "date": "a month ago",
+      "helpful": 94
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pKdWFIUnFhakZZTkV4UWRVOUJYMjFQVWxkMmFFRRAB",
+      "author": "mauro simonich",
+      "rating": 4,
+      "text": "Buon ristorante tipico. Prezzi in linea con qualità e standard svedesi. Ambiente gradevole ma si sta un po’ troppo stretti. Conviene prenotare. Servizio abbastanza gentile.",
+      "date": "4 days ago",
+      "helpful": 191
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21KYVFtVjNMVEJKYVRsUlNGSlVkbTFrZWpOMlZFRRAB",
+      "author": "Grigoris Z",
+      "rating": 5,
+      "text": "Probably the best dinner we had in Stockholm!\nRecommend if you wanna taste authentic Scandinavian food with a bit of French touch !",
+      "date": "a week ago",
+      "helpful": 95
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21weVYwTkRWbE42ZDFRNFgzWmlhMWsyZWpBNVlsRRAB",
+      "author": "Pia Samuelsson",
+      "rating": 5,
+      "text": "Pålitlig kvalitets krog härlig lunch med gammal vän 🌟🙏",
+      "date": "a week ago",
+      "helpful": 38
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pSUVNEZE9RbWxVU1VGSmJEZ3RlazlyZWtaeFRFRRAB",
+      "author": "Yolanda Parra",
+      "rating": 5,
+      "text": "Comimos muy bien!!!",
+      "date": "a week ago",
+      "helpful": 14
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT213d1JWQjVVMVk0VkVabVFuUXdPVWR2Vnkwd1VHYxAB",
+      "author": "WO_ MC_ES (Wolfl)",
+      "rating": 5,
+      "text": "Alles bedtens",
+      "date": "3 weeks ago",
+      "helpful": 262
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pNNU4wNUJWRGgzYlZGRWRFdGhNamwyVlZWWE5VRRAB",
+      "author": "Kani Karim",
+      "rating": 5,
+      "text": "Mycket trevlig personal, fantastisk atmosfär.",
+      "date": "4 weeks ago",
+      "helpful": 1
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xOTVQxbE5SVEp1VVZnMExVVnNOMVl3Y0ZWV1JGRRAB",
+      "author": "Elton Åström",
+      "rating": 4,
+      "text": "Mycket god mat. Tog fish n chips med väldigt krispig fisk och pommes. Trevlig personal även om vissa verkade smått ointresserade. Mysig miljö men ganska hög ljudnivå",
+      "date": "4 weeks ago",
+      "helpful": 45
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUMzMFk2Ny1nRRAB",
+      "author": "이유준",
+      "rating": 5,
+      "text": "회사 동료 추천으로 와이프와 점심 때 방문했습니다. 크로켓, 새우가들어간 토스트, 육회 타르타르, 튀긴 청어를 멋었습니다.\n스웨덴에서 먹었던 요리 중에서 가장 맛있는 음식이였다고 말할 수 있습니다. 가격도 스웨덴 물가를 생각할 때 적당한 편입니다.\n추천합니다!",
+      "date": "Edited 4 weeks ago",
+      "helpful": 29
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25GV00xUTNOMkZrZDNSc1YwTkZRM1pZU2xRNVdWRRAB",
+      "author": "Alina Aaltonen",
+      "rating": 5,
+      "text": "Been multiple times. The food and service have been impeccable each time.",
+      "date": "a month ago",
+      "helpful": 50
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25oUWRFdDJabTlmVmxVNWJ6WkplREEzYjJweVUwRRAB",
+      "author": "Anna Ro",
+      "rating": 5,
+      "text": "Super-leckeres essen, selten so gut gegessen",
+      "date": "a month ago",
+      "helpful": 8
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25SM05WTnpjRkpUTW1OTFVubG9kbFZITlZobE1HYxAB",
+      "author": "Marcel",
+      "rating": 4,
+      "text": "Good restaurant with lots of traditional Swedish meals.\nI had the Isterband.....tasteful",
+      "date": "a month ago",
+      "helpful": 23
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xvM1UySlVhMUF4V1hGclIzcHdla001Tmxwc1ZrRRAB",
+      "author": "Shahryar Khan",
+      "rating": 4,
+      "text": "Starters were excellent. Especially Burratta. My friend ordered herrings and was over the moon with the taste. My main course was fish and chips which was not good at all. Over fried and left a very sour taste in the mouth. My other friends were reasonably happy. Ambience was nice as this is an old restaurant with lot of character. However, was a bit too noisy to my liking.",
+      "date": "a month ago",
+      "helpful": 37
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2paNExWcDZhVXBZVUZaSlJ6TXdSbmxqVmtGVFEwRRAB",
+      "author": "Joanna Carab",
+      "rating": 4,
+      "text": "Their dishes have a good balance of flavours. I really recommend the meatballs, they are delicious!",
+      "date": "a month ago",
+      "helpful": 1064
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25obVJVZERXV1pJUWpoSE1GcE5SMjFtYzNnMlUwRRAB",
+      "author": "Nicolas Cairon",
+      "rating": 5,
+      "text": "The best köttbullar I've ever had!\nNote: it is not available on the menu, you need to ask them for it (I don't know why).",
+      "date": "a month ago",
+      "helpful": 43
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xoVGNrVTVXR0pvYUZobVltaDBOVXRQYUVwcVpXYxAB",
+      "author": "Peter Eisenberg",
+      "rating": 5,
+      "text": "Fantastic traditional Swedish food (Husmanskost)  in a stylish and warm venue. A real Stockholm classic, not to miss.",
+      "date": "a month ago",
+      "helpful": 94
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2sxSE5HOUpRa2MyYjJJMU9XWTFlVzFqVFVjdGJWRRAB",
+      "author": "Jaz",
+      "rating": 4,
+      "text": "Otroligt bra mat och service. Dock bullrigt",
+      "date": "2 months ago",
+      "helpful": 65
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21VeU1GbDJPVkptTm5KYWNYSTBUbUZKTWpjeWRsRRAB",
+      "author": "sop zyg",
+      "rating": 5,
+      "text": "Jolie brasserie où nous avons été très bien accueillis.  Les boulettes sont excellentes et la serveuse nous a proposé une alternative veggie aux œufs de poisson, une découverte intéressante! L'addition est restée raisonnable. Très bien pour une découverte de la cuisine suédoise.",
+      "date": "2 months ago",
+      "helpful": 28
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xvMlNFaE9hVW96TUdKYVMwTlFlVVJUTkVkelZHYxAB",
+      "author": "Victor Cedervall",
+      "rating": 4,
+      "text": "This is almost a landmark at the Stockholm restaurant scene and the food does not disappoint. High quality ”husmanskost” and some snazzier options too. A bit expensive but well worth a visit.",
+      "date": "2 months ago",
+      "helpful": 30
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pSQ05tdE9Za3hrTmtkd01sSlhNR1JtUVdwdmJuYxAB",
+      "author": "Marco M",
+      "rating": 5,
+      "text": "Si mangia benissimo. Locale storico",
+      "date": "2 months ago",
+      "helpful": 72
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tJMUxWOHRPRlZSY0RjNFV6bFFaVWhqZUZOa1pIYxAB",
+      "author": "Rita Kuçi",
+      "rating": 5,
+      "text": "Very nice place, I truly loved the service, everyone was very sweet and friendly. I had the steak tartare, it tasted very good, I just found it a bit heavy and couldn’t finish it. Otherwise I would say perfect place to have a good meal. If you want to sit outside I would recommend making a reservation as it was full when I went around 3-4pm",
+      "date": "2 months ago",
+      "helpful": 7
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xadWVUSXhUMEl3YWkwd1NHOVRRVEZNZDB3d2JGRRAB",
+      "author": "Barbara Schilcher",
+      "rating": 5,
+      "text": "Sehr freundlicher, bemühter Service der uns auch ohne Reservierung sofort das Gefühl gab, in einem gut gefüllten Restaurant, willkommen zu sein. Egal was uns serviert wurde, die Portionen waren großzügig und sehr lecker. Kostenlos gab es zu Beginn einen gut gefüllten Brotkorb mit gesalzener Butter sowie eine Karaffe Wasser. Wir hatten einen sehr entspannten, netten Abend im freundlichen Ambiente.",
+      "date": "2 months ago",
+      "helpful": 68
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xkck1FSTNRa1ZTVVdOQk5qRlFXRmhCUlZBNGEzYxAB",
+      "author": "Emily Tam",
+      "rating": 4,
+      "text": "A fantastic final meal in Stockholm with traditional Swedish dishes! My guest and I visited Tranan and tried a variety of dishes. Some standout dishes were:\n\nStarters (all great for sharing):\n- Matjes herring (WOW!!! the herring, with potatoes, sour cream, dill, brown butter, egg all in one bite, easily the best dish tonight)\n- Toast Skagen with lavaret roe (roe had a very subtle flavor)\n- Chanterelle toast (I am a huge mushroom fan so this dish was right up my alley)\n\nMains:\n- Swedish pork sausage, served with potatoes (eh, frankly not impressed. Nothing really stood out here)\n- Biff Rydberg (second favorite dish of the night!! Perfectly cooked steak in a tasty sauce/gravy served with horseradish and an egg yolk\n\nService: started really well until we got the check and the server got a bit aggressive about splitting the bill so that was quite a turn off at the end",
+      "date": "2 months ago",
+      "helpful": 6
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT20xTGIzUk9aV0Z2V1ZoblRtdFlVamQzWDBKNmIxRRAB",
+      "author": "Susann",
+      "rating": 1,
+      "text": "0 av 5 stjärnor. 0 av 5 stjärnor. Servitrisen röt till \"Va sa du!?\" när vi har betalat och börjar röra oss ut. Obehagligt, kände mig hotad och var tyst hela vägen ut av rädsla då servitrisen var bra mycket större än mig. Beställer varsin huvudrätt men ena rätten innehåller allergener som de inte talat om för oss TROTS att vi påtalat detta vid fördrinken. Vi beställer in en ny huvudrätt till en av oss och servitören bråkar om att vi inte ens ska få lämna tillbaka kycklingen men tillslut efter flera minuters diskussion, vilket börjar bli pinsamt då andra gäser också börjar undra vad det är trågan om, får bort rätten från bordet. Vi får sedan notan - där samtliga rätter är uppskriva och 2 personer ska betala för 3 huvudrätter. Det kan bli fel ibland och det är okej men det minsta en restaurang som denna kan göra är att visa professionalism och värna om sina gäster.",
+      "date": "2 months ago",
+      "helpful": 5
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2twaVJsVmxkWGRVTWpCbE5HNTZObkZzVG1ZeWNGRRAB",
+      "author": "Tiara Lindgren",
+      "rating": 1,
+      "text": "Jag är väldigt besviken på vårt senaste besök. Vi fick in en kyckling som såg ut som en BEBIS – så liten att jag faktiskt blev rädd och tappade aptiten helt. Det kändes absurt att kalla det en portion. När vi sa till tog personalen visserligen tillbaka maten, men vi fick ändå betala för TRE portioner(!). Helt orimligt.\n\nGnocchin var dessutom dränkt i citron, trots att citron inte ens stod med på menyn. Och såsen smakade bränt – inget av det kändes fräscht eller genomtänkt.\n\nAtt behöva betala fullt pris för något vi inte ens kunde äta är under all kritik. Tyvärr var det här en riktigt dålig upplevelse, och rekommenderas inte.",
+      "date": "2 months ago",
+      "helpful": 1
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21wTGVFMXFhbGRVVDFkRFgwWXRSMmxKYUdOdFMwRRAB",
+      "author": "Andreas Bergman",
+      "rating": 3,
+      "text": "Helt ok mat även om utbudet på menyn var lite tråkigt. Servicen var tyvärr långsam och inte särskilt uppmärksam. Ok, ställe men faktiskt inte så mycket mer.",
+      "date": "2 months ago",
+      "helpful": 20
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xkMVRGWnlhMkpIV25CMmEwcFdjMHd5ZUdWSFEzYxAB",
+      "author": "J.F. Sebastian",
+      "rating": 5,
+      "text": "Time-travel, sausage, and a snappsgumma 🕰️🌭🥃\n\nEating at Tranan is like crashing a 1930s dinner party - one where the acoustics were designed by someone who hated silence. It’s not that people are screaming, it’s just that the space seems engineered to bounce every clink, laugh, and knife-on-plate sound straight into your brain 🧠🔊. And weirdly... it kind of works. It’s loud, it’s chaotic, and it somehow makes the meatballs taste better.\n\nNow, the \"husmanskost\" (Swedish comfort food) is legit. But the isterband? That’s a revelation. A traditional, slightly sour smoked sausage made with pork, barley, and potatoes. It arrives looking rustic and unassuming, then casually blows your mind 🤯. Who knew fermented sausage could be this good?\n\nAnd then... the snappsgumma. No, not a singing lady with a tray (though we wouldn’t say no to that either). At Tranan, the snappsgumma is a tiny glass decanter 🧊🥃 nestled on a bed of crushed ice - just enough for one perfect shot of aquavit. Cold, sharp, and elegant. Like if a glacier got into the liquor business ❄️🍸.\n\nSo yes, it’s loud. Yes, your elbows will be close to your neighbor’s. But it’s also cozy, iconic, and proudly old-school in a way that feels rare and refreshing. Come for the isterband. Stay for the snappsgumma. Leave feeling like you’ve just had dinner in another century — and loved every minute of it. 🇸🇪❤️",
+      "date": "3 months ago",
+      "helpful": 189
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnTURvNmJyNENREAE",
+      "author": "Stina",
+      "rating": 4,
+      "text": "Wallenbergare, välagad perfekt mos och kombo med klassiska tillbehör som ärtor och syrliga lingon!",
+      "date": "Edited 3 months ago",
+      "helpful": 42
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSURWb09lRVpBEAE",
+      "author": "Kate S",
+      "rating": 1,
+      "text": "Food below average, not fresh and under seasoned, small quantities and overpriced: Service abhorrent.\n\nNot baby/kid friendly, no changing table in the bathrooms, need to chain stroller to a pipe outside. Bathrooms are downstairs in the basement and it was a mess, pitch black dark and with tripping hazards all over. Cleanliness questionable.",
+      "date": "Edited 3 months ago",
+      "helpful": 45
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21oSVZFazJkbFZKZVRJNU1XNDVRa1ZPYVZwcGRtYxAB",
+      "author": "Mal H",
+      "rating": 2,
+      "text": "Tyvärr inte nöjda med vår upplevelse. Maten var inte god, många av oss som inte åt upp. Skulle inte besöka denna restaurang igen. Hade hört mycket bra om den och att det är en anrik restaurang, men kanske har ett ägarbyte påverkat kvalitén.",
+      "date": "4 months ago",
+      "helpful": 1
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT20xMll6TjBVblJDVVhKMlFVcHdWa3hMZW10RWEyYxAB",
+      "author": "W",
+      "rating": 1,
+      "text": "Tyvärr otroligt otrevlig hovmästare utomhus. Noll servicekänsla, nedlåtande och avbröt. Dessutom är maten ej värd pengarna, för salt och smaklös.",
+      "date": "4 months ago",
+      "helpful": 15
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VPaTd5N3lYOU5XWlRBEAE",
+      "author": "Frank Zhu",
+      "rating": 5,
+      "text": "First time enjoying food here.Highly recommend!",
+      "date": "5 months ago",
+      "helpful": 371
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VON04yX3Z4aW8tWEV3EAE",
+      "author": "Angelica Kaufman",
+      "rating": 2,
+      "text": "Was REALLY excited to try this place- I want to start out by saying we never got to taste the food (so for that a one star can’t be possible). We visited 2 days ago. Was sat by the waitress/hostess at a table that had trash on the seat. So in our minds we’re immediately thinking gross, this place doesn’t have it together. Next, we notice we only have one set up. Which is okay for a little while (but eventually we end up grabbing it from the table next to us) funny how this finally grabs the waitress’ attention. She comes over and grabs it out of our hands and then tells us “you wait”. So at this point it’s uncomfortable. We leave. THEN she runs after us through the restaurant with the trash that was at that table telling us that it’s ours. Shocked was an understatement.",
+      "date": "5 months ago",
+      "helpful": 51
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VMS1lsWnlHdTZtRGxBRRAB",
+      "author": "Michael Bingmert",
+      "rating": 2,
+      "text": "Riktigt tråkig servitris fick vi till bordet. Maten var ok, lite simmigt fet Wallenbergare där det skirade smöret nog puttrat lite för länge någonstans. Moset var lite smaklöst och åt puréhållet. Fortfarande gott men hade förväntat mig mer.\n\nFatölen, traditionsenligt indelat i liten / stor, kommer nedkrympt till 26 och 35 cl men kostar som dyra \"normala\". Shrinkflation, som driver upp vanlig öl till runt 300:-/litern.\n\nHygglig mat kan man få på många ställen, dyrare öl på några få, hit behöver man verkligen inte gå.",
+      "date": "5 months ago",
+      "helpful": 185
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VPZUY1dVN2MzZtdzhBRRAB",
+      "author": "Eric Stenbom",
+      "rating": 5,
+      "text": "Hey, I'm not a food critic, so take my review for what it's worth.  Loved this place!  Brought some friends, and we got the secret meatballs – incredible!  Great red wine too.  Apparently Will Ferrell's a regular, if that's your thing.",
+      "date": "5 months ago",
+      "helpful": 10
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VPN0FtdG1wbmRyZFJREAE",
+      "author": "Nicolas O",
+      "rating": 5,
+      "text": "Amazing meatballs (not on the menu but ask for them!)",
+      "date": "5 months ago",
+      "helpful": 81
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJYmZ1c3J4XzdUYUN3EAE",
+      "author": "Anson Chin",
+      "rating": 4,
+      "text": "同事推薦，他們說這是本城最好吃的meatball\n份量大，味道也確實是不錯，口感比較扎實的那種肉球，但我覺得有點太鹹了，這間只能排第二或第三（連續四天吃meatball, 科學化對標）\n\n餐廳氣氛和裝潢我給滿分。很復古的小酒館。\n前菜的大蝦蠻好吃的。啤酒也好喝。",
+      "date": "5 months ago",
+      "helpful": 115
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VQX0VrdFBfanRYSE1REAE",
+      "author": "O FS",
+      "rating": 5,
+      "text": "Brasserie un peu classe pour les locaux. Equipe très sympa. Cuisine traditionnelle, très bonne. cadre très joli.",
+      "date": "5 months ago",
+      "helpful": 26
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VQR3RoTWJYNExIbGxnRRAB",
+      "author": "Monica Gambaro",
+      "rating": 5,
+      "text": "Ristorante di cucina svedese. Abbiamo mangiato in 4 per cena e abbiamo speso circa 1960 corone … ed eravamo tanto sazi che non abbiamo preso il dolce.",
+      "date": "5 months ago",
+      "helpful": 86
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnTUN3Nk9xM2ZnEAE",
+      "author": "Julian Sinclair Nilson",
+      "rating": 5,
+      "text": "Bra mat bra personal, skulle kunna behöva en uppfräschning av toaletterna, men ger ändå en bra diff på atmosfären",
+      "date": "Edited 5 months ago",
+      "helpful": 1
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTURvelpiTTRBRRAB",
+      "author": "Clayton Neill",
+      "rating": 1,
+      "text": "Just sat down at this restaurant. Got welcomed and asked what we wanted to drink. Then.... nothing... after 20 minutes of waiting, we got up and left. Not even busy. Hopeless service!",
+      "date": "6 months ago",
+      "helpful": 22
+    }
+  ],
+  "scrapedAt": "2025-10-29T19:34:13.830Z",
+  "source": "google_maps_scraper"
+}

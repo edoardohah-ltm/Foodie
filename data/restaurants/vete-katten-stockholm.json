@@ -1,0 +1,362 @@
+{
+  "restaurant": {
+    "id": "ChIJCSWNMWedX0YR52I_TTl8Pv8",
+    "name": "Vete-Katten",
+    "rating": 4.4,
+    "totalReviews": 7616,
+    "address": "Kungsgatan 55, 111 22 Stockholm",
+    "category": "Cafe",
+    "coordinates": {
+      "latitude": 59.334106,
+      "longitude": 18.0583098
+    }
+  },
+  "ai": {
+    "summary": "Vete-Katten keeps getting praised for fish dishes in recent reviews. Expect flavor‑forward dishes, warm, attentive staff, and a relaxed, stylish setting. Room feel: bustling energy · classic, historic feel · bar/counter by the open kitchen. Heads‑up: queues or slower pacing at peak hours; a busier, noisier room at times; prices that can feel high; generous portions that help value. Occasional feedback calls out tight seating when busy and long waits at peak times. Great when coffee quality matters as much as brunch.",
+    "positiveKeywords": [
+      "excellent coffee & pastries",
+      "great food",
+      "cozy, stylish atmosphere",
+      "generous portions, good value",
+      "warm, attentive service"
+    ],
+    "negativeKeywords": [
+      "busy and noisy at times",
+      "queues / slower service at peak",
+      "can feel pricey",
+      "some inconsistency in dishes"
+    ],
+    "negativeDetails": [
+      "tight seating when busy",
+      "long waits at peak times",
+      "service can feel unfriendly"
+    ],
+    "keyLines": [
+      "I was told that one cannot visit Sweden without experiencing good fika, and that Vete-Katten was the place to go to try authentic Swedish fika.",
+      "Very charming place with good coffee and wide variety of cakes and pastries.",
+      "Service was lovely, just like the atmosphere inside the restaurant.",
+      "The coffee was a bit strong, but the desserts were delicious.",
+      "🌿 I sat in the outdoor garden seating, and the atmosphere was wonderful.",
+      "A pleasant bakery that is worth the hype.",
+      "Absolutely divine - soft, perfectly spiced, with just the right amount of sweetness.",
+      "The cinnamon fika had a nice traditional taste and even reminded me of Persian recipes (though I still think the Iranian ones are a bit better 😊)."
+    ],
+    "avgRatingFromReviews": 4.435897435897436
+  },
+  "reviews": [
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2twRmVXRmxRVVZ3YmtwaU1WOVNkRVJDVFRCTVRsRRAB",
+      "author": "Isobel Tan",
+      "rating": 5,
+      "text": "I was told that one cannot visit Sweden without experiencing good fika, and that Vete-Katten was the place to go to try authentic Swedish fika.\n\nSo of course, this is where we had to go to, and given how busy this cafe was, particularly with the locals, and how many people continued to stream in during our visit, clearly a lot of people agree.\n\nWe got the most traditional desserts, the Princess cake and the Budapest, and I also got the open-faced shrimp toast, as well as coffee.\n\nThe food was amazing. The cakes are made with fresh cream, and I appreciated how the sweetness of the fresh cream and marzipan in the Princess cake contrasted with the tartness of the berry compote. But I adored the Budapest and the nuttiness of the hazelnuts amidst the fresh cream. The shrimp toast comprised a generous portion of fresh shrimp cocktail, a whole boiled egg and vegetables on bread. It was delicious as well.\n\nCoffee was definitely one of the better ones we’ve had here as well.\n\nService-wise, you queue to order at counter and collect your food and coffee when ready. But it’s fast and efficient and I really can’t complain.\n\nThis is definitely a place I would recommend for the quintessential Swedish fika experience.",
+      "date": "Edited a month ago",
+      "helpful": 228
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2t0UVNHOVhRWGxRVFVaeFZ6RkpNR1J1TkRGeFMzYxAB",
+      "author": "Julia Iskra",
+      "rating": 5,
+      "text": "Not many cafes open at 9:00 on Sundays, and luckily this is one of them. Very charming place with good coffee and wide variety of cakes and pastries. If you are not into sweets there are also sandwiches. Cappuccino and Princess cake = 118 SEK",
+      "date": "a week ago",
+      "helpful": 192
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xaWGVHVXpSVU41VEdOMGFsZFFWMHQwVlUxSmQwRRAB",
+      "author": "Karen Liu",
+      "rating": 5,
+      "text": "Lovely bakery chain in the city of Stockholm. Service was lovely, just like the atmosphere inside the restaurant. There was AMPLE seating inside the cutely-decorated interior. We ordered two desserts, and both of them tasted delicious. The raspberry custard bun especially exceeded our expectations, it was soft and lightly sweet, with a hint of raspberry throughout. The chocolate cake was light with the chocolate mousse, and not too rich.\n\nMy one note would be that there can be a long line for the bathrooms as there’s only two stalls in total. Other than that, we had an amazing experience dining here in the morning, before we got to the rest of our plans for the day.",
+      "date": "3 months ago",
+      "helpful": 179
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pCYWJtNW5XSFE0Um1sRmNETm9NMTlMU1dWNFJYYxAB",
+      "author": "Gülhan Karahasanoğlu",
+      "rating": 5,
+      "text": "I think it's Stockholm's most popular and touristy cafe. The coffee was a bit strong, but the desserts were delicious. The atmosphere is beautifully designed. It's a great place to relax while exploring the heart of the city.",
+      "date": "4 weeks ago",
+      "helpful": 67
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21sa05GbElSWEp5TTJsS05uSlZiRk4xT0RGaWJHYxAB",
+      "author": "Abdullah Alsunaidi",
+      "rating": 4,
+      "text": "✨ The place is beautiful with a unique historical touch.\n🌿 I sat in the outdoor garden seating, and the atmosphere was wonderful.\n🥪 I ordered a cheese sandwich, and the bread was very delicious.\n🍓 I tried the strawberry cinnamon roll, and it was tasty.\n☕ The coffee came with free refills.",
+      "date": "2 months ago",
+      "helpful": 96
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pCcFJVcE5VWE53VVZaMlgyVjRNbXR5VG5VMmFIYxAB",
+      "author": "Pui Yu Chan",
+      "rating": 5,
+      "text": "A pleasant bakery that is worth the hype. This patisserie offers a range of pastries, ranging from bread to cakes. The Princess Cake is particularly popular, and I could see why. It tasted refreshing and moderately sweet. The drinks were not bad, either.",
+      "date": "2 months ago",
+      "helpful": 140
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2w4MU5sVnlXWFJCWDJKSlNVWXlhaTFzWDFrd1JYYxAB",
+      "author": "Kasia Prus",
+      "rating": 5,
+      "text": "Absolutely divine - soft, perfectly spiced, with just the right amount of sweetness. I’ve tried a lot of cinnamon buns in different places, but honestly? Nothing compares to these. The flavor, the texture, the freshness… just unbeatable. If you’re in town and only have one pastry to try, make it this one. Total cinnamon bun supremacy.",
+      "date": "3 months ago",
+      "helpful": 86
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21ZM1puTXhNV3RuUkU1TlptRktNbWx3ZDBsWWJrRRAB",
+      "author": "Mostafa Adibian",
+      "rating": 5,
+      "text": "Really enjoyed the visit! The cinnamon fika had a nice traditional taste and even reminded me of Persian recipes (though I still think the Iranian ones are a bit better 😊). Still, it’s a lovely spot and definitely worth checking out.",
+      "date": "2 months ago",
+      "helpful": 6
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tJeloySkdRa2RNVjFjelNVNUJVazlmTVZwMGVXYxAB",
+      "author": "Aslıhan Şeremet",
+      "rating": 5,
+      "text": "Herşey çok lezzetli👌",
+      "date": "a day ago",
+      "helpful": 48
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21KTFZsRmpSVkkxWmpaR2RsaElXREZIUlZOdmJGRRAB",
+      "author": "Laila R.Sornkarn",
+      "rating": 3,
+      "text": "We especially came to this branch because of the reviews and kind of disappointment.. Place is crowd but that's ok, cake tastes fine.. which they have many branches.. but service absolutely nothing.. as there is no service and the counter staffs are not very welcome.. always angry face or busy.. seem like they are not in the mood to work.. or because it was a busy day, so all of them are not really appreciated the visitors",
+      "date": "4 days ago",
+      "helpful": 20
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2s1NFJVTXljbkZzWTFkMlptb3lUbkJ2YlRKS1ZIYxAB",
+      "author": "Jasmin",
+      "rating": 4,
+      "text": "Besökte fiket med en väninna.\nBra utbud av bakelser och gott om platser!\nKan varmt rekommendera deras höstbulle som hade inbakade äppelbitar och var fylld med vaniljkräm, otrolig! ”Muskovadobullen” var däremot en besvikelse, torr och tråkig tyvärr! Oklart om andra bakelser är densamma varför jag sänker betyget.",
+      "date": "4 days ago",
+      "helpful": 4
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pOTFIxSlJhRkpmVVc5bVNVSjNOVGRuYkdJMU0yYxAB",
+      "author": "Philip Grewin",
+      "rating": 5,
+      "text": "Vi köpte med en chockladtårta för en kollegas födelsedag och nästan alla av oss var överens om att det var den bästa chockladtårtan vi nånsin smakat!",
+      "date": "4 days ago",
+      "helpful": 157
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSURHNG96dUl3EAE",
+      "author": "Ulrika Mattsson",
+      "rating": 5,
+      "text": "Bästa fiket!!!\nÄlskar inhusmiljön, utbudet på fika och frukostbröd.",
+      "date": "Edited a week ago",
+      "helpful": 18
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xSYVYyOUpVVGxwTm1wak5rWjVaRzVXYzBRemNXYxAB",
+      "author": "Rui Antunes",
+      "rating": 5,
+      "text": "Classical café with almost 100 years!\nReally good place for Fika (mid-afternoon coffee break with pastry and conversation with friends), a true Swedish ritual.\nPrices are a bit higher than other good places, but the quality and atmosphere are truly worth it!",
+      "date": "a week ago",
+      "helpful": 49
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2t0UVNHOVhRWGxRVFVaeFZ6RkpNR1J1TkRGeFMzYxAB",
+      "author": "Julia Iskra",
+      "rating": 5,
+      "text": "Not many cafes open at 9:00 on Sundays, and luckily this is one of them. Very charming place with good coffee and wide variety of cakes and pastries. If you are not into sweets there are also sandwiches. Cappuccino and Princess cake = 118 SEK",
+      "date": "a week ago",
+      "helpful": 192
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2s5a1dGQjFTMWR1WXpsMFpVUkxZVkIzWmpCbFFXYxAB",
+      "author": "Pongsarun Phumtip",
+      "rating": 5,
+      "text": "English Review:\nVete-Katten is a classic bakery in Stockholm with a wide variety of pastries and sweets. The flavors are well-balanced and not overly sweet, which I really liked. The place was quite crowded, so I ordered my cake to go and enjoyed it in my room. The cake I chose had a nice light texture with a slightly tangy fruit layer at the bottom — refreshing and delicious without being too rich. Definitely worth a visit if you love traditional European-style desserts.\n\nรีวิวภาษาไทย:\nVete-Katten เป็นร้านขนมเบเกอรี่เก่าแก่ในสต๊อกโฮม ขนมมีให้เลือกหลากหลายมาก รสชาติไม่หวานจัด อร่อยกำลังดี วันที่ไปคนเยอะมากเลยสั่งกลับมากินที่ห้องแทน เค้กที่เลือกมีชั้นล่างเป็นรสเปรี้ยวๆนิดๆ ตัดกับครีมหวานอ่อนๆ เข้ากันดีมาก กินแล้วสดชื่น ไม่เลี่ยนเลยครับ เป็นร้านที่คอขนมยุโรปไม่ควรพลาดเลย 🍰✨",
+      "date": "a week ago",
+      "helpful": 168
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pKd01HMXJiVU5VUTBaT1UzSm5NVUpXWW1Sb01rRRAB",
+      "author": "Stefan Seat",
+      "rating": 4,
+      "text": "Very popular place, lots of locals but for me a bit too crowded as people sit next to you literally.",
+      "date": "a week ago",
+      "helpful": 212
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tzME5tVlViV00wZWpaeWJrUjFhWHBCZVhaM1kwRRAB",
+      "author": "Paul Tyetrovak",
+      "rating": 3,
+      "text": "Viszonylag forgalmas hely, emiatt eléggé túlterhelt személyzet és lassú kiszolgálás.\nA pékáruk és az italok erős közepes minőségűek, de ehhez képest bőven túlárazottak.",
+      "date": "a week ago",
+      "helpful": 215
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2t4S2RrZFVjRWh0VUdaSFFtZE1MV3A0U1Vac2MzYxAB",
+      "author": "Andrew Tanasaleh",
+      "rating": 4,
+      "text": "The cakes were great. The place could get very crowded though.",
+      "date": "a week ago",
+      "helpful": 13
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2s1NlMxRk9PVEZMTWxwcVJEZHpNMVU1YTNOUFUwRRAB",
+      "author": "Şeyda Kaya",
+      "rating": 5,
+      "text": "Vete-Katten fika yapmaktan en keyif aldığım yer oldu. Kahvesi güzeldi ve bir kere kahve alınca, ortada bulunan tezgahtan tekrar alabiliyorsunuz. Yine aynı yerden suyunuzu da alabiliyorsunuz. Prinsesstårta ve kanelbulle deneyimledik ve çok memnun kaldık. Soğuk Stockholm gününde herkesin sohbet eşliğinde fika yaptığı sıcak bir ortama sahip. Ayrıca yerlilerin de fazlasıyla tercih ettiği bir mekan.",
+      "date": "2 weeks ago",
+      "helpful": 14
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tGQk1IaHRkSGxtTWpKTmExbHliM2t4UWpoQlpXYxAB",
+      "author": "özgür",
+      "rating": 5,
+      "text": "Hava soğuk ise uber ile gelin. Çok güzel mekan çalışanlar çok iyiler...\nSandviçler güzel fotoğrafını çekmeyi unuttum yedim. Tatlılar çok iyi",
+      "date": "2 weeks ago",
+      "helpful": 18
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2taQ1ZtVTJjMkp5UkdkM05tSjZWMEZmZG1oWVFuYxAB",
+      "author": "YAĞIZ BOZKURT",
+      "rating": 5,
+      "text": "Tesadüfen önünden geçerken denk geldiğimiz 3 günlük Stockholm seyahatimizde üç defa gittiğimiz bir mekan. Otelimizin yakınında olması bizim açımızdan çok iyi oldu. Sandviç çeşitlerini, tatlılarını ve kahvelerini deneyimledik ve çoğundan memnun ayrıldık. Kahve çekirdekleri çok yoğun ve dengeli. Bir kahve aldıktan sonra orta noktadaki alandan tekrardan filtre kahve alabiliyorsunuz, ayrıca bu alanda su da ücretsiz. İçerde Stockholm yerlilerini bolca görebilirsiniz. Mekan İsveç kahve kültürünü tam anlamıyla yansıtan sıcak bir mekan. Bir daha gelsem bir daha tercih ederim. İsveç ' in soğuk Sonbaharında içimizi ısıtan bir yer oldu Vete- Katten 🇸🇪🤍",
+      "date": "2 weeks ago",
+      "helpful": 31
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2toWWRrOHhTazlVTkVwS2NtUlNOa2RDU1U1b1ozYxAB",
+      "author": "DM M",
+      "rating": 5,
+      "text": "여기 디저트 다양하고 진짜 맛있어요. 부다페스트롤케익, 프린세스케익이 가장 맛있었어요. 특히 프린세스 케익은 스웨덴의 대표 디저트라 꼭 먹어보는거 추천해요. 근데 전반적으로 좀 많이 달긴 해서 하나 사서 천천히 나눠드세요.\n\n커피는 블랙커피 뿐이긴 한데, 한번 사면 계속 무한리필로 퍼먹을 수 있습니다. 자리가 넓고 사람도 많아서 앉아서 오래 얘기하면서 시간보내기도 좋아요.",
+      "date": "2 weeks ago",
+      "helpful": 268
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21GbGVIaHhTMmRhY2xVNWIwRkNRVEp5YlcxV2JXYxAB",
+      "author": "JamManBo",
+      "rating": 5,
+      "text": "내부 야외도 있어요\n케익 굿",
+      "date": "3 weeks ago",
+      "helpful": 143
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xwQlUxTmpkV3N4T0VkdE0yMHpUbVpoTUhGcE9WRRAB",
+      "author": "Lars Thorsell",
+      "rating": 2,
+      "text": "Kvalitén på bakverken har sjunkit tydligt på senare år - och motsvarar ofta inte längre priset. Nyss köpte jag en chokladbiskvi som i botten var gammal och torr. Gången före det köpte jag en toscabulle som var torr och smulig som en flera dagar gammal bulle. Vetekatten har blivit en vanlig kedja med stordrift - och lever nu mer på sitt gamla rykte.",
+      "date": "3 weeks ago",
+      "helpful": 2
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pRdGRXbG1lQzEyVld4cVVqVTBibWhXTTNFeFVXYxAB",
+      "author": "Parichatน D",
+      "rating": 1,
+      "text": "Rasism personal, jag gick in och stått i kön, men en kvinna som var personal ville inte ta emot mig istället att vända sig till två svenska kvinnor. Jag ropade att jag stått i kön och personal visste från början att jag där länge sen. Sedan hade jag valt att köpt en tårta, den kostade 380 kr men när jag skulle betala den kostade extra till 430kr. Och jag fick inte kasse till en stor tårta lådan heller.",
+      "date": "3 weeks ago",
+      "helpful": 1
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUM5ajlpU1hREAE",
+      "author": "Sophia Gebhardt",
+      "rating": 5,
+      "text": "Glutenfreie Sandwiches und Kuchen erhältlich. Achtung: Kontamination nicht ausgeschlossen. Für Zöliakie nicht geeignet.",
+      "date": "Edited 3 weeks ago",
+      "helpful": 4
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2poNWNEVk9hVTVWWTJoU1JsUTJUVGhMV1RaSlMzYxAB",
+      "author": "Harriet L",
+      "rating": 5,
+      "text": "Delicious Princess cake",
+      "date": "3 weeks ago",
+      "helpful": 35
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pkZmFURXRZMUpwV2xwVFNETkpTbGR6U0hKaUxWRRAB",
+      "author": "Johan Hörman",
+      "rating": 5,
+      "text": "Ett Mecka för den som vill känna en traditionell fikamiljö. Tog en kopp kaffe efter lunchen och uppskattar det generösa sätt som man hämtar och fyller sin kopp. Det går även att välja olika miljöer att njuta av sin kopp. Snabb, effektiv och trevlig service. Kommer gärna tillbaka.",
+      "date": "3 weeks ago",
+      "helpful": 538
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xKM1dXNDFTRXh4TlZKc1JsOWpTRGMzVTFwa1FYYxAB",
+      "author": "Angel X",
+      "rating": 2,
+      "text": "Very bad hot chocolate - so sweet and watery without chocolate taste at all, even worse than the free hot chocolate from my company’s coffee machine… princess cake is average too. Not worth the hype.",
+      "date": "3 weeks ago",
+      "helpful": 27
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSURraFlTQTRBRRAB",
+      "author": "Anders Lundin",
+      "rating": 5,
+      "text": "Mycket gott till fikat men också dyrt.\nFantastiska gamla fina lokaler, en gedigen svensk fika!",
+      "date": "Edited 3 weeks ago",
+      "helpful": 82
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tSWlZFUTBjRWhzTjFwa1NtZHphekptVVVOUFJYYxAB",
+      "author": "Laura",
+      "rating": 5,
+      "text": "The breakfast dreams are made of!",
+      "date": "3 weeks ago",
+      "helpful": 87
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pkRVEzRnBOakpoZFVrM2VteENhbXhzYjIxeFIxRRAB",
+      "author": "Frades",
+      "rating": 5,
+      "text": "Apesar de cheio o atendimento foi rápido.\nComemos a famosa torta da princesa! É muito boa, bem leve e sem sabor excessivo de açúcar...\nVale lembrar que o café é água da casa free.",
+      "date": "3 weeks ago",
+      "helpful": 26
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pNemVUTmZZMWhDUTFkS09VZE1ibGhRVFdFM1FXYxAB",
+      "author": "Sh S",
+      "rating": 5,
+      "text": "The cake was absolutely perfect - soft, delicate, and honestly the best you can imagine. The café is always lively and crowded, which only shows how popular it is among both locals and tourists. A must-visit spot in Stockholm to enjoy a proper Swedish fika experience.",
+      "date": "3 weeks ago",
+      "helpful": 13
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pCYWJtNW5XSFE0Um1sRmNETm9NMTlMU1dWNFJYYxAB",
+      "author": "Gülhan Karahasanoğlu",
+      "rating": 5,
+      "text": "I think it's Stockholm's most popular and touristy cafe. The coffee was a bit strong, but the desserts were delicious. The atmosphere is beautifully designed. It's a great place to relax while exploring the heart of the city.",
+      "date": "4 weeks ago",
+      "helpful": 67
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2psb00zQXlXRVJ5YmpsVU5FSm5kbTV4TlhkVFEzYxAB",
+      "author": "Elin",
+      "rating": 3,
+      "text": "Kvalitetsfika men tyvärr inte så engagerad personal. Ofta högar med disk på borden som står kvar länge. Känns slitet mer än anrikt.",
+      "date": "4 weeks ago",
+      "helpful": 19
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pjeFNXUm9lRU5QTmxSWGQxb3plVXR4V1UxTmRVRRAB",
+      "author": "Yukiko Takeshita",
+      "rating": 5,
+      "text": "スウェーデン人の友人にもおすすめされたカフェ☕️Fikaを堪能したいなら是非とのことで行ってみましたが、ケーキもシナモンロールも絶品でした✨\nプリンセスケーキというスウェーデンで誕生日や祝祭時に食べられるケーキは、ふわふわしたスポンジとカスタードクリームが絶妙で、クリームも甘すぎずコーヒーとも合うのでおすすめです！\n日本人の口にもとっても合うと思います◎\nシナモンロールも生地がしっかりしていて、シナモンもキツすぎずザラメとの相性も良くとても美味しかったです！またスウェーデンに来ることがあれば寄りたいです。",
+      "date": "4 weeks ago",
+      "helpful": 5
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25KME56QkxTWFJqYkhCMmRHNVdkREp3ZWpKbWRWRRAB",
+      "author": "Laura Peksoy",
+      "rating": 5,
+      "text": "Das Gepäck war sehr lecker und die Kellner alle sehr nett, absolute Empfehlung.",
+      "date": "a month ago",
+      "helpful": 5
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25Bek5IUTRhMm96Y0dkaGNuVlhWMUZ5UVdKSGNYYxAB",
+      "author": "Lee Yoo",
+      "rating": 3,
+      "text": "The cakes and coffee were very good, but the staff’s attitude felt impatient — maybe because there were too many customers and they seemed exhausted. We also bought some pastries to take away, and in one of the savory puff pastry twist we found a hair baked inside the pastry. That was quite off-putting and disappointing in terms of quality...",
+      "date": "a month ago",
+      "helpful": 23
+    }
+  ],
+  "scrapedAt": "2025-10-29T18:28:52.289Z",
+  "source": "google_maps_scraper"
+}

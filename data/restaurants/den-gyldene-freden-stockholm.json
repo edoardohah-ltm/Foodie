@@ -1,0 +1,311 @@
+{
+  "restaurant": {
+    "id": "ChIJo2D60OJ3X0YRpSgBrukx24o",
+    "name": "Den Gyldene Freden",
+    "rating": 4.3,
+    "totalReviews": 1673,
+    "address": "Österlånggatan 51, 111 31 Stockholm",
+    "category": "Swedish restaurant",
+    "coordinates": {
+      "latitude": 59.3231727,
+      "longitude": 18.0737898
+    }
+  },
+  "ai": {
+    "summary": "Den Gyldene Freden keeps getting praised for meatballs, fish dishes, pancakes in recent reviews. Expect flavor‑forward dishes, warm, attentive staff, and a relaxed, stylish setting. Room feel: expect a queue at peak · classic, historic feel · loud acoustics. Worth noting: queues or slower pacing at peak hours; a busier, noisier room at times; generous portions that help value. A few reviews specifically mention loud room/acoustics. Great when coffee quality matters as much as brunch.",
+    "positiveKeywords": [
+      "great food",
+      "cozy, stylish atmosphere",
+      "standout signature dishes",
+      "warm, attentive service",
+      "excellent coffee & pastries",
+      "generous portions, good value"
+    ],
+    "negativeKeywords": [
+      "queues / slower service at peak",
+      "busy and noisy at times"
+    ],
+    "negativeDetails": [
+      "loud room/acoustics"
+    ],
+    "keyLines": [
+      "Awesome food, but it’s all about the experience and the service which is impeccable",
+      "The food was incredible, very fresh and flavorful.",
+      "Vegetarian options clearly marked on the menu.",
+      "Every dish was spectacular and the service was amazing.",
+      "The best food we have had since coming to Europe.",
+      "The service is a little on the slow side as there are only two waiters.",
+      "We each had the traditional meal of Swedish meatballs with lingonberries and mashed potatoes.",
+      "This is the oldest restaurant in Stockholm."
+    ],
+    "avgRatingFromReviews": 4.212121212121212
+  },
+  "reviews": [
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pod1ZGbEZNbmcxTmsxUFpuWjBOSFZPVmtOcVNuYxAB",
+      "author": "Bennet Simonton",
+      "rating": 5,
+      "text": "What an experience. The restaurant dates back to like 1722 and have 3 floors, the deeper you go the more magical the place is. So if they take you to the basement that’s a good thing. Awesome food, but it’s all about the experience and the service which is impeccable",
+      "date": "a week ago",
+      "helpful": 63
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tKQ1JVMDRRWFpUYjBGdFZGRmZYMVkxYjJWd1RWRRAB",
+      "author": "Christine Villarreal",
+      "rating": 5,
+      "text": "We came in for lunch, no reservation and were fortunate to get a table right away. The hostess did say it was better to have a reservation, the space is quite limited. The food was incredible, very fresh and flavorful. Great atmosphere. I would come here again.  We had the toast skagen and meatballs and strawberry dessert, all delicious.",
+      "date": "2 months ago",
+      "helpful": 29
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25OTE5tdzBTVEJIUm1KcGVsTlBUemxpY3kxNGFHYxAB",
+      "author": "J W",
+      "rating": 5,
+      "text": "Good Swedish food. Vegetarian options clearly marked on the menu. The 3-course menu was adjusted for gluten-free without a problem. The downstairs vaulted cellar was romantic and historic but the upstairs seemed to have a bit more character, so we finished the evening upstairs at the bar. The bartenders could tell us about the different akvavits and the flavor profiles. Great selection and variety of snaps. They have their own draft beer and an in-house akvavit too.",
+      "date": "Edited 4 months ago",
+      "helpful": 25
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21oVWFsUlBjbkJhY2poUE5tVjZVbmQzY0RWQlNrRRAB",
+      "author": "grace webb",
+      "rating": 5,
+      "text": "We had an amazing experience here! Every dish was spectacular and the service was amazing. The ambiance and aesthetics of the restaurant really add to the experience and would go back again. I had our table booked for a few weeks and it was ready upon our early arrival too, which was wonderful. Make a reservation a head of time to ensure you get a table, every group in front of us was turned away for lack of reservation\n\nI recommend this spot for anyone visiting Stockholm!",
+      "date": "2 months ago",
+      "helpful": 6
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xkQ2RHTnViWEJhWlhSYWIwSklhbFJJV1UxaFIxRRAB",
+      "author": "Alisha Van Vliet",
+      "rating": 5,
+      "text": "The best food we have had since coming to Europe. All dishes were absolutely delicious, flavours all merging perfectly. Waiter was also knowledgeable on their wine selection to assist in finding the perfect match.",
+      "date": "2 months ago",
+      "helpful": 10
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT201dVNXaHRTWFF4ZFZveU1IaGxSV2x3UzNKMU1tYxAB",
+      "author": "Emmanuel Sunil",
+      "rating": 4,
+      "text": "This is a charming tavern with a medival ambience. The service is a little on the slow side as there are only two waiters. Because of its history, it does tend to fill up fast, so it's better to reserve. The food is beautifully presented. We had the potato pancake with pork belly bacon and the Swedish meatballs. The the pancake was very tasty. However, the meatballs left something to be desired. Given the price, i was bit shocked how the meatballs themselves were comparable in taste to the frozen stuff you can get for a third of the price at Ikea. That said, I'm sure these are homemade meatballs. If I compare the meatballs to other ones we had in Sweden, they are a distant second to the ones at Hemma Hos is Gothenburg. That said the portion sizes are very large and leave you full. We saw many guests were not able to finish their plates. My advice to the chef is to reduce the portion size, maintain the presentation, but really work on the taste of the meatballs. For example, add some onions and herbs to the meatball mix.",
+      "date": "a month ago",
+      "helpful": 65
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VPN1ZrN0Nwb3FIWlJnEAE",
+      "author": "Bruce & Tawnee Untethered",
+      "rating": 5,
+      "text": "We found this restaurant through a mention in a travel description of a site that we were checking out. The outside is not an eye catcher, but we loved the authentic interior. I can see why they have been around since 1722. The maître D was a bit brusque but since we didn’t have reservations but still found us a table.\nThe food was wonderful. We each had the traditional meal of Swedish meatballs with lingonberries and mashed potatoes. I am so glad we didn’t share a plate. Everything was delicious. Our waiter was excellent. We would definitely eat here again, but make a reservation. It is a great location for anyone visiting the old town area of Stockholm.",
+      "date": "5 months ago",
+      "helpful": 118
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pWbWFGSnpUVWRJYlhkQ2VVNVhWVlJmTFd4NFJHYxAB",
+      "author": "Hunter -",
+      "rating": 4,
+      "text": "This is the oldest restaurant in Stockholm. The history is quite Impressive too.  Excellent service but okay food.",
+      "date": "a month ago",
+      "helpful": 1453
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xNd1kwUnZVM2s0YmprNE1tbGtRVWxpWm1KWmFYYxAB",
+      "author": "mauro simonich",
+      "rating": 5,
+      "text": "Un ristorante di antica tradizione che riesce a mantenere uno standard elevato in un ambiente autentico. Come in ogni ristorante provato a Stoccolma, se i prezzi del cibo sembrano cari agli italiani, quelli dei vini sono inavvicinabili",
+      "date": "23 hours ago",
+      "helpful": 191
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21aclFYTXlWM1YyZWtaeFN6UjNkRXQxVlRGdWVuYxAB",
+      "author": "ΟΛΓΑ ΦΟΥΝΤΟΥΛΑΚΗ",
+      "rating": 4,
+      "text": "Αρκετά νόστιμα και ευπαρουσιαστα πιάτα, όσο βέβαια μπορείς να δεις τι τρως υπό το αχνό φως των κεριών. Για να είμαι ειλικρινής περίμενα ότι θα εντυπωσιαζομουν περισσότερο από αυτά που δοκιμάσαμε. Τα φαγητά ήταν πολύ πιο βαριά από ότι σε άλλα μαγαζιά του ίδιου επιπέδου στην Στοκχόλμη .",
+      "date": "a day ago",
+      "helpful": 91
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21WTFlYbGZVVEZWUmpWRlVGZExZMGsyTW5rMmFYYxAB",
+      "author": "Simon Anckarman",
+      "rating": 3,
+      "text": "En mycket trevlig atmosfär och en härlig miljö att vara i. Tyvärr blev jag väldigt besviken på raggmunken. Smör i all ära men det var så mycket smör att det knappt gick att känna smaken av potatis.\n\nRaggmunk ska vara lite krispig men den här var mest dränkt vilket drog ner rätten en del. Orkade inte äta upp för att det blev för fett i kombination med fläsket, trist då övrig mat vi såg i restaurangen såg fin ut!",
+      "date": "4 days ago",
+      "helpful": 78
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2twblkwOU1YMXB3VUdwRk5uQklXVE5YY0hKZlNVRRAB",
+      "author": "Davide Massaro",
+      "rating": 4,
+      "text": "This is a very welcoming restaurant full of character, with lovely attention to detail. We particularly enjoyed dining near the fireplace. The staff was helpful and very attentive. They offer traditional dishes that have been revisited in a convincing way. Prices are in the medium-high range, but this is in line with the cost of living in Stockholm. Recommended",
+      "date": "a week ago",
+      "helpful": 7
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pod1ZGbEZNbmcxTmsxUFpuWjBOSFZPVmtOcVNuYxAB",
+      "author": "Bennet Simonton",
+      "rating": 5,
+      "text": "What an experience. The restaurant dates back to like 1722 and have 3 floors, the deeper you go the more magical the place is. So if they take you to the basement that’s a good thing. Awesome food, but it’s all about the experience and the service which is impeccable",
+      "date": "a week ago",
+      "helpful": 63
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2s5WVdrdGFaVWw1YmxKRVgwTllaV2xHTUhKcWFtYxAB",
+      "author": "Gary McQuinn",
+      "rating": 5,
+      "text": "Always a pleasure. A great piece of Swedish history, with a simple but pleasant menu.",
+      "date": "2 weeks ago",
+      "helpful": 12
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2s1U2FubFNlREpDUWxOblQxVTJTRzFtV2s1MGMwRRAB",
+      "author": "Sylvia",
+      "rating": 5,
+      "text": "Gammal anrik restaurang. Jättegod mat i stora portioner men det kostar därefter. Trevlig personal.",
+      "date": "2 weeks ago",
+      "helpful": 400
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tOM1lqaFVlRkpJWm1SeFYwVjFSVkJyZEU1TE0zYxAB",
+      "author": "Cédric Skwar",
+      "rating": 5,
+      "text": "The food was really, good I would recommend making a reservation for the vault since the top part of the restaurant was really loud, but the vault is nice and quiet.",
+      "date": "2 weeks ago",
+      "helpful": 31
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25GSVVFTk9WMU5TUTFWbVdrWmFWREpDYUZJNWVHYxAB",
+      "author": "Michael",
+      "rating": 5,
+      "text": "Lovely first meal in Stockholm. Food and service was great. Will return!",
+      "date": "2 weeks ago",
+      "helpful": 22
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25RNWMwcHNUMmRFVjJWWU9FWm1kVFZOU1dNeU9GRRAB",
+      "author": "Francesca Baker-Brooker",
+      "rating": 1,
+      "text": "Moody and languorous, and that’s just the staff.\n\nGorgeous place, steeped in history, sniffy staff who have no interest in serving you.",
+      "date": "3 weeks ago",
+      "helpful": 237
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT200emRFMXNTSGRWVVRoS2EzWmZkRTU0ZFVSRFRWRRAB",
+      "author": "Peter Nygren",
+      "rating": 1,
+      "text": "Jävla katastrof",
+      "date": "3 weeks ago",
+      "helpful": 1
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSURhLXI2bERnEAE",
+      "author": "Camilla Nordlund",
+      "rating": 1,
+      "text": "Otrevlig personal 😞",
+      "date": "Edited 3 weeks ago",
+      "helpful": 7
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pGRlZWOTJWamxpV2s5NlMzZHNjRlpXWVhSNFYwRRAB",
+      "author": "Javier Vieiro",
+      "rating": 5,
+      "text": "Uno de los restaurantes más viejos del mundo 1722 muy lindo comimos las típicas albóndigas de Suecia muy recomendable",
+      "date": "3 weeks ago",
+      "helpful": 575
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21WT1pEVnRRbUkzY3pOZlUwVnRSVkZFUjFNeU9VRRAB",
+      "author": "Lauren Yezbick",
+      "rating": 5,
+      "text": "We ate dinner here our first night in Stockholm and it was amazing! The meatballs were delicious and my fiancé really enjoyed the guinea fowl. The ambiance was relaxing and extremely enjoyable. The service was wonderful-our server was kind, personable, and friendly. I would definitely recommend that you make a reservation to secure a spot here for a wonderful meal! :)",
+      "date": "4 weeks ago",
+      "helpful": 20
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pCdVgwMTRNVUUzTVU5MGNUbFdhRVoyVkZSR01HYxAB",
+      "author": "stephen Pollard",
+      "rating": 5,
+      "text": "Very friendly staff and knowledgeable about the drinks they have to offer. Unfortunately I didn’t eat here but I expect they would be able to help guide anyone through the menu with ease.",
+      "date": "Edited 4 weeks ago",
+      "helpful": 14
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2paWVNrOVlVRnBhV1ZGcVVXRlphMTlPVmxGYVRWRRAB",
+      "author": "Mónica Boada Gmail",
+      "rating": 5,
+      "text": "Un sitio absolutamente precioso; dan ganas de perderse recorriéndolo y absorbiendo cada detale. Su SOS de arenques buenísimo.",
+      "date": "a month ago",
+      "helpful": 60
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tWaFJHUm1jRlZMT0hOVE9HaHVVMmhRUlRsRVJGRRAB",
+      "author": "Zaira Medina",
+      "rating": 5,
+      "text": "Muy recomendable lugar de comida local",
+      "date": "a month ago",
+      "helpful": 5
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xoWlRXUmhWMTlRZEY5M2RHRlFkazl4V210aFRGRRAB",
+      "author": "Thomas Stüdeli",
+      "rating": 5,
+      "text": "Gutes Essen, guter Service.",
+      "date": "a month ago",
+      "helpful": 150
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xwSFZsWldXbGR5V0VOelYyMXVOa0psWlhwVWFGRRAB",
+      "author": "Ines Lorenz",
+      "rating": 5,
+      "text": "Sehr gemütlich, sehr leckeres Essen, entspanntes freundliches Personal. Jederzeit wieder.",
+      "date": "a month ago",
+      "helpful": 22
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2s5ck4yMU9SVkJEUlRkcFEyNDRPWHAyYTBKcVJFRRAB",
+      "author": "Gezgin Sever",
+      "rating": 1,
+      "text": "Mekan güzel olabilir fakat lezzet olarak hiçbir şey tadamadık boş masa olmasına rağmen bizleri oturtmadı en erken rezervasyon saat 20:00’de olmasına da rağmen bir yemek yiyip kalkmak istediğimizi söyledik fakat olmadı\nbundan dolayı bir yıldız veriyorum.",
+      "date": "a month ago",
+      "helpful": 27
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xsVVZGODFjR2xLY0d4dldWRndRa3A1ZDBaNlFuYxAB",
+      "author": "James Kittleson",
+      "rating": 5,
+      "text": "Second oldest restaurant in the world. I had a beer and the toast skagen for a quick snack. Excellent.",
+      "date": "a month ago",
+      "helpful": 87
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pSR05WSk1XVUppT0ZZeWVub3pOSEJMY1hCS1VtYxAB",
+      "author": "George Fielding",
+      "rating": 5,
+      "text": "Brilliant food, great atmosphere and above all else, outstanding service! The staff are friendly and professional and made for a really enjoyable evening!",
+      "date": "a month ago",
+      "helpful": 7
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pWbWFGSnpUVWRJYlhkQ2VVNVhWVlJmTFd4NFJHYxAB",
+      "author": "Hunter -",
+      "rating": 4,
+      "text": "This is the oldest restaurant in Stockholm. The history is quite Impressive too.  Excellent service but okay food.",
+      "date": "a month ago",
+      "helpful": 1453
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT205RWRreDBVR0pMV25sRU5qSnVVbWd3UzFSeFdVRRAB",
+      "author": "lorenzo chimenti (La guida di Baphomet)",
+      "rating": 5,
+      "text": "Un posto come questo facilmente passare in sordina, poco sgargiante ma nel cuore del centro storico, non biasimerei qualcuno per non accorgersi che il ristorante sia aperto se non ci sono tavoli all’esterno, ma! In questo posto posso dire che si mangia tipico svedese, che è qualcosa che tristemente non è scontato a Stoccolma. Ma l’esperienza? Si entra aprendo la porta, (meglio con prenotazione) ci si siede e si ascolta l’offerta del giorno ed il menù è un tripudio di sapori come ad esempio “S.O.S.” Una selezione di aringhe marinate che non avrei mai smesso di mangiare, i prezzi sono in linea con quelli che si trovano a Gamla Stan ed oltre al ottimo cibo ricco di sapori locali abbiamo trovato la sala gestita da camerieri cortesi, preparate e sorridenti e questo non è mai da darsi per scontato. L’ambiente è iconico con uno stile che non invecchia mai.",
+      "date": "a month ago",
+      "helpful": 37
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25aa1UwSndkMFpVVFhSb1dXZHFZakZpYUV3M1RXYxAB",
+      "author": "bruno L",
+      "rating": 2,
+      "text": "Restaurant complet\nOn nous a donc éconduit de manière assez expéditive",
+      "date": "a month ago",
+      "helpful": 275
+    }
+  ],
+  "scrapedAt": "2025-10-29T19:26:37.569Z",
+  "source": "google_maps_scraper"
+}

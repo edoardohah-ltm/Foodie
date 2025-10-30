@@ -1,0 +1,273 @@
+{
+  "restaurant": {
+    "id": "ChIJy8mqQ_d3X0YRTsBt6D4db8E",
+    "name": "Café Pascal",
+    "rating": 4.5,
+    "totalReviews": 2429,
+    "address": "Norrtullsgatan 4, 113 29 Stockholm",
+    "category": "Cafe",
+    "coordinates": {
+      "latitude": 59.3421357,
+      "longitude": 18.0520902
+    }
+  },
+  "ai": {
+    "summary": "Café Pascal earns repeat shout‑outs for signature plates regulars recommend. Expect flavor‑forward dishes, warm, attentive staff, and a relaxed, stylish setting. Room feel: cozy, intimate room · bustling energy · rooftop views. Minor drawbacks: queues or slower pacing at peak hours; a busier, noisier room at times; generous portions that help value. A few reviews specifically mention tight seating when busy and long waits at peak times. Ideal for caffeine die‑hards who still want a proper meal.",
+    "positiveKeywords": [
+      "excellent coffee & pastries",
+      "great food",
+      "warm, attentive service",
+      "cozy, stylish atmosphere",
+      "generous portions, good value",
+      "standout signature dishes"
+    ],
+    "negativeKeywords": [
+      "busy and noisy at times",
+      "queues / slower service at peak",
+      "some inconsistency in dishes"
+    ],
+    "negativeDetails": [
+      "tight seating when busy",
+      "long waits at peak times"
+    ],
+    "keyLines": [
+      "The atmosphere inside is super cozy and inviting — the perfect place to enjoy a good coffee and some pastries.",
+      "Their pastries are incredible, and the espresso drinks are top-notch.",
+      "The coffees are great, and there’s bread and butter as well as different kinds of milk in self-service, which is a really nice touch.",
+      "I would strongly recommend this place to coffee lovers.",
+      "I like the cozy interior, not much tables, a view able to see kids playing.",
+      "The staff are super friendly and there is plenty of outdoor seating to enjoy nice weather.",
+      "The coffee was excellent and the pastries were genuinely stunning.",
+      "Café Pascal had all what we were looking for; a variety of salty and sweet breakfast options, good coffee, kind service and a nice quiet place to relax and slowly wake up."
+    ],
+    "avgRatingFromReviews": 4.678571428571429
+  },
+  "reviews": [
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xWRk5rMTJXbFkxY1ZGbU1UaGFUVkl6V0daVmQxRRAB",
+      "author": "Augustin Hiebel",
+      "rating": 5,
+      "text": "Café Pascal is such an amazing spot! The atmosphere inside is super cozy and inviting — the perfect place to enjoy a good coffee and some pastries. It can get a bit crowded at times (which just shows how popular it is!), but it’s absolutely worth it.\n\nThe pastries are incredible — the pistachio croissant is an absolute must-try! Everything feels fresh and made with care. Definitely one of my favorite cafés in town.",
+      "date": "2 weeks ago",
+      "helpful": 515
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pKaE9WSTVWUzFqUm5adVYyNWxVV0pMZUd0ZmVHYxAB",
+      "author": "Rishab Narang",
+      "rating": 5,
+      "text": "Absolutely love this spot! Their pastries are incredible, and the espresso drinks are top-notch. I'm a huge fan of their flat whites and lattes. It can get a little busy, especially at peak times, but I've been back at least five times since my first visit and I'm still a huge fan.",
+      "date": "Edited 2 months ago",
+      "helpful": 7
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25FdFMyeFFWREYyWW1wTWRXa3hURXhrYlZaWVNYYxAB",
+      "author": "Le ventre sur pattes",
+      "rating": 5,
+      "text": "Best of the best spot for a snack or especially for breakfast !\n\nThe pastries are simply outstanding. If you get the chance to try the vanilla roll, go for it but it sells out quickly ! The cinnamon one is also delicious, and the pistachio too. The coffees are great, and there’s bread and butter as well as different kinds of milk in self-service, which is a really nice touch.\n\nOn the salty side, 10/10 for the avocado & egg toast (really well executed and fuuuull of flavor). The little egg sandwich isn’t the one to go for, nothing special there.\nMatcha is good too !\n\nSeats fill up quickly unfortunately since the place is popular, but the service is super friendly and above all efficient !!",
+      "date": "2 months ago",
+      "helpful": 83
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25jMGMyUTJjR3BPV0hBNGEzWTVSM1JqVUhCUE5WRRAB",
+      "author": "Vivekananda Bheemisetty",
+      "rating": 5,
+      "text": "Decent coffee shop in Stockholm. Food was great. We loved the coffee there. The atmosphere was lively. I would strongly recommend this place to coffee lovers. Their cinnamon bun was out of this world crazy.",
+      "date": "4 months ago",
+      "helpful": 157
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xsSVJrUXlaRU5JUTA1SFVWZGlSREl3V0Y5c1MzYxAB",
+      "author": "이랑",
+      "rating": 4,
+      "text": "🥐Feel like the pastries are quite too glazed or too hard and thick than it’s supposed to be, but this could be a preference thing. The pistachio pastry was good in the soft inside but a bit too sweet for me, and the chocolate wienerbröd was too bitter and hard than it’s supposed to be for some reason.\n☕️okay aroma, a bit sour.\n😌mysiga vibes. I like the cozy interior, not much tables, a view able to see kids playing.\n✨overall I’ll come here for",
+      "date": "a month ago",
+      "helpful": 9
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2trMFJTMVBiM0ZKU1ZFM1JsRlFYM1l0TFdKamVHYxAB",
+      "author": "Spencer Browning",
+      "rating": 5,
+      "text": "I visited this cafe twice while spending a weekend in Stockholm. I really enjoyed the pistachio pastry (not pictured unfortunately) and the kanelbulle! The cheese and egg croissant was very good too. The staff are super friendly and there is plenty of outdoor seating to enjoy nice weather.",
+      "date": "3 months ago",
+      "helpful": 55
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21sMk56WmpTWGRDVVRSMk1YaHZkbkIwUW5WclpIYxAB",
+      "author": "Debora S",
+      "rating": 5,
+      "text": "I love this café. You can sit outside on the terrace or choose from plenty of seats inside. The coffee was excellent and the pastries were genuinely stunning. Service is friendly, great spot for a slow morning, light lunch, or a takeaway coffee on the go.",
+      "date": "a month ago",
+      "helpful": 70
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tKeVdGZG1TVGxMVVdaaVZtNVNXRnB5WmtSME1sRRAB",
+      "author": "arnaud vanderroost",
+      "rating": 4,
+      "text": "Café Pascal had all what we were looking for; a variety of salty and sweet breakfast options, good coffee, kind service and a nice quiet place to relax and slowly wake up. The place was somewhat crowded, but the terrace offered the expected peacefulness we needed. Nice place to grab a healthy breakfast!",
+      "date": "Edited 4 months ago",
+      "helpful": 393
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2psaVlrOURWbUphTmkwM2ExaGpNVXA2U0hNMFpWRRAB",
+      "author": "Lucy Willder",
+      "rating": 5,
+      "text": "No trip to Stockholm is complete without Fika, so we queued up at Café Pascal (even before 10 am, it’s busy!).\n\nThere was so much deliciousness on offer, we couldn’t help ourselves.  Our final selection included   Pistachio danish, an apple pastry and ham and egg croissant.  The apple one nailed it but the others were superb!",
+      "date": "3 days ago",
+      "helpful": 141
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xKalNuZFRWekpZVjBaUWMweFNka3hUY1ZGNlFtYxAB",
+      "author": "Maria Nygren",
+      "rating": 5,
+      "text": "Mycket gott kaffe. Yoghurten med äppelkompott och granola kändes fulländad, otroligt god. Trevligt bemötande från personalen. Mysig och varm atmosfär.",
+      "date": "4 days ago",
+      "helpful": 2
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25oS01rTkVORkF4YVRkTVRrZzBTMjFPU0VKSlltYxAB",
+      "author": "ido patriz",
+      "rating": 5,
+      "text": "Real nice place",
+      "date": "6 days ago",
+      "helpful": 38
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2t4U2FGUmFabXhtYlZNNGIzSkhVVlpNTVVkdU5WRRAB",
+      "author": "Abdullah H",
+      "rating": 5,
+      "text": "مقهى مميز جداً قهوتهم لذيذة وأكلهم جودته عاليه ومختلف ولذيذ جداً طلبي كان :-\nماتشا ساحنة\nقهوة ساحنة\nساندوتشات افوقادو توست وساندوتش جبنة سويسرية مع الطماطم وكذلك كرواسون بحشوة البيض.",
+      "date": "6 days ago",
+      "helpful": 207
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2t0RVYydG9ZMVIyTW5VeGNXMUhNVk5UVTBJNFVtYxAB",
+      "author": "Mati",
+      "rating": 5,
+      "text": "Delicious pastries!\nIt’s a little busy in the morning, but no more than 5/10 minutes of queue and definitely worth it!",
+      "date": "a week ago",
+      "helpful": 25
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pGQ2JuZFhWakJLUjBwRFFWY3pUamc1ZUY4MWRuYxAB",
+      "author": "Theodor Sjöström",
+      "rating": 5,
+      "text": "🌿 Perfekt ställe för en lugn stund med en kopp kaffe. Mysig inredning, trevlig personal och härlig musik i bakgrunden.",
+      "date": "a week ago",
+      "helpful": 1
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xrdE1URnNWRmRCTjNGNVJFbE5RemxTWkRCV2NGRRAB",
+      "author": "Anita D (MomentaryMaven)",
+      "rating": 5,
+      "text": "Fantastic soup and bread.  Good coffee.",
+      "date": "a week ago",
+      "helpful": 204
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25CSVdFMTJkMnRNVFhKSlprbEthSFZyWlRWWk5IYxAB",
+      "author": "Pernilla Häggkvist",
+      "rating": 4,
+      "text": "Käkade sallad som var annorlunda kryddad men god. Personalen pratade engelska vilket var lite märkligt men jag förstår varför det var fullsatt. Härlig atmosfär och hög kvalitet på råvarorna.",
+      "date": "2 weeks ago",
+      "helpful": 59
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT214dWRWOXdPRmxtVnpSVGRVdGZjbEp4VFcxWE1uYxAB",
+      "author": "Bengisu Azder",
+      "rating": 5,
+      "text": "Amazing breads, good coffee and deserts. Always crowded but wasn’t hard to find a table in weekdays",
+      "date": "2 weeks ago",
+      "helpful": 17
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJSzF4Y2Jnb2E2TkJREAE",
+      "author": "Sofia B.",
+      "rating": 3,
+      "text": "I am a regular customer, visiting their place at Södermalm. Today I finally tried their Odenplan Cáfe. Food is always 🫶👌👌👌 at Pascal. It is cosier inside the Odenplan location. However since it is self service if you are alone it gets very difficult to sit outside. There is a lot of pickpocketing in Sthlm. If one leaves food to pick up the coffee  inside birds are coming. That was a challenge, but otherwise food, coffee and all is great 😊\n\nUppdate: I am sorry to uppdate that the standards have changed in our last visits.\n\nTherefore we will give a break going there.",
+      "date": "Edited 2 weeks ago",
+      "helpful": 128
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2s5alkxUXdOMk5JUzNsVlZYWTVNRWN4T1haMFRGRRAB",
+      "author": "Cosy Christ",
+      "rating": 5,
+      "text": "Super Spot für specialty coffees - die Bastristas kennen ihr Handwerk und haben toll beraten 🤍 sehr leckere, süße Teilchen und das Essen, das an Nachbartischen serviert wurde, sah fantastisch aus. Das probiere ich als Nächstes. Danke",
+      "date": "2 weeks ago",
+      "helpful": 101
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21oVFEwVXhSekUzUTBoYU5ERlJkR3hHV1V4R1UxRRAB",
+      "author": "DM M",
+      "rating": 3,
+      "text": "스톡홀름에서 가장 유명한 카페로 보여서 방문했는데, 역시 스웨덴 커피는 블랙커피 뿐이고 조금 실망스러웠어요.. 빵을 호시탐탐 노리는 갈매기들은 귀여웠습니다.",
+      "date": "2 weeks ago",
+      "helpful": 268
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xkYVJFZExNSEkwUjJWVFVrdDVOR0o1TjJOSVYwRRAB",
+      "author": "Gilai Nachmann",
+      "rating": 5,
+      "text": "Nice that you cak work here(except 11-15)! Great coffee and nice change of environment. Honoledable staff :)",
+      "date": "2 weeks ago",
+      "helpful": 153
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pBeVVEaENUVlpKZWxKR2NWSjNNbVp6UkUxNGJGRRAB",
+      "author": "Therese Karlsson",
+      "rating": 3,
+      "text": "Mysigt ställe, tyvärr helt fullproppat så gästerna fick trängas och de va svårt att röra sig där inne. Fikat vad super gott, mackorna va helt okej. Den varma chokladen, vet inte ens hur jag ska beskriva den. Den var inte speciellt varm, mer ljummen och den smakade jättedåligt. Den var ”kornig/smulig” och smakade inte alls choklad. Besk och inte alls bra. Smakade en gång och sen hämtade jag vatten istället. Så ska ni hit, drick nått annat än den varma chokladen 🙂",
+      "date": "2 weeks ago",
+      "helpful": 12
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xWRk5rMTJXbFkxY1ZGbU1UaGFUVkl6V0daVmQxRRAB",
+      "author": "Augustin Hiebel",
+      "rating": 5,
+      "text": "Café Pascal is such an amazing spot! The atmosphere inside is super cozy and inviting — the perfect place to enjoy a good coffee and some pastries. It can get a bit crowded at times (which just shows how popular it is!), but it’s absolutely worth it.\n\nThe pastries are incredible — the pistachio croissant is an absolute must-try! Everything feels fresh and made with care. Definitely one of my favorite cafés in town.",
+      "date": "2 weeks ago",
+      "helpful": 515
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21SV2RrOXRWbXRNWnpWV01teFlZamxWT0ZZeFkyYxAB",
+      "author": "Andrei Stoian",
+      "rating": 5,
+      "text": "Un local drăguț cu cafea foarte bună, de asemenea cu ospătari drăguți cu tine și produse de patiserie geniale. Sunt foarte proaspete și le fac acolo unde poți vedea. Totul este curat, am așteptat puțin mai mult cafeaua, dar erau multe comenzi, în rest totul perfect.",
+      "date": "3 weeks ago",
+      "helpful": 58
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xBeE5YRnJUa1paU1ZGaVlVODBZV2RNZGxObmVIYxAB",
+      "author": "Lauraire Aubin",
+      "rating": 5,
+      "text": "Coffee was good",
+      "date": "3 weeks ago",
+      "helpful": 71
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21WSGMySTBZa2xrYWtkWVEzUnpTRmt3UzJsbFEzYxAB",
+      "author": "Jack Wideland",
+      "rating": 5,
+      "text": "Helt sjukt kaffe",
+      "date": "3 weeks ago",
+      "helpful": 9
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2twWVJ6QTFkelJGYUdrMFNsbElOamxvTmtnNWNYYxAB",
+      "author": "Adrianus Reinaldy",
+      "rating": 5,
+      "text": "Great coffee and amazing location. Service was quick.",
+      "date": "4 weeks ago",
+      "helpful": 40
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT20xR2JFeEtaak5aV0hGWVpVaEZWRTFsWVc0eVNVRRAB",
+      "author": "محمد الاسمري",
+      "rating": 5,
+      "text": "Great coffee .. busy place but worth it.. also good selection of pastries",
+      "date": "4 weeks ago",
+      "helpful": 56
+    }
+  ],
+  "scrapedAt": "2025-10-30T07:49:46.097Z",
+  "source": "google_maps_scraper"
+}

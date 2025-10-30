@@ -1,0 +1,294 @@
+{
+  "restaurant": {
+    "id": "ChIJhwomM2edX0YR9gW2q53gJRg",
+    "name": "Frantzén",
+    "rating": 4.8,
+    "totalReviews": 720,
+    "address": "Klara Norra kyrkogata 26, 111 22 Stockholm",
+    "category": "Fine dining restaurant",
+    "coordinates": {
+      "latitude": 59.3339101,
+      "longitude": 18.058612399999998
+    }
+  },
+  "ai": {
+    "summary": "Frantzén keeps getting praised for fish dishes in recent reviews. Expect flavor‑forward dishes, warm, attentive staff, and a relaxed, stylish setting. Room feel: rooftop views · design‑forward interior · bar/counter by the open kitchen. Guests point out: queues or slower pacing at peak hours; generous portions that help value. A few reviews specifically mention doneness issues on some dishes. Ideal for caffeine die‑hards who still want a proper meal.",
+    "positiveKeywords": [
+      "great food",
+      "cozy, stylish atmosphere",
+      "warm, attentive service",
+      "excellent coffee & pastries",
+      "generous portions, good value"
+    ],
+    "negativeKeywords": [
+      "queues / slower service at peak",
+      "some inconsistency in dishes"
+    ],
+    "negativeDetails": [
+      "doneness issues on some dishes"
+    ],
+    "keyLines": [
+      "One of our favourite parts about Frantzen was being shown the prep kitchen (which was absolutely spotless!), and the interaction with staff which reflected their pride in working for this institution.",
+      "The food, the drinks, the service, the hospitality.",
+      "Frantzén – a theatrical masterpiece where the food is only half the story Dining at Frantzén is less like going to a restaurant and more like attending a carefully choreographed performance.",
+      "Definitely my best food experience in my life, the mix flavors, the service, the atmosphere… all incredible, refined, outstanding.",
+      "The staff is amazing and food is world class.",
+      "Ridiculously good, best food experience ever.",
+      "A good selection of wines by the glass, with occasional top ups by the serving staff, and an AMAZING non alcoholic beverage programme.",
+      "Very belated review but better late than never?"
+    ],
+    "avgRatingFromReviews": 4.774193548387097
+  },
+  "reviews": [
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25CblRFOXliRjlqYVZScVpWRkNiakJaUkc4M1VuYxAB",
+      "author": "Zera Ong",
+      "rating": 5,
+      "text": "Fantastic experience at Frantzen. I had been to the sister restaurant Zen in Singapore several years prior and the concept there was quite similar, with the focus being on creating an interactive dining experience. One of our favourite parts about Frantzen was being shown the prep kitchen (which was absolutely spotless!), and the interaction with staff which reflected their pride in working for this institution. It is also clear that Frantzen puts effort into developing their people (all servers are certified sommeliers), and the knowledge and pride that every individual put into their craft made the dining experience so much more wholesome.\n\nFood-wise, the taste was a bit salty for my palette, but there were standout dishes like the crayfish and the French toast. Ambience-wise, it was a lot more relaxed than other Michelin restaurants I’ve visited. This being said, servers were attentive to diners’ needs - my husband and I joked that two seconds after we’d leave the table to visit the washroom, someone would come by and push our chairs in/ provide a fresh napkin. Frantzen manages to achieve a high level of attention to detail while ensuring that the atmosphere is natural and not stilted.\n\nWhat left the most lasting impression - and something that I’ve never experienced at Michelin restaurants prior - was the feeling of generosity that Frantzen left us with. For instance, they topped up my husband’s champagne and my drinks without charging for extra glasses, they had a dish which they paired with drinks in the menu, and they topped up our dessert / coffee. This left us with a feeling of abundance, and given the premium price that one pays for such experiences, made us feel that every kronor spent there was worth it.\n\nKudos to the team at Frantzen for seamless execution, and we hope to be back in the future.",
+      "date": "a week ago",
+      "helpful": 34
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xWTlpIVkRUalp1V0hkM2JIZzNhMDAwY1VwcmNFRRAB",
+      "author": "Garo Artinian",
+      "rating": 5,
+      "text": "Absolutely amazing. The food, the drinks, the service, the hospitality. The elevator ride and you got to meet the chefs in their testing room and see how they cook the dishes. Well deserved 5 plus rating.",
+      "date": "5 days ago",
+      "helpful": 336
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pGbGFGcFJiR28zWkd4TFNDMHdabGxaY2xObVkwRRAB",
+      "author": "Alex O.",
+      "rating": 5,
+      "text": "Frantzén – a theatrical masterpiece where the food is only half the story\n\nDining at Frantzén is less like going to a restaurant and more like attending a carefully choreographed performance. From the very beginning, the experience is layered with atmosphere, anticipation, and just the right amount of drama.\n\nYou’re welcomed in a dimly lit lounge with a bit of casual small talk, then escorted — alone — through a moody corridor and into a lift that feels more like a portal than a convenience. Upstairs, things shift: you’re greeted more formally, offered an aperitif, and invited to preview the day’s ingredients — a beautifully arranged display that blurs the line between market stall and still-life painting.\n\nWhat follows is, quite literally, the show. Guests are seated around the open kitchen in a wide semi-circle, and the chefs — artists, really — take center stage. It’s immersive, elegant, and executed with military precision and genuine warmth.\n\nThe food? Impeccably crafted. Balanced, beautiful, technically flawless.\nThough, I’ll admit — on a purely flavor level, I personally found dishes at AIRA and Maaemo slightly more to my taste. That said, Frantzén isn’t just about taste — it’s about total immersion. And on that front, they deliver an experience that will stay with you for a lifetime.\n\nOh, and one more thing: this may be the only fine dining establishment where I was actually able to ask for a proper demi-sec or doux Champagne — not just brut, brut, brut, or brut. Respect",
+      "date": "4 months ago",
+      "helpful": 26
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT214MU0wTlZiWGR0V25kcVdUUXRVRjloU1dkWFUxRRAB",
+      "author": "Luis Felipe de Oliveira",
+      "rating": 5,
+      "text": "Definitely my best food experience in my life, the mix flavors, the service, the atmosphere… all incredible, refined, outstanding.\n\nThe paired wine selection is also well harmonized, with right wines, and top quality",
+      "date": "4 months ago",
+      "helpful": 211
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTUNnemY2RWdnRRAB",
+      "author": "Felix Langlet",
+      "rating": 5,
+      "text": "The best dining experience of my life. The staff is amazing and food is world class. Worth every penny. When dining here, you are taken on a first-class journey through different flavors and  textures and luxurious ingredients. There are literally no other comparable dining experiences in Sweden.",
+      "date": "8 months ago",
+      "helpful": 40
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSURYa3FxSTVnRRAB",
+      "author": "P-O Svedberg",
+      "rating": 5,
+      "text": "Ridiculously good, best food experience ever.\nThe service was beyond anything previously, and I've never experienced food and drink pairings remotely close to this before, mind blown.\nFor info, as we struggled finding it before our visit:\nWine pairings are available in 2 levels at roughly 2900 and 6500 Sek, there is also a mixed wine and non alcoholic pairing as well as a non alcoholic pairing. The non alcoholic pairings are also incredible.(we did the lower tier wine pairing and the mixed pairing)\nExpect the visit to last at least 4 hours.",
+      "date": "a year ago",
+      "helpful": 33
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnTURRMi12aEZ3EAE",
+      "author": "Ivan Markov",
+      "rating": 5,
+      "text": "We were lucky enough to snag a reservation for Frantzen’s last day of service before their Christmas break, so naturally, we booked a trip around it, and went and enjoyed what is said to be the best restaurant in the Nordic region. I have to say, this is my first visit to the Nordics, my first fine dining meal in the Nordics, and my second? Neo-Nordic meal, but boy, did we feel like we were dining at the highest level of execution. Our meal starts in the “living room” per se, where we are greeted with our amuse bouchés.\n\nA blend of amazing seasonal tarts, as well as some real Frantzen classics - the raraka, the assortment of ingredients being shown to us while eating on foie gras macarons, kick off one of the best dining experiences we have ever had.\n\nThen we are taken downstairs, where our meal kicks off proper. The best langoustine we have tried , hands down, the unforgettable aged pork broth chawanmushi,  a very finely cooked monkfish, served with beurre blanc with acidic and hot undertones; the famous black truffle and cheese french toast, and the ever so lovely almond onion soup. A good selection of wines by the glass, with occasional top ups by the serving staff, and an AMAZING non alcoholic beverage programme. The best we have ever tried.\n\nThe meal concludes upstairs, back in the living room, where we enjoy the tower of petit fours and the ever so famous miso madeleines. Frantzen is truly one of the best establishments in the world, offering premium ingredients (A5 wagyu, caviar, truffle) at no extra supplemental charges to the menu. This makes it, in my books, terrific value.\n\nThe service staff are professional, kind, but also joke around. The space feels almost casual, like you are surrounded by friends, dining in a friend’s place. This all contrasts the seriousness of the food you are about to try, world class if I’ve ever seen one.\n\nA faultless evening, truly memorable, young, knowledgeable staff, perfectly executed food, this all amounts to an evening to remember. Definitely worth the hassle of trying to secure a booking, and I am sure as hell doing it again soon!",
+      "date": "7 months ago",
+      "helpful": 52
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSURmemRiTnFRRRAB",
+      "author": "Rachelle Then",
+      "rating": 5,
+      "text": "Very belated review but better late than never?\nWe were visiting Stockholm and only got in for dinner because we were on the waitlist and someone had cancelled. And boy, were we glad we could make it here!\n\nExcellent dining experience from beginning to end, literally from the moment we walked in the door to the very end of the night.\n\nService was friendly and genuine.\nDinner was course after course of delightful bites! Highlights were the asparagus, the langoustine, the scallop, the turbot, and the duck!\nPre-dessert, dessert, and post-dessert were equally memorable.\n\nFrantzen is definitely a splurge, it’s also an evening I look back upon fondly!",
+      "date": "9 months ago",
+      "helpful": 20
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21oNk9ESmhiakpyVERWMFJrdFFXREJxUlVSemRuYxAB",
+      "author": "Erik Berglund",
+      "rating": 5,
+      "text": "Best ever",
+      "date": "4 days ago",
+      "helpful": 81
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xWTlpIVkRUalp1V0hkM2JIZzNhMDAwY1VwcmNFRRAB",
+      "author": "Garo Artinian",
+      "rating": 5,
+      "text": "Absolutely amazing. The food, the drinks, the service, the hospitality. The elevator ride and you got to meet the chefs in their testing room and see how they cook the dishes. Well deserved 5 plus rating.",
+      "date": "5 days ago",
+      "helpful": 336
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xkRFFVbDZaM0ZDVlhkTWRWUTFURFJqZFZoT01VRRAB",
+      "author": "Camden Houston",
+      "rating": 5,
+      "text": "The restaurant's atmosphere is cozy and clean, perfect for hanging out or dining with family. The food is also top-notch, with just the right amount of seasoning!",
+      "date": "a week ago",
+      "helpful": 5
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25CblRFOXliRjlqYVZScVpWRkNiakJaUkc4M1VuYxAB",
+      "author": "Zera Ong",
+      "rating": 5,
+      "text": "Fantastic experience at Frantzen. I had been to the sister restaurant Zen in Singapore several years prior and the concept there was quite similar, with the focus being on creating an interactive dining experience. One of our favourite parts about Frantzen was being shown the prep kitchen (which was absolutely spotless!), and the interaction with staff which reflected their pride in working for this institution. It is also clear that Frantzen puts effort into developing their people (all servers are certified sommeliers), and the knowledge and pride that every individual put into their craft made the dining experience so much more wholesome.\n\nFood-wise, the taste was a bit salty for my palette, but there were standout dishes like the crayfish and the French toast. Ambience-wise, it was a lot more relaxed than other Michelin restaurants I’ve visited. This being said, servers were attentive to diners’ needs - my husband and I joked that two seconds after we’d leave the table to visit the washroom, someone would come by and push our chairs in/ provide a fresh napkin. Frantzen manages to achieve a high level of attention to detail while ensuring that the atmosphere is natural and not stilted.\n\nWhat left the most lasting impression - and something that I’ve never experienced at Michelin restaurants prior - was the feeling of generosity that Frantzen left us with. For instance, they topped up my husband’s champagne and my drinks without charging for extra glasses, they had a dish which they paired with drinks in the menu, and they topped up our dessert / coffee. This left us with a feeling of abundance, and given the premium price that one pays for such experiences, made us feel that every kronor spent there was worth it.\n\nKudos to the team at Frantzen for seamless execution, and we hope to be back in the future.",
+      "date": "a week ago",
+      "helpful": 34
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2t0MGJtd3hVRWh5TUV4alh6UkpRbTlEUzNoNVVWRRAB",
+      "author": "Silver Gold Luxury & Spiritual Maps Guide",
+      "rating": 5,
+      "text": "Frantzén is not a restaurant — it’s a journey through silence, light, and flavor. Nordic minimalism meets cosmic precision. Every dish feels alive: wild herbs, fire, and air in harmony. The service flows like meditation, and every bite tells a story of nature reborn. Thank you, Frantzén, for redefining perfection with soul and humility.",
+      "date": "a week ago",
+      "helpful": 314
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25BMWREZGxhV3BEVFRsaWJXeDNZMjlaYmtVMlZGRRAB",
+      "author": "Johnny Paulsson",
+      "rating": 5,
+      "text": "Utan tvekan den bästa matupplevelsen i mitt liv! Maten, atmosfären, service på absoluta toppnivå! Världsklass! 4 timmar av ren och skär magi!",
+      "date": "3 weeks ago",
+      "helpful": 10
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xoNVRWTXpRVE16Y1ZOSGIzRlBjbVJKU1hCRFdWRRAB",
+      "author": "Stefan Erikson",
+      "rating": 5,
+      "text": "What a experience",
+      "date": "4 weeks ago",
+      "helpful": 5
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21nNWVYaEVjWEpDWHpGcVRXRkJOMnRVVldsNlMzYxAB",
+      "author": "John from tennessee",
+      "rating": 5,
+      "text": "Vid ankomsten möts man av en stämning av stilla elegans, där varje detalj bär spår av omsorg\n\nRätterna serveras som små konstverk, smakerna förfinade och djupa, som poesi för gommen\n\nServicen är diskret men uppmärksam, och helheten liknar snarare en högtid än en måltid\n\nRekommenderad!!!",
+      "date": "a month ago",
+      "helpful": 123
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xSWFZYQjJXVzlLZEZCM1QzTkdVa1EzUjBGMFoyYxAB",
+      "author": "Bojan M",
+      "rating": 5,
+      "text": "Bra service",
+      "date": "a month ago",
+      "helpful": 4
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25oVFlWSkJlRmRPZEVOYVpWZGpkVzlUTTNoeVdWRRAB",
+      "author": "Alex Alex",
+      "rating": 5,
+      "text": "Rekommenderar starkt!",
+      "date": "a month ago",
+      "helpful": 9
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25KNlFqSktabmROU1dkSWNXMHpWSEJqYUhGVmFVRRAB",
+      "author": "Nacho Varela",
+      "rating": 5,
+      "text": "Experiencia inolvidable.\nOtro nivel de restaurante, de vivencia.\nSobre todo por detalles como que te enseñen todo el edificio, que te dejen tocar, y oler los ingredientes antes de prepararlos, el cariño de todas las estancias.\nY sobre todo la comida, junto con el personal de todo el mundo, como los trabajadores portugueses y chilenos, y sobre todo nuestro acompañante Nils.\nOjalá se pueda repetir algún día.\nInolvidable",
+      "date": "a month ago",
+      "helpful": 55
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pkcWNYVnhURmxaYmpacVF6TmxaekV0ZHpSMVVFRRAB",
+      "author": "Jonas Ström",
+      "rating": 1,
+      "text": "Super god mat och trevlig personal.\nDock så var servetterna äckliga och mögliga. Öppnade upp servetten jag fick och där var det fläckar på.\nKänns som de inte tvättar servetterna.\nDetsamma med kockarnas kläder. De alla är sjukt smutsiga och verkar i dåligt skick.\nGanska sjukt att de driver en stjärn restaurang och satsar en massa när de inte ens kan erbjuda rena servetter till gäster och ha personal med rena och fina kläder.",
+      "date": "a month ago",
+      "helpful": 4
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25CU1JrbFNUVjl0VmpoalNtTm5MVGx0ZUVGYWQyYxAB",
+      "author": "Mikael",
+      "rating": 5,
+      "text": "Really the best restaurant I visited ever; food, service and crew was amazing.",
+      "date": "a month ago",
+      "helpful": 5
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xWQ1dHNWxUSGRmUm14aFJsRnBRbmx0TjA5Q1VXYxAB",
+      "author": "Linus Odelius",
+      "rating": 5,
+      "text": "En upplevelse över det normala. Helt galet kommer lämna dig mållös.  Är ju mera av ett konst än att du får vad du vil ha men samtidigt helt underbart. Har du öppet sinne när det kommer till mat och lite extra(mycket)pengar på fickan prova!",
+      "date": "2 months ago",
+      "helpful": 3
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21KbVRsY3lkelp0UkRSbWNYWldjRFZvYlZaclVFRRAB",
+      "author": "emre (Emrk 44)",
+      "rating": 5,
+      "text": "Benim şimdiye kadar ki en iyi yemek deneyimim olabilir.",
+      "date": "3 months ago",
+      "helpful": 37
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT214TlJteGhSbDlJVHpFM1Z6WjBZM0ZZV1VRd1drRRAB",
+      "author": "Lius Marandi",
+      "rating": 5,
+      "text": "Everything clickedâ€”great dining!",
+      "date": "3 months ago",
+      "helpful": 1
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tKa00wOWlaMFJrVlc5Mk9XMXRNa2szT0dobFkzYxAB",
+      "author": "Adam",
+      "rating": 3,
+      "text": "Det har gått några månader sedan mitt besök på Frantzén, och jag känner mig redo att skriva en recension.\n\nJag hade i flera år en önskan om att besöka Frantzén, så när jag väl bokade bord (lunchsittning) var jag extremt förväntansfull!\nDu anländer till en tämligen anspråkslös dörr och ringer på dörrklockan. Därefter blir du välkomnad in i foajén där dina ytterkläder tas om hand. Det finns även möjlighet att titta på diverse råvaror som presenteras i några glasmontrar, bland annat hängmörat kött. Därefter tar du hissen några våningar upp. Hissturen är en speciell upplevelse som jag inte kommer beskriva - du får helt enkelt uppleva den själv.\n\nNär du kliver ur hissen välkomnas du personligen och tilltalas med namn, och blir anvisad ett bord i något som bäst kan beskrivas som ett mysigt vardagsrum. I ”vardagsrummet” finns även en bardisk där ett antal (5 st.) amuse bouche förbereds och serveras. Dessa var otroligt vackra och goda, framför allt deras egna variant av råraka. När man avnjutit sina aptitretare bjuds man fram till bardisken där dagens ingredienser presenteras. Eftersom jag satt nära fick jag höra flera presentationer innan det var min tur, och då föreslogs det att jag istället skulle ställa frågor. Det var ett kul upplägg, men jag saknade ändå en tydlig genomgång.\n\nEfter detta leds man ner till preppköket där alla var väldigt trevliga och glada. Jag fick även en titt in i dessertdelen och vinkällaren, vilket var spännande.\nNär vinkällaren var avklarad vandrade vi ut i matsalen som består av ett fåtal fristående bord och en stor L-formad bardisk som omsluter köket. Jag presenterades för personalen, och blev sedan anvisad min plats vid bardisken.\n\nJag valde det alkoholfria dryckespaketet, och maten serverades i bra och avslappnat tempo. Maten var otroligt god med vackra upplägg, och gjord med precision och kärlek - men vissa rätter saknade dock det lilla extra. Favoriter var french toast med tryffel och en underbar havskräfta. Däremot levde brödet inte upp till mina förväntningar.\n\nTyvärr upplevde jag att servicen nästintill var lite nonchalant och kall gentemot mig. Jag var den enda singelgästen, och tänkte då att personalen kanske skulle fokusera och interagera lite extra på mig - jag upplevde dock det motsatta. Paren som satt både till höger och vänster om mig hade ofta personal som stod och pratade med dem, men det hände inte med mig, vilket kändes smått isolerande. Jag försökte prata lite med personalen, men de verkade nästan besvärade av det och jag upplevde att de ville avsluta konversationen så snabbt det bara gick. Det gick så långt att jag nästan kände mig lite illa till mods. Jag hörde även när personalen presenterade de olika rätterna för paren bredvid mig, men flera gånger när samma rätt presenterades för mig så verkade man köra någon snabbversion och utelämna flera saker, så jag fick själv försöka komma ihåg vad som sades till bordsgrannarna, vilket kändes lite märkligt.\n\nEfter middagen går man åter upp till vardagsrummet för avslutning med bland annat kaffe och sötsaker. Min cappuccino var tyvärr medioker, och jag önskar att en restaurang av den här kalibern bör fokusera mer på kaffeupplevelsen än det som erbjuds. Man skulle exempelvis kunna erbjuda pour over. Men de nygräddade madeleinekakorna var fantastiska, jag fick till och med en extra omgång efter att ha ätit nio stycken! Dessutom bjöds ett vackert torn av praliner.\n\nAvslutningsvis tar man hissen ner igen (återigen en upplevelse i sig), där ens ytterkläder redan väntar. En liten detalj, men väldigt fin. Även toaletten förtjänar ett omnämnande – japanskinspirerad med många funktioner.\n\nAnledningen till att jag skriver min recension ganska lång tid efter mitt besök var att jag behövde smälta det hela lite. Direkt efter mitt besök kände jag mig nästan lite nedstämd på grund av servicen i matsalen, och därför ville jag få lite distans till det hela innan jag gav mitt omdöme. Jag hade så gärna velat ge högre betyg, men det blev inte riktigt den magi jag hade hoppats på. I alla fall inte den här gången.",
+      "date": "3 months ago",
+      "helpful": 60
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xnMGFEaHNlSFphYVY5Q2IweHhhMlpHTWtobFNIYxAB",
+      "author": "Har Man",
+      "rating": 5,
+      "text": "Fantastisk god mat och service!",
+      "date": "3 months ago",
+      "helpful": 10
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pWdFduUnpURk01VkdGVFFUVTRWVkF4VEdZNVpGRRAB",
+      "author": "Anders Nilsson",
+      "rating": 4,
+      "text": "Fantastisk upplevelse. Hemma hos känsla.\nMaten superb, den ena smakupplevelsen efter den andra. Personalen var närvarande, mycket kompetent, familjär utan att vara påträngande.\nDet som drar ner betyget är vinpaketet. Vi tog det billiga för endast 3800/ pers. Vinerna var helt ok, vissa utmärkta men det var väldigt snålt tilltaget. Flera gånger satt vi med tomma glas. Nästa gång tar vi en flaska vitt och sedan rött på glas.",
+      "date": "4 months ago",
+      "helpful": 94
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pGbGFGcFJiR28zWkd4TFNDMHdabGxaY2xObVkwRRAB",
+      "author": "Alex O.",
+      "rating": 5,
+      "text": "Frantzén – a theatrical masterpiece where the food is only half the story\n\nDining at Frantzén is less like going to a restaurant and more like attending a carefully choreographed performance. From the very beginning, the experience is layered with atmosphere, anticipation, and just the right amount of drama.\n\nYou’re welcomed in a dimly lit lounge with a bit of casual small talk, then escorted — alone — through a moody corridor and into a lift that feels more like a portal than a convenience. Upstairs, things shift: you’re greeted more formally, offered an aperitif, and invited to preview the day’s ingredients — a beautifully arranged display that blurs the line between market stall and still-life painting.\n\nWhat follows is, quite literally, the show. Guests are seated around the open kitchen in a wide semi-circle, and the chefs — artists, really — take center stage. It’s immersive, elegant, and executed with military precision and genuine warmth.\n\nThe food? Impeccably crafted. Balanced, beautiful, technically flawless.\nThough, I’ll admit — on a purely flavor level, I personally found dishes at AIRA and Maaemo slightly more to my taste. That said, Frantzén isn’t just about taste — it’s about total immersion. And on that front, they deliver an experience that will stay with you for a lifetime.\n\nOh, and one more thing: this may be the only fine dining establishment where I was actually able to ask for a proper demi-sec or doux Champagne — not just brut, brut, brut, or brut. Respect",
+      "date": "4 months ago",
+      "helpful": 26
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT214MU0wTlZiWGR0V25kcVdUUXRVRjloU1dkWFUxRRAB",
+      "author": "Luis Felipe de Oliveira",
+      "rating": 5,
+      "text": "Definitely my best food experience in my life, the mix flavors, the service, the atmosphere… all incredible, refined, outstanding.\n\nThe paired wine selection is also well harmonized, with right wines, and top quality",
+      "date": "4 months ago",
+      "helpful": 211
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSURVMzVPaTZBRRAB",
+      "author": "Eduardo Vela (sirdarckcat)",
+      "rating": 5,
+      "text": "Service from beginning to end was spectacular. The food was delicious and unique. The wine pairing elevated every single dish magnificently.\n\nWish they had parking, as we got super wet on our way to the restaurant. But the staff was nice enough to lend me a shirt of my size and dried my shirt while we ate.\n\nAlso, did I mention the food was amazing?",
+      "date": "Edited 4 months ago",
+      "helpful": 20
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VNS0hrNW1ka2FEUU9BEAE",
+      "author": "RCM Suiza",
+      "rating": 5,
+      "text": "Absolutely unique and memorable experience. One of a kind",
+      "date": "4 months ago",
+      "helpful": 8
+    }
+  ],
+  "scrapedAt": "2025-10-29T19:23:22.001Z",
+  "source": "google_maps_scraper"
+}

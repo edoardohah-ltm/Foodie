@@ -1,0 +1,245 @@
+[
+  {
+    "id": "gastrologik",
+    "name": "gastrologik",
+    "cuisine": "Fine dining restaurant",
+    "location": "Artillerigatan 14, 114 51 Stockholm",
+    "aiRating": 9.727272727272727,
+    "userRating": 4.7,
+    "priceRange": "$$-$$$",
+    "reviews": 44,
+    "description": "gastrologik pulls in guests for serious coffee and fresh bakes alongside satisfying plates. Expect flavor‑forward dishes, warm, attentive staff, and a relaxed, stylish setting. Roo",
+    "aiDataLoaded": true,
+    "aiSummary": "gastrologik pulls in guests for serious coffee and fresh bakes alongside satisfying plates. Expect flavor‑forward dishes, warm, attentive staff, and a relaxed, stylish setting. Room feel: design‑forward interior · classic, historic feel · rooftop views. Worth noting: prices that can feel high; generous portions that help value. Some diners note service can feel unfriendly and price can feel high for what you get. Ideal for caffeine die‑hards who still want a proper meal.",
+    "positiveKeywords": [
+      "great food",
+      "cozy, stylish atmosphere",
+      "warm, attentive service",
+      "excellent coffee & pastries",
+      "generous portions, good value"
+    ],
+    "negativeKeywords": [
+      "some inconsistency in dishes",
+      "can feel pricey"
+    ],
+    "negativeDetails": [
+      "service can feel unfriendly",
+      "price can feel high for what you get",
+      "sauces can feel heavy"
+    ],
+    "reviewHighlights": [
+      "The staffs were really friendly and attentive.",
+      "This is one of the best ways to experience authentic Swedish flavors without going the traditional dish route.",
+      "The environment is high-end and elegant, but at the same time it does not lose the relaxed and comfortable atmosphere.",
+      "Traditional Swedish food newly interpreted Well presented, good storytelling by the staff kein you through the courses Wine pairing so so Great design, very classic Nordic The store made bread was a highlight!",
+      "It was paced perfectly with lots of food but never did you feel bloated or that you couldnt finish.",
+      "I came in 2015 and this is my review from then.",
+      "We were first introduced to the kitchen where all the chefs were making their specialty dishes.",
+      "That is what all is about here in Gastrologik."
+    ],
+    "googleMapsReviews": [
+      {
+        "id": "ChdDSUhNMG9nS0VJQ0FnSUM2Ny1mZXRBRRAB",
+        "author": "Wanderlust Ian",
+        "rating": 5,
+        "text": "What a great dining experience!\nThe staffs were really friendly and attentive. They even gave us a tour of the kitchen where they made all the foods that were going to be served. The restaurant looks simple but elegant which is a plus. Loved the food and how well they presented it. I appreciate the used of high quality raw materials that are locally produced. The service, teamwork and the skill of the chefs are perfection. Absolutely one of the best in the city.",
+        "date": "4 years ago",
+        "helpful": 256
+      },
+      {
+        "id": "ChZDSUhNMG9nS0VJQ0FnSUNZNi1pNEF3EAE",
+        "author": "Sandra Essa",
+        "rating": 5,
+        "text": "Absolutely amazing. This is one of the best ways to experience authentic Swedish flavors without going the traditional dish route. The chefs are produce first, so the produce dictates the menu which means that you can have new dishes every week. The menu is not available before hand and each dish was presented to you at the table.\n\nI can not recommend this restaurant enough and I’m looking forward to going back. I was there during spring but I’ll want to go every season just to see what marvel they’ll cook up. Worth every krona and star.\n\nStaff is also super lovely!",
+        "date": "6 years ago",
+        "helpful": 26
+      },
+      {
+        "id": "ChZDSUhNMG9nS0VJQ0FnSUNxaFphN1RnEAE",
+        "author": "pepper black",
+        "rating": 5,
+        "text": "Beautiful experience. The environment is high-end and elegant, but at the same time it does not lose the relaxed and comfortable atmosphere. The service is excellent and she is like a performer to make the dishes more interesting! The asparagus is delicious!\nWe chose this place to celebrate our birthday, a very memorable experience.",
+        "date": "4 years ago",
+        "helpful": 52
+      },
+      {
+        "id": "ChZDSUhNMG9nS0VJQ0FnSUNpcHJISEZnEAE",
+        "author": "Florian Forster",
+        "rating": 4,
+        "text": "Traditional Swedish food newly interpreted\n\nWell presented, good storytelling by the staff kein you through the courses\nWine pairing so so\n\nGreat design, very classic Nordic\n\nThe store made bread was a highlight! Great use of berries throughout the dinner",
+        "date": "4 years ago",
+        "helpful": 602
+      },
+      {
+        "id": "ChdDSUhNMG9nS0VJQ0FnSURNbTk3VzRRRRAB",
+        "author": "Christopher Semenuk",
+        "rating": 5,
+        "text": "Great dinning experience, was lucky enough to have booked the communal table and was not dissapointed. Was wonderful to share a special meal with strangers who felt like friends by the end of the meal. It was paced perfectly with lots of food but never did you feel bloated or that you couldnt finish. Everything was fresh and local where possible and absolutely delicious! Wonderful experience with an amazing chef and team, start to finish was perfect!",
+        "date": "5 years ago",
+        "helpful": 291
+      },
+      {
+        "id": "ChdDSUhNMG9nS0VJQ0FnSUNRenV1b3JnRRAB",
+        "author": "Jacob N",
+        "rating": 5,
+        "text": "Lovely place! Highly recommended if you're interested in an exciting experience. I came in 2015 and this is my review from then. The Chef's really take you on a journey through their lives and life in Sweden with their food. There is a story to each dish and there is a lot of interaction between the diner and the restaurant. There are courses where you contribute by cooking your own sauces, touring the open kitchen with with accompanying cheese tastings and super fun staff. I see they have just been listed on the \"Discovery Series\" at \"The World's 50 Best Restaurant.\" People are taking notice and you should too. Gastrologik is where it's at.",
+        "date": "8 years ago",
+        "helpful": 145
+      },
+      {
+        "id": "ChZDSUhNMG9nS0VJQ0FnSUNlbWFXOVhBEAE",
+        "author": "Vu Tran",
+        "rating": 5,
+        "text": "Now, I typically don’t make reviews overseas, but since they are closing later this year to start on a new journey, and this is one of the top restaurants of my lifetime (taste and experience were even better than some 3 star Michelin restaurants), I’ve decided to throw this review out in case people want to check it out the very last minute :)\n\nEverything was impeccable from going into the restaurant all the way to heading out. We were first introduced to the kitchen where all the chefs were making their specialty dishes. It was very heart warming when each specialty dish was brought and explained by the chef that created it. There was no rush, and servers were spot on with cleaning my friends’ and my part of the table at the exact same time. Each course was brought in at the perfect time where it didn’t come too soon, or it didn’t come too late. The 20 course meal was extravagant, and delicious from beginning to end. Although they focus on vegetables compared to other restaurants (and I do love lots of meat!), it didn’t feel like I spent an absurd amount on a great experience.\n\nIf there’s one thing to comment on, I do think it’s a bit rude that the menu came to be 3000 SEK/person when we dined it, but it was 2500 SEK when we first reserved the table. Otherwise, this is truly one of the best restaurants to go to.",
+        "date": "3 years ago",
+        "helpful": 1
+      },
+      {
+        "id": "ChZDSUhNMG9nS0VJQ0FnSURxck1PS2JREAE",
+        "author": "I am Q",
+        "rating": 5,
+        "text": "Surprise yourself 🥂.  Not hard at all, you can do it here.\n\nForget the food and think of art! That is what all is about here in Gastrologik.\n\nHigh quality raw material locally selected and sourced (therefore the seasonal menu) together with an excellent leadership and teamwork, in cooking, design, service and presentation (at the table) will definitely surprise you.\n\nFor me, variation was the recurring theme in everything. Different plates, different colors, different shapes, different scents, different flavors, different cutlery, different napkins and different glasses. Also, different people (everyone with own accent from different part of Sweden), who presented the plate before it was served.\n\nThe comfort, the elegance and the discreet interior create an elegant modern Scandinavian impression that few places can match.",
+        "date": "4 years ago",
+        "helpful": 1636
+      },
+      {
+        "id": "ChZDSUhNMG9nS0VJQ0FnSUQtbV9xblBnEAE",
+        "author": "Steven Dykeman",
+        "rating": 4,
+        "text": "The fish, bird, and Crab was fabulous. All other items were very good, not excelent. The service is second to none. The atmosphere is average.",
+        "date": "2 years ago",
+        "helpful": 726
+      },
+      {
+        "id": "ChdDSUhNMG9nS0VJQ0FnSUQtN2YyT29RRRAB",
+        "author": "Shuai Chen",
+        "rating": 5,
+        "text": "Så underbart.  Oavsett vilken aspekt.",
+        "date": "2 years ago",
+        "helpful": 9
+      }
+    ]
+  },
+  {
+    "id": "caf-pascal",
+    "name": "Café Pascal",
+    "cuisine": "Cafe",
+    "location": "Norrtullsgatan 4, 113 29 Stockholm",
+    "aiRating": 9.357142857142858,
+    "userRating": 4.5,
+    "priceRange": "$$-$$$",
+    "reviews": 28,
+    "description": "Café Pascal earns repeat shout‑outs for signature plates regulars recommend. Expect flavor‑forward dishes, warm, attentive staff, and a relaxed, stylish setting. Room feel: cozy, i",
+    "aiDataLoaded": true,
+    "aiSummary": "Café Pascal earns repeat shout‑outs for signature plates regulars recommend. Expect flavor‑forward dishes, warm, attentive staff, and a relaxed, stylish setting. Room feel: cozy, intimate room · bustling energy · rooftop views. Minor drawbacks: queues or slower pacing at peak hours; a busier, noisier room at times; generous portions that help value. A few reviews specifically mention tight seating when busy and long waits at peak times. Ideal for caffeine die‑hards who still want a proper meal.",
+    "positiveKeywords": [
+      "excellent coffee & pastries",
+      "great food",
+      "warm, attentive service",
+      "cozy, stylish atmosphere",
+      "generous portions, good value",
+      "standout signature dishes"
+    ],
+    "negativeKeywords": [
+      "busy and noisy at times",
+      "queues / slower service at peak",
+      "some inconsistency in dishes"
+    ],
+    "negativeDetails": [
+      "tight seating when busy",
+      "long waits at peak times"
+    ],
+    "reviewHighlights": [
+      "The atmosphere inside is super cozy and inviting — the perfect place to enjoy a good coffee and some pastries.",
+      "Their pastries are incredible, and the espresso drinks are top-notch.",
+      "The coffees are great, and there’s bread and butter as well as different kinds of milk in self-service, which is a really nice touch.",
+      "I would strongly recommend this place to coffee lovers.",
+      "I like the cozy interior, not much tables, a view able to see kids playing.",
+      "The staff are super friendly and there is plenty of outdoor seating to enjoy nice weather.",
+      "The coffee was excellent and the pastries were genuinely stunning.",
+      "Café Pascal had all what we were looking for; a variety of salty and sweet breakfast options, good coffee, kind service and a nice quiet place to relax and slowly wake up."
+    ],
+    "googleMapsReviews": [
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2xWRk5rMTJXbFkxY1ZGbU1UaGFUVkl6V0daVmQxRRAB",
+        "author": "Augustin Hiebel",
+        "rating": 5,
+        "text": "Café Pascal is such an amazing spot! The atmosphere inside is super cozy and inviting — the perfect place to enjoy a good coffee and some pastries. It can get a bit crowded at times (which just shows how popular it is!), but it’s absolutely worth it.\n\nThe pastries are incredible — the pistachio croissant is an absolute must-try! Everything feels fresh and made with care. Definitely one of my favorite cafés in town.",
+        "date": "2 weeks ago",
+        "helpful": 515
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2pKaE9WSTVWUzFqUm5adVYyNWxVV0pMZUd0ZmVHYxAB",
+        "author": "Rishab Narang",
+        "rating": 5,
+        "text": "Absolutely love this spot! Their pastries are incredible, and the espresso drinks are top-notch. I'm a huge fan of their flat whites and lattes. It can get a little busy, especially at peak times, but I've been back at least five times since my first visit and I'm still a huge fan.",
+        "date": "Edited 2 months ago",
+        "helpful": 7
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT25FdFMyeFFWREYyWW1wTWRXa3hURXhrYlZaWVNYYxAB",
+        "author": "Le ventre sur pattes",
+        "rating": 5,
+        "text": "Best of the best spot for a snack or especially for breakfast !\n\nThe pastries are simply outstanding. If you get the chance to try the vanilla roll, go for it but it sells out quickly ! The cinnamon one is also delicious, and the pistachio too. The coffees are great, and there’s bread and butter as well as different kinds of milk in self-service, which is a really nice touch.\n\nOn the salty side, 10/10 for the avocado & egg toast (really well executed and fuuuull of flavor). The little egg sandwich isn’t the one to go for, nothing special there.\nMatcha is good too !\n\nSeats fill up quickly unfortunately since the place is popular, but the service is super friendly and above all efficient !!",
+        "date": "2 months ago",
+        "helpful": 83
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT25jMGMyUTJjR3BPV0hBNGEzWTVSM1JqVUhCUE5WRRAB",
+        "author": "Vivekananda Bheemisetty",
+        "rating": 5,
+        "text": "Decent coffee shop in Stockholm. Food was great. We loved the coffee there. The atmosphere was lively. I would strongly recommend this place to coffee lovers. Their cinnamon bun was out of this world crazy.",
+        "date": "4 months ago",
+        "helpful": 157
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2xsSVJrUXlaRU5JUTA1SFVWZGlSREl3V0Y5c1MzYxAB",
+        "author": "이랑",
+        "rating": 4,
+        "text": "🥐Feel like the pastries are quite too glazed or too hard and thick than it’s supposed to be, but this could be a preference thing. The pistachio pastry was good in the soft inside but a bit too sweet for me, and the chocolate wienerbröd was too bitter and hard than it’s supposed to be for some reason.\n☕️okay aroma, a bit sour.\n😌mysiga vibes. I like the cozy interior, not much tables, a view able to see kids playing.\n✨overall I’ll come here for",
+        "date": "a month ago",
+        "helpful": 9
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2trMFJTMVBiM0ZKU1ZFM1JsRlFYM1l0TFdKamVHYxAB",
+        "author": "Spencer Browning",
+        "rating": 5,
+        "text": "I visited this cafe twice while spending a weekend in Stockholm. I really enjoyed the pistachio pastry (not pictured unfortunately) and the kanelbulle! The cheese and egg croissant was very good too. The staff are super friendly and there is plenty of outdoor seating to enjoy nice weather.",
+        "date": "3 months ago",
+        "helpful": 55
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT21sMk56WmpTWGRDVVRSMk1YaHZkbkIwUW5WclpIYxAB",
+        "author": "Debora S",
+        "rating": 5,
+        "text": "I love this café. You can sit outside on the terrace or choose from plenty of seats inside. The coffee was excellent and the pastries were genuinely stunning. Service is friendly, great spot for a slow morning, light lunch, or a takeaway coffee on the go.",
+        "date": "a month ago",
+        "helpful": 70
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2tKeVdGZG1TVGxMVVdaaVZtNVNXRnB5WmtSME1sRRAB",
+        "author": "arnaud vanderroost",
+        "rating": 4,
+        "text": "Café Pascal had all what we were looking for; a variety of salty and sweet breakfast options, good coffee, kind service and a nice quiet place to relax and slowly wake up. The place was somewhat crowded, but the terrace offered the expected peacefulness we needed. Nice place to grab a healthy breakfast!",
+        "date": "Edited 4 months ago",
+        "helpful": 393
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2psaVlrOURWbUphTmkwM2ExaGpNVXA2U0hNMFpWRRAB",
+        "author": "Lucy Willder",
+        "rating": 5,
+        "text": "No trip to Stockholm is complete without Fika, so we queued up at Café Pascal (even before 10 am, it’s busy!).\n\nThere was so much deliciousness on offer, we couldn’t help ourselves.  Our final selection included   Pistachio danish, an apple pastry and ham and egg croissant.  The apple one nailed it but the others were superb!",
+        "date": "3 days ago",
+        "helpful": 141
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2xKalNuZFRWekpZVjBaUWMweFNka3hUY1ZGNlFtYxAB",
+        "author": "Maria Nygren",
+        "rating": 5,
+        "text": "Mycket gott kaffe. Yoghurten med äppelkompott och granola kändes fulländad, otroligt god. Trevligt bemötande från personalen. Mysig och varm atmosfär.",
+        "date": "4 days ago",
+        "helpful": 2
+      }
+    ]
+  }
+]

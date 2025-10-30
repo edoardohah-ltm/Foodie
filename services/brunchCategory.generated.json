@@ -1,0 +1,247 @@
+[
+  {
+    "id": "greasy-spoon",
+    "name": "Greasy Spoon",
+    "cuisine": "Restaurant",
+    "location": "@ Playhouse Teater, Drottninggatan 71A, 111 36 Stockholm",
+    "aiRating": 8.181818181818182,
+    "userRating": 4,
+    "priceRange": "$$-$$$",
+    "reviews": 33,
+    "description": "Greasy Spoon keeps getting praised for pancakes, fish dishes, eggs Benedict in recent reviews. Expect flavor‑forward dishes, warm, attentive staff, and a relaxed, stylish setting. ",
+    "aiDataLoaded": true,
+    "aiSummary": "Greasy Spoon keeps getting praised for pancakes, fish dishes, eggs Benedict in recent reviews. Expect flavor‑forward dishes, warm, attentive staff, and a relaxed, stylish setting. Room feel: rooftop views · expect a queue at peak · cozy, intimate room. Worth noting: queues or slower pacing at peak hours; prices that can feel high; generous portions that help value. Occasional feedback calls out long waits at peak times and service can feel unfriendly. Great when coffee quality matters as much as brunch.",
+    "positiveKeywords": [
+      "great food",
+      "standout signature dishes",
+      "warm, attentive service",
+      "excellent coffee & pastries",
+      "cozy, stylish atmosphere",
+      "generous portions, good value"
+    ],
+    "negativeKeywords": [
+      "queues / slower service at peak",
+      "can feel pricey"
+    ],
+    "negativeDetails": [
+      "long waits at peak times",
+      "service can feel unfriendly",
+      "price can feel high for what you get"
+    ],
+    "reviewHighlights": [
+      "The food and experience was so amazing that I’m leaving my second ever Google review!",
+      "Everyone in our group was pleasantly surprised by how inviting and comfortable the atmosphere was from the moment we arrived.",
+      "The online ordering system was a bit faulty and waiters were very busy, other than that great experience",
+      "We had a very pleasant brunch with warm and attentive service.",
+      "ENYA, the quintessential host took exceptional care of us, yet again.",
+      "We had delicious food but the drinks were okay.",
+      "It is quite expensive, do not choose it.",
+      "Real ballers go to this place, Enya is a homie 4 life."
+    ],
+    "googleMapsReviews": [
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT205d2QzbzNVVGRLYjNwV1RrUnNPVk54ZEcwNFFYYxAB",
+        "author": "Jamon Alexander",
+        "rating": 5,
+        "text": "The food and experience was so amazing that I’m leaving my second ever Google review!\n\n1. Our first experience here was with Jamila. She was really nice, attentive, and her smile brought back a second time.\n\n2. The check-in process is super smooth and people-centered. The host provided QR code instructions and the technology communicated to us exactly where we were in the queue.\n\n3. From Cherry French toast to pancakes to English breakfast to brioche sandwich, there’s no such thing as a wrong option here.\n\n4. Enya is quite possibly my favorite person I’ve met in Sweden. Very welcoming, warm, responsive, and patient with us Americans immersed in Swedish culture.\n\nHighly recommend!",
+        "date": "a week ago",
+        "helpful": 2
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2toT1QzVmxUMVJKVmxseGREYzNObU5KVTFkV0xYYxAB",
+        "author": "Jarred Flores",
+        "rating": 5,
+        "text": "Toward the end of our trip, we made a stop at The Greasy Spoon in Stockholm, and it turned out to be one of those unexpectedly memorable meals that stays with you. Everyone in our group was pleasantly surprised by how inviting and comfortable the atmosphere was from the moment we arrived. The space has this perfect balance between modern and cozy — lively but not chaotic — with warm lighting and a casual energy that instantly makes you want to settle in.\n\nWe sat in the bar area (not directly at the bar), which ended up being a great decision. Our bartender, who also served us, was absolutely wonderful — upbeat, friendly, and genuinely interested in chatting with us. She shared bits about her life in Stockholm and her dream of visiting Los Angeles, which added such a personal touch to the night.\n\nThe food was a standout. I ordered the folded egg dish on toast, which came topped with a nori-like seasoning — and it was amazing. Perfectly cooked, flavorful, and surprisingly elegant for a casual brunch spot. The drinks were excellent, the service warm, and the overall vibe was easygoing and memorable. For a relaxed but top-quality dining experience in Stockholm, this place is a clear win.",
+        "date": "2 weeks ago",
+        "helpful": 52
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT25RM1MzUnpjSGRwVEMxSmFtWnRNSGRmWTNSelNHYxAB",
+        "author": "Melis E",
+        "rating": 4,
+        "text": "The blueberry pancakes were sooo delicious! The cream topping on the pancakes were delightfully light yet flavorful. There was something for everyone as you can see from the photos. Definitely a breakfast staple for anyone visiting town.\n\nThe online ordering system was a bit faulty and waiters were very busy, other than that great experience",
+        "date": "a month ago",
+        "helpful": 166
+      },
+      {
+        "id": "ChZDSUhNMG9nS0VJQ0FnTUNZeHB5RlZBEAE",
+        "author": "Sophi Bec",
+        "rating": 4,
+        "text": "We had a very pleasant brunch with warm and attentive service. The food was good overall. The avocado toast was nice, though quite simple – if you prefer milder flavors, it’s a good idea to ask for it without the chili flakes, as they can be a bit overpowering. The absolute highlight were the pancakes with blueberries and mascarpone – incredibly tasty and beautifully balanced. A real treat – 10 out of 10! Definitely recommend making a reservation, as the place fills up quickly.",
+        "date": "5 months ago",
+        "helpful": 37
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2twd2JVVkxNbGhQU21sb1RHUmtNelJPYVRsMVlYYxAB",
+        "author": "Gordon Mitchell",
+        "rating": 5,
+        "text": "Solid FIVE Stars. We DEFINITELY came back for round #2. ENYA, the quintessential host took exceptional care of us, yet again. Takk Enya. Great tasting food with unique flavour! Spectacular lattes to wash it all down. A definite return!!",
+        "date": "2 months ago",
+        "helpful": 1057
+      },
+      {
+        "id": "ChdDSUhNMG9nS0VJQ0FnTURva191bnl3RRAB",
+        "author": "Dilshoda Marufova",
+        "rating": 5,
+        "text": "Lovely brunch place. We had delicious food but the drinks were okay. We ordered english veggie breakfast, eggs benedict and pancakes. They have so much more to try. Totally recommend to check the place.",
+        "date": "6 months ago",
+        "helpful": 19
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2sxUlprcE5kemR6YTFJMWFVNXdWVGhUTVhSSWFtYxAB",
+        "author": "Maria Andreina Francisco",
+        "rating": 5,
+        "text": "Come and order their tiramisu pancakes! They serve great coffee too. The service was OK. I recommend booking first.",
+        "date": "a month ago",
+        "helpful": 15
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2tReU9XTlFOM05qTjFOUmRFVnJkRWsyY1ROUmRrRRAB",
+        "author": "Konradas Jab",
+        "rating": 5,
+        "text": "Best ever coffee and english brekfast. Very polite stuff. Would recommend again.",
+        "date": "a month ago",
+        "helpful": 11
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT25odFZtWTFjamRHWW5vM1dEVmZhM05EYjBOblFVRRAB",
+        "author": "Gizem Aydın",
+        "rating": 3,
+        "text": "Half portion is served. It is quite expensive, do not choose it.",
+        "date": "a day ago",
+        "helpful": 8
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2pJelRWZ3hNazVsYlVzd1YzbHlSWEZ3Vm1KSFQyYxAB",
+        "author": "Waz",
+        "rating": 5,
+        "text": "Real ballers go to this place, Enya is a homie 4 life.",
+        "date": "3 days ago",
+        "helpful": 13
+      }
+    ]
+  },
+  {
+    "id": "vete-katten",
+    "name": "Vete-Katten",
+    "cuisine": "Cafe",
+    "location": "Kungsgatan 55, 111 22 Stockholm",
+    "aiRating": 8.871794871794872,
+    "userRating": 4.4,
+    "priceRange": "$$-$$$",
+    "reviews": 39,
+    "description": "Vete-Katten keeps getting praised for fish dishes in recent reviews. Expect flavor‑forward dishes, warm, attentive staff, and a relaxed, stylish setting. Room feel: bustling energy",
+    "aiDataLoaded": true,
+    "aiSummary": "Vete-Katten keeps getting praised for fish dishes in recent reviews. Expect flavor‑forward dishes, warm, attentive staff, and a relaxed, stylish setting. Room feel: bustling energy · classic, historic feel · bar/counter by the open kitchen. Heads‑up: queues or slower pacing at peak hours; a busier, noisier room at times; prices that can feel high; generous portions that help value. Occasional feedback calls out tight seating when busy and long waits at peak times. Great when coffee quality matters as much as brunch.",
+    "positiveKeywords": [
+      "excellent coffee & pastries",
+      "great food",
+      "cozy, stylish atmosphere",
+      "generous portions, good value",
+      "warm, attentive service"
+    ],
+    "negativeKeywords": [
+      "busy and noisy at times",
+      "queues / slower service at peak",
+      "can feel pricey",
+      "some inconsistency in dishes"
+    ],
+    "negativeDetails": [
+      "tight seating when busy",
+      "long waits at peak times",
+      "service can feel unfriendly"
+    ],
+    "reviewHighlights": [
+      "I was told that one cannot visit Sweden without experiencing good fika, and that Vete-Katten was the place to go to try authentic Swedish fika.",
+      "Very charming place with good coffee and wide variety of cakes and pastries.",
+      "Service was lovely, just like the atmosphere inside the restaurant.",
+      "The coffee was a bit strong, but the desserts were delicious.",
+      "🌿 I sat in the outdoor garden seating, and the atmosphere was wonderful.",
+      "A pleasant bakery that is worth the hype.",
+      "Absolutely divine - soft, perfectly spiced, with just the right amount of sweetness.",
+      "The cinnamon fika had a nice traditional taste and even reminded me of Persian recipes (though I still think the Iranian ones are a bit better 😊)."
+    ],
+    "googleMapsReviews": [
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2twRmVXRmxRVVZ3YmtwaU1WOVNkRVJDVFRCTVRsRRAB",
+        "author": "Isobel Tan",
+        "rating": 5,
+        "text": "I was told that one cannot visit Sweden without experiencing good fika, and that Vete-Katten was the place to go to try authentic Swedish fika.\n\nSo of course, this is where we had to go to, and given how busy this cafe was, particularly with the locals, and how many people continued to stream in during our visit, clearly a lot of people agree.\n\nWe got the most traditional desserts, the Princess cake and the Budapest, and I also got the open-faced shrimp toast, as well as coffee.\n\nThe food was amazing. The cakes are made with fresh cream, and I appreciated how the sweetness of the fresh cream and marzipan in the Princess cake contrasted with the tartness of the berry compote. But I adored the Budapest and the nuttiness of the hazelnuts amidst the fresh cream. The shrimp toast comprised a generous portion of fresh shrimp cocktail, a whole boiled egg and vegetables on bread. It was delicious as well.\n\nCoffee was definitely one of the better ones we’ve had here as well.\n\nService-wise, you queue to order at counter and collect your food and coffee when ready. But it’s fast and efficient and I really can’t complain.\n\nThis is definitely a place I would recommend for the quintessential Swedish fika experience.",
+        "date": "Edited a month ago",
+        "helpful": 228
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2t0UVNHOVhRWGxRVFVaeFZ6RkpNR1J1TkRGeFMzYxAB",
+        "author": "Julia Iskra",
+        "rating": 5,
+        "text": "Not many cafes open at 9:00 on Sundays, and luckily this is one of them. Very charming place with good coffee and wide variety of cakes and pastries. If you are not into sweets there are also sandwiches. Cappuccino and Princess cake = 118 SEK",
+        "date": "a week ago",
+        "helpful": 192
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2xaWGVHVXpSVU41VEdOMGFsZFFWMHQwVlUxSmQwRRAB",
+        "author": "Karen Liu",
+        "rating": 5,
+        "text": "Lovely bakery chain in the city of Stockholm. Service was lovely, just like the atmosphere inside the restaurant. There was AMPLE seating inside the cutely-decorated interior. We ordered two desserts, and both of them tasted delicious. The raspberry custard bun especially exceeded our expectations, it was soft and lightly sweet, with a hint of raspberry throughout. The chocolate cake was light with the chocolate mousse, and not too rich.\n\nMy one note would be that there can be a long line for the bathrooms as there’s only two stalls in total. Other than that, we had an amazing experience dining here in the morning, before we got to the rest of our plans for the day.",
+        "date": "3 months ago",
+        "helpful": 179
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2pCYWJtNW5XSFE0Um1sRmNETm9NMTlMU1dWNFJYYxAB",
+        "author": "Gülhan Karahasanoğlu",
+        "rating": 5,
+        "text": "I think it's Stockholm's most popular and touristy cafe. The coffee was a bit strong, but the desserts were delicious. The atmosphere is beautifully designed. It's a great place to relax while exploring the heart of the city.",
+        "date": "4 weeks ago",
+        "helpful": 67
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT21sa05GbElSWEp5TTJsS05uSlZiRk4xT0RGaWJHYxAB",
+        "author": "Abdullah Alsunaidi",
+        "rating": 4,
+        "text": "✨ The place is beautiful with a unique historical touch.\n🌿 I sat in the outdoor garden seating, and the atmosphere was wonderful.\n🥪 I ordered a cheese sandwich, and the bread was very delicious.\n🍓 I tried the strawberry cinnamon roll, and it was tasty.\n☕ The coffee came with free refills.",
+        "date": "2 months ago",
+        "helpful": 96
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2pCcFJVcE5VWE53VVZaMlgyVjRNbXR5VG5VMmFIYxAB",
+        "author": "Pui Yu Chan",
+        "rating": 5,
+        "text": "A pleasant bakery that is worth the hype. This patisserie offers a range of pastries, ranging from bread to cakes. The Princess Cake is particularly popular, and I could see why. It tasted refreshing and moderately sweet. The drinks were not bad, either.",
+        "date": "2 months ago",
+        "helpful": 140
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2w4MU5sVnlXWFJCWDJKSlNVWXlhaTFzWDFrd1JYYxAB",
+        "author": "Kasia Prus",
+        "rating": 5,
+        "text": "Absolutely divine - soft, perfectly spiced, with just the right amount of sweetness. I’ve tried a lot of cinnamon buns in different places, but honestly? Nothing compares to these. The flavor, the texture, the freshness… just unbeatable. If you’re in town and only have one pastry to try, make it this one. Total cinnamon bun supremacy.",
+        "date": "3 months ago",
+        "helpful": 86
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT21ZM1puTXhNV3RuUkU1TlptRktNbWx3ZDBsWWJrRRAB",
+        "author": "Mostafa Adibian",
+        "rating": 5,
+        "text": "Really enjoyed the visit! The cinnamon fika had a nice traditional taste and even reminded me of Persian recipes (though I still think the Iranian ones are a bit better 😊). Still, it’s a lovely spot and definitely worth checking out.",
+        "date": "2 months ago",
+        "helpful": 6
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2tJeloySkdRa2RNVjFjelNVNUJVazlmTVZwMGVXYxAB",
+        "author": "Aslıhan Şeremet",
+        "rating": 5,
+        "text": "Herşey çok lezzetli👌",
+        "date": "a day ago",
+        "helpful": 48
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT21KTFZsRmpSVkkxWmpaR2RsaElXREZIUlZOdmJGRRAB",
+        "author": "Laila R.Sornkarn",
+        "rating": 3,
+        "text": "We especially came to this branch because of the reviews and kind of disappointment.. Place is crowd but that's ok, cake tastes fine.. which they have many branches.. but service absolutely nothing.. as there is no service and the counter staffs are not very welcome.. always angry face or busy.. seem like they are not in the mood to work.. or because it was a busy day, so all of them are not really appreciated the visitors",
+        "date": "4 days ago",
+        "helpful": 20
+      }
+    ]
+  }
+]

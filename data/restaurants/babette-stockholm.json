@@ -1,0 +1,311 @@
+{
+  "restaurant": {
+    "id": "ChIJH77VW2mdX0YRnFhzR0TCjH0",
+    "name": "Babette",
+    "rating": 4.3,
+    "totalReviews": 640,
+    "address": "Roslagsgatan 6, 113 55 Stockholm",
+    "category": "Restaurant",
+    "coordinates": {
+      "latitude": 59.3448893,
+      "longitude": 18.0615892
+    }
+  },
+  "ai": {
+    "summary": "Babette keeps getting praised for fish dishes in recent reviews. Expect flavor‑forward dishes, warm, attentive staff, and a relaxed, stylish setting. Room feel: design‑forward interior · cozy, intimate room · bustling energy. If there’s a rub: queues or slower pacing at peak hours; a busier, noisier room at times; prices that can feel high. A few reviews specifically mention sauces can feel heavy and service can feel unfriendly. Best for sharing: order a couple of signatures and pass plates.",
+    "positiveKeywords": [
+      "great food",
+      "cozy, stylish atmosphere",
+      "warm, attentive service"
+    ],
+    "negativeKeywords": [
+      "can feel pricey",
+      "queues / slower service at peak",
+      "busy and noisy at times"
+    ],
+    "negativeDetails": [
+      "sauces can feel heavy",
+      "service can feel unfriendly",
+      "price can feel high for what you get"
+    ],
+    "keyLines": [
+      "I think their pizza is quite popular but since I’m not usually a pizza person, I was sticking with the small plates that caught my eyes.",
+      "Small dishes were good, but I especially liked the pizza.",
+      "WOW the pizzas were awesome and the price reasonable.",
+      "I’m a happy returning customer and always curious to try new pizzas!",
+      "The small dishes are simple elegant done right, tasty, good for sharing and sampling.",
+      "Hamachi dish and a ricotta dish to start and then a hazelnut scarmoza potato pizza!",
+      "Really cool place with a small menu of top notch food, amazing wine.",
+      "And great vibe of a little neighborhood bistro."
+    ],
+    "avgRatingFromReviews": 4.393939393939394
+  },
+  "reviews": [
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xOYWFqVnpUSGh4WTFkSFUySlZVWEUzT1d3M1VrRRAB",
+      "author": "Vicki",
+      "rating": 4,
+      "text": "I think their pizza is quite popular but since I’m not usually a pizza person, I was sticking with the small plates that caught my eyes. They were yummy and it was fun watching the chefs in action!\n\nProbably would’ve been better to have some bread in parallel since the plates could get salty after a while.",
+      "date": "2 months ago",
+      "helpful": 572
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2poeVZVMVlWMU0wUWpOemF6bHFiMEYxWkVGR2MxRRAB",
+      "author": "Matt Lim",
+      "rating": 5,
+      "text": "Small dishes were good, but I especially liked the pizza. It’s exactly my style, extremely thin and sauce forward. It’s one of my favorite pizzas I’ve ever had, I like it more than all the places I’ve tried in NYC.",
+      "date": "3 months ago",
+      "helpful": 204
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tOQ09YVkZRM014VVZWNlRsaEpObDgyZVhoT1pHYxAB",
+      "author": "Isabelle Williams",
+      "rating": 5,
+      "text": "If you’re thinking about going… just do it and go. WOW the pizzas were awesome and the price reasonable. If we had an oven we would have had leftovers to keep but because we didn’t we “had” to eat it all (no regrets).",
+      "date": "a month ago",
+      "helpful": 116
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xremFsRnpXR0pFTkZrNVdsRjNkVXhLTjFkcVpGRRAB",
+      "author": "Hanna",
+      "rating": 5,
+      "text": "The best pizzas in Stockholm!\nI’m a happy returning customer and always curious to try new pizzas!",
+      "date": "2 weeks ago",
+      "helpful": 30
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VKNkNuSmpIdWFEbzF3RRAB",
+      "author": "John L",
+      "rating": 5,
+      "text": "we had the veal tartare and 2 pizzas for dinner.  The small dishes are simple elegant done right, tasty, good for sharing and sampling.  If want more, can try the nice thin crust pizzas.  Praise to the uniform precision cut for the tartare. Recommend to make reservation before going.",
+      "date": "5 months ago",
+      "helpful": 69
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xKdVJWUlFUR05YZWtkRVdqVkJjWFZpTVV3eVpGRRAB",
+      "author": "Michael Haff",
+      "rating": 5,
+      "text": "Effortlessly cool. How refreshing when you find your people so far away from home. Hannah was kind enough to fit us in at the bar towards the end of the night and we got right to it. Hamachi dish and a ricotta dish to start and then a hazelnut scarmoza potato pizza! Paired perfectly with some wine suggestions I think I had Campari and tonic. Bustling and cozy. Food was tremendous. Drinks on point. To top it off they had a 90s backpack hip hop (black moon, artifacts, etc) playlist. We passed by twice earlier in the week and can see why it’s always bumping. Keep doing what you doing babette",
+      "date": "3 months ago",
+      "helpful": 113
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2w5dVlTMVVhRnB0WmxSWk4zTnRYM2RHZEhFMk5YYxAB",
+      "author": "Knight Dubai",
+      "rating": 5,
+      "text": "Really cool place with a small menu of top notch food, amazing wine. Above our expectations. Habe not had such a great pizza outside of Italy.",
+      "date": "2 months ago",
+      "helpful": 12
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2twZmNFTmpVMWMzWTFkMVIwZFpWSEUzV25wQk5VRRAB",
+      "author": "Cobbi Foodi",
+      "rating": 5,
+      "text": "Excellent Italian food in Stockholm! And great vibe of a little neighborhood bistro. It was packed when I went on a Friday evening. Although I made a booking, I had to wait 10-12 minutes before being seated at the counter. Everyone around was having a good time. I had some finocchiona as a starter and then the classic tomato straciatella pizza. Tomato sauce was delish. Good wines too. Definitely make a reservation well in advance if you're going as a group.",
+      "date": "4 months ago",
+      "helpful": 110
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pkYVdEVk5jMGhWWTBadVZHdGliMFJ3T0RKNVZFRRAB",
+      "author": "Elina Vaziri",
+      "rating": 5,
+      "text": "Best pizza ever",
+      "date": "a day ago",
+      "helpful": 5
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25wdE9YQlVhWGRFUkhKV1J6VkVSR1p5V1VrMVExRRAB",
+      "author": "Antonis Vassiliou the",
+      "rating": 5,
+      "text": "En av STHLMs bästa",
+      "date": "a week ago",
+      "helpful": 35
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xONGRrODVNamx0VW5Kc1VHaFNWSHBUYTB4NFgyYxAB",
+      "author": "Esra Yavuz",
+      "rating": 3,
+      "text": "Pizza hamuru çok inceyi benlik değil :(",
+      "date": "a week ago",
+      "helpful": 17
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xremFsRnpXR0pFTkZrNVdsRjNkVXhLTjFkcVpGRRAB",
+      "author": "Hanna",
+      "rating": 5,
+      "text": "The best pizzas in Stockholm!\nI’m a happy returning customer and always curious to try new pizzas!",
+      "date": "2 weeks ago",
+      "helpful": 30
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25GSFZGQnlWMWRNWTNCbE4zTlVWRGRoY2xKRE1WRRAB",
+      "author": "Matteo Del Balzo",
+      "rating": 4,
+      "text": "Pizza molto buona e leggera, buoni anche i piattini proposti (il menù cambia tutti i giorni). Porzioni forse un po’ piccole per i miei gusti. Ragazzi molto gentili e servizio veloce.",
+      "date": "2 weeks ago",
+      "helpful": 235
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT20xNlZWRlFXRmhXVUhBNFVIVTBNbTF2U0c5c1ZHYxAB",
+      "author": "Caspar Barrie",
+      "rating": 4,
+      "text": "The perfect date night spot. Yummiest pizzas in town and top wine to go with",
+      "date": "2 weeks ago",
+      "helpful": 7
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2t3dGJHcFdlRTFGVFd0TE5uWlhTWFprWkRoMGMxRRAB",
+      "author": "Kristina",
+      "rating": 5,
+      "text": "Supertrevligt, stimmigt och vansinnigt god pizza.\nPassar de flesta tillfällen och vill man köra enkelt så är pizzan grym. Det är annorlunda varianter, men väldans gott. Den övriga menyn är smaksäker och perfekt att dela ngt tallrikar till gott vin.",
+      "date": "2 weeks ago",
+      "helpful": 25
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT20xRVEwbzRlRmRYZW1OTlZHeDZVRnBMWm1obFpHYxAB",
+      "author": "James Robertson",
+      "rating": 5,
+      "text": "Buzzy atmosphere. EXCELLENT pizza.",
+      "date": "a month ago",
+      "helpful": 6
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xGNU5uQmhOalJIVm1OdGRGTXpNMEZtWWpRd1JFRRAB",
+      "author": "Jakob Møller",
+      "rating": 5,
+      "text": "Virkelig god mad fuld op af god betjening selvom stedet er meget travlt og fyldt.",
+      "date": "a month ago",
+      "helpful": 72
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25CdVZFaG1aVVEwU2xOTU9IcEplazluUzJWTU1rRRAB",
+      "author": "Gianluca Ghetti",
+      "rating": 5,
+      "text": "Pizza molto buona e gusti raffinati.\nPersonale gentile ed ambiente molto carino.\nOttimo per appuntamenti!",
+      "date": "a month ago",
+      "helpful": 68
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xGU1pVTnZkaTE1UzNGMGFqZGZTR2d4ZG00NVdIYxAB",
+      "author": "Jacob Hedenbeck",
+      "rating": 5,
+      "text": "10/10 ruggigt bra!",
+      "date": "a month ago",
+      "helpful": 1
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xsNGJHNVBVWFpMTWpaeWN6aFhZVXMxWVhSblNrRRAB",
+      "author": "Mats Nilsson",
+      "rating": 4,
+      "text": "A non typical pizza place, hipster pizzas… but so good! A place where familys w kids, young dating couples and lots of dogs meet. Staff was excellent and knew their wine. Perfect sunday place.",
+      "date": "a month ago",
+      "helpful": 130
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pWdFYwaFBaa28xVnkxdU1HaEtla3d3VVVsVGIwRRAB",
+      "author": "Nazım Ortafidan",
+      "rating": 4,
+      "text": "Doğum günüm sebebi ile akşam yemeği için gittik.Kahve ikram ettiler ve bu çok kibarcaydı.Oturmak için kısa bir süre sıra bekledik ancak uzun değildi.Sonra konumu iyi bir masaya oturduk.Servis yapan kız çok tatlı ve yardımseverdi.2 adet pizza söyledik gelmesi sanırım yoğunluktan dolayı uzun sürdü.Pizzaların domates soslu olanı çok lezzetliydi, patates ve bademli olan ise biraz kuru ve yemesi zordu.Genel olarak memnun kaldık.",
+      "date": "a month ago",
+      "helpful": 148
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tOQ09YVkZRM014VVZWNlRsaEpObDgyZVhoT1pHYxAB",
+      "author": "Isabelle Williams",
+      "rating": 5,
+      "text": "If you’re thinking about going… just do it and go. WOW the pizzas were awesome and the price reasonable. If we had an oven we would have had leftovers to keep but because we didn’t we “had” to eat it all (no regrets).",
+      "date": "a month ago",
+      "helpful": 116
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2taeWNtMHRhR3RmZW5kRFVucE5hR2xoUTI1M09IYxAB",
+      "author": "Shahnaz Kenari",
+      "rating": 5,
+      "text": "Väldigt god mat ! Hmmmm! God smak! Trevlig personal med kunskap ! Förslag för mat och goda viner ! Rekommenderar varmt!",
+      "date": "a month ago",
+      "helpful": 1
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xWNFltRjRURzFpVFV4eU5UQXpla3MyTlhkMU9XYxAB",
+      "author": "Dieter Loraine",
+      "rating": 4,
+      "text": "Amazing pizza.\nTook around 1.5 hours to bring it out though.",
+      "date": "2 months ago",
+      "helpful": 20
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25sTGNWbFBjR2h1VHpSVWIxOVlZM2R5Y2pRM2FXYxAB",
+      "author": "Suzi",
+      "rating": 1,
+      "text": "Fick gå efter 1,5 timme utan att fått maten. Dålig service och slapp attityd.",
+      "date": "2 months ago",
+      "helpful": 4
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xZMWJrRldURkJVT1dsTlZrdDZaR1V4UWpoc05HYxAB",
+      "author": "K L",
+      "rating": 3,
+      "text": "Bra vit pizza (tunn & ej oljig), kotletten var ok. Personalen var trevlig och hjälpsam, ex. satte de på värmen för uteservering utifrån vår önskan. Dåligt utbud av alkoholfria alternativ, de har inte ens läsk. Goda mandlar. Melonmeringuatan var lite smaklös, men chokladmoussekakan var god enligt mitt sällskap (jag gillade tyvärr inte den). Lite överhajpat ställe och ganska dyrt. Kul att ha testat, men kommer nog inte tillbaka.",
+      "date": "2 months ago",
+      "helpful": 16
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tKclFWOU5jVzlDTjFRMGMxZDJTbTlaZDFscloxRRAB",
+      "author": "Matt",
+      "rating": 1,
+      "text": "Easily one of the worst dining experiences I’ve had. We waited 1.5 hours for a pizza, only to have the incredibly rude waiter tell us it might take another hour because “they have a lot of pizzas in the oven” — in a restaurant with maybe 20 guests total. We didn’t even wait for the pizza in the end, we just left.\n\nThe starters were laughably small and tasted like something you’d feed a dog. On top of that, we were charged 50€ for two glasses of wine when the whole bottle costs about 20€.\n\nAbsolute rip-off. Bad service, terrible value, and food not worth the wait. Avoid this place unless you enjoy overpaying for disappointment.",
+      "date": "2 months ago",
+      "helpful": 5
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tnNFpHOXNZazE1YlZCU2JHUkViV3M1U2pGWFJuYxAB",
+      "author": "David Winer",
+      "rating": 5,
+      "text": "Wonderful neighborhood spot, delicious starters, top notch pizza & crust, good service, great wine selection",
+      "date": "2 months ago",
+      "helpful": 74
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25SRFUxVnJVelpYUmpCWmEzUnNSbE5SVHpSbldIYxAB",
+      "author": "K S",
+      "rating": 5,
+      "text": "wir sind der babette weit nach 23Uhr auf empfehlung eines anderen lokals hungrig in die arme gefallen - der charismatische und super nette kellner mit der markanten brille bot uns an, noch eine pizza essen zu können. nach einer geschmackvollen rotwein-empfehlung erhielten wir zwei wahnsinnig leckere und frische pizzen, die meinen appetit nicht besser hätten stillen können! vielen lieben dank für diesen schönen abschluss in dieser bezaubernden stadt ♥️ service 100 von 10!",
+      "date": "2 months ago",
+      "helpful": 44
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xOYWFqVnpUSGh4WTFkSFUySlZVWEUzT1d3M1VrRRAB",
+      "author": "Vicki",
+      "rating": 4,
+      "text": "I think their pizza is quite popular but since I’m not usually a pizza person, I was sticking with the small plates that caught my eyes. They were yummy and it was fun watching the chefs in action!\n\nProbably would’ve been better to have some bread in parallel since the plates could get salty after a while.",
+      "date": "2 months ago",
+      "helpful": 572
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25WcFMzQTBaREV6WTNGS1JEVnRVbnBXY20xNFJWRRAB",
+      "author": "Emer O' Sullivan",
+      "rating": 5,
+      "text": "We were sat straight away without a reservation\n\nReally cool spot, focused on fresh ingredients, small plates and pizzas with incredibly crispy bases. There is a cool collection of cook books built up over the years on the windowsill and two chefs in the kitchen working effortlessly, fantastic wine selection too\n\nDavid Bowie hits is their playlist, no Sunday scaries here",
+      "date": "2 months ago",
+      "helpful": 3
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xOaVZFeENORzVoWTBFd1JucHJUbkU0Ukd4TmNWRRAB",
+      "author": "nora seidl",
+      "rating": 4,
+      "text": "Sehr gute pizza und netter Service.",
+      "date": "2 months ago",
+      "helpful": 4
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2w5dVlTMVVhRnB0WmxSWk4zTnRYM2RHZEhFMk5YYxAB",
+      "author": "Knight Dubai",
+      "rating": 5,
+      "text": "Really cool place with a small menu of top notch food, amazing wine. Above our expectations. Habe not had such a great pizza outside of Italy.",
+      "date": "2 months ago",
+      "helpful": 12
+    }
+  ],
+  "scrapedAt": "2025-10-29T19:24:48.436Z",
+  "source": "google_maps_scraper"
+}

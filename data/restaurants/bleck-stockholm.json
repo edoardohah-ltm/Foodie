@@ -1,0 +1,386 @@
+{
+  "restaurant": {
+    "id": "ChIJY5HRex14X0YRU7DLCjuFlsA",
+    "name": "Bleck",
+    "rating": 4,
+    "totalReviews": 694,
+    "address": "Katarina Bangata 68, 116 42 Stockholm",
+    "category": "Restaurant",
+    "coordinates": {
+      "latitude": 59.309423599999995,
+      "longitude": 18.0860494
+    }
+  },
+  "ai": {
+    "summary": "Bleck keeps getting praised for fish dishes, chanterelle toast in recent reviews. Expect flavor‑forward dishes, warm, attentive staff, and a relaxed, stylish setting. Room feel: rooftop views · cozy, intimate room · bar/counter by the open kitchen. Minor drawbacks: queues or slower pacing at peak hours; a busier, noisier room at times; prices that can feel high. Occasional feedback calls out long waits at peak times and price can feel high for what you get. Gather a few friends and lean into the house favorites.",
+    "positiveKeywords": [
+      "cozy, stylish atmosphere",
+      "great food",
+      "standout signature dishes",
+      "warm, attentive service",
+      "good vegan/veggie options"
+    ],
+    "negativeKeywords": [
+      "can feel pricey",
+      "queues / slower service at peak",
+      "some inconsistency in dishes",
+      "busy and noisy at times"
+    ],
+    "negativeDetails": [
+      "long waits at peak times",
+      "price can feel high for what you get",
+      "doneness issues on some dishes"
+    ],
+    "keyLines": [
+      "The terrace is very pretty, with good atmosphere and music, and lovely views.",
+      "Bleck is a very charming spot with a lovely atmosphere—but unfortunately, the service let the experience down.",
+      "great food and dessert… costly for the quantity provided..",
+      "This cozy and friendly spot by a small park (complete with hammocks) offers a nice, though limited, selection of seafood.",
+      "Good food, service a bit slow and a bit of the \"hipster rudness\" i dont like, but its in a hip area so mabe should accept that.",
+      "To leave one person at the outside bar during a game like this and a queue that was damn huge, just to ONE employee!?",
+      "As always the #food is #tasty and satisfying at #Bleck, can’t help to love this genuine #Södermalm spot.",
+      "Review of the vegetarian menu: Bleck offers medium sized dishes that are in the price range of 85-185:-."
+    ],
+    "avgRatingFromReviews": 3.4047619047619047
+  },
+  "reviews": [
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xSZmFUUlhUbVY0TUVSVlJGUlZYek5mYVdKSmNuYxAB",
+      "author": "Teodora Mechea",
+      "rating": 3,
+      "text": "Okay food, a bit pricey. Not much to say about it, nothing amazing but still good.\nThe terrace is very pretty, with good atmosphere and music, and lovely views.\nBy far the best thing about this place was the service, both waitresses being so nice and accommodating.\n\nCool place to hang out with friends, especially during summer.",
+      "date": "4 months ago",
+      "helpful": 153
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25nM1FVWkdTSGg0ZDBkWFdrTTNXWE14V210UE5HYxAB",
+      "author": "Kama K",
+      "rating": 2,
+      "text": "Bleck is a very charming spot with a lovely atmosphere—but unfortunately, the service let the experience down.\n\nWe were sat down and got completely ignored by the waitress for 20 minutes. No greeting, no water, no check-in—just overlooked. After waiting, I ended up leaving without ordering.\n\nWould love to give it another try because the setting is great, but service needs serious improvement.",
+      "date": "3 months ago",
+      "helpful": 497
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUNPeGVMTG1RRRAB",
+      "author": "Thangs",
+      "rating": 3,
+      "text": "Nice ambience.. crowded and happening place.. great food and dessert… costly for the quantity provided.. the staff was restless and not smiling..we had to wait for our friend but we mentioned that but still were asked to order and we did 2 times… Mist consider how to handle the customers better way.. I recommend.. have a nice time😊",
+      "date": "3 years ago",
+      "helpful": 754
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUNMM096ZDRBRRAB",
+      "author": "Emre Can Ökten",
+      "rating": 5,
+      "text": "This cozy and friendly spot by a small park (complete with hammocks) offers a nice, though limited, selection of seafood. The salmon was delicious, especially paired with the baked potatoes. On a sunny day, it's a great place to relax and enjoy some snacks. The service was also very friendly and helpful with our orders.",
+      "date": "a year ago",
+      "helpful": 144
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUNtczZIU2tBRRAB",
+      "author": "Björn Hennerdal",
+      "rating": 3,
+      "text": "Good food, service a bit slow and a bit of the \"hipster rudness\" i dont like, but its in a hip area so mabe should accept that.\nCould be cleaner and just because the lights on the toilets are dimed down doesn't mean the dirt doesnt ahow !\nI was there for brunch.",
+      "date": "3 years ago",
+      "helpful": 1250
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xaelJIVk1TR3BPWlZWRlRYaGpRVUZYU1dSUFlVRRAB",
+      "author": "filipe nunes",
+      "rating": 2,
+      "text": "Today was women’s European football SE vs EN. This goes for the boss of this place. How bad of a boss are you? To leave one person at the outside bar during a game like this and a queue that was damn huge, just to ONE employee!? How cheap are you? The guy behind the counter was all by himself, great job to you! None stop, no break! I hope you get properly paid at least! Super disappointed on this place!",
+      "date": "3 months ago",
+      "helpful": 8
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSURzbHIzVXlBRRAB",
+      "author": "nicole jacobsen",
+      "rating": 5,
+      "text": "As always the #food is #tasty and satisfying at #Bleck, can’t help to love this genuine #Södermalm spot.  They serve generous medium sized courses which are perfect to share in a vibrant and hip vibe. To be frank, this can be a new favorite for a great meal that don’t has to cost a fortune! They now how have their new #outdoor ready; now as perfect in the cold #Swedishwinters as during the long #Swedishsummer nights. Go and check it out!",
+      "date": "Edited 5 years ago",
+      "helpful": 64
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUNnZ2NuRkpBEAE",
+      "author": "Annie Månsson (Annie Månsson)",
+      "rating": 4,
+      "text": "Review of the vegetarian menu: Bleck offers medium sized dishes that are in the price range of 85-185:-. You probably need about 3 to get proper full. Me and my company went there April this year and shared white asparagus with hollandaise(?) and ramson, burrata with herb oil, grilled avocado salad, deep fried flower sprouts(?) and a donut with cream and jam. The quality of the produce was exceptionally good and all of the flavours were well balanced. Both of us especially enjoyed the creamy burrata and the asparagus that came with an amazingly buttery sauce. If you're here as a vegan you will not have much to choose from, but over half of the menu is lacto-ovo-vegetarian. I would probably give Bleck a 5 if they had more filling dishes to choose from.\n\nThere aren't many tables and the outdoor area tends to be very busy during the summer time. I personally like that kind of vibe depending on the mood that I am in. The crowd is very trendy.",
+      "date": "7 years ago",
+      "helpful": 105
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tzM1EySjNhVXh2YkhwdVJGcGljVTVTTUROcGQwRRAB",
+      "author": "Liza",
+      "rating": 5,
+      "text": "Good food, wine selection could be better.",
+      "date": "2 months ago",
+      "helpful": 619
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2w5TlRrWXpjRFZDVG1SeWVqRnNZMlozYTBSbFJFRRAB",
+      "author": "Amy Zakrisson",
+      "rating": 5,
+      "text": "Jättegott med brunch och för mig som bara är på besök så var detta ett nytt ställe.  Trevlig tös som serverade.",
+      "date": "3 months ago",
+      "helpful": 588
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tvdFFpMVBabWxqWmtkaU5Wb3ljREJqWm1Sb1JIYxAB",
+      "author": "Hannes",
+      "rating": 2,
+      "text": "Ausgezeichnetes Essen, jedoch machten folgende Punkte den Besuch unangenehm:\n1. Winzige Portionen\n2. Lange Wartezeit\n3. Ungemütliche, geneigte Holzbänke\nAnsonsten ist das Ambiente in Ordnung, ruhige Lage.",
+      "date": "3 months ago",
+      "helpful": 3
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xaelJIVk1TR3BPWlZWRlRYaGpRVUZYU1dSUFlVRRAB",
+      "author": "filipe nunes",
+      "rating": 2,
+      "text": "Today was women’s European football SE vs EN. This goes for the boss of this place. How bad of a boss are you? To leave one person at the outside bar during a game like this and a queue that was damn huge, just to ONE employee!? How cheap are you? The guy behind the counter was all by himself, great job to you! None stop, no break! I hope you get properly paid at least! Super disappointed on this place!",
+      "date": "3 months ago",
+      "helpful": 8
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25nM1FVWkdTSGg0ZDBkWFdrTTNXWE14V210UE5HYxAB",
+      "author": "Kama K",
+      "rating": 2,
+      "text": "Bleck is a very charming spot with a lovely atmosphere—but unfortunately, the service let the experience down.\n\nWe were sat down and got completely ignored by the waitress for 20 minutes. No greeting, no water, no check-in—just overlooked. After waiting, I ended up leaving without ordering.\n\nWould love to give it another try because the setting is great, but service needs serious improvement.",
+      "date": "3 months ago",
+      "helpful": 497
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21aNE5FTjFkblJHUlRCQlVUWk9jR1IxTmxkeFIyYxAB",
+      "author": "Mads",
+      "rating": 5,
+      "text": "Virkelig dejlig udeservering! Sødt personale, og virkelig hyggeligt sted. Udeservering ud over en hyggelig park, med god vin og lækker mad. Har både været der til aften vin og brunch.",
+      "date": "3 months ago",
+      "helpful": 17
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2swMVowNURZbmg0ZVZSTVgwZHBkVmxUTlhGRVFsRRAB",
+      "author": "Christer Lampa",
+      "rating": 4,
+      "text": "En varm o vacker sommarkväll på altanen på Bleck…guld värt.",
+      "date": "3 months ago",
+      "helpful": 18
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xwMWVURnFNV2c0TUY5ZlpEZzJRMlphU1ZneWExRRAB",
+      "author": "navid63b",
+      "rating": 5,
+      "text": "Good vibes",
+      "date": "Edited 3 months ago",
+      "helpful": 413
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xSZmFUUlhUbVY0TUVSVlJGUlZYek5mYVdKSmNuYxAB",
+      "author": "Teodora Mechea",
+      "rating": 3,
+      "text": "Okay food, a bit pricey. Not much to say about it, nothing amazing but still good.\nThe terrace is very pretty, with good atmosphere and music, and lovely views.\nBy far the best thing about this place was the service, both waitresses being so nice and accommodating.\n\nCool place to hang out with friends, especially during summer.",
+      "date": "4 months ago",
+      "helpful": 153
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xOVVlrdG5WemhtTkhaT2RqaHhiMUpYVW05dlprRRAB",
+      "author": "Simon Lette",
+      "rating": 5,
+      "text": "Trevlig personal och väldigt god mat. Ett ställe som verkligen är värt ett besök",
+      "date": "4 months ago",
+      "helpful": 2
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pWMlJrZHhTalphZVZab2FVOWtNemRJWDFKTGFHYxAB",
+      "author": "Fabian Pyk",
+      "rating": 5,
+      "text": "Bästa AWstället när solen skiner 🍺☀️",
+      "date": "4 months ago",
+      "helpful": 61
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VQajdrcEdwejRQUEdBEAE",
+      "author": "Josefine Clausen",
+      "rating": 1,
+      "text": "Riktigt usel service och hittade hårstrån i min mat.. gå inte hit",
+      "date": "4 months ago",
+      "helpful": 2
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTUNZbEszVGlBRRAB",
+      "author": "Amy Oestlund",
+      "rating": 2,
+      "text": "Never again!",
+      "date": "5 months ago",
+      "helpful": 48
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnTURBb2JUY0xBEAE",
+      "author": "Oliver Löfström",
+      "rating": 4,
+      "text": "Trevligt ställe som passar bra för en god brunch. Relativt liten meny men bra kvalité på rätterna helt klart. Rekommenderar att ni har god tid då det kan ta ett tag att få maten då det är ett mindre ställe med mindre antal anställda. Helt klart värt ett besök för en brunchsugen!",
+      "date": "8 months ago",
+      "helpful": 230
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSURQNHQyVVFREAE",
+      "author": "A Ljung",
+      "rating": 3,
+      "text": "Väldigt god mat.",
+      "date": "10 months ago",
+      "helpful": 633
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUMzbU1mdGhRRRAB",
+      "author": "Monica Linder",
+      "rating": 1,
+      "text": "Maten var tyvärr under all kritik. Dåliga råvaror, dåligt tillagat, skämdes nästan å deras vägnar. Vi åt gravad lax, kycklinglår och svampmackor, allt var riktigt dåligt. Synd på ett så trevligt ställe. Går tyvärr inte tillbaka.",
+      "date": "11 months ago",
+      "helpful": 7
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUMzbUlmNUFnEAE",
+      "author": "Jon Jarl",
+      "rating": 1,
+      "text": "Ett stort skämt! 4mm tjock \"svampmacka\" med tre trattkantareller,  bränd kyckling, usel gravalax macka, vinet man beställer är \"slut \". Hutlösa priser. Aldrig mer! Varning!",
+      "date": "11 months ago",
+      "helpful": 1
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUNYeFlQbGJBEAE",
+      "author": "Frida",
+      "rating": 1,
+      "text": "Bleck har tyvärr tappat mig som gäst. För ca 1 år sedan var maten toppen och smakrik, nu är den inte ok. Fick senast jag var där returnera en av rätterna, och har inte kommit tillbaka sedan dess.\n\nKommer gärna tillbaka om ni tar tillbaka det gamla konceptet med kvalitet, några växtbaserade rätter, naturvin, osv (och ändrar gärna min recension då).",
+      "date": "a year ago",
+      "helpful": 20
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUNXazZfQzhnRRAB",
+      "author": "Gustav Hanson",
+      "rating": 1,
+      "text": "Vi kom dit med vår 3 månaders bebis och blev ganska bryskt hänvisade att sitta ute då vi hade barnvagn med oss alternativt lämna den utanför, vilket inte var ett alternativ.\n\nDå vår vän satt inne och väntade på oss skulle jag gå in och be henne komma ut men ser då en barnvagn inne i restaurangen.\n\nFrågar åter personalen om förbudet gäller och de säger att det är lite olika. Vilket kändes väldigt underligt.\n\nFick ingen vidare förklaring och gick utan att få någon som helst ursäkt. Valde istället ett supermysigt ställe snett emot där vi blev behandlade med respekt och värme.\n\nBleck är vanligtvis väldigt trevligt och vi har varit där många gånger tidigare men servicen den här gången var under all kritik och rent av oförskämd.",
+      "date": "Edited a year ago",
+      "helpful": 9
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSURuaHB5MVVBEAE",
+      "author": "Sylvia",
+      "rating": 5,
+      "text": "ÄLSKADE brunchen.",
+      "date": "a year ago",
+      "helpful": 400
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUNudzR2MXBBRRAB",
+      "author": "Per Jonsson",
+      "rating": 4,
+      "text": "Brunch en solig lördag i slutet av september, trevligt avslappnat ställe med söderanda. Riktigt bra svamp smörgås med ägg och parmesan.",
+      "date": "a year ago",
+      "helpful": 595
+    },
+    {
+      "id": "ChRDSUhNMG9nS0VJQ0FnSUNIOE50cBAB",
+      "author": "Mika Rogers",
+      "rating": 3,
+      "text": "Skön atmosfär med bra service! Personal var trevlig men inte särkilt hjälpsam när vi frågade efter vegansk mat, de sa bara nej. Rätt dyra priser och väldigt små portioner men stället hade en bra vibe.",
+      "date": "a year ago",
+      "helpful": 27
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUQ3bTVmbE93EAE",
+      "author": "Fredrik Thorsson",
+      "rating": 2,
+      "text": "Trevlig servis, mat överprisad och utan smak. Nästa gång blir det endast drycker.",
+      "date": "a year ago",
+      "helpful": 6
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUM3M1lPMC1nRRAB",
+      "author": "Robert Birming",
+      "rating": 4,
+      "text": "Trevligt ställe med bra mat och härligt läge. Deras pannkakor är magiskt goda!",
+      "date": "a year ago",
+      "helpful": 275
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSURia2RqbjB3RRAB",
+      "author": "Frank Vevle",
+      "rating": 5,
+      "text": "Hyggelig og lokal gjester. God  mat og drikke",
+      "date": "a year ago",
+      "helpful": 4
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSURiLXNQLTNnRRAB",
+      "author": "Denise Braga",
+      "rating": 5,
+      "text": "Super recomendo esse restaurante!",
+      "date": "a year ago",
+      "helpful": 15
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUNiZ3FXaHF3RRAB",
+      "author": "Jonas S.",
+      "rating": 5,
+      "text": "Tolles Ambiente, liegt direkt an einem Park. Das Essen ist sehr besonderes und sehr gut.",
+      "date": "a year ago",
+      "helpful": 59
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSURMajVhbWJnEAE",
+      "author": "Zeljko Tipura",
+      "rating": 4,
+      "text": "Ganska fint att gå ut och den ligger i sndlutning till parken där är plus att det är fint väder med massa folk. Priser på spriten är ok men jag måste säga att maten erbjuds är riktigt ovanliga. Små rätter som är i förhållande vis dyra.",
+      "date": "a year ago",
+      "helpful": 678
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUNMMXIyUk93EAE",
+      "author": "Per Akre",
+      "rating": 3,
+      "text": "Här betalar du för miljö/ upplevelse.\nService bättre i år än tidigare.\nMaten inget vidare.\nVi beställde Gnocchi.\nOm du tänker att du köper färdig Gnocchi på Konsum, stek på den något.\nMixa den sedan med färdigköpt grön pesto.\nGrilla några sparrisar utan att ta bort det träiga och toppa sedan med mangold (?) och lite pinjenötter. Där har du rätten.\nGod Margherita och jättegod lemonad.\nService och miljö är vad du hoppas få på Söder. Avslappnat, typ.",
+      "date": "a year ago",
+      "helpful": 49
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUNMM096ZDRBRRAB",
+      "author": "Emre Can Ökten",
+      "rating": 5,
+      "text": "This cozy and friendly spot by a small park (complete with hammocks) offers a nice, though limited, selection of seafood. The salmon was delicious, especially paired with the baked potatoes. On a sunny day, it's a great place to relax and enjoy some snacks. The service was also very friendly and helpful with our orders.",
+      "date": "a year ago",
+      "helpful": 144
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUNMOFBfWHJ3RRAB",
+      "author": "juange rodriguez luna",
+      "rating": 1,
+      "text": "Me trataron muy mal, una chica rubia muy antipática que no tenía ni ganas de atender a nadie.",
+      "date": "a year ago",
+      "helpful": 5
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUR6dXRiQmZ3EAE",
+      "author": "Eva Karlsson",
+      "rating": 4,
+      "text": "Var på Loppisen utanför. Besökte ej restaurang.",
+      "date": "Edited a year ago",
+      "helpful": 241
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUN6cG83bmt3RRAB",
+      "author": "Veysi Korkut",
+      "rating": 4,
+      "text": "Bra och mysigt ställe med bra stämning. Nackdelen är att utbudet på mat var väldigt lite, men det som fanns var gott. Rekommenderar!",
+      "date": "a year ago",
+      "helpful": 3
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSURUOFlic2V3EAE",
+      "author": "Johan Svensson",
+      "rating": 5,
+      "text": "Ella limmade på min fru! Hon var bäst!!! ❤️",
+      "date": "a year ago",
+      "helpful": 2
+    }
+  ],
+  "scrapedAt": "2025-10-29T19:39:49.500Z",
+  "source": "google_maps_scraper"
+}

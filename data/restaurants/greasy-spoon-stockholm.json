@@ -1,0 +1,313 @@
+{
+  "restaurant": {
+    "id": "ChIJmc3kKLOdX0YRpsNGmOnkfmE",
+    "name": "Greasy Spoon",
+    "rating": 4,
+    "totalReviews": 279,
+    "address": "@ Playhouse Teater, Drottninggatan 71A, 111 36 Stockholm",
+    "category": "Restaurant",
+    "coordinates": {
+      "latitude": 59.335851999999996,
+      "longitude": 18.059240499999998
+    }
+  },
+  "ai": {
+    "summary": "Greasy Spoon keeps getting praised for pancakes, fish dishes, eggs Benedict in recent reviews. Expect flavor‑forward dishes, warm, attentive staff, and a relaxed, stylish setting. Room feel: rooftop views · expect a queue at peak · cozy, intimate room. Worth noting: queues or slower pacing at peak hours; prices that can feel high; generous portions that help value. Occasional feedback calls out long waits at peak times and service can feel unfriendly. Great when coffee quality matters as much as brunch.",
+    "positiveKeywords": [
+      "great food",
+      "standout signature dishes",
+      "warm, attentive service",
+      "excellent coffee & pastries",
+      "cozy, stylish atmosphere",
+      "generous portions, good value"
+    ],
+    "negativeKeywords": [
+      "queues / slower service at peak",
+      "can feel pricey"
+    ],
+    "negativeDetails": [
+      "long waits at peak times",
+      "service can feel unfriendly",
+      "price can feel high for what you get"
+    ],
+    "keyLines": [
+      "The food and experience was so amazing that I’m leaving my second ever Google review!",
+      "Everyone in our group was pleasantly surprised by how inviting and comfortable the atmosphere was from the moment we arrived.",
+      "The online ordering system was a bit faulty and waiters were very busy, other than that great experience",
+      "We had a very pleasant brunch with warm and attentive service.",
+      "ENYA, the quintessential host took exceptional care of us, yet again.",
+      "We had delicious food but the drinks were okay.",
+      "It is quite expensive, do not choose it.",
+      "Real ballers go to this place, Enya is a homie 4 life."
+    ],
+    "avgRatingFromReviews": 4.090909090909091
+  },
+  "reviews": [
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT205d2QzbzNVVGRLYjNwV1RrUnNPVk54ZEcwNFFYYxAB",
+      "author": "Jamon Alexander",
+      "rating": 5,
+      "text": "The food and experience was so amazing that I’m leaving my second ever Google review!\n\n1. Our first experience here was with Jamila. She was really nice, attentive, and her smile brought back a second time.\n\n2. The check-in process is super smooth and people-centered. The host provided QR code instructions and the technology communicated to us exactly where we were in the queue.\n\n3. From Cherry French toast to pancakes to English breakfast to brioche sandwich, there’s no such thing as a wrong option here.\n\n4. Enya is quite possibly my favorite person I’ve met in Sweden. Very welcoming, warm, responsive, and patient with us Americans immersed in Swedish culture.\n\nHighly recommend!",
+      "date": "a week ago",
+      "helpful": 2
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2toT1QzVmxUMVJKVmxseGREYzNObU5KVTFkV0xYYxAB",
+      "author": "Jarred Flores",
+      "rating": 5,
+      "text": "Toward the end of our trip, we made a stop at The Greasy Spoon in Stockholm, and it turned out to be one of those unexpectedly memorable meals that stays with you. Everyone in our group was pleasantly surprised by how inviting and comfortable the atmosphere was from the moment we arrived. The space has this perfect balance between modern and cozy — lively but not chaotic — with warm lighting and a casual energy that instantly makes you want to settle in.\n\nWe sat in the bar area (not directly at the bar), which ended up being a great decision. Our bartender, who also served us, was absolutely wonderful — upbeat, friendly, and genuinely interested in chatting with us. She shared bits about her life in Stockholm and her dream of visiting Los Angeles, which added such a personal touch to the night.\n\nThe food was a standout. I ordered the folded egg dish on toast, which came topped with a nori-like seasoning — and it was amazing. Perfectly cooked, flavorful, and surprisingly elegant for a casual brunch spot. The drinks were excellent, the service warm, and the overall vibe was easygoing and memorable. For a relaxed but top-quality dining experience in Stockholm, this place is a clear win.",
+      "date": "2 weeks ago",
+      "helpful": 52
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25RM1MzUnpjSGRwVEMxSmFtWnRNSGRmWTNSelNHYxAB",
+      "author": "Melis E",
+      "rating": 4,
+      "text": "The blueberry pancakes were sooo delicious! The cream topping on the pancakes were delightfully light yet flavorful. There was something for everyone as you can see from the photos. Definitely a breakfast staple for anyone visiting town.\n\nThe online ordering system was a bit faulty and waiters were very busy, other than that great experience",
+      "date": "a month ago",
+      "helpful": 166
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnTUNZeHB5RlZBEAE",
+      "author": "Sophi Bec",
+      "rating": 4,
+      "text": "We had a very pleasant brunch with warm and attentive service. The food was good overall. The avocado toast was nice, though quite simple – if you prefer milder flavors, it’s a good idea to ask for it without the chili flakes, as they can be a bit overpowering. The absolute highlight were the pancakes with blueberries and mascarpone – incredibly tasty and beautifully balanced. A real treat – 10 out of 10! Definitely recommend making a reservation, as the place fills up quickly.",
+      "date": "5 months ago",
+      "helpful": 37
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2twd2JVVkxNbGhQU21sb1RHUmtNelJPYVRsMVlYYxAB",
+      "author": "Gordon Mitchell",
+      "rating": 5,
+      "text": "Solid FIVE Stars. We DEFINITELY came back for round #2. ENYA, the quintessential host took exceptional care of us, yet again. Takk Enya. Great tasting food with unique flavour! Spectacular lattes to wash it all down. A definite return!!",
+      "date": "2 months ago",
+      "helpful": 1057
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTURva191bnl3RRAB",
+      "author": "Dilshoda Marufova",
+      "rating": 5,
+      "text": "Lovely brunch place. We had delicious food but the drinks were okay. We ordered english veggie breakfast, eggs benedict and pancakes. They have so much more to try. Totally recommend to check the place.",
+      "date": "6 months ago",
+      "helpful": 19
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2sxUlprcE5kemR6YTFJMWFVNXdWVGhUTVhSSWFtYxAB",
+      "author": "Maria Andreina Francisco",
+      "rating": 5,
+      "text": "Come and order their tiramisu pancakes! They serve great coffee too. The service was OK. I recommend booking first.",
+      "date": "a month ago",
+      "helpful": 15
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tReU9XTlFOM05qTjFOUmRFVnJkRWsyY1ROUmRrRRAB",
+      "author": "Konradas Jab",
+      "rating": 5,
+      "text": "Best ever coffee and english brekfast. Very polite stuff. Would recommend again.",
+      "date": "a month ago",
+      "helpful": 11
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25odFZtWTFjamRHWW5vM1dEVmZhM05EYjBOblFVRRAB",
+      "author": "Gizem Aydın",
+      "rating": 3,
+      "text": "Half portion is served. It is quite expensive, do not choose it.",
+      "date": "a day ago",
+      "helpful": 8
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pJelRWZ3hNazVsYlVzd1YzbHlSWEZ3Vm1KSFQyYxAB",
+      "author": "Waz",
+      "rating": 5,
+      "text": "Real ballers go to this place, Enya is a homie 4 life.",
+      "date": "3 days ago",
+      "helpful": 13
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tWNVJrWkJibTF6VUVkV2NrUmtTVTVXTTBGeGFXYxAB",
+      "author": "Тамара Арсић",
+      "rating": 5,
+      "text": "yesterday i visited this place and i swear, i have not found an equal brunch place in this city! yes, if you have not booked you can count on a 20-30 min wait, but they text you when they have a table ready and seriously, so worth it!!! 2 friends and i shared a bunch of stuff; pancakes, chicken bites, oyster mushrooms, cucumber salad and a salmon dish! holy crap, everything was mouthwatering and to top it off, we obviously needed coffees and some bloody marys 😘 there is something for everyone and the service- they made sure to ask heaps of questions, from allergies, extras, what milk to the coffees, checked up on us. even the chef who brought the food wished us a wonderful meal! i mean, if youre visiting one breakfast/lunch place, this is the place. but maybe book on a weekend",
+      "date": "3 days ago",
+      "helpful": 2
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tWTFVWZ3dVbU5WZVhaVU5tWjNVa1JCVDNwcmVHYxAB",
+      "author": "Simona Klapatauskaitė",
+      "rating": 5,
+      "text": "Okej, första besöket och är helt förälskad i deras avo bene😍 Helt ärligt, dök upp utan bokning på en söndag brunch vid 11 så det var en väntan men 20 min är görbart, speciellt med ett smidigt kösystem. Sjukt trevlig personal, bartendern kom och snackade när hon tog med sig våra mimosas. Massa alternativ, nästa gång blir det pannkakor 🤤",
+      "date": "3 days ago",
+      "helpful": 2
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21oRWNpMWhaM1pYWkZWalRHNVlUSEpWUW1KVWRHYxAB",
+      "author": "Kate",
+      "rating": 5,
+      "text": "超級讚⋯⋯這間的午間套餐有附茶或咖啡（好像不是每家都有喔！）本來送上來想說怎麼辦長得有點像kebab，但是酥脆的麵包、多汁的豬腳肉搭配附的醬，還有辣椒點綴整個超讚，會吃辣的可以加他們的自製辣椒醬，總之很讚👍推薦",
+      "date": "5 days ago",
+      "helpful": 74
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2s1eVIwbDJSRmRtT0d0amRuTXdZa2xNV0d0UGJYYxAB",
+      "author": "Lola Lola",
+      "rating": 1,
+      "text": "Terrible service, food meh",
+      "date": "6 days ago",
+      "helpful": 4
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25wUVRWUlVla00zVTBWdU4yWXhhVlZ4UWtGSmVWRRAB",
+      "author": "Egil Borg Bromée",
+      "rating": 3,
+      "text": "Faktiskt besvikna. För att vara så hypeat var det inte så smakrikt. Väldigt stora portioner o personligen finner jag det roligare med brunch där man har flera mindre. Tog en brisket egg benedict som ändå var trevlig om än inget särskilt, och lax på rösti som tyvärr var ganska tråkig",
+      "date": "6 days ago",
+      "helpful": 31
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pBdE4yOUhWMHRoYW1GTk0zbFhZVTVpTjJvNGRYYxAB",
+      "author": "Agnes Jensen",
+      "rating": 4,
+      "text": "Mysiga lokaler, god mat och trevlig personal🤎",
+      "date": "a week ago",
+      "helpful": 38
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21Jd2FUSnZkRGhVVVVwa1N6QkdWRGxmYVdSSlFVRRAB",
+      "author": "Johan Marin",
+      "rating": 5,
+      "text": "Wow, vilket ställe? Vilken härlig personal! Servitören Andrea, vilken tillgång!\n\nKan vara väntetid, men kösystemet fungerar utmärkt. De 20 minuterna gav oss möjlighet att utforska närliggande butiker. Väl inne på GS så blev vi varmt mottagna och fick ett litet men mysigt bord.\nVi hamnade i ett underbart samtal med servitören Andrea och våra Italienska bordsgrannar.\nGemytligt ställe med en härlig, personlig atmosfär och puls. Kändes som vi lika gärna kunde ha varit i Milano, New York eller London.\nMaten? Högsta betyg! Det vattnades i våra munnar när vi såg all underbar mat bäras ut av personalen. Det svåra är att välja, så mycket gott att äta.\nRekommenderas varmt. Hoppas Andrea är kvar där när vi återkommer. För det gör vi gärna...",
+      "date": "a week ago",
+      "helpful": 6
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT20xUFgyOTZlVmRqV0ZaMGREUlFaMFpPWkZoTVZXYxAB",
+      "author": "Eve K",
+      "rating": 5,
+      "text": "God mat, goda drinkar och fantastiskt bemötande och service från en supertrevligt servitris; Enya. Vi kommer tillbaka igen!",
+      "date": "a week ago",
+      "helpful": 2
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT205d2QzbzNVVGRLYjNwV1RrUnNPVk54ZEcwNFFYYxAB",
+      "author": "Jamon Alexander",
+      "rating": 5,
+      "text": "The food and experience was so amazing that I’m leaving my second ever Google review!\n\n1. Our first experience here was with Jamila. She was really nice, attentive, and her smile brought back a second time.\n\n2. The check-in process is super smooth and people-centered. The host provided QR code instructions and the technology communicated to us exactly where we were in the queue.\n\n3. From Cherry French toast to pancakes to English breakfast to brioche sandwich, there’s no such thing as a wrong option here.\n\n4. Enya is quite possibly my favorite person I’ve met in Sweden. Very welcoming, warm, responsive, and patient with us Americans immersed in Swedish culture.\n\nHighly recommend!",
+      "date": "a week ago",
+      "helpful": 2
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT210RlZGbHhjR05yY1hkUk9XUTJWV3RuWDBSa2FHYxAB",
+      "author": "David Daněk",
+      "rating": 5,
+      "text": "Jídlo bylo v pořádku a obsluha byla famózní. Děkujeme především slečně Anně, která hosty usazovala.",
+      "date": "2 weeks ago",
+      "helpful": 17
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2toT1QzVmxUMVJKVmxseGREYzNObU5KVTFkV0xYYxAB",
+      "author": "Jarred Flores",
+      "rating": 5,
+      "text": "Toward the end of our trip, we made a stop at The Greasy Spoon in Stockholm, and it turned out to be one of those unexpectedly memorable meals that stays with you. Everyone in our group was pleasantly surprised by how inviting and comfortable the atmosphere was from the moment we arrived. The space has this perfect balance between modern and cozy — lively but not chaotic — with warm lighting and a casual energy that instantly makes you want to settle in.\n\nWe sat in the bar area (not directly at the bar), which ended up being a great decision. Our bartender, who also served us, was absolutely wonderful — upbeat, friendly, and genuinely interested in chatting with us. She shared bits about her life in Stockholm and her dream of visiting Los Angeles, which added such a personal touch to the night.\n\nThe food was a standout. I ordered the folded egg dish on toast, which came topped with a nori-like seasoning — and it was amazing. Perfectly cooked, flavorful, and surprisingly elegant for a casual brunch spot. The drinks were excellent, the service warm, and the overall vibe was easygoing and memorable. For a relaxed but top-quality dining experience in Stockholm, this place is a clear win.",
+      "date": "2 weeks ago",
+      "helpful": 52
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xsWlRuSkVSRVIzTjBjeFQzVmlObk15UnpGVmNHYxAB",
+      "author": "Devil Town",
+      "rating": 1,
+      "text": "Vi var missnöjda med vår första upplevelse. Till att börja med så måste man joina en väntelista även fast det fanns platser. Vi väntade i över 30 minuter för att få en plats. När vi väl fick en plats så fick vi vänta ytterligare 45 minuter för att få våran mat. Vi beställde full English. Eggen var brända på botten medans toppen var rå. Vi hade beställt pommes på sidan som vi aldrig fick förens vi hade ätit klart. Dom frågade aldrig hur allt smakade vilket jag tycker är viktigt när man jobbar i en restaurang. Vi är besvikna..",
+      "date": "2 weeks ago",
+      "helpful": 1
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21vd2ExVXdabTVwZUdkU2NFNXJXREJWTFdKTFdrRRAB",
+      "author": "Sahba Mila Sadeghi",
+      "rating": 1,
+      "text": "We were a large group of paying customers (15 people) and had three extra guests join our booking. The staff were initially very accommodating and helped us get extra chairs so everyone could sit together. However, in the middle of our meal, the manager came over and was extremely rude. She told us we couldn’t have extra people or chairs, in a very unfriendly and dismissive tone.\n\nWe explained that we were already eating and that several orders were still pending, but her response was simply, “Get it for takeaway.” When we pointed out that our orders shouldn’t have been accepted or served if extra guests weren’t allowed, she kept repeating, “What am I supposed to do, count you guys?” Her attitude was unnecessarily hostile and unprofessional.\n\nIn the end, some of us had to rush our meals, others had to cancel their orders, and a few had to take their food to go. I understand that misunderstandings can happen in restaurants, but I’ve never experienced a situation handled this poorly.\n\nI’ve always been a big fan of Greasy Spoons and was the one who recommended it to the group, but after this experience, you’ve lost 15 loyal customers.",
+      "date": "2 weeks ago",
+      "helpful": 4
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2s5MFdFVk1hMkl4ZUhsalVWSjBPWGh5WWtadFRtYxAB",
+      "author": "Heinrich Hegenbarth",
+      "rating": 1,
+      "text": "We had a reservation for 12 people and we were a few more. The cafe was happy to take our orders but kicked out half the group when they realized that we were to many.\n\nAfter half the group was kicked out (they got their food packaged up) all of their places stayed empty.",
+      "date": "2 weeks ago",
+      "helpful": 4
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25kUVkwaHNTMDl3T1U5aFRYcFpVemRaUkZWdVYwRRAB",
+      "author": "Dennis Sundqvist",
+      "rating": 2,
+      "text": "Tidigare har maten varit god, denna gång var det sämre. Brödet till min Avo Bene var bränt och blåbärspannkakorna hade en liten degig konsistens.",
+      "date": "3 weeks ago",
+      "helpful": 8
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25CelNrNVlTMnBJVG14U1luRm1YMFF0VEV4b0xWRRAB",
+      "author": "Julia Boholm",
+      "rating": 4,
+      "text": "Här är det bäst att boka bord dådet blir väldigt fullt snabbt. Matutbud gott och varierat,  trevlig personal och plus för att kunna sitta ute i höstsolen.",
+      "date": "3 weeks ago",
+      "helpful": 108
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT20xSGNrbG9WVTk0YVVkaFNEZFpZemQxZURaRVdXYxAB",
+      "author": "Giovanni",
+      "rating": 5,
+      "text": "Amazing brunch, cool environment. Lots of options, sweet or savory.\n\nPerfect for a full meal but also for just a coffee stop on a rainy day.",
+      "date": "4 weeks ago",
+      "helpful": 8
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tReU9XTlFOM05qTjFOUmRFVnJkRWsyY1ROUmRrRRAB",
+      "author": "Konradas Jab",
+      "rating": 5,
+      "text": "Best ever coffee and english brekfast. Very polite stuff. Would recommend again.",
+      "date": "a month ago",
+      "helpful": 11
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT20wMlFWSmFTazFyY3kxdmQxbDFiSFpJYm5ZNU1FRRAB",
+      "author": "Samy Cash",
+      "rating": 5,
+      "text": "Fantastisk brunchupplevelse!\nVar här nyligen och blev verkligen imponerad. Frukosten var supergod. Precis det man vill ha en helgmorgon. Men det som verkligen lyfte upplevelsen var servicen. Enya tog hand om oss på ett otroligt proffsigt och varmt sätt. Hon var uppmärksam, glad och såg till att vi hade allt vi behövde utan att vi ens hann be om det. Sånt gör verkligen skillnad! Rekommenderar starkt detta ställe och kommer definitivt tillbaka.",
+      "date": "a month ago",
+      "helpful": 10
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25RM1MzUnpjSGRwVEMxSmFtWnRNSGRmWTNSelNHYxAB",
+      "author": "Melis E",
+      "rating": 4,
+      "text": "The blueberry pancakes were sooo delicious! The cream topping on the pancakes were delightfully light yet flavorful. There was something for everyone as you can see from the photos. Definitely a breakfast staple for anyone visiting town.\n\nThe online ordering system was a bit faulty and waiters were very busy, other than that great experience",
+      "date": "a month ago",
+      "helpful": 166
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2s1Mk56UmxSa2hmYVdwS2JFTXlhaTF1YlhSc1dtYxAB",
+      "author": "V B",
+      "rating": 3,
+      "text": "Var här i helgen på brunch. Servitrisen var otroligt trevlig och gjorde verkligen upplevelsen bättre! Maten smakade gott – jag tog en avo bene med bacon på sidan – men portionen var tyvärr ganska liten och jag blev inte mätt. Med ett pris på 233 kr känns det för dyrt för vad man får. Jag skulle eventuellt kunna tänka mig att komma tillbaka tack vare servicen, men portionerna eller priserna behöver justeras för att kännas mer prisvärda.",
+      "date": "a month ago",
+      "helpful": 16
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xwek1YSXpVVTU0UjJwcVMyRnZUMUkyTURkUFFWRRAB",
+      "author": "Hector Ugarte",
+      "rating": 5,
+      "text": "Great food, great service",
+      "date": "a month ago",
+      "helpful": 3
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT210V2VFSnVNVFJrU2tFeFQzRjFYMk5xVGpaTU1IYxAB",
+      "author": "TZOULIO LOGI",
+      "rating": 5,
+      "text": "Great pancakes",
+      "date": "a month ago",
+      "helpful": 51
+    }
+  ],
+  "scrapedAt": "2025-10-30T07:50:21.003Z",
+  "source": "google_maps_scraper"
+}

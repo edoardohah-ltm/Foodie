@@ -1,0 +1,457 @@
+{
+  "restaurant": {
+    "id": "ChIJS8wZs0KdX0YR9BHvnXmqJ04",
+    "name": "Surfers Stockholm",
+    "rating": 4.4,
+    "totalReviews": 1289,
+    "address": "Norrlandsgatan 24, 111 43 Stockholm",
+    "category": "Chinese restaurant",
+    "coordinates": {
+      "latitude": 59.3358114,
+      "longitude": 18.0712029
+    }
+  },
+  "ai": {
+    "summary": "Surfers Stockholm pulls in guests for serious coffee and fresh bakes alongside satisfying plates. Expect flavor‑forward dishes, warm, attentive staff, and a relaxed, stylish setting. Room feel: cozy, intimate room · design‑forward interior · expect a queue at peak. If there’s a rub: queues or slower pacing at peak hours; generous portions that help value. Some diners note doneness issues on some dishes and some dishes too salty. Ideal for caffeine die‑hards who still want a proper meal.",
+    "positiveKeywords": [
+      "cozy, stylish atmosphere",
+      "great food",
+      "warm, attentive service",
+      "good vegan/veggie options",
+      "excellent coffee & pastries",
+      "generous portions, good value"
+    ],
+    "negativeKeywords": [
+      "some inconsistency in dishes",
+      "queues / slower service at peak"
+    ],
+    "negativeDetails": [
+      "doneness issues on some dishes",
+      "some dishes too salty",
+      "food arrived cold"
+    ],
+    "keyLines": [
+      "What a fantastic meal, surrounded by great atmosphere and top notch service by Magnus!",
+      "I'll be back to try more of their vegan dishes.",
+      "Cozy and accommodating for vegan food, a bunch of dishes are vegan friendly - you just need to ask to confirm which ones.",
+      "Each of the dishes I had were exceptional.",
+      "The food is amazing, delivering bold spices and unique regional flavors.",
+      "I miss their matcha tiramisu, I hope they bring it back to menu again!",
+      "The atmosphere is great and the staff are always attentive and helpful (and a little sassy in the best way).",
+      "Portion sizes are great for sharing and trying a variety of dishes."
+    ],
+    "avgRatingFromReviews": 4.54
+  },
+  "reviews": [
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25CZmVGbE5PRk10ZFRVdE1qYzJaalpoWWtjNFJVRRAB",
+      "author": "Conrad D",
+      "rating": 5,
+      "text": "What a fantastic meal, surrounded by great atmosphere and top notch service by Magnus! One of the best night see had in Stockholm. Tak Magnus and team!\n\nOrder all the food. The Three Treasures as a winner.",
+      "date": "2 months ago",
+      "helpful": 5
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tWaVJEVk5RVkUyWlVKMkxWcE5kRFZxYzJWd1ltYxAB",
+      "author": "Doga Dal",
+      "rating": 5,
+      "text": "They have amazing vegan options and the best toilets in town! I'll be back to try more of their vegan dishes. We sat at the table by the kitchen, and it was fascinating to watch chefs at work. Kitchen is impressively clean and well-organized. It would be a dream to work in a place like this.",
+      "date": "a month ago",
+      "helpful": 24
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xsVU1IaG1UamRyUVhkd2RtRmxVVkF6Wm5kNGFrRRAB",
+      "author": "Stef St",
+      "rating": 5,
+      "text": "Cozy and accommodating for vegan food, a bunch of dishes are vegan friendly - you just need to ask to confirm which ones. The highlight of the menu though is the coconut ice cream 🍨",
+      "date": "a month ago",
+      "helpful": 174
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xVMlMyaFJXV0pOY0hGT1MzWlFUR0ZHVVd4T1VWRRAB",
+      "author": "Lucas Jushinski",
+      "rating": 5,
+      "text": "I absolutely loved my experience at Surfers. It all began with my amazing server Jackie. She was sweet, engaging, funny and offered the perfect recommendations for what to order. Each of the dishes I had were exceptional. Lots of flavors and creatively presented. The vibe in surfers is warm, electric and fun. I definitely recommend checking this place out. If you’re lucky you’ll get to meet Jackie.",
+      "date": "a week ago",
+      "helpful": 137
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTUNZMUkzcXhRRRAB",
+      "author": "Alexander",
+      "rating": 5,
+      "text": "From the moment you step into Surfers, you know you’re in for something special, the sleek décor hints at an upscale Chinese experience. The food is amazing, delivering bold spices and unique regional flavors. Highlights include the fiery chicken in red oil, chewy biang biang noodles crowned with cumin lamb, and tender five-spice ribs. Every ingredient tastes premium, and the flavors truly play off each other.\n\nIf heat and quality are what you’re after, this menu hits the spot. A core lineup of permanent favorites sits alongside a rotating seasonal selection, so each visit feels fresh. The friendly, knowledgeable staff guide you through the spice levels. And while the entire venue is stylish, the bathroom is one of the funkiest i’ve visited in the most amazing way.\n\nThe blend of top-notch ingredients and adventurous flavors keeps me coming back. I’ve already returned  once and can’t wait for my next trip to Surfers.",
+      "date": "5 months ago",
+      "helpful": 32
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT201amVVOUdSbTFzTm1zdGNuUXpUVmhHUVhKaVUxRRAB",
+      "author": "Kana",
+      "rating": 5,
+      "text": "It’s my third time at Surfers, it’s one of my favourite restaurants so far in Stockholm! I love their cocktails, classic noodle salads and pork ribs. I miss their matcha tiramisu, I hope they bring it back to menu again!",
+      "date": "a week ago",
+      "helpful": 26
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2taYWNVOXdia1U1VUVwcVZHb3RXV1phVFdSNVZYYxAB",
+      "author": "Olivia Butler",
+      "rating": 5,
+      "text": "Surfers is always incredible. We always come here for special occasions or if we have friends visiting. The atmosphere is great and the staff are always attentive and helpful (and a little sassy in the best way). The menu changes regularly but I can say out of the staples, you must try the dandan noodles, the ginger fragrant tofu and the apple pie cocktail. Always book if you want a table, even on weeknights they're very busy!",
+      "date": "a month ago",
+      "helpful": 16
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTURvbDQ2ZHlnRRAB",
+      "author": "Arthur Chionh",
+      "rating": 5,
+      "text": "Very authentic and delicious flavours! Portion sizes are great for sharing and trying a variety of dishes. Beautiful interior decor!",
+      "date": "5 months ago",
+      "helpful": 154
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pOdGJIaEVhVE5FUW1kNmNFNW5lVkJTU21VMVIzYxAB",
+      "author": "Wolfgang Horner",
+      "rating": 5,
+      "text": "Great place to dine. We started at the bar with some classic drinks. Then moved to the restaurant which is lovely decorated. The waiter had deep knowledge to relate the different foods to Chinese regions. The food was extraordinary different in tastes and spices.",
+      "date": "39 minutes ago",
+      "helpful": 3
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT201amVVOUdSbTFzTm1zdGNuUXpUVmhHUVhKaVUxRRAB",
+      "author": "Kana",
+      "rating": 5,
+      "text": "It’s my third time at Surfers, it’s one of my favourite restaurants so far in Stockholm! I love their cocktails, classic noodle salads and pork ribs. I miss their matcha tiramisu, I hope they bring it back to menu again!",
+      "date": "a week ago",
+      "helpful": 26
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xVMlMyaFJXV0pOY0hGT1MzWlFUR0ZHVVd4T1VWRRAB",
+      "author": "Lucas Jushinski",
+      "rating": 5,
+      "text": "I absolutely loved my experience at Surfers. It all began with my amazing server Jackie. She was sweet, engaging, funny and offered the perfect recommendations for what to order. Each of the dishes I had were exceptional. Lots of flavors and creatively presented. The vibe in surfers is warm, electric and fun. I definitely recommend checking this place out. If you’re lucky you’ll get to meet Jackie.",
+      "date": "a week ago",
+      "helpful": 137
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25ONlNYcEhSM1ZEUmt4a1Z6ZEhaRGd3V0MxRVZsRRAB",
+      "author": "Ulf Cavamannen Drakenberg",
+      "rating": 5,
+      "text": "Vilken underbar restaurang upplevelse.\nInredning, smaker, presentation. Service.\nAllt i topp klass. Härligt att få värdskap i toppklass. Kommer gärna tillbaka",
+      "date": "a week ago",
+      "helpful": 263
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT20xT1gwOVpkMmRoVm1Kb2FtVm9RbmN0U1RCTWJFRRAB",
+      "author": "Laban Skraj",
+      "rating": 5,
+      "text": "Den som älskar riktig kinamat är detta ställe att rekommendera",
+      "date": "a week ago",
+      "helpful": 286
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xRNWNXaGZkVVJaVTE5WmMwcGhlbkZNZEZKaGJrRRAB",
+      "author": "Gunnel Stenberg",
+      "rating": 5,
+      "text": "Nice place, delicious dishes!",
+      "date": "2 weeks ago",
+      "helpful": 14
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pZNVUzUnhSWGR2ZG0xTFNqUmxXalpWU1ZRdGFuYxAB",
+      "author": "David Sundberg",
+      "rating": 1,
+      "text": "Under middagen och med tydliga riktlinjer att en i vårt sällskap var starkt allergiskt mot ägg som vi påtalade flera gånger, blev vi ändå serverde ägg som orskade en allergisk stark allergisk reaktion vår vän. Efter det gick vi ut för luft och blev sedan inte insläppt av en Adam, trots att vi var nyktra och inte dricker alkohol. Missbruk av \"makt\"?",
+      "date": "a month ago",
+      "helpful": 2
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xaTmF6SlZja04xVEdKUFVVTkpNemQ1VVV0UVJXYxAB",
+      "author": "Harmeet Singh",
+      "rating": 5,
+      "text": "Good food, vibes and service.",
+      "date": "a month ago",
+      "helpful": 5
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xsVU1IaG1UamRyUVhkd2RtRmxVVkF6Wm5kNGFrRRAB",
+      "author": "Stef St",
+      "rating": 5,
+      "text": "Cozy and accommodating for vegan food, a bunch of dishes are vegan friendly - you just need to ask to confirm which ones. The highlight of the menu though is the coconut ice cream 🍨",
+      "date": "a month ago",
+      "helpful": 174
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25wTGVEZHpTV1ZXWTE5eWNUaGtkWGxGV0RScVNHYxAB",
+      "author": "David Schultner",
+      "rating": 3,
+      "text": "This used to be one of my favorite restaurants in the city but they made the plates smaller and left the prices the same",
+      "date": "a month ago",
+      "helpful": 30
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUN1OHRqeWdRRRAB",
+      "author": "Richa Thaper",
+      "rating": 4,
+      "text": "My favorite restaurant in Stockholm. Food is spicy, full of flavors n so scrumptious. You give ur taste buds an amazing treat if u come here. Be prepared to eat spicy though 🌶. I had eaten first time in Visby and loved it so much that I googled for in Stockholm and was so happy to have found this. N since then I have been visiting the place every now and then",
+      "date": "Edited a month ago",
+      "helpful": 463
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21FM2JHbDJkVVJ3T0dkZlNTMUhRMmd4V1VGQ1ZXYxAB",
+      "author": "Lars Ganesh",
+      "rating": 5,
+      "text": "Vilken kväll det blev. Vi kom dit utan bokning, men den mycket serviceinriktade hovmästarinnan fixade en 2a i baren och det visade sig vara ett mycket vinnande kort. Den mycket trevliga och kunniga bartendern tog hand om oss på ett förstklassigt vis.\nVi valde några rätter själva och sedan fick han välja resten. Det blev en monumental smakexplosion av olika rätter. Middagen avslutades med ett par förstklassiga drinkar.\nVi reser och äter ute mycket och ibland är det svårt att komma ihåg allt, men denna kvällen skall vi sent glömma.\nStort tack till Surfers och personalen från Lars och Bodil.",
+      "date": "a month ago",
+      "helpful": 66
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21SUWJsOXFVSGxGWm1oWGMwVlVUbFI0YVZWV1oxRRAB",
+      "author": "David Löfving",
+      "rating": 4,
+      "text": "Det beror på som så många andra ställen om var i lokalen man sitter. Vissa platser är kanon och vid andra är det mycket trafik från både personal och andra gäster.\nPersonalen var mycket trevlig och lätt att ha att göra med.",
+      "date": "a month ago",
+      "helpful": 25
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2taYWNVOXdia1U1VUVwcVZHb3RXV1phVFdSNVZYYxAB",
+      "author": "Olivia Butler",
+      "rating": 5,
+      "text": "Surfers is always incredible. We always come here for special occasions or if we have friends visiting. The atmosphere is great and the staff are always attentive and helpful (and a little sassy in the best way). The menu changes regularly but I can say out of the staples, you must try the dandan noodles, the ginger fragrant tofu and the apple pie cocktail. Always book if you want a table, even on weeknights they're very busy!",
+      "date": "a month ago",
+      "helpful": 16
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tWaVJEVk5RVkUyWlVKMkxWcE5kRFZxYzJWd1ltYxAB",
+      "author": "Doga Dal",
+      "rating": 5,
+      "text": "They have amazing vegan options and the best toilets in town! I'll be back to try more of their vegan dishes. We sat at the table by the kitchen, and it was fascinating to watch chefs at work. Kitchen is impressively clean and well-organized. It would be a dream to work in a place like this.",
+      "date": "a month ago",
+      "helpful": 24
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2toSmVWbFJVM0pEVXkxdVRHSXhNa3gwZVc1b1prRRAB",
+      "author": "Ryan Lindquist",
+      "rating": 5,
+      "text": "Came in right around the dinner rush, after being recommended to us by the team and Lucy’s Flower Shop. I normally don’t search out Asian cuisine when I’m on vacation, but so glad we did!\n\nWaited for some seats at the bar, but the team was attentive in getting us a cocktail while we waited and saved seats for us when they became available. We had an assortment of food and everything was outstanding! The strawberry rice cocktail was spectacular! If you’re looking for a change of pace, in terms of cuisine, while in Stockholm, don’t send guess on Surfers!",
+      "date": "2 months ago",
+      "helpful": 19
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tSNFJrZGZWMjlUY1VSS2ExWkhjV2RhVDFCTk5sRRAB",
+      "author": "Adam Nycander",
+      "rating": 1,
+      "text": "The room was alive. Lantern light. Music and voices weaving together. The staff moved with warmth and grace. They smiled and tried to make you feel welcome.\n\nThe food came quick. Plates well-arranged, colors neat, everything dressed as if for show. But the truth was on the tongue.\n\nThe pickles were weak. The cucumber was not Chinese, only raw slices swimming in oil. The pork belly dish came with bacon—salty, heavy, without the depth or sweetness of proper slow-braised pork belly with spice, soy, and balance.\n\nThe greens drowned in oil. They should have been tossed in a flash of heat, crisp on the edge, bright in the mouth.\n\nThe chicken in oil was promised hot, numbing, alive with chili and Sichuan pepper. Instead it was dry, flat, and cold in spirit.\n\nA fine room. Fine people. But the food was a shadow. Not China, not even close.",
+      "date": "2 months ago",
+      "helpful": 13
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pjMVZFUmFNRzlxZFZOb00xZExhMUZCY0V4SE9VRRAB",
+      "author": "Adam Clark",
+      "rating": 5,
+      "text": "Fun night out with great food and cocktails.",
+      "date": "2 months ago",
+      "helpful": 11
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25CZmVGbE5PRk10ZFRVdE1qYzJaalpoWWtjNFJVRRAB",
+      "author": "Conrad D",
+      "rating": 5,
+      "text": "What a fantastic meal, surrounded by great atmosphere and top notch service by Magnus! One of the best night see had in Stockholm. Tak Magnus and team!\n\nOrder all the food. The Three Treasures as a winner.",
+      "date": "2 months ago",
+      "helpful": 5
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tWV2VYVnhjVUpWY0dZMmJ6bGxRelJzU1dWbVZrRRAB",
+      "author": "julie audrey",
+      "rating": 5,
+      "text": "Good service",
+      "date": "2 months ago",
+      "helpful": 52
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25OZlYyUTJlbEZFWlVaR2FVZHZNVVZ5VjB3MmIzYxAB",
+      "author": "blu dare",
+      "rating": 3,
+      "text": "인셉션 나오는 세트장같이 팬시한 식당이에요.\n근데 넘 짜요… 오이김치같은 상큼한 메뉴도 딱히 없어서 밥으로 겨우 중화하며 먹는 느낌.\n티베트 맥주를 파는데 그건 정말 맛있었어요.",
+      "date": "2 months ago",
+      "helpful": 3
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xSck0yMWtjMnBRUzBWb2NUZHhlRFl6T0RWV1ltYxAB",
+      "author": "Jonas Nilsson",
+      "rating": 5,
+      "text": "En ny favorit för det sichuanska köket. Prisvärd mat av högsta kvalitet, vi vad båda supernöjda och mätta och maten tystade verkligen munnen.",
+      "date": "2 months ago",
+      "helpful": 34
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25KVFIwbDRVSFkyU21WNExYVm9ZVTB0ZVZoeU5rRRAB",
+      "author": "Petter Olsen",
+      "rating": 5,
+      "text": "Fantastic food that is as close to authentic as you can get. The service is perfectly timed by the staff that are very professional.",
+      "date": "2 months ago",
+      "helpful": 28
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2sxd2IybFdiMGxqV25kbmRtYzVPVVJQVmpjMU9XYxAB",
+      "author": "Max te Gussinklo Ohmann",
+      "rating": 5,
+      "text": "Was lekker goed eten en erg vriendelijke bediening ging er in mijn eentje naar toe zonder reservering werd vriendelijk ontvangen ook erg lekker te drinken gekregen daar",
+      "date": "2 months ago",
+      "helpful": 5
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25aUFYya3pjWEpCTjFoNVVXZHZMVGg1UkdNellsRRAB",
+      "author": "Sydney Wojnach",
+      "rating": 4,
+      "text": "Toppen ställe. God mat, vibes och duktig personal. Speciellt Edvin 👍👍",
+      "date": "2 months ago",
+      "helpful": 5
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSURJdDYtMW93RRAB",
+      "author": "David",
+      "rating": 4,
+      "text": "Top notch! Every dish stands out after a visit, great cocktails as well",
+      "date": "Edited 2 months ago",
+      "helpful": 60
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tGbmQyOXJYM2xWV0ZGd1dFRm5TM1pYVEZrNWVGRRAB",
+      "author": "Ellen",
+      "rating": 5,
+      "text": "Om någon bad mig välja min sista måltid så skulle det bli surfers manchuriska nudelsallad. Gärna en hel soppskål. Det är alltid en härlig smakupplevelse på surfers och personal ger gärna tips och råd. Dessutom väldigt goda drinkar. Finns bra vegetariska / veganska alternativ som inte kompromissar med smakerna. Bangbang går att få med tofu och är bland det bästa på hela menyn.",
+      "date": "Edited 2 months ago",
+      "helpful": 10
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21kck0xcHNObVZ6WVRsTE5IbzFSVUZ1TlV0cVZrRRAB",
+      "author": "Martin Svensson",
+      "rating": 5,
+      "text": "Magisk upplevelse! Magnus i baren ser till så att allt sitter, dryck mat och service.\n\nHade gett 6 stjärnor om jag kunde",
+      "date": "2 months ago",
+      "helpful": 57
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25KM1JWOTNOelExYWxWUFdVbFVSM0Y0YTBoRVQxRRAB",
+      "author": "J.H. H",
+      "rating": 5,
+      "text": "Aangenaam verrast door het fantastische eten en de service in dit restaurant. Zonder reservering kwamen wij binnen en kregen een plek aan de bar toegewezen. Ik zou iedereen vanaf nu een plek aan de bar aanraden want we kwamen niks tekort. De service was uitermate attent. Na afloop van het diner konden wij ook eigenlijk niet kiezen welk gerecht we het lekkerst vonden want alles was heerlijk. De Baijiu aan het einde was de kerst op de taart, ik beveel die met het 'sterke aroma' aan.",
+      "date": "2 months ago",
+      "helpful": 46
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tSRU1sQm9MVUZmZGs1bU5YUnVUakpyT1hBdE0yYxAB",
+      "author": "Anders Rossbrink",
+      "rating": 3,
+      "text": "Föredrar den i Visby.",
+      "date": "3 months ago",
+      "helpful": 12
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xSM09ETlNSelo1TTBadmFWaEVZbWgzZG1saldrRRAB",
+      "author": "Thomas Sahleström",
+      "rating": 5,
+      "text": "Ny meny var jättegod, flera rätter gick att göra vegetariska som dessutom var väldigt bra även då. De 2 bästa rätterna var de vi fick i tips av servitören!",
+      "date": "3 months ago",
+      "helpful": 8
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTUNnbi1PZWxBRRAB",
+      "author": "ville valkonen",
+      "rating": 5,
+      "text": "We came with no expectations and were totally suprised. This place served great chinese food with excellent service. Thank for a wonderful dinner experience. Xie xie!",
+      "date": "Edited 3 months ago",
+      "helpful": 24
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25wbFgxQmFlRmh4TVRKVFQxRXRibkpVYWtSc1UwRRAB",
+      "author": "Ann L",
+      "rating": 4,
+      "text": "Truly authentic Chinese food with a fun Baijiu tasting experience. With the right staff, it can be a great time — but in about half of my visits, the table service didn’t match the price or tip, especially when you're constantly reminded to leave on time.",
+      "date": "3 months ago",
+      "helpful": 4
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2w4eVpFUTRORFZhUTB4S1psSmpUVmRaWTJzdGVYYxAB",
+      "author": "Roger Hedqvist",
+      "rating": 5,
+      "text": "Riktigt härlig restaurang med mysig petsonal",
+      "date": "3 months ago",
+      "helpful": 142
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25OVGRWOUpORVZSTW1VMmJsaFhaRGN4TFV4alVWRRAB",
+      "author": "Jp Last",
+      "rating": 5,
+      "text": "Place was incredible, really liked the spicy chicken and ribs. Will be back!",
+      "date": "3 months ago",
+      "helpful": 15
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2t0VU5HeHJNMFl0ZHpOMVEwWm9TWFJCUTJKd1VXYxAB",
+      "author": "Mosab Al-Musailhi",
+      "rating": 4,
+      "text": "Delicious Chinese food and good service.",
+      "date": "3 months ago",
+      "helpful": 372
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tsUWIyTnFURTVTTW1aS2VIZHdkVlZhTjJOVVNtYxAB",
+      "author": "Martin Sahlberg",
+      "rating": 5,
+      "text": "1a gången på Surfers och jag kommer tillbaka. Maten är fantastisk och personlig, trevlig service.",
+      "date": "4 months ago",
+      "helpful": 12
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VPZm44dF9yMk51eGtnRRAB",
+      "author": "Chatcha. Sq",
+      "rating": 5,
+      "text": "God mat och mysig restaurang",
+      "date": "4 months ago",
+      "helpful": 8
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VMSHV2TGY0OVBhdkJREAE",
+      "author": "Narida paprakhon",
+      "rating": 4,
+      "text": "Grate vibes for dinner and so so friendly service 🥘🍧🍻🍷🥢",
+      "date": "4 months ago",
+      "helpful": 47
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VLYVhuSWVhcUlxNHNRRRAB",
+      "author": "Diane G",
+      "rating": 5,
+      "text": "I recommend five spices ribs and pearl shrimps as these two are the closest to Chinese dishes in our order. The other two we ordered are braised chicken and biang biang mian, which are two real-existing Chinese dishes but far away from the original recipe. Well they are still fine for me except for a bit too spicy and too salty. And in the beginning we were told they do creative Chinese dishes so it’s fair that you probably expect something new. Apart from this, the environment was magnificent and the bartenders waitresses runners are professional and efficient. The cocktails are special. They use good ingredients special receipts and good flavors, just one thing if there could be more decorations, it would be perfect.",
+      "date": "4 months ago",
+      "helpful": 24
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJYVl6ZVNqOU12S19BRRAB",
+      "author": "Edward Cook",
+      "rating": 3,
+      "text": "Cool place. Inattentive staff. Do not recommend the duck thigh - think rubber ducky.",
+      "date": "4 months ago",
+      "helpful": 33
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VKYkR0NGVQMmR5YkpnEAE",
+      "author": "Marie Persson",
+      "rating": 5,
+      "text": "Revbensspjällen är himmelsk goda. Det är så man vill slicka fatet yummie. Verkligen annorlunda smaker och kryddning.",
+      "date": "5 months ago",
+      "helpful": 13
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJV0t0Ty1IOHZha1lREAE",
+      "author": "Charlie",
+      "rating": 5,
+      "text": "Super trevligt och härligt personal! Grym service och maten var faktiskt! Bästa var att vi lät vår servitör rekommendera det vi skulle käka vilket man nog ska göra så man verkligen får alla rätter och smaker som gifter sig fint men varandra🤌",
+      "date": "5 months ago",
+      "helpful": 13
+    }
+  ],
+  "scrapedAt": "2025-10-29T19:37:56.869Z",
+  "source": "google_maps_scraper"
+}

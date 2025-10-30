@@ -1,0 +1,240 @@
+[
+  {
+    "id": "trattoria-villa-romana",
+    "name": "Trattoria Villa Romana",
+    "cuisine": "Italian restaurant",
+    "location": "Kungsbroplan 1, 112 26 Stockholm",
+    "aiRating": 8.32258064516129,
+    "userRating": 4.1,
+    "priceRange": "$$-$$$",
+    "reviews": 31,
+    "description": "Trattoria Villa Romana keeps getting praised for risotto, meatballs, steak in recent reviews. Expect flavor‑forward dishes, warm, attentive staff, and a relaxed, stylish setting. R",
+    "aiDataLoaded": true,
+    "aiSummary": "Trattoria Villa Romana keeps getting praised for risotto, meatballs, steak in recent reviews. Expect flavor‑forward dishes, warm, attentive staff, and a relaxed, stylish setting. Room feel: cozy, intimate room · rooftop views · classic, historic feel. Some diners note sauces can feel heavy and doneness issues on some dishes. Best for sharing: order a couple of signatures and pass plates.",
+    "positiveKeywords": [
+      "great food",
+      "warm, attentive service",
+      "standout signature dishes",
+      "cozy, stylish atmosphere"
+    ],
+    "negativeKeywords": [
+      "some inconsistency in dishes"
+    ],
+    "negativeDetails": [
+      "sauces can feel heavy",
+      "doneness issues on some dishes"
+    ],
+    "reviewHighlights": [
+      "Additionally, there was too much oregano, peperoncino, and oil in our dishes.",
+      "After the waitress said the garlic bread as a side is very big, we didn’t want it anymore.",
+      "The waitress was very nice and attentive.",
+      "Both the dishes were good, especially the Pizza.",
+      "I ordered the Ravioli Della Nonna, and let me tell you, it’s hands-down the best dish I’ve ever had.",
+      "The waitress, Sofia was very polite, friendly and her service was excellent.",
+      "I don't usually write negative reviews except if I must.",
+      "Not sure if they tried being fancy by adding a lot of cheese to it, because the pasta quickly turned too heavy and cheesy to eat."
+    ],
+    "googleMapsReviews": [
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2twc1gzUnlSMG93ZG1WS1pVbERNakV3VjE5Vk1YYxAB",
+        "author": "Martina Sora",
+        "rating": 3,
+        "text": "Probably not the best Italian restaurant in Stockholm. Pasta noodles were fresh but overall flavour felt store-bought, e.g. didn’t use fresh tomato sauce. Additionally, there was too much oregano, peperoncino, and oil in our dishes.\n\nWould recommend if you’re hungry and needing something quick. Just don’t expect the best pasta in town.",
+        "date": "2 months ago",
+        "helpful": 16
+      },
+      {
+        "id": "ChZDSUhNMG9nS0VJdjh1dlBGcU1EZ0NBEAE",
+        "author": "Rebekah Feng",
+        "rating": 1,
+        "text": "I do not recommend this restaurant. After the waitress said the garlic bread as a side is very big, we didn’t want it anymore. And then she still served the bread. We wanted to cancel cos it’s too much to eat. She brought it back and then said it’s not possible. She said her English is not good. But we do have to pay for what we don’t want. Plus, the seafood pasta is undercooked. Salad is taste less.\n\nDo not enter this restaurant if you’re visiting Stockholm. For sure there is better Italian food.",
+        "date": "5 months ago",
+        "helpful": 12
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT25CNFVWRkViM0JaVEhKdFowcDRVWFJQYTJZNVlrRRAB",
+        "author": "Ivy",
+        "rating": 5,
+        "text": "We got three pastas, the bucatini villa romana, bucatini al frutti di mare, and vitello tartufo\n\nBoth were really nice in different ways. The villa romana was really flavorful from the garlic fired scampi, the al frutti di mare was more on the fresh light side, and the vitello  tartuffo was creamy and the trufflocream was very delicious.\n\nThe waitress was very nice and attentive. I recommend this place!",
+        "date": "4 months ago",
+        "helpful": 11
+      },
+      {
+        "id": "ChZDSUhNMG9nS0VJQ0FnSUN6b1BiRUtBEAE",
+        "author": "Chinmoy Paranjape",
+        "rating": 5,
+        "text": "We had the Pizza Margherita and Scampi Pasta. Both the dishes were good, especially the Pizza. The base was really soft and the tomato sauce was amazingly tasty. We had Tiramisu for dessert, it was delicious. Definitely worth a visit while in Stockholm.",
+        "date": "Edited a year ago",
+        "helpful": 69
+      },
+      {
+        "id": "ChZDSUhNMG9nS0VJQ0FnSURYX2JMbUFREAE",
+        "author": "Kaveri Chaudhari",
+        "rating": 5,
+        "text": "A Must-Visit Italian Gem!\n\nI can’t say enough about how fantastic this place is! I ordered the Ravioli Della Nonna, and let me tell you, it’s hands-down the best dish I’ve ever had. It’s filled with chèvre, mascarpone, Parmesan, and ricotta, creating this rich, melt-in-your-mouth experience that I can’t get enough of—I’ve actually ordered it six times now!\n\nWe also had the Caprino Pizza, and it was a revelation. The pizza crust is soft and wonderfully fluffy, baked to perfection in their wood-fired oven. Honestly, it might just be the best pizza I’ve had in my entire life.\n\nThe ambiance is lovely and cozy, though it’s popular enough that getting a table on weekends can be a challenge. We paired our meal with a Pinot Noir, which complemented the ravioli beautifully. If you’re in Stockholm and love Italian food, this place is a must-try. Don’t miss out on the ravioli—it’s simply unforgettable.",
+        "date": "11 months ago",
+        "helpful": 104
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT25nNFZrVlhaVko0UWpsUlFWVktSR3hQU1UxUWMwRRAB",
+        "author": "Mick Galvin",
+        "rating": 5,
+        "text": "We are in Stockholm to go on a cruise and decided to eat at trattoria Villa Romana the night before the cruise. My wife had the veal lasagna and I had the lobster ravioli. Both meals were very tasty and well presented. The waitress, Sofia was very polite, friendly and her service was excellent. I can recommend this restaurant to anyone staying in Stockholm. Thanks so much Sofia.",
+        "date": "3 months ago",
+        "helpful": 7
+      },
+      {
+        "id": "ChZDSUhNMG9nS0VJQ0FnSUN4emJfWVVBEAE",
+        "author": "marios anthis",
+        "rating": 1,
+        "text": "I don't usually write negative reviews except if I must. We came for lunch and ordered lasagna and pasta carbonara. The Lasagna were dry, it was obvious that they were kept in warm for many hours. The carbonara had blue cheese and it looked like a soup (see photos). It was a very unfortunate lunch!",
+        "date": "2 years ago",
+        "helpful": 26
+      },
+      {
+        "id": "ChZDSUhNMG9nS0VJQ0FnSUNEaXFtLWR3EAE",
+        "author": "Jane Reviews Places",
+        "rating": 3,
+        "text": "The server was friendly. Not the best carbonara I have had. Not sure if they tried being fancy by adding a lot of cheese to it, because the pasta quickly turned too heavy and cheesy to eat. The meatballs were okay, but not amazing.",
+        "date": "a year ago",
+        "helpful": 53
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT21ZdE1tbHRUbTluUTFneFkydHhNM3BhYzNaVVUxRRAB",
+        "author": "Stridsmusen",
+        "rating": 4,
+        "text": "Mycket god mat! Man får stora portioner  vilket uppskattades. Trevlig personal  och rustik  inredning.",
+        "date": "21 hours ago",
+        "helpful": 7
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT21GT1NqbGZUVlZoVUhOSWN6TXhWVXgwVTNWU1JtYxAB",
+        "author": "Jonas Håkansson",
+        "rating": 2,
+        "text": "Lunchade här tidigare, blev besviken. Lasagne nästintill oätlig. Kom tillbaka halvåret senare och samma uppfattning. Carbonara med bacon?! Kom igen. Smakade salt och surt. Pastan hade klumpat ihop vilket tyder på att den var gjord för länge sedan. Allt täcks med ett berg av riven ost. Inte fräscht, inte gott. En stackars servitris som skulle sköta hela restaurangen. Fick vänta 15 minuter i kö till baren bara för att kunna beställa.",
+        "date": "2 days ago",
+        "helpful": 178
+      }
+    ]
+  },
+  {
+    "id": "la-piccola-nonna-pizza",
+    "name": "La Piccola Nonna Pizza",
+    "cuisine": "Pizza restaurant",
+    "location": "Blekingegatan 36, 118 56 Stockholm",
+    "aiRating": 9.75,
+    "userRating": 4.8,
+    "priceRange": "$$-$$$",
+    "reviews": 24,
+    "description": "La Piccola Nonna Pizza earns repeat shout‑outs for signature plates regulars recommend. Expect flavor‑forward dishes, warm, attentive staff, and a relaxed, stylish setting. Room fe",
+    "aiDataLoaded": true,
+    "aiSummary": "La Piccola Nonna Pizza earns repeat shout‑outs for signature plates regulars recommend. Expect flavor‑forward dishes, warm, attentive staff, and a relaxed, stylish setting. Room feel: rooftop views · cozy, intimate room · bustling energy. Guests point out: queues or slower pacing at peak hours; a busier, noisier room at times. A few reviews specifically mention doneness issues on some dishes. Best for sharing: order a couple of signatures and pass plates.",
+    "positiveKeywords": [
+      "good vegan/veggie options",
+      "great food",
+      "warm, attentive service",
+      "cozy, stylish atmosphere",
+      "standout signature dishes"
+    ],
+    "negativeKeywords": [
+      "some inconsistency in dishes",
+      "queues / slower service at peak",
+      "busy and noisy at times"
+    ],
+    "negativeDetails": [
+      "doneness issues on some dishes"
+    ],
+    "reviewHighlights": [
+      "Super cute little place, and deliscious vegan pizzas!",
+      "Very good pizza with super fluffy dough and a great selection of vegan and vegetarian toppings.",
+      "Nice little restaurant with friendly staff.",
+      "As other reviews suggested, from 5.30pm onwards it was completely full and the wait time was close to 1h.",
+      "We waited for the pizza for around 30 mins.",
+      "The place has a cozy and creative atmosphere, and the staff are really friendly.",
+      "This is hands down the best vegetarian/vegan pizza place I’ve ever had.",
+      "Little cozy restaurant, with delicious Napoletan pizza and girl power."
+    ],
+    "googleMapsReviews": [
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT214dWNrSkxiMHhyTFZwTk1reHFhMHBUVFhsek1IYxAB",
+        "author": "Lempi .L",
+        "rating": 5,
+        "text": "Super cute little place, and deliscious vegan pizzas! We had the ”blue cheese” white pizza and vegan margharita, both so good! The pizzamakers were friendly and cool, def recommend! It was pretty hot inside becouse of the pizza oven. Otherwise super nice",
+        "date": "a week ago",
+        "helpful": 6
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT25SbExXMXFjV1JxYjNOVWJVTjRZMW93UVVaeFozYxAB",
+        "author": "Therese Belivet",
+        "rating": 5,
+        "text": "Very good pizza with super fluffy dough and a great selection of vegan and vegetarian toppings. Make sure that you don't come by too late, as they sold out over an hour before closing when we visited!\nThe Italian lemonades were amazing, but they also offer some cocktails and soft drinks. Not a lot of seating, but esp with the outdoor tables in good weather it was easy to find a spot.\n\nThe only downside was that the taste of the blue cheese on the \"Blue\" didn't really come through.",
+        "date": "3 months ago",
+        "helpful": 34
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2t0V1JsSlhNa295WVZGc1ltMHdURXRrV0haMU9FRRAB",
+        "author": "Ellen Nilsson",
+        "rating": 5,
+        "text": "Simply the best pizza I've had, if I want pizza this is where I'll go. Me and my niece shared two vegan pizzas and they were both so delicious! Nice little restaurant with friendly staff. We'll be back.",
+        "date": "3 weeks ago",
+        "helpful": 14
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT25SMllWQkxMWFprY1dGS2F6aGFObU40WW5Fd2JYYxAB",
+        "author": "Bruno Rocha",
+        "rating": 5,
+        "text": "Amazing pizza. As other reviews suggested, from 5.30pm onwards it was completely full and the wait time was close to 1h. I arrived maybe 10 minutes before and it took 20 minutes to get my pizza.",
+        "date": "a month ago",
+        "helpful": 29
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2pjNWNFNXVVRWRhVmtaNlVtNDFSMjF6Y2psTFZYYxAB",
+        "author": "Anna",
+        "rating": 3,
+        "text": "3.5*\nAs huge pizza lovers, we decided to try this place due to honourable mention on top50 pizza ranking, and were unfortunately disappointed.\nWe arrived on Friday around 17:30 and there was one last free table, so come early if you want to visit. From 18:00, people started queuing outside and inside which was uncomfortable as the place was packed.\nWe waited for the pizza for around 30 mins. There is available water and they have good selection of drinks incl. Italian lemonades.\nThe pizza itself was below average and varied in quality. We had two margeritas - mine was very dry, both the dough and the sugo on top. My partner’s pizza was better, around 2/3 of the pizza were very good - dough was soft, full of flavour, the middle runny and with strong taste of the toppings. It had potential of 4 stars review if the quality was consistent.\nThe tables and area in general was not super clean as the staff was not able to keep up with the number of guests.\nThere is one toilet if you go through the kitchen.",
+        "date": "2 months ago",
+        "helpful": 282
+      },
+      {
+        "id": "ChdDSUhNMG9nS0VJQ0FnSUR0aVpqcHJBRRAB",
+        "author": "Hiranmayi pechetti",
+        "rating": 5,
+        "text": "This vegan pizza spot in Stockholm is my absolute favorite! They create the most unique and delicious vegan pizzas. The Patate Pizza is my favorite. it's so tasty! The place has a cozy and creative atmosphere, and the staff are really friendly. vegan tiramisu is extremely delicious. Plus, prices are really fair. I can't express enough how much I love this vegan pizza place!",
+        "date": "Edited 4 months ago",
+        "helpful": 68
+      },
+      {
+        "id": "ChdDSUhNMG9nS0VMMnNtNHotdVpLYTdRRRAB",
+        "author": "Rahul Singhvi",
+        "rating": 5,
+        "text": "This is hands down the best vegetarian/vegan pizza place I’ve ever had. The crust was perfectly crispy and the toppings was fresh and flavorful. The variety of vegan pizza options are impressive and I would highly recommend Napolitanish and Nduja. Five stars all the way.",
+        "date": "5 months ago",
+        "helpful": 35
+      },
+      {
+        "id": "ChZDSUhNMG9nS0VJQ0FnTURBcnRuTEFnEAE",
+        "author": "Ana S",
+        "rating": 5,
+        "text": "For sure among the best pizzas in town. Little cozy restaurant, with delicious Napoletan pizza and girl power. Vegan options too.\nFast service, so even if there's no available table when you enter, waiting time would be probably about 10-15min.",
+        "date": "8 months ago",
+        "helpful": 704
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2tad1JGTlVXV1k1YldOTUxWRmpRV2MyVDJnM2JXYxAB",
+        "author": "Angelo Wolf",
+        "rating": 5,
+        "text": "Detta var den godaste pizzan jag ätit i mitt liv,så härligt ställe,smakerna var så bra ihopsatta och pizzan försvann snabbt ner i magen. Jag är vegan sen länge och det var så kul att äta en så vällagad vegansk pizza,hittar nya favoritstället!",
+        "date": "5 days ago",
+        "helpful": 6
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT214dWNrSkxiMHhyTFZwTk1reHFhMHBUVFhsek1IYxAB",
+        "author": "Lempi .L",
+        "rating": 5,
+        "text": "Super cute little place, and deliscious vegan pizzas! We had the ”blue cheese” white pizza and vegan margharita, both so good! The pizzamakers were friendly and cool, def recommend! It was pretty hot inside becouse of the pizza oven. Otherwise super nice",
+        "date": "a week ago",
+        "helpful": 6
+      }
+    ]
+  }
+]

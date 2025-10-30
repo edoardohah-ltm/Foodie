@@ -1,0 +1,458 @@
+{
+  "restaurant": {
+    "id": "ChIJxesJ9m6dX0YRcfB1yHkrSF4",
+    "name": "L'Avventura",
+    "rating": 4.3,
+    "totalReviews": 1456,
+    "address": "Sveavägen 77, 113 50 Stockholm",
+    "category": "Italian restaurant",
+    "coordinates": {
+      "latitude": 59.3444145,
+      "longitude": 18.0545267
+    }
+  },
+  "ai": {
+    "summary": "L'Avventura keeps getting praised for steak, fish dishes in recent reviews. Expect flavor‑forward dishes, warm, attentive staff, and a relaxed, stylish setting. Room feel: rooftop views · cozy, intimate room · design‑forward interior. Worth noting: a busier, noisier room at times; prices that can feel high; generous portions that help value. Some diners note loud room/acoustics and some dishes too salty. Gather a few friends and lean into the house favorites.",
+    "positiveKeywords": [
+      "cozy, stylish atmosphere",
+      "great food",
+      "warm, attentive service",
+      "standout signature dishes",
+      "generous portions, good value",
+      "good vegan/veggie options"
+    ],
+    "negativeKeywords": [
+      "some inconsistency in dishes",
+      "busy and noisy at times",
+      "can feel pricey"
+    ],
+    "negativeDetails": [
+      "loud room/acoustics",
+      "some dishes too salty",
+      "doneness issues on some dishes"
+    ],
+    "keyLines": [
+      "Review from more recent visit: this place is really solid and the standards continue to be held up high.",
+      "Firstly, the service here was top notch.",
+      "Atmosphere perfect, lightning cozy, entrecote tasted beyond my expectations.",
+      "It was an ancient cinema, many elements are still from the origin as the paintings in the walls and ceilings 😍 great food, great services, great music !",
+      "I recommend not ordering pasta - those are not their best dishes unfortunately but they do have the best carpaccio and very good dry-aged steak!",
+      "Only worth it for the atmosphere, food is very mediocre and wasn't seasoned well (way too salty, even for me), drinks were decent.",
+      "We were 8 people sharing a lot of dishes and honestly, they were all “lick the plate clean “ good!!!",
+      "She recommended some delicious main courses and paired them with amazing wines that really elevated the whole experience."
+    ],
+    "avgRatingFromReviews": 4.34
+  },
+  "reviews": [
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTUNJbEpTRXFBRRAB",
+      "author": "Kama K",
+      "rating": 5,
+      "text": "Review from more recent visit: this place is really solid and the standards continue to be held up high.\n\n10/10 for the experience and the service (big high five to Jackie!)\nPasta was incredible — easy to consider as one of the bests in town.\nArancini was over fried unfortunately — hope the chef will take the feedback we shared.",
+      "date": "Edited 3 months ago",
+      "helpful": 497
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VOenc5OGVyM3VTLVVBEAE",
+      "author": "Anna Robles",
+      "rating": 5,
+      "text": "Firstly, the service here was top notch. All the servers were friendly, attentive, fast, nice. I was so impressed. They even cook a meat pasta in two halves so my vegetarian friend could have some without meat. They really went above and beyond.\n\nSecondly, the food was super good. I personally tasted gas from the torch they used to make the truffle pasta however my friend didn't and if I didn't, the pasta was amazing. The spicy tartare was really good. I highly recommend this restaurant.",
+      "date": "4 months ago",
+      "helpful": 138
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xKUlFYSnBOa2hIU1dNMVQydGhSVUYxVTJWNFJXYxAB",
+      "author": "Rouaa",
+      "rating": 4,
+      "text": "Atmosphere perfect, lightning cozy, entrecote tasted beyond my expectations.\nWe got such a classy treatment by Nell (big thanks)\nMore visits are coming definitely",
+      "date": "2 months ago",
+      "helpful": 5
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VNbjI3b09aN1lhZjJnRRAB",
+      "author": "Ikram C.",
+      "rating": 5,
+      "text": "What a fantastic place ! Feels like in a gatsby movie ! It was an ancient cinema, many elements are still from the origin as the paintings in the walls and ceilings 😍 great food, great services, great music ! Special thanks to the sweet Fanny and Pieter P. !",
+      "date": "5 months ago",
+      "helpful": 15
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUN6cHBLOG5nRRAB",
+      "author": "Phoebe",
+      "rating": 4,
+      "text": "Really good food. I recommend not ordering pasta - those are not their best dishes unfortunately but they do have the best carpaccio and very good dry-aged steak! I also love the vibe and interior of the place! The waiters can be a little more friendly.",
+      "date": "a year ago",
+      "helpful": 153
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21KT1RXNWlMVEpHY1ZkSWNITmpjVkF6VXpCTlozYxAB",
+      "author": "Alvin",
+      "rating": 3,
+      "text": "Only worth it for the atmosphere, food is very mediocre and wasn't seasoned well (way too salty, even for me), drinks were decent. Acoustics were terrible, had to basically shout across a table of two. Probably best to savor the atmosphere than go for food or company.",
+      "date": "a month ago",
+      "helpful": 27
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUNoMjRpSnRBRRAB",
+      "author": "Camilla Juvonen",
+      "rating": 5,
+      "text": "First, but not last, visit at L’Avventura.\nService was FANTASTIC!\nEnvironment both in bar and restaurant really nice!\nThe food was amazing!!!\nWe were 8 people sharing a lot of dishes and honestly, they were all “lick the plate clean “ good!!!\nI could have had the same dishes again and again!\nI congratulate myself to have found this pearl ❤️❤️❤️",
+      "date": "2 years ago",
+      "helpful": 59
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21STGVVZG1aMFZHVW5CTWJIWTJhSFJoUmxOc1gyYxAB",
+      "author": "Bryant Molina",
+      "rating": 5,
+      "text": "I recently visited this restaurant with a few friends, hoping for a great meal—and it absolutely delivered. Our server, Sarah, was fantastic. She recommended some delicious main courses and paired them with amazing wines that really elevated the whole experience. Her suggestions were spot on, and the service made our night even better. Highly recommend!",
+      "date": "5 months ago",
+      "helpful": 77
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25wV1RtZEZNV2MwTjJJM1VFOU1VMUJvYWxOTVRGRRAB",
+      "author": "Rasmus Abelsted",
+      "rating": 1,
+      "text": "Extremt högljudd miljö. Maten motsvarade tyvärr inte priset. Det enda som smakade var vinägern på en av förrätterna samt tryffeln i pastan. Inte konstigt dock då dom river över en halv tryffel på tallriken.",
+      "date": "4 days ago",
+      "helpful": 4
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tOaFZFTndNMkp1VkdOMk4zWkRTMUpRWW1wdlVrRRAB",
+      "author": "Henrik Sandberg",
+      "rating": 2,
+      "text": "Staff is friendly but somewhat stiff.\nFood is decent but too expensive compared to other places.\nBuilding is beautiful.",
+      "date": "a week ago",
+      "helpful": 19
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT205NWRtaGlZbFpMYkhsaE1IZG9UV3BVZGpGUFpXYxAB",
+      "author": "Jan Lindblom",
+      "rating": 4,
+      "text": "God mat men inte wow",
+      "date": "a week ago",
+      "helpful": 3
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25aM1drcHlUalZ5V1U5MGNYSTBkWGR4ZUVOQ1YyYxAB",
+      "author": "NiKooPayaz",
+      "rating": 5,
+      "text": "Underbar stämning, bra mat och en perfekt service.",
+      "date": "2 weeks ago",
+      "helpful": 3
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2trNVJqTnRSRkY2UjNkbFExOTRjbFZrTmpGMFZsRRAB",
+      "author": "Torbjörn Hedlund",
+      "rating": 4,
+      "text": "Mycket god mat med hög standard. Lokalen fantastisk och servicen är också fantastisk",
+      "date": "3 weeks ago",
+      "helpful": 33
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xabWJHaElVR2RMT0dzd1RWVmZOVU16ZVRJNFZYYxAB",
+      "author": "Jonas Lundvik",
+      "rating": 5,
+      "text": "God mat. Bra viner",
+      "date": "a month ago",
+      "helpful": 137
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2w5bGJXWjBOekZDZW1WVlpVdFdORzFzT0Vsd1QyYxAB",
+      "author": "Fatih Kosmaz",
+      "rating": 3,
+      "text": "Maten smakade för mkt ost, mer svensk än italiensk.Service var mkt bra.",
+      "date": "a month ago",
+      "helpful": 21
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21KT1RXNWlMVEpHY1ZkSWNITmpjVkF6VXpCTlozYxAB",
+      "author": "Alvin",
+      "rating": 3,
+      "text": "Only worth it for the atmosphere, food is very mediocre and wasn't seasoned well (way too salty, even for me), drinks were decent. Acoustics were terrible, had to basically shout across a table of two. Probably best to savor the atmosphere than go for food or company.",
+      "date": "a month ago",
+      "helpful": 27
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21GeVZVOWplbVp6Y25ONVRVbHNZWGN6UlU5SGRHYxAB",
+      "author": "Farhad Jabbari",
+      "rating": 5,
+      "text": "Mycket bra!",
+      "date": "a month ago",
+      "helpful": 12
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pCaFVuWmhRbkI0YlRaR05ITk1RM1JhTTNremRHYxAB",
+      "author": "Hoss Eizad",
+      "rating": 5,
+      "text": "Väldigt god mat! Var en grupp på 5 personer och testade olika rätter. Alla var supernöjda!\nSedan toppas upplevelsen med jättetrevlig personal. 👍",
+      "date": "a month ago",
+      "helpful": 120
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pnNGJIRXRVV2RLTkV4WFExRlJWVlkwUzBKV2JuYxAB",
+      "author": "Christoffer Andersson",
+      "rating": 5,
+      "text": "Fantastiskt bra restaurang.",
+      "date": "a month ago",
+      "helpful": 6
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT201clJUTjRlaTB6UW1OWldUTXhWRkZuV2pJMVptYxAB",
+      "author": "Jasmin",
+      "rating": 5,
+      "text": "Älskar upplevelsen! Så fin miljö.",
+      "date": "a month ago",
+      "helpful": 2
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xKUlFYSnBOa2hIU1dNMVQydGhSVUYxVTJWNFJXYxAB",
+      "author": "Rouaa",
+      "rating": 4,
+      "text": "Atmosphere perfect, lightning cozy, entrecote tasted beyond my expectations.\nWe got such a classy treatment by Nell (big thanks)\nMore visits are coming definitely",
+      "date": "2 months ago",
+      "helpful": 5
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2taTVpFVlJZbVZHWXpkSFRWQTRRMVJLT1U1YVIzYxAB",
+      "author": "Conny Linde",
+      "rating": 4,
+      "text": "Bra mat, trevlig personal, lite snurrig miljö men helt ok.\nPriserna är höga men det är också kvaliteten 😋",
+      "date": "2 months ago",
+      "helpful": 71
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pJMlNuTktYMGxtVmtOQ1JEUk9hRWxqZEhWUFNFRRAB",
+      "author": "Gabriel",
+      "rating": 5,
+      "text": "Gott och trevlig service!",
+      "date": "2 months ago",
+      "helpful": 60
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2podVdtWmpSMXBOY0dwRWIySk1SMVkxTWxSS1kyYxAB",
+      "author": "Morgan Siljeholm",
+      "rating": 4,
+      "text": "Riktigt mysig restaurang med väldigt serviceminded personal som förgyllde min pappas 80års kväll.\nTack!❤️",
+      "date": "2 months ago",
+      "helpful": 35
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2twVGNIRTRUVFkwVUhkc1JEY3RZV1ZaZHpWUFRuYxAB",
+      "author": "Charlie Sundqvist",
+      "rating": 5,
+      "text": "Häftigt ställe, god mat och väldigt trevlig personal!",
+      "date": "2 months ago",
+      "helpful": 2
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xock9FRmZNRkJQWWtsRlRrdGhRMGQxUmtKaVYyYxAB",
+      "author": "Michael Thörn",
+      "rating": 5,
+      "text": "Mycket bra italiensk mat i en väldigt fin lokal. Trevlig service.",
+      "date": "2 months ago",
+      "helpful": 98
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xCWldXazNVVFEwZUhKb2FWZE1hMmcxY1dKSlkwRRAB",
+      "author": "Shrab Er",
+      "rating": 1,
+      "text": "Vi besökte L’Aventure under ett födelsedagsfirande med höga förväntningar. Tyvärr blev det inte den upplevelse vi hade hoppats på.\n\nTrots att vi bad om ursäkt för att vi blev något sena, och trots att jag i förväg informerade om födelsedagen och att vi gärna ville överraska med ljus till desserten – så kom desserten in utan ljus. Jag var tvungen att själv gå upp och säga till, vilket förstörde överraskningen och stämningen. Det fanns ingen notering om vår förfrågan trots att hovmästaren bekräftade den tidigare.\n\nEn av de kvinnliga managers, Nell, hade ett tydligt oengagerat och stundtals passivt aggressivt bemötande. Hon ignorerade mig när jag försökte få kontakt och utstrålade en kyla som påverkade hela sällskapets upplevelse negativt. Det kändes som att vi inte var välkomna.\n\nJag vill dock lyfta fram att några i personalen var trevliga, särskilt en manlig servitör som hjälpte till med ett matproblem, samt en annan servitris som bemötte mig professionellt när jag tog upp missen med desserten, trots att det inte var hennes ansvar.\n\nDet mest besvikande var att jag efter besöket kontaktade restaurangen via mejl med min feedback, men har inte fått något svar alls. För en restaurang som profilerar sig som exklusiv, är det väldigt dåligt att ignorera gästers upplevelser.\n\nJag hade velat rekommendera stället, men tyvärr kan jag inte göra det utifrån vår upplevelse.",
+      "date": "2 months ago",
+      "helpful": 3
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tJMGVUbElOMVpmTlZaUGQzUm1UVzVmWVMxTWNHYxAB",
+      "author": "Butaland Konto",
+      "rating": 3,
+      "text": "Tyvärr motsvarade mina upplevelser inte vad jag hade förväntat mig, efter allt jag hade hört om stället…\nJag beställde entrecôte som inte gick att tugga. De ”grillade grönsakerna” visade sig i slutändan bara vara översaltad strekt grönkål.\nJag fick dricka glas efter glas med vatten under måltiden – allt var egentligen väldigt salt.\nDäremot var servicen utmärkt: personalen var trevlig och miljön fin, men tyvärr var det mycket högljutt.",
+      "date": "2 months ago",
+      "helpful": 5
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25JdFltMHpjbVozYm5kRE5GZEtRa2hKVW05VmFFRRAB",
+      "author": "J W",
+      "rating": 5,
+      "text": "Man blir glad när man besöker en restaurang där personalen tar sitt yrke på allvar. Alla vi var i kontakt med osade professionalism och yrkesstolthet. Maten var mycket vällagad dessutom. Blir definitivt ett återbesök.",
+      "date": "2 months ago",
+      "helpful": 3
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2psd09GSmxjWEpHTm1kak9HMUdRbTU0V0VOdlpVRRAB",
+      "author": "Joakim Boalt",
+      "rating": 5,
+      "text": "Fantastisk mat, service och lokal.",
+      "date": "3 months ago",
+      "helpful": 8
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21GR2JrOUVjSGRJVFhCUGVVSkxiRUpvY1V0T1VIYxAB",
+      "author": "Elina",
+      "rating": 5,
+      "text": "Service utöver de vanliga, sjukt hög nivå på servicen. Lyhörda, roliga. Allt positivt!\n\nMaten är också helt fantastiskt, den godaste vodka pastan.",
+      "date": "3 months ago",
+      "helpful": 6
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tKNVZXUnNiRlJXTFVoeGRYWkpja0YzUkdWWk0xRRAB",
+      "author": "Volodia Mirot",
+      "rating": 4,
+      "text": "Service is good. A lot of choices for the wine. The cocktails are not the best but passable.",
+      "date": "3 months ago",
+      "helpful": 6
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21wQlIxOTJXVWhTZFZKQlV6Y3pRMVV3YjNsNk4wRRAB",
+      "author": "Daniel",
+      "rating": 4,
+      "text": "Grate pasta",
+      "date": "3 months ago",
+      "helpful": 18
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tkZlRYRkNiM0Y0VDFGeGR6WkhibEIyV2tGTlNIYxAB",
+      "author": "Susanne Österberg",
+      "rating": 5,
+      "text": "Maten var helt fantastisk men ljudnivån blev lite väl hög i restaurangen, kunde knappt höra mitt sällskap.",
+      "date": "3 months ago",
+      "helpful": 6
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25SU1l6RjNNRXBMTFhGa1NtSmthekJ5UjJGSWRtYxAB",
+      "author": "Arnaud de Lorbeau",
+      "rating": 5,
+      "text": "Très bien, super service, un peu bruyant.",
+      "date": "3 months ago",
+      "helpful": 9
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTUNJbEpTRXFBRRAB",
+      "author": "Kama K",
+      "rating": 5,
+      "text": "Review from more recent visit: this place is really solid and the standards continue to be held up high.\n\n10/10 for the experience and the service (big high five to Jackie!)\nPasta was incredible — easy to consider as one of the bests in town.\nArancini was over fried unfortunately — hope the chef will take the feedback we shared.",
+      "date": "Edited 3 months ago",
+      "helpful": 497
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2poaU0weFVNR2gzYUdGM00wSXpSSFU1T1VaUFptYxAB",
+      "author": "yashika sharma",
+      "rating": 5,
+      "text": "The food was very nice. We liked the atmosphere and the service was up to the mark and great. Music was a bit loud but overall we had a great experience. It was a perfect place for our night date especially when other restaurants nearby were closing sooner :)",
+      "date": "3 months ago",
+      "helpful": 6
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tWVlpXOTVTR2hQUzFGaFFtbFlVUzFZWVhKNFltYxAB",
+      "author": "Roger Kervén",
+      "rating": 5,
+      "text": "En för mig fantastisk dold pärla, vet att den funnits i sju år och andra uppskattar den mycket också, men nytt för oss/mig.\n\nUnderbar mat som serverades i perfekt Stockholms takt (lite snabbare än på landet). Stora portioner så många tog \"dogy bag\" med sig 😇\n\nALL personal vi mötte var otroligt trevliga, vår värdinna var något alldeles extra trevlig och man såg hur hon la extra tid vid varje bord.\n\nInredning, hela stället är otroligt fint, känns mer som man är utomlands på finkrog än vid Sveavägen i Stockholm.\n\nNu var vi på en dining med Amex, men vi ska defenitivt återkomma med hela tjocka familjen för en helkväll igen.",
+      "date": "3 months ago",
+      "helpful": 171
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25ac2JXNXBlbWxGT0V4R09IZGtUbmhyYVdwdWJsRRAB",
+      "author": "Anders Kennberg",
+      "rating": 5,
+      "text": "Vi tog tyvärr ingen mat.( Men misstänker starkt 5 stjärnor.)Vi tog 2st drinkar underbart goda och 2st öl denna gång. Mycket mycket nice ställe!! När man vill koppla av från Drottninggatan stressen GÅ HIT!! Vi kommer tillbaka garanterat, för att prova maten. Professionella och trevliga bartenders.",
+      "date": "3 months ago",
+      "helpful": 59
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2w5WFFXaExObmgxYlU1bVh6SXdNMWt5Y3pjMkxYYxAB",
+      "author": "Andre Kordasti",
+      "rating": 5,
+      "text": "Härlig stämning",
+      "date": "4 months ago",
+      "helpful": 60
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25sU1ZWaEpjMnhEUjNWYVUxSnZUak5XTkVJM2VsRRAB",
+      "author": "Brandon Burns",
+      "rating": 5,
+      "text": "Terrific food. The pasta dishes were delicious. Cool atmosphere.",
+      "date": "4 months ago",
+      "helpful": 76
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25vMFlsOU9TVzF3TWxGWlUyRktOMTlPV1VVeU4xRRAB",
+      "author": "Joel Holmström",
+      "rating": 5,
+      "text": "Friendly staff and great food. Atmosphere is really quite nice, they've remodeled an old theater. A bit of a shame there are no windows from the restaurant area.",
+      "date": "4 months ago",
+      "helpful": 21
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pNMVYwbEphMDlCZFZaQ00xWTFWbmxrYmtsU1pVRRAB",
+      "author": "Sahin Kaya",
+      "rating": 5,
+      "text": "Mycket trevlig servitris god mat",
+      "date": "4 months ago",
+      "helpful": 22
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VNZmhwcjdmLTd2aHRnRRAB",
+      "author": "M H",
+      "rating": 5,
+      "text": "God mat, bra service och trevlig miljö 👍",
+      "date": "4 months ago",
+      "helpful": 39
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VNalJxcFhPLUx5YW93RRAB",
+      "author": "Persona Grata",
+      "rating": 5,
+      "text": "Jag hade nyligen nöjet att besöka restaurang L'avventura och kan ärligt säga att det var en fantastisk upplevelse från början till slut. Servicen var otrolig – personalen var uppmärksam, vänlig och professionell. Jag blev bemött av flera servitörer och servitriser som alla var mycket kunniga och engagerade, vilket skapade en riktigt personlig och trevlig atmosfär. Det kändes verkligen som att de ville att jag skulle få en så bra kväll som möjligt, och de var alltid redo att hjälpa till och svara på frågor.\n\nEn av höjdpunkterna var deras whisky sour, som jag kan säga är den bästa jag någonsin har druckit. Den var perfekt balanserad med rätt mängd syra och sötma, och den fick verkligen en extra dimension av den skickliga bartendern. Det är tydligt att de lägger stor vikt vid att skapa kvalitetsdrinkar och att de har stor kunskap inom området.\n\nMatmässigt var det också mycket höga betyg. Parmesanosten var utsökt – rik, smakrik och av hög kvalitet. Det var tydligt att de använder sig av fina råvaror, och osten matchade perfekt med det nybakade brödet som serverades till. Brödet var varmt, fräscht och hade en härlig krispig yta, vilket gav en perfekt start på måltiden.\n\nLokalerna är vackra och har en charmig karaktär. Restaurangen är inrymd i en gammal biograf, vilket ger en unik och nostalgisk atmosfär. Det är en spännande blandning av det gamla filmhistoriska arvet och moderna restaurangdetaljer, vilket gör att man känner sig som att man är med om en liten film själv.\n\nDet finns dock en liten nackdel – det kan vara lite krångligt att boka bord. Det rekommenderas att man är ute i god tid för att säkra ett bord, särskilt under helger och populära tider.\n\nSammanfattningsvis är L'avventura en restaurang jag varmt kan rekommendera. Otrolig service, fantastiska drinkar, högkvalitativ mat och en unik lokal gör att jag definitivt kommer att återvända. Det är en plats för den som vill ha en speciell och minnesvärd kväll.",
+      "date": "4 months ago",
+      "helpful": 224
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VPR3UwTTNvdzQtdWx3RRAB",
+      "author": "Elias Tarakjian",
+      "rating": 3,
+      "text": "Trevligt, fin atmosfär, maten var inte alls på samma nivå.",
+      "date": "Edited 4 months ago",
+      "helpful": 27
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VOenc5OGVyM3VTLVVBEAE",
+      "author": "Anna Robles",
+      "rating": 5,
+      "text": "Firstly, the service here was top notch. All the servers were friendly, attentive, fast, nice. I was so impressed. They even cook a meat pasta in two halves so my vegetarian friend could have some without meat. They really went above and beyond.\n\nSecondly, the food was super good. I personally tasted gas from the torch they used to make the truffle pasta however my friend didn't and if I didn't, the pasta was amazing. The spicy tartare was really good. I highly recommend this restaurant.",
+      "date": "4 months ago",
+      "helpful": 138
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJYUk5UDdsbV9URGVBEAE",
+      "author": "Kevin Almgren",
+      "rating": 5,
+      "text": "Skön personal. Fint och bra mat",
+      "date": "4 months ago",
+      "helpful": 1
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VNdlZ5TFN2ak91SDZnRRAB",
+      "author": "Bodil Ahlström",
+      "rating": 2,
+      "text": "Underbar miljö men maten är ingen höjdare tyvärr.",
+      "date": "4 months ago",
+      "helpful": 13
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21STGVVZG1aMFZHVW5CTWJIWTJhSFJoUmxOc1gyYxAB",
+      "author": "Bryant Molina",
+      "rating": 5,
+      "text": "I recently visited this restaurant with a few friends, hoping for a great meal—and it absolutely delivered. Our server, Sarah, was fantastic. She recommended some delicious main courses and paired them with amazing wines that really elevated the whole experience. Her suggestions were spot on, and the service made our night even better. Highly recommend!",
+      "date": "5 months ago",
+      "helpful": 77
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VPLWF5LWJKX09fa1dBEAE",
+      "author": "Andreas Savetun",
+      "rating": 5,
+      "text": "Härlig service kombinerad med riktigt god mat.",
+      "date": "5 months ago",
+      "helpful": 29
+    }
+  ],
+  "scrapedAt": "2025-10-29T19:34:29.898Z",
+  "source": "google_maps_scraper"
+}

@@ -1,0 +1,400 @@
+{
+  "restaurant": {
+    "id": "ChIJdycfiVqdX0YRZF1fdqHPhOA",
+    "name": "gastrologik",
+    "rating": 4.7,
+    "totalReviews": 330,
+    "address": "Artillerigatan 14, 114 51 Stockholm",
+    "category": "Fine dining restaurant",
+    "coordinates": {
+      "latitude": 59.3337006,
+      "longitude": 18.0809131
+    }
+  },
+  "ai": {
+    "summary": "gastrologik pulls in guests for serious coffee and fresh bakes alongside satisfying plates. Expect flavor‑forward dishes, warm, attentive staff, and a relaxed, stylish setting. Room feel: design‑forward interior · classic, historic feel · rooftop views. Worth noting: prices that can feel high; generous portions that help value. Some diners note service can feel unfriendly and price can feel high for what you get. Ideal for caffeine die‑hards who still want a proper meal.",
+    "positiveKeywords": [
+      "great food",
+      "cozy, stylish atmosphere",
+      "warm, attentive service",
+      "excellent coffee & pastries",
+      "generous portions, good value"
+    ],
+    "negativeKeywords": [
+      "some inconsistency in dishes",
+      "can feel pricey"
+    ],
+    "negativeDetails": [
+      "service can feel unfriendly",
+      "price can feel high for what you get",
+      "sauces can feel heavy"
+    ],
+    "keyLines": [
+      "The staffs were really friendly and attentive.",
+      "This is one of the best ways to experience authentic Swedish flavors without going the traditional dish route.",
+      "The environment is high-end and elegant, but at the same time it does not lose the relaxed and comfortable atmosphere.",
+      "Traditional Swedish food newly interpreted Well presented, good storytelling by the staff kein you through the courses Wine pairing so so Great design, very classic Nordic The store made bread was a highlight!",
+      "It was paced perfectly with lots of food but never did you feel bloated or that you couldnt finish.",
+      "I came in 2015 and this is my review from then.",
+      "We were first introduced to the kitchen where all the chefs were making their specialty dishes.",
+      "That is what all is about here in Gastrologik."
+    ],
+    "avgRatingFromReviews": 4.863636363636363
+  },
+  "reviews": [
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUM2Ny1mZXRBRRAB",
+      "author": "Wanderlust Ian",
+      "rating": 5,
+      "text": "What a great dining experience!\nThe staffs were really friendly and attentive. They even gave us a tour of the kitchen where they made all the foods that were going to be served. The restaurant looks simple but elegant which is a plus. Loved the food and how well they presented it. I appreciate the used of high quality raw materials that are locally produced. The service, teamwork and the skill of the chefs are perfection. Absolutely one of the best in the city.",
+      "date": "4 years ago",
+      "helpful": 256
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUNZNi1pNEF3EAE",
+      "author": "Sandra Essa",
+      "rating": 5,
+      "text": "Absolutely amazing. This is one of the best ways to experience authentic Swedish flavors without going the traditional dish route. The chefs are produce first, so the produce dictates the menu which means that you can have new dishes every week. The menu is not available before hand and each dish was presented to you at the table.\n\nI can not recommend this restaurant enough and I’m looking forward to going back. I was there during spring but I’ll want to go every season just to see what marvel they’ll cook up. Worth every krona and star.\n\nStaff is also super lovely!",
+      "date": "6 years ago",
+      "helpful": 26
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUNxaFphN1RnEAE",
+      "author": "pepper black",
+      "rating": 5,
+      "text": "Beautiful experience. The environment is high-end and elegant, but at the same time it does not lose the relaxed and comfortable atmosphere. The service is excellent and she is like a performer to make the dishes more interesting! The asparagus is delicious!\nWe chose this place to celebrate our birthday, a very memorable experience.",
+      "date": "4 years ago",
+      "helpful": 52
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUNpcHJISEZnEAE",
+      "author": "Florian Forster",
+      "rating": 4,
+      "text": "Traditional Swedish food newly interpreted\n\nWell presented, good storytelling by the staff kein you through the courses\nWine pairing so so\n\nGreat design, very classic Nordic\n\nThe store made bread was a highlight! Great use of berries throughout the dinner",
+      "date": "4 years ago",
+      "helpful": 602
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSURNbTk3VzRRRRAB",
+      "author": "Christopher Semenuk",
+      "rating": 5,
+      "text": "Great dinning experience, was lucky enough to have booked the communal table and was not dissapointed. Was wonderful to share a special meal with strangers who felt like friends by the end of the meal. It was paced perfectly with lots of food but never did you feel bloated or that you couldnt finish. Everything was fresh and local where possible and absolutely delicious! Wonderful experience with an amazing chef and team, start to finish was perfect!",
+      "date": "5 years ago",
+      "helpful": 291
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUNRenV1b3JnRRAB",
+      "author": "Jacob N",
+      "rating": 5,
+      "text": "Lovely place! Highly recommended if you're interested in an exciting experience. I came in 2015 and this is my review from then. The Chef's really take you on a journey through their lives and life in Sweden with their food. There is a story to each dish and there is a lot of interaction between the diner and the restaurant. There are courses where you contribute by cooking your own sauces, touring the open kitchen with with accompanying cheese tastings and super fun staff. I see they have just been listed on the \"Discovery Series\" at \"The World's 50 Best Restaurant.\" People are taking notice and you should too. Gastrologik is where it's at.",
+      "date": "8 years ago",
+      "helpful": 145
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUNlbWFXOVhBEAE",
+      "author": "Vu Tran",
+      "rating": 5,
+      "text": "Now, I typically don’t make reviews overseas, but since they are closing later this year to start on a new journey, and this is one of the top restaurants of my lifetime (taste and experience were even better than some 3 star Michelin restaurants), I’ve decided to throw this review out in case people want to check it out the very last minute :)\n\nEverything was impeccable from going into the restaurant all the way to heading out. We were first introduced to the kitchen where all the chefs were making their specialty dishes. It was very heart warming when each specialty dish was brought and explained by the chef that created it. There was no rush, and servers were spot on with cleaning my friends’ and my part of the table at the exact same time. Each course was brought in at the perfect time where it didn’t come too soon, or it didn’t come too late. The 20 course meal was extravagant, and delicious from beginning to end. Although they focus on vegetables compared to other restaurants (and I do love lots of meat!), it didn’t feel like I spent an absurd amount on a great experience.\n\nIf there’s one thing to comment on, I do think it’s a bit rude that the menu came to be 3000 SEK/person when we dined it, but it was 2500 SEK when we first reserved the table. Otherwise, this is truly one of the best restaurants to go to.",
+      "date": "3 years ago",
+      "helpful": 1
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSURxck1PS2JREAE",
+      "author": "I am Q",
+      "rating": 5,
+      "text": "Surprise yourself 🥂.  Not hard at all, you can do it here.\n\nForget the food and think of art! That is what all is about here in Gastrologik.\n\nHigh quality raw material locally selected and sourced (therefore the seasonal menu) together with an excellent leadership and teamwork, in cooking, design, service and presentation (at the table) will definitely surprise you.\n\nFor me, variation was the recurring theme in everything. Different plates, different colors, different shapes, different scents, different flavors, different cutlery, different napkins and different glasses. Also, different people (everyone with own accent from different part of Sweden), who presented the plate before it was served.\n\nThe comfort, the elegance and the discreet interior create an elegant modern Scandinavian impression that few places can match.",
+      "date": "4 years ago",
+      "helpful": 1636
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUQtbV9xblBnEAE",
+      "author": "Steven Dykeman",
+      "rating": 4,
+      "text": "The fish, bird, and Crab was fabulous. All other items were very good, not excelent. The service is second to none. The atmosphere is average.",
+      "date": "2 years ago",
+      "helpful": 726
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUQtN2YyT29RRRAB",
+      "author": "Shuai Chen",
+      "rating": 5,
+      "text": "Så underbart.  Oavsett vilken aspekt.",
+      "date": "2 years ago",
+      "helpful": 9
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUMtMDlMdXJBRRAB",
+      "author": "Jen Phiz",
+      "rating": 5,
+      "text": "Incredible food, fantastic service, next level dining experience! Inspirational!",
+      "date": "2 years ago",
+      "helpful": 34
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSURlMTdYMlV3EAE",
+      "author": "Jan Sierra",
+      "rating": 5,
+      "text": "Lord have mercy",
+      "date": "3 years ago",
+      "helpful": 47
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSURld3NTdmh3RRAB",
+      "author": "Viktoria Ovsiankina",
+      "rating": 5,
+      "text": "One of a lifetime experience :) delicious piece of art and despite all stereotypes finished 4h dinner full and happy 😃",
+      "date": "3 years ago",
+      "helpful": 33
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUNlbWFXOVhBEAE",
+      "author": "Vu Tran",
+      "rating": 5,
+      "text": "Now, I typically don’t make reviews overseas, but since they are closing later this year to start on a new journey, and this is one of the top restaurants of my lifetime (taste and experience were even better than some 3 star Michelin restaurants), I’ve decided to throw this review out in case people want to check it out the very last minute :)\n\nEverything was impeccable from going into the restaurant all the way to heading out. We were first introduced to the kitchen where all the chefs were making their specialty dishes. It was very heart warming when each specialty dish was brought and explained by the chef that created it. There was no rush, and servers were spot on with cleaning my friends’ and my part of the table at the exact same time. Each course was brought in at the perfect time where it didn’t come too soon, or it didn’t come too late. The 20 course meal was extravagant, and delicious from beginning to end. Although they focus on vegetables compared to other restaurants (and I do love lots of meat!), it didn’t feel like I spent an absurd amount on a great experience.\n\nIf there’s one thing to comment on, I do think it’s a bit rude that the menu came to be 3000 SEK/person when we dined it, but it was 2500 SEK when we first reserved the table. Otherwise, this is truly one of the best restaurants to go to.",
+      "date": "3 years ago",
+      "helpful": 1
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUR1LU1xd3BRRRAB",
+      "author": "Tony Hellgren",
+      "rating": 5,
+      "text": "Tack för en fantastisk upplevelse igår. 30/60 åringarna",
+      "date": "3 years ago",
+      "helpful": 1
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUN1N3NtXzFRRRAB",
+      "author": "Edmund Von Krautried",
+      "rating": 5,
+      "text": "Wir hatten einen wunderbaren im unscheinbar wirkendem Gastrologik mit einem sensationellen Menu - bestehend aus gut 20 Gängen. Das Menu war sehr kreativ und die Weinbegleitung (wir wählten die 'Exklusive) passte hervorragend zu den einzelnen Gängen. Wir würden diese wieder wählen.\n\nDer Preis ist mit ca. EUR 400 pro Person ziemlich hoch, wird aber dem Menu und der Kreativität gerecht.\n\nDie Angestellten sind unscheinbar; aber sehr nett und kompetent.",
+      "date": "3 years ago",
+      "helpful": 29
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUN1M04zVXlnRRAB",
+      "author": "전경실",
+      "rating": 5,
+      "text": "시즌별 메뉴 구성도 다양하고\n콜라보도 있습니다.\n미슐랭 투스타답죠!!!",
+      "date": "3 years ago",
+      "helpful": 49
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUN1ckp1VzB3RRAB",
+      "author": "Mei Fan",
+      "rating": 5,
+      "text": "Wonderfully experience!",
+      "date": "3 years ago",
+      "helpful": 379
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSURPMXBEeDhBRRAB",
+      "author": "Toni Rodriguez",
+      "rating": 5,
+      "text": "Riktigt billig restaurang som får tummen upp för lura dem nyrika.",
+      "date": "3 years ago",
+      "helpful": 1
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSURBdm9xdlBBEAE",
+      "author": "Pär Berge",
+      "rating": 5,
+      "text": "Spännande smakupplevelser som man aldrig skulle komma på själv att göra. Professionell och trevlig personal. Många små naggande goda mumsbitar av olika slag gjorde att jag blev precis lagom mätt.",
+      "date": "Edited 3 years ago",
+      "helpful": 60
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUMyOThETm5BRRAB",
+      "author": "Sanna J",
+      "rating": 4,
+      "text": "En underbar upplevelse!",
+      "date": "3 years ago",
+      "helpful": 97
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUMyc2ZHVFpREAE",
+      "author": "Tom Q",
+      "rating": 5,
+      "text": "The best you can have",
+      "date": "3 years ago",
+      "helpful": 57
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUMyM0xpemFBEAE",
+      "author": "Priscila Albuquerque",
+      "rating": 5,
+      "text": "I have no words to describe this experience. The place is extremely cozy, the service is incredible and everything I ate was very well presented and delicious. I tried the Swedish wine pair, I think it's worth it for the experience, but Swedish wines are far from be good. This restaurant has definitely become the new \"must go\" on my list. After visiting Noma and Frantzen, I really thought that no Nordic restaurant would delight me so much, what a great surprise!",
+      "date": "3 years ago",
+      "helpful": 85
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUMyMU1mWFVBEAE",
+      "author": "Thomas Holmström",
+      "rating": 5,
+      "text": "20 utsökta små rätter med stor variation och många överraskningar. Stort, stort tack till kockarna och personalen, hit kommer vi gärna igen, många gånger!!",
+      "date": "3 years ago",
+      "helpful": 106
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSURXb3RtZ2hBRRAB",
+      "author": "Julia",
+      "rating": 4,
+      "text": "Great dining experience. The arrival service was really well rehearsed. For five stars I would recommend to go in the summer or autumn, as the restaurant uses seasonal ingredients. We went early March when the supply is probably the most limited. The service could have been a bit more fine tuned considering the two stars.",
+      "date": "3 years ago",
+      "helpful": 152
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUNXNnFMTjFBRRAB",
+      "author": "Maripaz Celorio",
+      "rating": 5,
+      "text": "Great food with Swedish products, even the wine!! Great Hernö gin!!",
+      "date": "3 years ago",
+      "helpful": 48
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSURtaDZ6MzVBRRAB",
+      "author": "Johannes",
+      "rating": 5,
+      "text": "Food 5/5\nService 5/5\nAmbience 4/5",
+      "date": "3 years ago",
+      "helpful": 266
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUNtMWVhQUlBEAE",
+      "author": "전경실",
+      "rating": 5,
+      "text": "👍",
+      "date": "3 years ago",
+      "helpful": 27
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSURHLTlIS1Z3EAE",
+      "author": "Dick Andersson",
+      "rating": 5,
+      "text": "Den kanske bästa matupplevelsen jag varit med om.",
+      "date": "3 years ago",
+      "helpful": 12
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSURHdmVmU2FREAE",
+      "author": "Benjamin Jacquin-Turrettini",
+      "rating": 5,
+      "text": "Excellente expérience dans le salon privé adjacent au restaurant, un dîner mémorable !",
+      "date": "3 years ago",
+      "helpful": 92
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSURHdFpqNjNnRRAB",
+      "author": "Fjux",
+      "rating": 5,
+      "text": "En upplevelse utöver det vanliga",
+      "date": "3 years ago",
+      "helpful": 5
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSURHX1BHTVJnEAE",
+      "author": "Frank Van Vliet",
+      "rating": 5,
+      "text": "Excellent restaurant with a strong focus on locally sourced ingredients and sustainability. Very refined dishes and exxellent service. Highly recommended.",
+      "date": "3 years ago",
+      "helpful": 36
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSURHN003eWxRRRAB",
+      "author": "Anna Sjöstrand",
+      "rating": 5,
+      "text": "Fantastiskt hela vägen \"från ax till limpa\".\nGastrologiks team gav oss en oförglömlig kväll. Tack 😊",
+      "date": "3 years ago",
+      "helpful": 72
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUNHNmZqdkdnEAE",
+      "author": "Mykola N",
+      "rating": 5,
+      "text": "Greetings! This feedback is based on our huge experience of similar facilties visiting worldwide! So, Gastrologik is placed in the centre of Stockholm, it occupies very little place, and can manage only 10-12 tables maximum of guests in a tight maneur. From the first impression, you can see, that attitude of all personal is very modern and unusual.\n\nYou have meeting with chiefs and all сook guys just when you enter facility! Everybody is very interested in, besides there are not too much waiters there, mostly cook guys present their own dishes by themselves!\n\nKitchen has open format, and you can see all the processes directly. When we talk about \"local\" ingredients, you can think, that it could be something not very expensive, and definitely not what you can find in expensive universal restaurants, because one country can't provide full gastronomic range of World abundance. But speaking about gastrologic, it's definitely not true! The range of ingredients we met there is worth or overpowers many ever 3* Michelin restauraunts.\n\nCuisine is very creative, you would not find 2 dishes similarly made from more than 20 options during dinner. Ways of creating dishes are very surprising, and taste is wonderfull without any exclusions. Speaking about speed/quality, it's very perfect ratio and dinner is not dragged out.\n\nWe higly recommend wine pairing from facility. Drinks are well balanced with food and perfectly presented.\n\nReturning once again, the main distinctive feature and advantage of facility, it's personal with “burning\" eyes, full dedication, very interested and motivated in things they do. They not just do, because they need to do, they do, because they believe in chief's talent.\n\nGastrologic definitely worth 3* and bigger operating place with more tables, more premium enviroment. We loved those evening, it returned us Michelin passion after not very good experience in Spain. Thank you guys, we dream come back and feel those moments once again.",
+      "date": "3 years ago",
+      "helpful": 69
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUQ2OVotTUFnEAE",
+      "author": "Martina Svensson",
+      "rating": 4,
+      "text": "Jag vet inte om det var för att vi hamnade mellan två säsonger som gjorde det, men tyvärr var det en del av rätterna som inte föll mig i smaken. Service, upplägg och de innovativa metoder de använder bygger på bland stjärnorna och vissa rätter är förtrollande goda. Ett par andra tappar mig och känns inte helt sammanhängande för mig personligen. Kanske får jag helt enkelt ge det en chans till under en mer tydlig säsong, eftersom råvarorna trots allt är säsongsbetonade?",
+      "date": "4 years ago",
+      "helpful": 13
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUQ2cnRmWWp3RRAB",
+      "author": "Clas Rolander",
+      "rating": 5,
+      "text": "En helt fantastisk mat och smakupplevelse!",
+      "date": "4 years ago",
+      "helpful": 17
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUQ2MW82ejVRRRAB",
+      "author": "Thomas De Roeper",
+      "rating": 5,
+      "text": "Absolutely amazing, start to finish.",
+      "date": "4 years ago",
+      "helpful": 1
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUQ2NnZ1YjlnRRAB",
+      "author": "A R",
+      "rating": 5,
+      "text": "Magiskt gott, fantastisk service och vacker interiör. Gastrologik är en av Stockholms absolut bästa restauranger. Ska du satsa på en Michelinrestaurang i stan, så satsa på denna!",
+      "date": "4 years ago",
+      "helpful": 30
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUQ2c1AzQXZRRRAB",
+      "author": "Natsu Gaara",
+      "rating": 4,
+      "text": "Besök nummer två! Denna gången tacklade vi höstmenyn. Där fokuset låg på svamp, bär och lite vilt. Friska smaker. Mycket syra. En del sötma. Allt gifte ihop sig väl.\n\nServicen var vänlig och alert.\n\nKände att jag ville ha lite mer, och blev nästan förvånad när vi närmade oss slutet. Lämnade restaurangen med halvfull mage",
+      "date": "4 years ago",
+      "helpful": 476
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUQ2b0l5VUZREAE",
+      "author": "Joke Van Der Linden",
+      "rating": 5,
+      "text": "Uiterst professionele en vriendelijk service, fantastische gerechten, zuivere smaken. Een feestje!",
+      "date": "4 years ago",
+      "helpful": 21
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUM2Ny1mZXRBRRAB",
+      "author": "Wanderlust Ian",
+      "rating": 5,
+      "text": "What a great dining experience!\nThe staffs were really friendly and attentive. They even gave us a tour of the kitchen where they made all the foods that were going to be served. The restaurant looks simple but elegant which is a plus. Loved the food and how well they presented it. I appreciate the used of high quality raw materials that are locally produced. The service, teamwork and the skill of the chefs are perfection. Absolutely one of the best in the city.",
+      "date": "4 years ago",
+      "helpful": 256
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUM2enBQNkN3EAE",
+      "author": "Tony Hallén",
+      "rating": 5,
+      "text": "Fantastic!",
+      "date": "4 years ago",
+      "helpful": 13
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUM2Z0t5VGpnRRAB",
+      "author": "Norr Finns",
+      "rating": 5,
+      "text": "Fantastisk mat. Nästan bara råvaror från Sverige, suveränt. Lokalen gör att det kan bli lite förhöjd ljudnivå ibland. Man skulle behöva montera några akustikskivor på innertaket. Skulle vara bra med en ytterligare toalett. Annars allt perfekt med suveränt proffsig men avslappnad personal.",
+      "date": "4 years ago",
+      "helpful": 28
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUNheFlmNl93RRAB",
+      "author": "Siri Hemsley",
+      "rating": 5,
+      "text": "Amazing experience!",
+      "date": "4 years ago",
+      "helpful": 19
+    }
+  ],
+  "scrapedAt": "2025-10-29T19:35:59.241Z",
+  "source": "google_maps_scraper"
+}

@@ -1,0 +1,2459 @@
+{
+    "count": 1,
+    "total_pages": 1,
+    "next": null,
+    "previous": null,
+    "results": [
+        {
+            "place_id": "ChIJbZzeleadX0YRBj4AfY0uvMs",
+            "name": "Copine by Jim&Jacob",
+            "description": "COPINE\nEn hyllning till medelhavets smaker och storstadens puls!\n\nCopine betyder \"flickvän\" på franska, och precis som namnet antyder, har vi skapat en plats som känns som hemma – men med en sofistikerad twist. Copine är systerrestaurang till vår första, Jim&Jacob, och här möts den franska själens elegans med den livfulla matkulturen från hela södra Europa och Medelhavet. Det ger vår meny en härlig variation av smaker och influenser.\nPå Copine är vällagad mat inte bara en standard, det är en passion. Varje rätt är omsorgsfullt skapad med säsongsbetonade råvaror. Vi vill bjuda på mer än bara en måltid – vi vill skapa en upplevelse, en stund att minnas.\nVälkommen för lunch eller middag!",
+            "is_spending_on_ads": false,
+            "reviews": 352,
+            "rating": 4.7,
+            "competitors": [
+                {
+                    "name": "Restaurang Hantverket",
+                    "link": "https://www.google.com/maps/search/Restaurang+Hantverket/@59.34145780000001,18.0767585?authuser=0&hl=en&entry=ttu",
+                    "reviews": 2175,
+                    "rating": 4.6,
+                    "main_category": "Swedish",
+                    "categories": [
+                        "Swedish"
+                    ],
+                    "coordinates": {
+                        "latitude": 59.34145780000001,
+                        "longitude": 18.0767585
+                    }
+                },
+                {
+                    "name": "Il Conte",
+                    "link": "https://www.google.com/maps/search/Il+Conte/@59.332866800000005,18.083731099999998?authuser=0&hl=en&entry=ttu",
+                    "reviews": 808,
+                    "rating": 4.3,
+                    "main_category": "Italian",
+                    "categories": [
+                        "Italian",
+                        "Restaurant"
+                    ],
+                    "coordinates": {
+                        "latitude": 59.332866800000005,
+                        "longitude": 18.083731099999998
+                    }
+                },
+                {
+                    "name": "Kommendören - Restaurang & Bar",
+                    "link": "https://www.google.com/maps/search/Kommend%C3%B6ren+-+Restaurang+%26+Bar/@59.339194600000006,18.077564499999998?authuser=0&hl=en&entry=ttu",
+                    "reviews": 721,
+                    "rating": 4.3,
+                    "main_category": "Restaurant",
+                    "categories": [
+                        "Restaurant",
+                        "American",
+                        "Bar",
+                        "Gastropub"
+                    ],
+                    "coordinates": {
+                        "latitude": 59.339194600000006,
+                        "longitude": 18.077564499999998
+                    }
+                },
+                {
+                    "name": "Brasserie bobonne",
+                    "link": "https://www.google.com/maps/search/Brasserie+bobonne/@59.3349693,18.0833111?authuser=0&hl=en&entry=ttu",
+                    "reviews": 473,
+                    "rating": 4.6,
+                    "main_category": "French",
+                    "categories": [
+                        "French"
+                    ],
+                    "coordinates": {
+                        "latitude": 59.3349693,
+                        "longitude": 18.0833111
+                    }
+                },
+                {
+                    "name": "Aristo",
+                    "link": "https://www.google.com/maps/search/Aristo/@59.336864000000006,18.0879735?authuser=0&hl=en&entry=ttu",
+                    "reviews": 95,
+                    "rating": 4.6,
+                    "main_category": "Restaurant",
+                    "categories": [
+                        "Restaurant",
+                        "Bar"
+                    ],
+                    "coordinates": {
+                        "latitude": 59.336864000000006,
+                        "longitude": 18.0879735
+                    }
+                }
+            ],
+            "website": "http://copine.se/",
+            "phone": "08-15 01 15",
+            "can_claim": false,
+            "owner": {
+                "id": "106121879578418890302",
+                "name": "Copine by Jim&Jacob (Owner)",
+                "link": "https://www.google.com/maps/contrib/106121879578418890302"
+            },
+            "featured_image": "https://lh3.googleusercontent.com/p/AF1QipOzQ4CN-YS5WGN7xVAC3dDMcQXDHv5ToPEe8PVP=s1024",
+            "main_category": "Restaurant",
+            "categories": [
+                "Restaurant",
+                "Bar",
+                "Beer garden",
+                "Cocktail bar",
+                "Lunch restaurant",
+                "Mediterranean restaurant",
+                "Wine bar"
+            ],
+            "workday_timing": "11:30 am–2 pm, 5–11 pm",
+            "is_temporarily_closed": false,
+            "is_permanently_closed": false,
+            "closed_on": [
+                "Monday",
+                "Sunday"
+            ],
+            "address": "Kommendörsgatan 23, 114 48 Stockholm",
+            "review_keywords": [
+                {
+                    "keyword": "service",
+                    "count": 16
+                },
+                {
+                    "keyword": "atmosphere",
+                    "count": 12
+                },
+                {
+                    "keyword": "wine",
+                    "count": 11
+                },
+                {
+                    "keyword": "corn bread",
+                    "count": 7
+                },
+                {
+                    "keyword": "dinner",
+                    "count": 7
+                },
+                {
+                    "keyword": "price",
+                    "count": 5
+                },
+                {
+                    "keyword": "turbot",
+                    "count": 4
+                },
+                {
+                    "keyword": "starters",
+                    "count": 4
+                },
+                {
+                    "keyword": "french",
+                    "count": 3
+                },
+                {
+                    "keyword": "tartar",
+                    "count": 2
+                }
+            ],
+            "link": "https://www.google.com/maps/place/Copine+by+Jim%26Jacob/@59.3382947,18.0819959,17z/data=!3m1!4b1!4m6!3m5!1s0x465f9de695de9c6d:0xcbbc2e8d7d003e06!8m2!3d59.3382947!4d18.0819959!16s%2Fg%2F11h4_rhtn4?authuser=0&hl=en&entry=ttu&g_ep=EgoyMDI1MTAyMi4wIKXMDSoASAFQAw%3D%3D",
+            "status": "Closed ⋅ Opens 11:30 am Tue",
+            "price_range": null,
+            "reviews_per_rating": {
+                "1": 4,
+                "2": 5,
+                "3": 9,
+                "4": 63,
+                "5": 271
+            },
+            "featured_question": null,
+            "reviews_link": "https://search.google.com/local/reviews?placeid=ChIJbZzeleadX0YRBj4AfY0uvMs&q=Copine+by+Jim%26Jacob&authuser=0&hl=en&gl=SE",
+            "coordinates": {
+                "latitude": 59.3382947,
+                "longitude": 18.0819959
+            },
+            "plus_code": "83QJ+8Q Stockholm",
+            "detailed_address": {
+                "ward": null,
+                "street": "Kommendörsgatan 23",
+                "city": "Stockholm",
+                "postal_code": "114 48",
+                "state": null,
+                "country_code": "SE"
+            },
+            "time_zone": "Europe/Stockholm",
+            "cid": "14680660070543408646",
+            "data_id": "0x465f9de695de9c6d:0xcbbc2e8d7d003e06",
+            "kgmid": "/g/11h4_rhtn4",
+            "about": [
+                {
+                    "id": "service_options",
+                    "name": "Service options",
+                    "options": [
+                        {
+                            "name": "Outdoor seating",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Dine-in",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Delivery",
+                            "enabled": true
+                        }
+                    ]
+                },
+                {
+                    "id": "highlights",
+                    "name": "Highlights",
+                    "options": [
+                        {
+                            "name": "Great cocktails",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Great coffee",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Great dessert",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Great wine list",
+                            "enabled": true
+                        }
+                    ]
+                },
+                {
+                    "id": "popular_for",
+                    "name": "Popular for",
+                    "options": [
+                        {
+                            "name": "Lunch",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Dinner",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Solo dining",
+                            "enabled": true
+                        }
+                    ]
+                },
+                {
+                    "id": "accessibility",
+                    "name": "Accessibility",
+                    "options": [
+                        {
+                            "name": "Wheelchair-accessible entrance",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Wheelchair-accessible seating",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Wheelchair-accessible toilet",
+                            "enabled": true
+                        }
+                    ]
+                },
+                {
+                    "id": "offerings",
+                    "name": "Offerings",
+                    "options": [
+                        {
+                            "name": "Alcohol",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Beer",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Cocktails",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Coffee",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Small plates",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Spirits",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Vegetarian options",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Wine",
+                            "enabled": true
+                        }
+                    ]
+                },
+                {
+                    "id": "dining_options",
+                    "name": "Dining options",
+                    "options": [
+                        {
+                            "name": "Lunch",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Dinner",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Dessert",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Seating",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Table service",
+                            "enabled": true
+                        }
+                    ]
+                },
+                {
+                    "id": "amenities",
+                    "name": "Amenities",
+                    "options": [
+                        {
+                            "name": "Bar on site",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Gender-neutral toilets",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Toilet",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Wi-Fi",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Wi-Fi",
+                            "enabled": true
+                        }
+                    ]
+                },
+                {
+                    "id": "atmosphere",
+                    "name": "Atmosphere",
+                    "options": [
+                        {
+                            "name": "Casual",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Cosy",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Romantic",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Trendy",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Upmarket",
+                            "enabled": true
+                        }
+                    ]
+                },
+                {
+                    "id": "crowd",
+                    "name": "Crowd",
+                    "options": [
+                        {
+                            "name": "Groups",
+                            "enabled": true
+                        },
+                        {
+                            "name": "LGBTQ+ friendly",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Transgender safe space",
+                            "enabled": true
+                        }
+                    ]
+                },
+                {
+                    "id": "planning",
+                    "name": "Planning",
+                    "options": [
+                        {
+                            "name": "Dinner reservations recommended",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Accepts reservations",
+                            "enabled": true
+                        }
+                    ]
+                },
+                {
+                    "id": "payments",
+                    "name": "Payments",
+                    "options": [
+                        {
+                            "name": "Credit cards",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Debit cards",
+                            "enabled": true
+                        },
+                        {
+                            "name": "NFC mobile payments",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Credit cards",
+                            "enabled": true
+                        }
+                    ]
+                },
+                {
+                    "id": "children",
+                    "name": "Children",
+                    "options": [
+                        {
+                            "name": "High chairs",
+                            "enabled": true
+                        }
+                    ]
+                },
+                {
+                    "id": "pets",
+                    "name": "Pets",
+                    "options": [
+                        {
+                            "name": "Dogs allowed",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Dogs allowed inside",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Dogs allowed outside",
+                            "enabled": true
+                        }
+                    ]
+                }
+            ],
+            "images": [
+                {
+                    "about": "All",
+                    "link": "https://lh3.googleusercontent.com/p/AF1QipOzQ4CN-YS5WGN7xVAC3dDMcQXDHv5ToPEe8PVP=s1024"
+                },
+                {
+                    "about": "Menu",
+                    "link": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzXtagvT56UCb5KSu3LjlGBQ3T2UKU0rqirRjnowpwdTX-gbqGokH_WNSd6b8ObNCGHxsI1f33AP7j2hip2RU-MconGEf9MN_zuvXSIEgYDDaIpY8tzrBWHqAv8badkSGLost4h4g=s1024"
+                },
+                {
+                    "about": "Videos",
+                    "link": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwes7zXHnAIYFcYhFE4vZl1PirynOC1tfubiGaIwiT6iZuht1ZlRCmr5-WBo2lL-50YhWNsNG39aUj0JH78Ur-kNeLu1ff4BouoguRGJxBskCWvDOjSSPhvz1VMMYdvDp2TPb0Y2g=s1024"
+                },
+                {
+                    "about": "Food & drink",
+                    "link": "https://lh3.googleusercontent.com/p/AF1QipPAIBS-0msceHDQAOeQq0z8EpyxNA2zyBV8aeYE=s1024"
+                },
+                {
+                    "about": "Vibe",
+                    "link": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz_EMtBGXh0BnPQP4myDy0hvgZEqmJnEy6_ESYO58D-AQyMLFYGnlartqdJ4boCipLXP7Ii1rk1bIKhQJXLOrVnI5XSuod05HruG28KEJvXfs7F9Y2TRjcLep9W8GtDZZ98m8OR=s1024"
+                },
+                {
+                    "about": "Muffin",
+                    "link": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxfXLZOEJ4GruS5gz5cix5UgIgsPbM25QLKjiKNN37woQ-DowQvWnGIhZFL3jr1wvnC-TvDquDXK6yqMoEFIQnpYzk2P43WZFvymJ5VyOkjJaXS0itvnvByBRHmfK6n4mNB8wQNmNZ0p48H=s1024"
+                },
+                {
+                    "about": "Couscous",
+                    "link": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwhzjFJ_uZlKJvONGPP2YtA5OWklWvwpM8ACplTB5UoR3Uh0pGjx2_pt24CJT6FGdycjJMT1D21n1jZCIGhS697jQXWDSgsZPr0xCLAoPmKcGOS_B0DvO70xjtbRomCFK9j0sui=s1024"
+                },
+                {
+                    "about": "Tarte Tatin",
+                    "link": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyuOLzVlLR4Qn6QDdjo7KlOWMf3baPs4nAq5rULY3-9hhJ8AiXnNl32RoyU8mC6wICFF8xMv3HpYVMbPsxoguRhwdFC6IIpRU_jPEcxYimRvY7kDuERXiT9sncx7hDzswN41XNZ=s1024"
+                },
+                {
+                    "about": "By owner",
+                    "link": "https://lh3.googleusercontent.com/p/AF1QipOo5ejA1HIcS2ybcvfQBa7Su4NBcWU52cHzvH6U=s1024"
+                },
+                {
+                    "about": "Street View & 360°",
+                    "link": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=WkB1vGbW0e2NYr2Eck1EBA&cb_client=maps_sv.tactile.gps&w=224&h=298&yaw=319.22134&pitch=0&thumbfov=s1024"
+                }
+            ],
+            "hours": [
+                {
+                    "day": "Monday",
+                    "times": [
+                        "Closed"
+                    ]
+                },
+                {
+                    "day": "Tuesday",
+                    "times": [
+                        "11:30 am–2 pm",
+                        "5–11 pm"
+                    ]
+                },
+                {
+                    "day": "Wednesday",
+                    "times": [
+                        "11:30 am–2 pm",
+                        "5–11 pm"
+                    ]
+                },
+                {
+                    "day": "Thursday",
+                    "times": [
+                        "11:30 am–2 pm",
+                        "5–11 pm"
+                    ]
+                },
+                {
+                    "day": "Friday",
+                    "times": [
+                        "11:30 am–2 pm",
+                        "5 pm–12 am"
+                    ]
+                },
+                {
+                    "day": "Saturday",
+                    "times": [
+                        "5 pm–12 am"
+                    ]
+                },
+                {
+                    "day": "Sunday",
+                    "times": [
+                        "Closed"
+                    ]
+                }
+            ],
+            "most_popular_times": "Not Present",
+            "popular_times": "Not Present",
+            "menu": null,
+            "reservations": [
+                {
+                    "link": "https://app.waiteraid.com/reservation/?version=new&app_type=bokabord&hash=153ead326f6097aa89a7e5db04760c97&lang=sw",
+                    "source": "waiteraid.com"
+                }
+            ],
+            "order_online_links": [
+                {
+                    "link": "https://app.waiteraid.com/reservation/?version=new&app_type=bokabord&hash=153ead326f6097aa89a7e5db04760c97&lang=sw",
+                    "source": "waiteraid.com"
+                }
+            ],
+            "featured_reviews": [
+                {
+                    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pjMFZIZG9lVTh3YzBkVWFEZ3dWMjFOYkhGTWJYYxAB",
+                    "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pjMFZIZG9lVTh3YzBkVWFEZ3dWMjFOYkhGTWJYYxAB!2m1!1s0x0:0xcbbc2e8d7d003e06!3m1!1s2@1:CAIQACodChtycF9oOjc0VHdoeU8wc0dUaDgwV21NbHFMbXc%7C0cSEatjve-_%7C?hl=en-GB",
+                    "name": "Mina Sedaghat",
+                    "reviewer_id": "103458240821481615480",
+                    "reviewer_profile": "https://www.google.com/maps/contrib/103458240821481615480?hl=en-GB",
+                    "rating": 4,
+                    "review_text": "We had a lovely dinner at copine. We booked in advance and we were lucky to get one the quite nights in summer, so we had a full  support and great chat from is kind staff. The staff gave us great suggestions to  pair the dishes with wines.\n\nThe restaurant is cozy and comfortable.\nWe tried a few the small dishes, such as Agnolotti, duck liver, Cornbread. Anglotti was interesting, Duck liver was ok.\n\nFor the main we tried Grilled Duck Breast, vegeterian which was Chanterelles and green sparagus and Grilled Turbot. The food in general was beautiful. Our favorites were Fish and vegeterian dishes. Duck breast was also dellicious but nothing extra-ordinary.\n\nWe also tried Rum Raisin  for the dessert, which was too sweet for our taste.\n\nWe will definitely recommend the restaurant.",
+                    "published_at": "3 months ago",
+                    "published_at_date": "2025-07-14T12:35:01",
+                    "response_from_owner_text": null,
+                    "response_from_owner_ago": null,
+                    "response_from_owner_date": null,
+                    "total_number_of_reviews_by_reviewer": 31,
+                    "total_number_of_photos_by_reviewer": 25,
+                    "is_local_guide": true,
+                    "review_translated_text": null,
+                    "response_from_owner_translated_text": null,
+                    "experience_details": [
+                        {
+                            "name": "Price per person",
+                            "value": "kr 900–1,000"
+                        },
+                        {
+                            "name": "Food",
+                            "value": 4
+                        },
+                        {
+                            "name": "Service",
+                            "value": 5
+                        },
+                        {
+                            "name": "Atmosphere",
+                            "value": 5
+                        },
+                        {
+                            "name": "Noise level",
+                            "value": "Quiet, easy to talk"
+                        },
+                        {
+                            "name": "Group size",
+                            "value": "3-4 people"
+                        }
+                    ],
+                    "review_photos": [
+                        {
+                            "id": "CIABIhAftTt1bIx6WLEoyhVT_WBO",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38ucsTU7S3wm53PruE4EyxSz3WbDlAQSqe9jMeCa0xzP9SHEvOaHDWNgZeDXqFEZIcznhLzdeN2AUIa918gtEjLUwhA6E9eJABewapBh-ESyq0VYh4NsQPKRTWYwYdlw1hvheDLyJY9l6VY=s1024",
+                            "caption": null,
+                            "width": 3000,
+                            "height": 4000
+                        },
+                        {
+                            "id": "CIABIhBC32gC-IzyDCa77jeOjW7t",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38s0BB6-reswHDFIBa4L8gxclrKtd1_gnrgvFOniRAfcXgQOk2WsACdyBMoy9O2EQ4kD9nipL68gP2gZsnIkIDF4cHEiQR698KuUJIrDonnsYp23IFmWLZ8DIm20d570IVc4zUn9G8H4HOY6=s1024",
+                            "caption": null,
+                            "width": 3000,
+                            "height": 4000
+                        },
+                        {
+                            "id": "CIABIhBywL1XBdp5_PmnvyKKS2bb",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38vH4MhVOfFnMZwXoJm9dH9DwhPbUajVjAUxoNz8O1dxMgQRnmD7pyno2O6zMl5eDERibTgJF1yy4SyQ4DbEruaunLTDfsi3Bbho0pc12iE55OriNI6ZfIxm5brF4tM_4cncuxcf0w7OxZBg=s1024",
+                            "caption": null,
+                            "width": 3000,
+                            "height": 4000
+                        },
+                        {
+                            "id": "CIABIhB7BoxyvgYOgfyszw4s7oeK",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38um8fBfq6l1jSFzU_lebFwNDn2cFx_TzCYBHlAVA5aQ0-JcjB3gu55nZHf2YBHREmqZ7_jkKURkUYvsOJTDxEYnrRYr-ODKn8bv1YEmu6-Wk5OANkto0EhekkQIQfw3D4ALMwMNMMvDDrQ=s1024",
+                            "caption": null,
+                            "width": 3000,
+                            "height": 4000
+                        },
+                        {
+                            "id": "CIABIhAJEAvTWx7KBnwXKZF5UXaj",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38teD-FYhaJdOgvtwFLyHGu5-xOmdHfgjsgyVfIcwVDSghF09C4F58toQHW-cPnkyaHIyoq5JVzWbXDchPSsyXjj-fCwA3n3bJ_12dLrMz-RpPoyANf1cPKmLhWBSo22xLevVmh_elMcJaze=s1024",
+                            "caption": null,
+                            "width": 3000,
+                            "height": 4000
+                        },
+                        {
+                            "id": "CIABIhB1bnTi4YUpz8BhZgmFFNns",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38uZDLgSH7oUcF0OFG9mioLsTuDeJ9lmyA55miysC5Jlw7Np7es7Ef4YhTQg1XPS5l5GUtYSdLsewDH189Tayzf4Bv0qjj82Y3ZgtgjdONNlbPQuYnTWF3skWlrbQeQJ6uVU-SrR8y5IXiA=s1024",
+                            "caption": null,
+                            "width": 3000,
+                            "height": 4000
+                        },
+                        {
+                            "id": "CIABIhAIPeYhdwlRx1U-tJaqmtt8",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38ss8jhW90U-XvXXRjvVzR0cZHrbKMzXXlxTQbX_t_w_giRaLE9Ohgc9aMk8LKbksLGh8vEsQoZNfDwGjsCf7M78kok8bfPV-9R2wr6ldSVleEq_DMbAlCrfqIgsdv_kNjAU2iROxLVePKq1=s1024",
+                            "caption": null,
+                            "width": 3000,
+                            "height": 4000
+                        }
+                    ]
+                },
+                {
+                    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2psRFpqQjVhbGxoTjNOcmMwcHZNek4zVWt3NVZHYxAB",
+                    "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2psRFpqQjVhbGxoTjNOcmMwcHZNek4zVWt3NVZHYxAB!2m1!1s0x0:0xcbbc2e8d7d003e06!3m1!1s2@1:CAIQACodChtycF9oOjlDZjB5allhN3Nrc0pvMzN3Ukw5VGc%7C0cPbdA9mpqf%7C?hl=en-GB",
+                    "name": "JJ",
+                    "reviewer_id": "101190052387016152316",
+                    "reviewer_profile": "https://www.google.com/maps/contrib/101190052387016152316?hl=en-GB",
+                    "rating": 5,
+                    "review_text": "We enjoyed the relaxed atmosphere in this place and the food was incredible.\nAs everyone says, you have to kick-off your meal with the corn bread. Lovely stuff!",
+                    "published_at": "3 months ago",
+                    "published_at_date": "2025-07-06T13:29:47",
+                    "response_from_owner_text": null,
+                    "response_from_owner_ago": null,
+                    "response_from_owner_date": null,
+                    "total_number_of_reviews_by_reviewer": 31,
+                    "total_number_of_photos_by_reviewer": 22,
+                    "is_local_guide": true,
+                    "review_translated_text": null,
+                    "response_from_owner_translated_text": null,
+                    "experience_details": [
+                        {
+                            "name": "Price per person",
+                            "value": "kr 800–900"
+                        },
+                        {
+                            "name": "Food",
+                            "value": 5
+                        },
+                        {
+                            "name": "Service",
+                            "value": 5
+                        },
+                        {
+                            "name": "Atmosphere",
+                            "value": 5
+                        },
+                        {
+                            "name": "Special events",
+                            "value": "No special event"
+                        },
+                        {
+                            "name": "Wait time",
+                            "value": "No wait"
+                        },
+                        {
+                            "name": "Seating type",
+                            "value": "Indoor dining area, Bar area, Outdoor patio / terrace"
+                        }
+                    ],
+                    "review_photos": [
+                        {
+                            "id": "CIABIhCKzuRoR0IkBagMrH4Tz30K",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38sFlMwxWRmQlFHApvN8cWjKw67byR7y9dxBQ-_ulzlsLLPcf9Gz_KTb23466jCNR5aM5Y4ECcW5_nnYyhZsZ-BsRmiXx23afKc9NMtVbekmGNbEY71VzqBPd-0d7liXJmy59kscOTR44Lqb=s1024",
+                            "caption": null,
+                            "width": 4284,
+                            "height": 5712
+                        },
+                        {
+                            "id": "CIABIhDCxVND-MZYK6TR4t27UoPF",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38tMrlU0a688O8aH4N0Svg3Gs4AIIiBys9sFT-T2gtT3yBO7q9-cgrkVHk5t9bZQyPcQxKRO--OKTalFgQrL4p2HQeO1gyziYA3SN6PgO8C_yeJlxSegqBSA24HPOL_jHy9r80d6xinOmfwV=s1024",
+                            "caption": null,
+                            "width": 5712,
+                            "height": 4284
+                        },
+                        {
+                            "id": "CIABIhDPUQ9tCBWcqbsH7cqfRozF",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38uTgxC-0b4yl0QkOPCJXhMbIBSdEy-adoBgwySKizrF-0hh0nqIoYi5LMUCIT9h7dONaEjB2Yvggo7TQPtLIQNTUT2JmuvQL1OmuLRCzGPcfC3yXadu8z-y1AuKGEz0-59RRvh8eSnhpR6O=s1024",
+                            "caption": null,
+                            "width": 5712,
+                            "height": 4284
+                        },
+                        {
+                            "id": "CIABIhDmpAOnmYKCLi5MwpoE6rj4",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38sDafdB5RGKRvJg5Ia6D3BL7AEnf3R6EwgpnNZP9tsghHpUMedKWkUeEBlnejyMOAnYotW_1mk-7CbA0xPr2HZTd_IBbnQaXOxkZAdc2DdMKtftD5k6FmCaf-MXHbMD-eCZn1SxhyAJZIcb=s1024",
+                            "caption": null,
+                            "width": 4284,
+                            "height": 5712
+                        },
+                        {
+                            "id": "CIABIhDiGxyW2Zi3ht7CMXUA3YtW",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38twqoKisTA-Zqk7IZqHalOrLzgVX02a178yiXxL2qv8lwSk2-xfPI2BGAPfcFvjQlwh9Xs00wYjpfSGOL4ZJyOTF0BqJHL-ZSsxEMozNsDSxxF3ZW97t_97qej510BU9YNbQb0PyjfdvTg=s1024",
+                            "caption": null,
+                            "width": 5712,
+                            "height": 4284
+                        }
+                    ]
+                },
+                {
+                    "review_id": "ChdDSUhNMG9nS0VNcWZsZVBkdll1ejNnRRAB",
+                    "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VNcWZsZVBkdll1ejNnRRAB!2m1!1s0x0:0xcbbc2e8d7d003e06!3m1!1s2@1:CIHM0ogKEMqflePdvYuz3gE%7CCgwI8fOXwQYQ-J_JuwI%7C?hl=en-GB",
+                    "name": "Alia Alrashed",
+                    "reviewer_id": "104878972110423270009",
+                    "reviewer_profile": "https://www.google.com/maps/contrib/104878972110423270009?hl=en-GB",
+                    "rating": 5,
+                    "review_text": "Loved the food! I asked for their recommendation and just said that I love strongly flavored food and the duck choice was spectacular! BTW, the corn bread was amazing don’t miss it",
+                    "published_at": "5 months ago",
+                    "published_at_date": "2025-05-15T14:28:01",
+                    "response_from_owner_text": null,
+                    "response_from_owner_ago": null,
+                    "response_from_owner_date": null,
+                    "total_number_of_reviews_by_reviewer": 16,
+                    "total_number_of_photos_by_reviewer": 13,
+                    "is_local_guide": true,
+                    "review_translated_text": null,
+                    "response_from_owner_translated_text": null,
+                    "experience_details": [],
+                    "review_photos": [
+                        {
+                            "id": "CIHM0ogKEMvlxp6PsN2DHA",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38tz8HFtSxQ4yVig_WTJMveJYO-IKdNGtgI-ytGqEqEYgbEGYbDBFe-iSlaxhU6Y8_W9itCmrM-fWfoB3yXGP7-m2ePeoYUv2mY2Gsah54T-UzZDZ1c5tV33zdPzNvgKhmZEID3V=s1024",
+                            "caption": null,
+                            "width": 3024,
+                            "height": 4032
+                        },
+                        {
+                            "id": "CIHM0ogKEImsn4z7l6XGlgE",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38t-0iKv1n8Y9SivL9hdVBLFq_KJun1gKcFMJIxHZoAwmTJtIw3XA2se9n1XIien-hk5IoSjHmUxTX99oPOCCk1Y1bRdai2NcUJCFQFEdgh_nXG6BF5v0VVxSCqcs0Cy0G4Cjh_c=s1024",
+                            "caption": null,
+                            "width": 3024,
+                            "height": 4032
+                        }
+                    ]
+                },
+                {
+                    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xaTFJWcDNVa1ZqUkhsZk5uY3lRM2MwU1ZwRFZYYxAB",
+                    "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xaTFJWcDNVa1ZqUkhsZk5uY3lRM2MwU1ZwRFZYYxAB!2m1!1s0x0:0xcbbc2e8d7d003e06!3m1!1s2@1:CAIQACodChtycF9oOlZLRVp3UkVjRHlfNncyQ3c0SVpDVXc%7C0cHSfgSQgC7%7C?hl=en-GB",
+                    "name": "Evelina Caspersson",
+                    "reviewer_id": "102282671683606573160",
+                    "reviewer_profile": "https://www.google.com/maps/contrib/102282671683606573160?hl=en-GB",
+                    "rating": 5,
+                    "review_text": "Super professional and friendly service. The food was so delicious and fresh, very good place. Highly recommend!",
+                    "published_at": "4 months ago",
+                    "published_at_date": "2025-06-11T19:37:16",
+                    "response_from_owner_text": null,
+                    "response_from_owner_ago": null,
+                    "response_from_owner_date": null,
+                    "total_number_of_reviews_by_reviewer": 2,
+                    "total_number_of_photos_by_reviewer": 3,
+                    "is_local_guide": false,
+                    "review_translated_text": null,
+                    "response_from_owner_translated_text": null,
+                    "experience_details": [
+                        {
+                            "name": "Food",
+                            "value": 5
+                        },
+                        {
+                            "name": "Service",
+                            "value": 5
+                        },
+                        {
+                            "name": "Atmosphere",
+                            "value": 5
+                        }
+                    ],
+                    "review_photos": [
+                        {
+                            "id": "CIABIhACAzxO6au_0RYKCiJ_1ny-",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38vZlM0rpoVO3s1HSbul9UOnL4mV5FUu-h7X4LelFdnwm8VtIkcneRVCZ--cc38sDSqgzlG_v0px0XAVNZSRq6ch7p2YH2v6pCtmv_yQh353t6_Gq0Ew4rfimEEGttZiW_Pu_NcxNWyJBhuF=s1024",
+                            "caption": null,
+                            "width": 4284,
+                            "height": 5712
+                        },
+                        {
+                            "id": "CIABIhC5RT3twN9DlFgSWzm4xCzT",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38vCUKeZFT1yGJI5Hj0Oc6BeNonSA-fMKI498p8jcgWAYOp4UQPh3iMNpbMdxJTFnpkIADb-KNRLaIViDRbsZSqxxdmZ716NdAMtOpBmx5QYGNITZzTE8mUMFfy2kWXO9HzmOLGubk5CWmQ=s1024",
+                            "caption": null,
+                            "width": 3024,
+                            "height": 4032
+                        },
+                        {
+                            "id": "CIABIhB7JWfKr2sndrHJwIs4ZDMK",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38vQG8TiQPE1H4EkBlAWtTVzA0ivyglCy93fmqs_E1n2xY21qHfld1CF2OfydKDrjYVPZ9DCksQWkhKFW9DmJGcF0DTXFKVWwpsr6zWgaQBc--c4iuRxT82583MgnlDnALz3ToMgcKUiSsXI=s1024",
+                            "caption": null,
+                            "width": 4284,
+                            "height": 5712
+                        }
+                    ]
+                },
+                {
+                    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURleS1uR3VnRRAB",
+                    "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSURleS1uR3VnRRAB!2m1!1s0x0:0xcbbc2e8d7d003e06!3m1!1s2@1:CIHM0ogKEICAgIDey-nGugE%7CCgsI5LrAmgYQ0K3aMg%7C?hl=en-GB",
+                    "name": "J F",
+                    "reviewer_id": "114428380495055473915",
+                    "reviewer_profile": "https://www.google.com/maps/contrib/114428380495055473915?hl=en-GB",
+                    "rating": 3,
+                    "review_text": "It's almost 4 stars. I expected a little bit more though, but overall the food is good. The desert though is not good at all, absolutely too large first of all, I got full just by looking at it. Too sweet. The wines though are really not in my taste, I don't like French wines, I prefer Italian or Spanish wines. Service good but the atmosphere is very much \"Stureplan\" and a lot of rich youngsters there. Not really my type of place.",
+                    "published_at": "3 years ago",
+                    "published_at_date": "2022-10-19T15:51:05",
+                    "response_from_owner_text": null,
+                    "response_from_owner_ago": null,
+                    "response_from_owner_date": null,
+                    "total_number_of_reviews_by_reviewer": 239,
+                    "total_number_of_photos_by_reviewer": 445,
+                    "is_local_guide": true,
+                    "review_translated_text": null,
+                    "response_from_owner_translated_text": null,
+                    "experience_details": [
+                        {
+                            "name": "Food",
+                            "value": 4
+                        },
+                        {
+                            "name": "Service",
+                            "value": 4
+                        },
+                        {
+                            "name": "Atmosphere",
+                            "value": 3
+                        }
+                    ],
+                    "review_photos": [
+                        {
+                            "id": "CIHM0ogKEICAgIDey5m5hgE",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38sn7E9UZm4gq0FtpBkAt0EWSYz5duCEYXQrQZlwafv_M7awJnrfKIkOXczC_JXXqGD--IdjmCqreePHgjaij-CIX1RE1Op3StwDJmq7zNJ-Lu_fi5H0xIzXmWMlomvrNLz-_lOq9g=s1024",
+                            "caption": null,
+                            "width": 3000,
+                            "height": 4000
+                        },
+                        {
+                            "id": "CIHM0ogKEICAgIDey5m5Rg",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38uZOmNxZcSEl59846i7F66Ay-xYHrsIxEQpIimaw6Js1VWeqkCuEbhqPxFF47pMN4ATKAiwroHXV7xE-YWRM5PqQFWDQnCJ9dmfZQugTtuNAydBA53BeJSGNrsR-JoJZqEaxeqK=s1024",
+                            "caption": null,
+                            "width": 3000,
+                            "height": 4000
+                        },
+                        {
+                            "id": "CIHM0ogKEICAgIDey5m5xgE",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38tZC3RRVFiIWH6nOG-mX7KTg5sHHlqxl-CD_B18bFtjhVDyyAySIIk4sOzGX1LuO48XosV7xX8MTFlK5gypNOxrfy1a5SObfqV3cFTWgq6Nsw7AEv-V2qgEyXDs9RCd2dbi9Vp90w=s1024",
+                            "caption": null,
+                            "width": 3000,
+                            "height": 4000
+                        },
+                        {
+                            "id": "CIHM0ogKEICAgIDey5m5Jg",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38vw6uMap2ph3FLSIroJ4jvWEB1XcHTxg8dpmFdFMOjcpFdF97vtJDpWpiBLF-D0JgPUVdtolQc_G-BdzRVGxsmaPv3iq2D9VhyjYhF4tlQXRqYPNugIRZfEafIQ9BefdJopQUA=s1024",
+                            "caption": null,
+                            "width": 3000,
+                            "height": 4000
+                        }
+                    ]
+                },
+                {
+                    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNleDlQYV9BRRAB",
+                    "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNleDlQYV9BRRAB!2m1!1s0x0:0xcbbc2e8d7d003e06!3m1!1s2@1:CIHM0ogKEICAgICex9Pa_AE%7CCgoI1IjCmQYQ8KxU%7C?hl=en-GB",
+                    "name": "Sofia Lanefelt",
+                    "reviewer_id": "109469002052723371309",
+                    "reviewer_profile": "https://www.google.com/maps/contrib/109469002052723371309?hl=en-GB",
+                    "rating": 4,
+                    "review_text": "Lovely place with so warm hearted staff.\nI love this place and had a super nice experience with everything food, wine & service on point.\nI recommend taking some snacks, starters & 1 or 2 mains to share.\nMy favourite dishes was the Caviar pasta, Löjroms Tarte & the Amazing Coen Bread.\nNice Interior and the perfect date spot!",
+                    "published_at": "3 years ago",
+                    "published_at_date": "2022-09-25T16:39:48",
+                    "response_from_owner_text": null,
+                    "response_from_owner_ago": null,
+                    "response_from_owner_date": null,
+                    "total_number_of_reviews_by_reviewer": 25,
+                    "total_number_of_photos_by_reviewer": 143,
+                    "is_local_guide": true,
+                    "review_translated_text": null,
+                    "response_from_owner_translated_text": null,
+                    "experience_details": [
+                        {
+                            "name": "Service",
+                            "value": "Dine in"
+                        },
+                        {
+                            "name": "Meal type",
+                            "value": "Dinner"
+                        },
+                        {
+                            "name": "Price per person",
+                            "value": "kr 800–900"
+                        }
+                    ],
+                    "review_photos": [
+                        {
+                            "id": "CIHM0ogKEICAgICex9PaQg",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38vTx8mpDBYQVWIehiYWN8Pt-Jy0yH1AQtyc9oakGzVPwTOzTeiFzNpnnW6EZ2Op-_p54-Ptoq9CmGuSEbTP2h-uk-JEgHy2Aa9NQvulR1vBwQL5Df5ngWn5KoFsLy0cdkUitA_p=s1024",
+                            "caption": "Corn Bread",
+                            "width": 3024,
+                            "height": 4032
+                        },
+                        {
+                            "id": "CIHM0ogKEICAgICex9PawgE",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38s067fzwEHYUQdtMoGnTMqPmkzDYk-pEL4tsJ2Qsc3UNl2ZC1ZEZ-kxiQgOtORv6yFopkjpkXOWAv5_GjIaOZVsM6-yGJ9JB-KwWbw3qxJXVSpn-nVWVpVWiC9tqvXw3LAQMQAm=s1024",
+                            "caption": "Rockefeller Oysters",
+                            "width": 3024,
+                            "height": 4032
+                        },
+                        {
+                            "id": "CIHM0ogKEICAgICex9PaIg",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38tZ3IQrCB3GuICU9wJ7eu585CZrHNrVMR_QU69CMmZEEvTTmsAG3wwXU8GNldWLA6PL1OP7Dkj3BjXEFuetSY0vn60JB3D35hZzgI2_aRvF_6HzplR9WBn1Lj3nPOYsFzSWGEgj=s1024",
+                            "caption": "Löjroms Tarte",
+                            "width": 3024,
+                            "height": 4032
+                        },
+                        {
+                            "id": "CIHM0ogKEICAgICex9PaogE",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38tfJFU2JuWhpIe_3xQ4Q09WnKEm7_GZmaqF3P6VOYffuti9ZjN3RRShF8SbcOr0enqas8NXYFxOd2gMSOshpjHonR-04Oh_OCpuVcDTST64tKyOmYH8WCW9AKDwUaOh9eilyV9hig=s1024",
+                            "caption": "Caviar Pasta",
+                            "width": 3024,
+                            "height": 4032
+                        },
+                        {
+                            "id": "CIHM0ogKEICAgICex9PaYg",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38v8aZOk1bcCr30nlZvaeh4Vjr4q7qa6TVE-G2khOPjUsjeFiGupD2SrCu-sjrxIS1Gb_p9sywNuZjkLQQ5Bccd2Vse8Lb91AhlAxMSbtsjswZrwVKrFA9tR6U9ni5SOEqwTeton=s1024",
+                            "caption": "Caviar Pasta",
+                            "width": 3024,
+                            "height": 4032
+                        },
+                        {
+                            "id": "CIHM0ogKEICAgICex9Pa4gE",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38vOMvM9RhIXduj9VBw4sxXIbqbPbAVHuT3ivCNwnb-hJyzqZjO4xE6K6lbavzo8E8xqOnD_xDh60RuWAkEy85mYFWpnanGOfe-to6Qncoq8hcbN3nL8kEjPuIQb5lUODXuIlRDL3w=s1024",
+                            "caption": "Ravioli ",
+                            "width": 3024,
+                            "height": 4032
+                        }
+                    ]
+                },
+                {
+                    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUM2bjdmVDNnRRAB",
+                    "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUM2bjdmVDNnRRAB!2m1!1s0x0:0xcbbc2e8d7d003e06!3m1!1s2@1:CIHM0ogKEICAgIC6n7fT3gE%7CCgwI1eeQigYQoK__wAE%7C?hl=en-GB",
+                    "name": "Frans Henrik Kockum",
+                    "reviewer_id": "102385108661444843960",
+                    "reviewer_profile": "https://www.google.com/maps/contrib/102385108661444843960?hl=en-GB",
+                    "rating": 5,
+                    "review_text": "Excellent service and great food - inspiring twist on classic Nordic Comfort Food dishes duch as beef tartare and \"Pannbiff\". Delicious fluffy focaccia and corn bread muffins!",
+                    "published_at": "4 years ago",
+                    "published_at_date": "2021-09-16T18:16:18",
+                    "response_from_owner_text": null,
+                    "response_from_owner_ago": null,
+                    "response_from_owner_date": null,
+                    "total_number_of_reviews_by_reviewer": 36,
+                    "total_number_of_photos_by_reviewer": 345,
+                    "is_local_guide": true,
+                    "review_translated_text": null,
+                    "response_from_owner_translated_text": null,
+                    "experience_details": [],
+                    "review_photos": [
+                        {
+                            "id": "CIHM0ogKEICAgIC6n7fTfg",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38t6CaTzCdaPyJOt_qKTBDlIqcZZcmzwrviy1SmKE-LZ9Rq23TRamrsGWLBb7K7N69eFD1slu1nEuLCt9X5jxUI2rwbx6XNZu-iBz3ph55cx6QdJPo_fsvivb972bYiGwsZYhZY=s1024",
+                            "caption": null,
+                            "width": 3024,
+                            "height": 4032
+                        },
+                        {
+                            "id": "CIHM0ogKEICAgIC6n7fT_gE",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38vDSkyaC2GealHnRJL6SpbqVviiTyDerokiMxLnyaie7QEQ7n23o9UcJTTEUzBm3k9UuYYOvP_VlgCogOD4hJxTWA3iQhv7ULEXjAaZr59FmZfttI4ftoroHV6jB5tywMcs3BzY=s1024",
+                            "caption": null,
+                            "width": 3024,
+                            "height": 4032
+                        },
+                        {
+                            "id": "CIHM0ogKEICAgIC6n7fTAQ",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38srunaoiIOW9gmA3wFA8MXCCrgO4C_uAbAz93dSQWbZGRMZsm8dmgQk2nU3h7YbEwWSs1_5eg-FZLdqhFj2MCNgTPM_wdpvPclqoRnXj_g3jOpTF1ouFh7zXPjV5tE9YsAM3Eik=s1024",
+                            "caption": null,
+                            "width": 3024,
+                            "height": 4032
+                        },
+                        {
+                            "id": "CIHM0ogKEICAgIC6n7fTgQE",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38sDdGUXVZF3Xy1UbIVEFHazZTbc-5g5htcaQV9l6mcWLmkxLU0pnrd9vVhRD-pjolebO-eLns705vsLXZO6QuAokVsIa7Rxk3HPmr2m2uYwRnwgD-iwtgBDJbmNMZYRgArktQYK=s1024",
+                            "caption": null,
+                            "width": 3024,
+                            "height": 4032
+                        },
+                        {
+                            "id": "CIHM0ogKEICAgIC6n7fTQQ",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38tdrLOn6Ut4TaXMpFGC-4zy07eevOKylTZ-IUQcZ9yrkqpmLUFhyW7Ngrxej0XLHcP0NLm_EC-R0Apu6LxWK-eFnxiz7d9poQk6oVYVmOEo1q5NCxqGIksEOtLUnrgcUjQcL-31=s1024",
+                            "caption": null,
+                            "width": 4032,
+                            "height": 3024
+                        },
+                        {
+                            "id": "CIHM0ogKEICAgIC6n7fTwQE",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38vM1f45kTzz5QV5i80Z2fcIC1NAj_56Z0gz_zaoFJkhx6NiFN59vt19dVwJOSDi6cxq4kXH2d64pJ4cKEoOFFESJmnmDYNy6ZxnIE94OQeJ5eC-G1Z0GRW2kM3obHe-6VUcjnxhDw=s1024",
+                            "caption": null,
+                            "width": 3024,
+                            "height": 4032
+                        },
+                        {
+                            "id": "CIHM0ogKEICAgIC6n7fTIQ",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38uG6Yz_A88IsOiIUcUE-NrejbGLpWUGGOx1IM-sXPZUDdXkv4ArgWqXKaGYvQQqnxzb4QcZAsaN00cvnD-froiHLTLBwL_pKXpvaDcEpyOH6lbdvp1a9o6Pj20yjfhIlhjC9uuc=s1024",
+                            "caption": null,
+                            "width": 4032,
+                            "height": 3024
+                        },
+                        {
+                            "id": "CIHM0ogKEICAgIC6n7fToQE",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38vfw-cueqlPOe1SetKCLDzrB9lbEPVSS8aUBOGX7-XDBaK9VsBSnMUyzCzAa1u7mU2rGmLnp5fRt3Xl99nSRRkTO-p2d5kdgk70eAEoKO4-sfCFLLNuAv6XAfwr2ywt2YWaBT0QtA=s1024",
+                            "caption": null,
+                            "width": 3024,
+                            "height": 4032
+                        },
+                        {
+                            "id": "CIHM0ogKEICAgIC6n7fTYQ",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38uMHZS7D7rpszbbNGZ7Nyo839vvAMK99qJLkcY7pWs6VttQUvcTqRYWIs7g0tQnMKX9TfPDeXWKHqSriVTR0EGxbRwcJoX4CeVeVBZyFCstFrOkb_HyINZVJIqahjvASFcWczlN=s1024",
+                            "caption": null,
+                            "width": 4032,
+                            "height": 3024
+                        },
+                        {
+                            "id": "CIHM0ogKEICAgIC6n7fT4QE",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38sk74aVU3R6cFWzeKQmQxfaDqmQkl3MfoRgHvlTW1qaHI0zgOlyX-tuAuhAXwiR1sN6BIn10zsXX-N5HyCBacYeNs8bKan6bCfvwLO012tzpwdq8RLcf6roe6K5SeIckXlkf3_N=s1024",
+                            "caption": null,
+                            "width": 4032,
+                            "height": 3024
+                        },
+                        {
+                            "id": "CIHM0ogKEICAgIC6n7fTEQ",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38spuSDk0jRvOudOPWDCHI6ncE7qciuBoNUWcJKk-2w6_ys15XZmlYmqEm4liQo3Xoc_nCGEdshrfCgfjeTR6fJ-KmBHTh8FGbBTc_mH8XWvTvIoe5P3VGGAaqAxTIAzv294GEY=s1024",
+                            "caption": null,
+                            "width": 3024,
+                            "height": 4032
+                        },
+                        {
+                            "id": "CIHM0ogKEICAgIC6n7fTkQE",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38u8Ul8HqjQ2rGCweQfoOgLlORvAWgNNjgng3JqneSJBE0IQPczeobu391djgabb1CbzeX1SMCBN7IMi4MkxiVIiOTAIHc_I_qviZxvwm1gTZcbky05Z06tgNrdH5F78K0nlwBzAMA=s1024",
+                            "caption": null,
+                            "width": 3024,
+                            "height": 4032
+                        },
+                        {
+                            "id": "CIHM0ogKEICAgIC6n7fTUQ",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38tb8AdkPHRALHhvkRa5LM3G6YI4ZS1YZ8z96GeFsBYgw7cXf4zfgyI_r_Dx1ns7xYab1xm-aPTuBJhktij5uWqUAa0vhpwptYk0BSK3UtLmMhaR6LWWofnTgm4goSdNRPbXZJo=s1024",
+                            "caption": null,
+                            "width": 3024,
+                            "height": 4032
+                        },
+                        {
+                            "id": "CIHM0ogKEICAgIC6n7fT0QE",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38tBNmETkT4FnhvXipr1R8HHZOjD5F-wo-r_iuVZvBGNp-XhgDczEVfNbbuviq6Y0HTLWkkzZpFrAbScDxE1j6Ik9i2KaYKDnIPRjRKRLIEtOFIHLd8ow3JWKPMITPyQeCD9gCzj=s1024",
+                            "caption": null,
+                            "width": 3024,
+                            "height": 4032
+                        },
+                        {
+                            "id": "CIHM0ogKEICAgIC6n7fTMQ",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38t5zIzKpjCqkVDyBvGcbHyMasTFtqoYxmWwt20JuhC9HG5oPk0GHPoft5-njo6QXQ2kuc_TXfDS11GOmC19tCHSQjY7dO6toSoC_BdiwWcPieL2O69SRnZMXoSRcH1gftY22vI=s1024",
+                            "caption": null,
+                            "width": 3024,
+                            "height": 4032
+                        }
+                    ]
+                },
+                {
+                    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUN4d3VPQkhREAE",
+                    "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUN4d3VPQkhREAE!2m1!1s0x0:0xcbbc2e8d7d003e06!3m1!1s2@1:CIHM0ogKEICAgICxwuOBHQ%7CCgwIjPj-ogYQkL2phwM%7C?hl=en-GB",
+                    "name": "Ildiko Ambrus",
+                    "reviewer_id": "114329064139513708673",
+                    "reviewer_profile": "https://www.google.com/maps/contrib/114329064139513708673?hl=en-GB",
+                    "rating": 5,
+                    "review_text": "Super nice service, very good food. We ate Turbot and Cod, borh was amazing, best fish I have eaten ever!",
+                    "published_at": "2 years ago",
+                    "published_at_date": "2023-05-13T16:34:20",
+                    "response_from_owner_text": null,
+                    "response_from_owner_ago": null,
+                    "response_from_owner_date": null,
+                    "total_number_of_reviews_by_reviewer": 8,
+                    "total_number_of_photos_by_reviewer": 6,
+                    "is_local_guide": false,
+                    "review_translated_text": null,
+                    "response_from_owner_translated_text": null,
+                    "experience_details": [],
+                    "review_photos": [
+                        {
+                            "id": "CIHM0ogKEICAgICxwuOB3QE",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38vbco6AOpqS74ZZ2CQ6clkGvz1L_xEjPSZGiYCH0MSDyVum695zhGdemquynSpzghZSs5Qhjd_aMqe9YCMenyDHTaJ9PpzpoMKc80FjdjdCk4PUITbpLe4x_HT7RLvPMmfivvFA5Q=s1024",
+                            "caption": null,
+                            "width": 3024,
+                            "height": 4032
+                        },
+                        {
+                            "id": "CIHM0ogKEICAgICxwuOBPQ",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38u5mf0r4EEFFtP5asnC5cqs3ORw1xoXsSVN-Lb_Jp4UMMKEK7ubmztQQOd1_tQYmde05X5KDB8n-snfBt--sUTnUZcapsq_92WR03EXEEJ4VX8_dP9Q761HyhSzJJJEHEekIw7n=s1024",
+                            "caption": null,
+                            "width": 3024,
+                            "height": 4032
+                        },
+                        {
+                            "id": "CIHM0ogKEICAgICxwuOBvQE",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38uQ6fg5RLhbQVyrDtVFzckFstMyxVsj6BaDsBxdCOwL85JgJAyBrDrgfLgARr0kFDbID77-1BHcFNxXkNlOVZqeQo1ICZ6nloWFkL0kxFKLp-AXyr9Xa1owOC4niN3SFnlzei38bg=s1024",
+                            "caption": null,
+                            "width": 4032,
+                            "height": 3024
+                        },
+                        {
+                            "id": "CIHM0ogKEICAgICxwuOBfQ",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38tCHt2P4EuNdaWXTg76LsvS4o9mbFEYtx89Nhw0Mnxz5qZVAsDXzr6J2R_eWL_x-jwj9HbbN2eitR3q9cjHH1ZGhdnChqhV87Ed-saa7z3z2iTkmQWEE5xGTjewt0CArW1bJaY=s1024",
+                            "caption": null,
+                            "width": 3024,
+                            "height": 4032
+                        }
+                    ]
+                }
+            ],
+            "detailed_reviews": [
+                {
+                    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21WeU5VdHVRVEZJVkdGTlZIZE1UWEF4UjFKc2EzYxAB",
+                    "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21WeU5VdHVRVEZJVkdGTlZIZE1UWEF4UjFKc2EzYxAB!2m1!1s0x0:0xcbbc2e8d7d003e06!3m1!1s2@1:CAIQACodChtycF9oOmVyNUtuQTFIVGFNVHdMTXAxR1Jsa3c%7C0ctJCV-f4jj%7C?hl=en",
+                    "name": "Serhii Stepanov",
+                    "reviewer_id": "113505331855817160428",
+                    "reviewer_profile": "https://www.google.com/maps/contrib/113505331855817160428?hl=en",
+                    "rating": 5,
+                    "review_text": null,
+                    "published_at": "2 weeks ago",
+                    "published_at_date": "2025-10-07T16:44:16",
+                    "response_from_owner_text": null,
+                    "response_from_owner_ago": null,
+                    "response_from_owner_date": null,
+                    "total_number_of_reviews_by_reviewer": 3,
+                    "total_number_of_photos_by_reviewer": 9,
+                    "is_local_guide": false,
+                    "review_translated_text": null,
+                    "response_from_owner_translated_text": null,
+                    "experience_details": [
+                        {
+                            "name": "Price per person",
+                            "value": "kr 600–700"
+                        },
+                        {
+                            "name": "Food",
+                            "value": 5
+                        },
+                        {
+                            "name": "Service",
+                            "value": 5
+                        },
+                        {
+                            "name": "Atmosphere",
+                            "value": 5
+                        }
+                    ],
+                    "review_photos": []
+                },
+                {
+                    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2psM1RXMDFVVmRXWlhvNGN6VXRUMDkzVVVOUFNsRRAB",
+                    "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2psM1RXMDFVVmRXWlhvNGN6VXRUMDkzVVVOUFNsRRAB!2m1!1s0x0:0xcbbc2e8d7d003e06!3m1!1s2@1:CAIQACodChtycF9oOjl3TW01UVdWZXo4czUtT093UUNPSlE%7C0csqFpCE4xf%7C?hl=en",
+                    "name": "Rufuz",
+                    "reviewer_id": "113267800939585534534",
+                    "reviewer_profile": "https://www.google.com/maps/contrib/113267800939585534534?hl=en",
+                    "rating": 4,
+                    "review_text": null,
+                    "published_at": "2 weeks ago",
+                    "published_at_date": "2025-10-06T06:39:49",
+                    "response_from_owner_text": null,
+                    "response_from_owner_ago": null,
+                    "response_from_owner_date": null,
+                    "total_number_of_reviews_by_reviewer": 11,
+                    "total_number_of_photos_by_reviewer": 8,
+                    "is_local_guide": false,
+                    "review_translated_text": null,
+                    "response_from_owner_translated_text": null,
+                    "experience_details": [
+                        {
+                            "name": "Price per person",
+                            "value": "kr 300–400"
+                        },
+                        {
+                            "name": "Food",
+                            "value": 4
+                        },
+                        {
+                            "name": "Service",
+                            "value": 4
+                        },
+                        {
+                            "name": "Atmosphere",
+                            "value": 4
+                        },
+                        {
+                            "name": "Reservation",
+                            "value": "Reservations recommended"
+                        },
+                        {
+                            "name": "Noise level",
+                            "value": "Loud, but you can still talk"
+                        },
+                        {
+                            "name": "Group size",
+                            "value": "3-4 people"
+                        }
+                    ],
+                    "review_photos": []
+                },
+                {
+                    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21SaVpHVmtaM0ZHVGtaVFNUUm9YemxtTms5TlQzYxAB",
+                    "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21SaVpHVmtaM0ZHVGtaVFNUUm9YemxtTms5TlQzYxAB!2m1!1s0x0:0xcbbc2e8d7d003e06!3m1!1s2@1:CAIQACodChtycF9oOmRiZGVkZ3FGTkZTSTRoXzlmNk9NT3c%7C0cpjCtHT9kw%7C?hl=en",
+                    "name": "Arre K",
+                    "reviewer_id": "107360284614661741079",
+                    "reviewer_profile": "https://www.google.com/maps/contrib/107360284614661741079?hl=en",
+                    "rating": 5,
+                    "review_text": "Riktigt bra mat och service. Måste tillbaka och testa fler rätter.",
+                    "published_at": "a month ago",
+                    "published_at_date": "2025-09-26T20:11:37",
+                    "response_from_owner_text": null,
+                    "response_from_owner_ago": null,
+                    "response_from_owner_date": null,
+                    "total_number_of_reviews_by_reviewer": 148,
+                    "total_number_of_photos_by_reviewer": 80,
+                    "is_local_guide": true,
+                    "review_translated_text": "Really good food and service. Must go back and try more dishes.",
+                    "response_from_owner_translated_text": null,
+                    "experience_details": [
+                        {
+                            "name": "Food",
+                            "value": 5
+                        },
+                        {
+                            "name": "Service",
+                            "value": 5
+                        },
+                        {
+                            "name": "Atmosphere",
+                            "value": 5
+                        }
+                    ],
+                    "review_photos": [
+                        {
+                            "id": "CIABIhDJQf3mbgfk4i5t8btlkcLz",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38vBCdOM7T9nDZ19Opg4Gvy8TAXB6cYcZ6BzUEb1y-SBbiqcHh9eJ8w8OLglDeaJZv3eYVJzuiK_bdoV6rOvZKaNTolYfqjv-anCnBcMI8Dk6nd9g2e-caPcFjZeqRqzrtH9iYoGxTN0j1J4=s1024",
+                            "caption": null,
+                            "width": 3000,
+                            "height": 4000
+                        },
+                        {
+                            "id": "CIABIhBcJtR_OeZ8WkYsV6tSA17D",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38tYlvis8aEd4m-CB1gfvJZ1pzUtHyQeI__kxJRBaQzfcx3Q-UcfyfgTTvNkebTKaVXaFeDu7wfezz4o6FPds6DczPjjfZlJ2Iz3UeX6k2JoqTPeK310zqmmSf0E_4hTNOjQATBUI3Yygkhb=s1024",
+                            "caption": null,
+                            "width": 3000,
+                            "height": 4000
+                        },
+                        {
+                            "id": "CIABIhBVvzl3L6MH_XGvhvtMttzo",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38s15o4m8A3zUf5jotrsH5zcHsAbiNGPgnKEkATywNMwmjuojJIKPKrgfF5ktQtaDAsdrzrv2URGhfdDykI3UQVra49xC3uvVmxxsCw3X3V2gLLU-Jr6fMWJ7vSAIlq4qBu6Y8qqEWewePtZ=s1024",
+                            "caption": null,
+                            "width": 2160,
+                            "height": 3840
+                        }
+                    ]
+                },
+                {
+                    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2taeU9HNVlRVlpOUkRSb2IyOWFWWHBYZFZGNlZsRRAB",
+                    "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2taeU9HNVlRVlpOUkRSb2IyOWFWWHBYZFZGNlZsRRAB!2m1!1s0x0:0xcbbc2e8d7d003e06!3m1!1s2@1:CAIQACodChtycF9oOkZyOG5YQVZNRDRob29aVXpXdVF6VlE%7C0cixlepb5o2%7C?hl=en",
+                    "name": "Daniela H",
+                    "reviewer_id": "108649584083925128585",
+                    "reviewer_profile": "https://www.google.com/maps/contrib/108649584083925128585?hl=en",
+                    "rating": 5,
+                    "review_text": "Für mich das Beste Essen auf meinem 3wöchigen Schwedentrip. Alles passte perfekt zusammen und war super rund im Geschmack. Einzig die Wartezeit von 1h Stunde bis der Hauptgang kam, empfand ich als etwas zu lange...",
+                    "published_at": "a month ago",
+                    "published_at_date": "2025-09-06T07:02:02",
+                    "response_from_owner_text": null,
+                    "response_from_owner_ago": null,
+                    "response_from_owner_date": null,
+                    "total_number_of_reviews_by_reviewer": 82,
+                    "total_number_of_photos_by_reviewer": 47,
+                    "is_local_guide": true,
+                    "review_translated_text": "For me, this was the best meal of my three-week trip to Sweden. Everything came together perfectly and the flavors were superbly balanced. The only thing I found a bit too long was the one-hour wait for the main course...",
+                    "response_from_owner_translated_text": null,
+                    "experience_details": [
+                        {
+                            "name": "Price per person",
+                            "value": "kr 800–900"
+                        },
+                        {
+                            "name": "Food",
+                            "value": 5
+                        },
+                        {
+                            "name": "Service",
+                            "value": 4
+                        },
+                        {
+                            "name": "Atmosphere",
+                            "value": 4
+                        }
+                    ],
+                    "review_photos": [
+                        {
+                            "id": "CIABIhALeL6XsWpUYJXdRCt7jiEd",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38vnKo87Jm5bEIHBfi1qfObM0es8DKVj_IraYrGwsnjTVxFEJAdj28RMM8YGT5nilFXqrlJlL37zLkm4dMdnIwBErL74ivN15Hmeac_U-bwN3F3lBkQbqRJVaQGBXOwoUbQycNdoJvyC7NgJ=s1024",
+                            "caption": null,
+                            "width": 3021,
+                            "height": 2524
+                        },
+                        {
+                            "id": "CIABIhALxdGgijVkQJzxvIovs1a8",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38s9ZgJjDqHDqEk4z6E8qRDUZTPQZMTXJTngXRvAcNJOeVi7znB0tlP6efGrqFJzkYpxIyVT2l5u7P0imxH7N5i8ZK0aMTmiJ_gNJAV1bGCN9qqWb5Ukyzjxm2gc2m6J0WI3-0eT057bM6Wv=s1024",
+                            "caption": null,
+                            "width": 4000,
+                            "height": 3000
+                        },
+                        {
+                            "id": "CIABIhBkmkCvmmFXAtDGwTX5IQr5",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38vATt1yRogzuHAsBEeL-iJtTooDdnZ2Yra0UQLusZR6AwKNvW7yMryS3TrU3OIJlEiR3VQlmJ2oESAJCa6W-548rsaJ5zq4Y91QKksCCa6YQaoljA9sGtIhroYFYniNI4XiitG2xi7xcqok=s1024",
+                            "caption": null,
+                            "width": 3845,
+                            "height": 2573
+                        }
+                    ]
+                },
+                {
+                    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25ZelIzWTFiMUExTjBWd1MzZFhYMWMxVUhkU2RrRRAB",
+                    "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25ZelIzWTFiMUExTjBWd1MzZFhYMWMxVUhkU2RrRRAB!2m1!1s0x0:0xcbbc2e8d7d003e06!3m1!1s2@1:CAIQACodChtycF9oOnYzR3Y1b1A1N0VwS3dXX1c1UHdSdkE%7C0ciWUCN7MxK%7C?hl=en",
+                    "name": "David Hultgren",
+                    "reviewer_id": "109189669353092095721",
+                    "reviewer_profile": "https://www.google.com/maps/contrib/109189669353092095721?hl=en",
+                    "rating": 4,
+                    "review_text": "Mycket gott och god service",
+                    "published_at": "a month ago",
+                    "published_at_date": "2025-09-04T22:50:53",
+                    "response_from_owner_text": null,
+                    "response_from_owner_ago": null,
+                    "response_from_owner_date": null,
+                    "total_number_of_reviews_by_reviewer": 958,
+                    "total_number_of_photos_by_reviewer": 854,
+                    "is_local_guide": true,
+                    "review_translated_text": "Very tasty and good service",
+                    "response_from_owner_translated_text": null,
+                    "experience_details": [
+                        {
+                            "name": "Food",
+                            "value": 4
+                        },
+                        {
+                            "name": "Service",
+                            "value": 4
+                        },
+                        {
+                            "name": "Atmosphere",
+                            "value": 4
+                        }
+                    ],
+                    "review_photos": []
+                },
+                {
+                    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25JeWRrVlFRelpDZG1OdVdpMVpWVk5SY1ZKWGIzYxAB",
+                    "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25JeWRrVlFRelpDZG1OdVdpMVpWVk5SY1ZKWGIzYxAB!2m1!1s0x0:0xcbbc2e8d7d003e06!3m1!1s2@1:CAIQACodChtycF9oOnIydkVQQzZCdmNuWi1ZVVNRcVJXb3c%7C0chmWUSwjMU%7C?hl=en",
+                    "name": "Roger Carlelycke",
+                    "reviewer_id": "108167833299464231074",
+                    "reviewer_profile": "https://www.google.com/maps/contrib/108167833299464231074?hl=en",
+                    "rating": 5,
+                    "review_text": null,
+                    "published_at": "a month ago",
+                    "published_at_date": "2025-09-02T17:24:47",
+                    "response_from_owner_text": null,
+                    "response_from_owner_ago": null,
+                    "response_from_owner_date": null,
+                    "total_number_of_reviews_by_reviewer": 0,
+                    "total_number_of_photos_by_reviewer": 0,
+                    "is_local_guide": false,
+                    "review_translated_text": null,
+                    "response_from_owner_translated_text": null,
+                    "experience_details": [
+                        {
+                            "name": "Price per person",
+                            "value": "kr 1,000+"
+                        },
+                        {
+                            "name": "Food",
+                            "value": 5
+                        },
+                        {
+                            "name": "Service",
+                            "value": 5
+                        },
+                        {
+                            "name": "Atmosphere",
+                            "value": 3
+                        },
+                        {
+                            "name": "Noise level",
+                            "value": "Quiet, easy to talk"
+                        },
+                        {
+                            "name": "Wait time",
+                            "value": "No wait"
+                        }
+                    ],
+                    "review_photos": []
+                },
+                {
+                    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xwaFJGSlJOMk5yVGpCalZVUkVaSHBuTldzMFoyYxAB",
+                    "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xwaFJGSlJOMk5yVGpCalZVUkVaSHBuTldzMFoyYxAB!2m1!1s0x0:0xcbbc2e8d7d003e06!3m1!1s2@1:CAIQACodChtycF9oOlphRFJRN2NrTjBjVUREZHpnNWs0Z2c%7C0chM0rAq0Fo%7C?hl=en",
+                    "name": "Daniel Pe",
+                    "reviewer_id": "104398071214872148549",
+                    "reviewer_profile": "https://www.google.com/maps/contrib/104398071214872148549?hl=en",
+                    "rating": 4,
+                    "review_text": null,
+                    "published_at": "a month ago",
+                    "published_at_date": "2025-09-01T10:07:51",
+                    "response_from_owner_text": null,
+                    "response_from_owner_ago": null,
+                    "response_from_owner_date": null,
+                    "total_number_of_reviews_by_reviewer": 223,
+                    "total_number_of_photos_by_reviewer": 30,
+                    "is_local_guide": true,
+                    "review_translated_text": null,
+                    "response_from_owner_translated_text": null,
+                    "experience_details": [
+                        {
+                            "name": "Price per person",
+                            "value": "kr 1,000+"
+                        },
+                        {
+                            "name": "Food",
+                            "value": 4
+                        },
+                        {
+                            "name": "Service",
+                            "value": 4
+                        },
+                        {
+                            "name": "Atmosphere",
+                            "value": 4
+                        },
+                        {
+                            "name": "Noise level",
+                            "value": "Moderate noise"
+                        },
+                        {
+                            "name": "Wait time",
+                            "value": "No wait"
+                        }
+                    ],
+                    "review_photos": []
+                },
+                {
+                    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tNMmVuSTVSQzA0Ums1RlZYbzJhMlJOV2pBM09YYxAB",
+                    "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tNMmVuSTVSQzA0Ums1RlZYbzJhMlJOV2pBM09YYxAB!2m1!1s0x0:0xcbbc2e8d7d003e06!3m1!1s2@1:CAIQACodChtycF9oOkM2enI5RC04Rk5FVXo2a2RNWjA3OXc%7C0cgmfHav6Qz%7C?hl=en",
+                    "name": "Sena Evci",
+                    "reviewer_id": "101872145060043725565",
+                    "reviewer_profile": "https://www.google.com/maps/contrib/101872145060043725565?hl=en",
+                    "rating": 5,
+                    "review_text": null,
+                    "published_at": "a month ago",
+                    "published_at_date": "2025-08-30T16:46:10",
+                    "response_from_owner_text": null,
+                    "response_from_owner_ago": null,
+                    "response_from_owner_date": null,
+                    "total_number_of_reviews_by_reviewer": 1,
+                    "total_number_of_photos_by_reviewer": 0,
+                    "is_local_guide": false,
+                    "review_translated_text": null,
+                    "response_from_owner_translated_text": null,
+                    "experience_details": [
+                        {
+                            "name": "Price per person",
+                            "value": "kr 1,000+"
+                        },
+                        {
+                            "name": "Food",
+                            "value": 5
+                        },
+                        {
+                            "name": "Service",
+                            "value": 5
+                        },
+                        {
+                            "name": "Atmosphere",
+                            "value": 5
+                        }
+                    ],
+                    "review_photos": []
+                },
+                {
+                    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21sMVV6SjBha3hQTFZaUkxWaGpjRVptVmt0Sk0zYxAB",
+                    "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21sMVV6SjBha3hQTFZaUkxWaGpjRVptVmt0Sk0zYxAB!2m1!1s0x0:0xcbbc2e8d7d003e06!3m1!1s2@1:CAIQACodChtycF9oOml1UzJ0akxPLVZRLVhjcEZmVktJM3c%7C0cfXdy2A6De%7C?hl=en",
+                    "name": "Ernst C",
+                    "reviewer_id": "108519360540730145645",
+                    "reviewer_profile": "https://www.google.com/maps/contrib/108519360540730145645?hl=en",
+                    "rating": 5,
+                    "review_text": null,
+                    "published_at": "a month ago",
+                    "published_at_date": "2025-08-26T21:43:26",
+                    "response_from_owner_text": null,
+                    "response_from_owner_ago": null,
+                    "response_from_owner_date": null,
+                    "total_number_of_reviews_by_reviewer": 11,
+                    "total_number_of_photos_by_reviewer": 0,
+                    "is_local_guide": true,
+                    "review_translated_text": null,
+                    "response_from_owner_translated_text": null,
+                    "experience_details": [
+                        {
+                            "name": "Price per person",
+                            "value": "kr 500–600"
+                        },
+                        {
+                            "name": "Noise level",
+                            "value": "Quiet, easy to talk"
+                        },
+                        {
+                            "name": "Wait time",
+                            "value": "No wait"
+                        }
+                    ],
+                    "review_photos": []
+                },
+                {
+                    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tGS2FrSktUMVF5VFY5MVMyUkNZa1p5V0hsa2FtYxAB",
+                    "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tGS2FrSktUMVF5VFY5MVMyUkNZa1p5V0hsa2FtYxAB!2m1!1s0x0:0xcbbc2e8d7d003e06!3m1!1s2@1:CAIQACodChtycF9oOkFKakJKT1QyTV91S2RCYkZyWHlkamc%7C0cTKF0e3_v4%7C?hl=en",
+                    "name": "Thomas Stovicek",
+                    "reviewer_id": "109173749959001284135",
+                    "reviewer_profile": "https://www.google.com/maps/contrib/109173749959001284135?hl=en",
+                    "rating": 4,
+                    "review_text": null,
+                    "published_at": "3 months ago",
+                    "published_at_date": "2025-07-17T19:50:25",
+                    "response_from_owner_text": null,
+                    "response_from_owner_ago": null,
+                    "response_from_owner_date": null,
+                    "total_number_of_reviews_by_reviewer": 3,
+                    "total_number_of_photos_by_reviewer": 2,
+                    "is_local_guide": false,
+                    "review_translated_text": null,
+                    "response_from_owner_translated_text": null,
+                    "experience_details": [],
+                    "review_photos": []
+                },
+                {
+                    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pjMFZIZG9lVTh3YzBkVWFEZ3dWMjFOYkhGTWJYYxAB",
+                    "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pjMFZIZG9lVTh3YzBkVWFEZ3dWMjFOYkhGTWJYYxAB!2m1!1s0x0:0xcbbc2e8d7d003e06!3m1!1s2@1:CAIQACodChtycF9oOjc0VHdoeU8wc0dUaDgwV21NbHFMbXc%7C0cSEatjve-_%7C?hl=en",
+                    "name": "Mina Sedaghat",
+                    "reviewer_id": "103458240821481615480",
+                    "reviewer_profile": "https://www.google.com/maps/contrib/103458240821481615480?hl=en",
+                    "rating": 4,
+                    "review_text": "We had a lovely dinner at copine. We booked in advance and we were lucky to get one the quite nights in summer, so we had a full  support and great chat from is kind staff. The staff gave us great suggestions to  pair the dishes with wines.\n\nThe restaurant is cozy and comfortable.\nWe tried a few the small dishes, such as Agnolotti, duck liver, Cornbread. Anglotti was interesting, Duck liver was ok.\n\nFor the main we tried Grilled Duck Breast, vegeterian which was Chanterelles and green sparagus and Grilled Turbot. The food in general was beautiful. Our favorites were Fish and vegeterian dishes. Duck breast was also dellicious but nothing extra-ordinary.\n\nWe also tried Rum Raisin  for the dessert, which was too sweet for our taste.\n\nWe will definitely recommend the restaurant.",
+                    "published_at": "3 months ago",
+                    "published_at_date": "2025-07-14T12:35:01",
+                    "response_from_owner_text": null,
+                    "response_from_owner_ago": null,
+                    "response_from_owner_date": null,
+                    "total_number_of_reviews_by_reviewer": 31,
+                    "total_number_of_photos_by_reviewer": 25,
+                    "is_local_guide": true,
+                    "review_translated_text": null,
+                    "response_from_owner_translated_text": null,
+                    "experience_details": [
+                        {
+                            "name": "Price per person",
+                            "value": "kr 900–1,000"
+                        },
+                        {
+                            "name": "Food",
+                            "value": 4
+                        },
+                        {
+                            "name": "Service",
+                            "value": 5
+                        },
+                        {
+                            "name": "Atmosphere",
+                            "value": 5
+                        },
+                        {
+                            "name": "Noise level",
+                            "value": "Quiet, easy to talk"
+                        },
+                        {
+                            "name": "Group size",
+                            "value": "3-4 people"
+                        }
+                    ],
+                    "review_photos": [
+                        {
+                            "id": "CIABIhAftTt1bIx6WLEoyhVT_WBO",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38ucsTU7S3wm53PruE4EyxSz3WbDlAQSqe9jMeCa0xzP9SHEvOaHDWNgZeDXqFEZIcznhLzdeN2AUIa918gtEjLUwhA6E9eJABewapBh-ESyq0VYh4NsQPKRTWYwYdlw1hvheDLyJY9l6VY=s1024",
+                            "caption": null,
+                            "width": 3000,
+                            "height": 4000
+                        },
+                        {
+                            "id": "CIABIhBC32gC-IzyDCa77jeOjW7t",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38s0BB6-reswHDFIBa4L8gxclrKtd1_gnrgvFOniRAfcXgQOk2WsACdyBMoy9O2EQ4kD9nipL68gP2gZsnIkIDF4cHEiQR698KuUJIrDonnsYp23IFmWLZ8DIm20d570IVc4zUn9G8H4HOY6=s1024",
+                            "caption": null,
+                            "width": 3000,
+                            "height": 4000
+                        },
+                        {
+                            "id": "CIABIhBywL1XBdp5_PmnvyKKS2bb",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38vH4MhVOfFnMZwXoJm9dH9DwhPbUajVjAUxoNz8O1dxMgQRnmD7pyno2O6zMl5eDERibTgJF1yy4SyQ4DbEruaunLTDfsi3Bbho0pc12iE55OriNI6ZfIxm5brF4tM_4cncuxcf0w7OxZBg=s1024",
+                            "caption": null,
+                            "width": 3000,
+                            "height": 4000
+                        },
+                        {
+                            "id": "CIABIhB7BoxyvgYOgfyszw4s7oeK",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38um8fBfq6l1jSFzU_lebFwNDn2cFx_TzCYBHlAVA5aQ0-JcjB3gu55nZHf2YBHREmqZ7_jkKURkUYvsOJTDxEYnrRYr-ODKn8bv1YEmu6-Wk5OANkto0EhekkQIQfw3D4ALMwMNMMvDDrQ=s1024",
+                            "caption": null,
+                            "width": 3000,
+                            "height": 4000
+                        },
+                        {
+                            "id": "CIABIhAJEAvTWx7KBnwXKZF5UXaj",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38teD-FYhaJdOgvtwFLyHGu5-xOmdHfgjsgyVfIcwVDSghF09C4F58toQHW-cPnkyaHIyoq5JVzWbXDchPSsyXjj-fCwA3n3bJ_12dLrMz-RpPoyANf1cPKmLhWBSo22xLevVmh_elMcJaze=s1024",
+                            "caption": null,
+                            "width": 3000,
+                            "height": 4000
+                        },
+                        {
+                            "id": "CIABIhB1bnTi4YUpz8BhZgmFFNns",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38uZDLgSH7oUcF0OFG9mioLsTuDeJ9lmyA55miysC5Jlw7Np7es7Ef4YhTQg1XPS5l5GUtYSdLsewDH189Tayzf4Bv0qjj82Y3ZgtgjdONNlbPQuYnTWF3skWlrbQeQJ6uVU-SrR8y5IXiA=s1024",
+                            "caption": null,
+                            "width": 3000,
+                            "height": 4000
+                        },
+                        {
+                            "id": "CIABIhAIPeYhdwlRx1U-tJaqmtt8",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38ss8jhW90U-XvXXRjvVzR0cZHrbKMzXXlxTQbX_t_w_giRaLE9Ohgc9aMk8LKbksLGh8vEsQoZNfDwGjsCf7M78kok8bfPV-9R2wr6ldSVleEq_DMbAlCrfqIgsdv_kNjAU2iROxLVePKq1=s1024",
+                            "caption": null,
+                            "width": 3000,
+                            "height": 4000
+                        }
+                    ]
+                },
+                {
+                    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xkc2JWUXdWVlZtYUdvM01URTJPSGxNY2paaE5YYxAB",
+                    "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xkc2JWUXdWVlZtYUdvM01URTJPSGxNY2paaE5YYxAB!2m1!1s0x0:0xcbbc2e8d7d003e06!3m1!1s2@1:CAIQACodChtycF9oOldsbVQwVVVmaGo3MTE2OHlMcjZhNXc%7C0cQe1pL_E91%7C?hl=en",
+                    "name": "Will Cronin",
+                    "reviewer_id": "113858781582552508470",
+                    "reviewer_profile": "https://www.google.com/maps/contrib/113858781582552508470?hl=en",
+                    "rating": 5,
+                    "review_text": "The octopus is so amazing its crazy. The owner is also super friendly and walks around talking to guests",
+                    "published_at": "3 months ago",
+                    "published_at_date": "2025-07-09T17:02:45",
+                    "response_from_owner_text": null,
+                    "response_from_owner_ago": null,
+                    "response_from_owner_date": null,
+                    "total_number_of_reviews_by_reviewer": 5,
+                    "total_number_of_photos_by_reviewer": 0,
+                    "is_local_guide": false,
+                    "review_translated_text": null,
+                    "response_from_owner_translated_text": null,
+                    "experience_details": [
+                        {
+                            "name": "Food",
+                            "value": 5
+                        },
+                        {
+                            "name": "Service",
+                            "value": 5
+                        },
+                        {
+                            "name": "Atmosphere",
+                            "value": 5
+                        }
+                    ],
+                    "review_photos": []
+                },
+                {
+                    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2psRFpqQjVhbGxoTjNOcmMwcHZNek4zVWt3NVZHYxAB",
+                    "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2psRFpqQjVhbGxoTjNOcmMwcHZNek4zVWt3NVZHYxAB!2m1!1s0x0:0xcbbc2e8d7d003e06!3m1!1s2@1:CAIQACodChtycF9oOjlDZjB5allhN3Nrc0pvMzN3Ukw5VGc%7C0cPbdA9mpqf%7C?hl=en",
+                    "name": "JJ",
+                    "reviewer_id": "101190052387016152316",
+                    "reviewer_profile": "https://www.google.com/maps/contrib/101190052387016152316?hl=en",
+                    "rating": 5,
+                    "review_text": "We enjoyed the relaxed atmosphere in this place and the food was incredible.\nAs everyone says, you have to kick-off your meal with the corn bread. Lovely stuff!",
+                    "published_at": "3 months ago",
+                    "published_at_date": "2025-07-06T13:29:47",
+                    "response_from_owner_text": null,
+                    "response_from_owner_ago": null,
+                    "response_from_owner_date": null,
+                    "total_number_of_reviews_by_reviewer": 31,
+                    "total_number_of_photos_by_reviewer": 22,
+                    "is_local_guide": true,
+                    "review_translated_text": null,
+                    "response_from_owner_translated_text": null,
+                    "experience_details": [
+                        {
+                            "name": "Price per person",
+                            "value": "kr 800–900"
+                        },
+                        {
+                            "name": "Food",
+                            "value": 5
+                        },
+                        {
+                            "name": "Service",
+                            "value": 5
+                        },
+                        {
+                            "name": "Atmosphere",
+                            "value": 5
+                        },
+                        {
+                            "name": "Special events",
+                            "value": "No special event"
+                        },
+                        {
+                            "name": "Wait time",
+                            "value": "No wait"
+                        },
+                        {
+                            "name": "Seating type",
+                            "value": "Indoor dining area, Bar area, Outdoor patio / terrace"
+                        }
+                    ],
+                    "review_photos": [
+                        {
+                            "id": "CIABIhCKzuRoR0IkBagMrH4Tz30K",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38sFlMwxWRmQlFHApvN8cWjKw67byR7y9dxBQ-_ulzlsLLPcf9Gz_KTb23466jCNR5aM5Y4ECcW5_nnYyhZsZ-BsRmiXx23afKc9NMtVbekmGNbEY71VzqBPd-0d7liXJmy59kscOTR44Lqb=s1024",
+                            "caption": null,
+                            "width": 4284,
+                            "height": 5712
+                        },
+                        {
+                            "id": "CIABIhDCxVND-MZYK6TR4t27UoPF",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38tMrlU0a688O8aH4N0Svg3Gs4AIIiBys9sFT-T2gtT3yBO7q9-cgrkVHk5t9bZQyPcQxKRO--OKTalFgQrL4p2HQeO1gyziYA3SN6PgO8C_yeJlxSegqBSA24HPOL_jHy9r80d6xinOmfwV=s1024",
+                            "caption": null,
+                            "width": 5712,
+                            "height": 4284
+                        },
+                        {
+                            "id": "CIABIhDPUQ9tCBWcqbsH7cqfRozF",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38uTgxC-0b4yl0QkOPCJXhMbIBSdEy-adoBgwySKizrF-0hh0nqIoYi5LMUCIT9h7dONaEjB2Yvggo7TQPtLIQNTUT2JmuvQL1OmuLRCzGPcfC3yXadu8z-y1AuKGEz0-59RRvh8eSnhpR6O=s1024",
+                            "caption": null,
+                            "width": 5712,
+                            "height": 4284
+                        },
+                        {
+                            "id": "CIABIhDmpAOnmYKCLi5MwpoE6rj4",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38sDafdB5RGKRvJg5Ia6D3BL7AEnf3R6EwgpnNZP9tsghHpUMedKWkUeEBlnejyMOAnYotW_1mk-7CbA0xPr2HZTd_IBbnQaXOxkZAdc2DdMKtftD5k6FmCaf-MXHbMD-eCZn1SxhyAJZIcb=s1024",
+                            "caption": null,
+                            "width": 4284,
+                            "height": 5712
+                        },
+                        {
+                            "id": "CIABIhDiGxyW2Zi3ht7CMXUA3YtW",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38twqoKisTA-Zqk7IZqHalOrLzgVX02a178yiXxL2qv8lwSk2-xfPI2BGAPfcFvjQlwh9Xs00wYjpfSGOL4ZJyOTF0BqJHL-ZSsxEMozNsDSxxF3ZW97t_97qej510BU9YNbQb0PyjfdvTg=s1024",
+                            "caption": null,
+                            "width": 5712,
+                            "height": 4284
+                        }
+                    ]
+                },
+                {
+                    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25GT04yMTRZMWhTTUZKNlZGWldOR1JSTTJOcWMxRRAB",
+                    "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25GT04yMTRZMWhTTUZKNlZGWldOR1JSTTJOcWMxRRAB!2m1!1s0x0:0xcbbc2e8d7d003e06!3m1!1s2@1:CAIQACodChtycF9oOnFON214Y1hSMFJ6VFZWNGRRM2Nqc1E%7C0cP0ZXJZJCA%7C?hl=en",
+                    "name": "Dante Heraives",
+                    "reviewer_id": "117854485237947488644",
+                    "reviewer_profile": "https://www.google.com/maps/contrib/117854485237947488644?hl=en",
+                    "rating": 5,
+                    "review_text": "Original et fin tout ce qu'on peut attendre d'un restaurant de ce niveau\nLa carte des vins semble très qualitative",
+                    "published_at": "3 months ago",
+                    "published_at_date": "2025-07-04T18:06:13",
+                    "response_from_owner_text": null,
+                    "response_from_owner_ago": null,
+                    "response_from_owner_date": null,
+                    "total_number_of_reviews_by_reviewer": 59,
+                    "total_number_of_photos_by_reviewer": 1,
+                    "is_local_guide": true,
+                    "review_translated_text": "Original and refined, everything you'd expect from a restaurant of this caliber.\nThe wine list seems very high quality.",
+                    "response_from_owner_translated_text": null,
+                    "experience_details": [
+                        {
+                            "name": "Price per person",
+                            "value": "kr 700–800"
+                        },
+                        {
+                            "name": "Food",
+                            "value": 5
+                        },
+                        {
+                            "name": "Service",
+                            "value": 5
+                        },
+                        {
+                            "name": "Atmosphere",
+                            "value": 5
+                        }
+                    ],
+                    "review_photos": []
+                },
+                {
+                    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tKcE9WVk9kRlpCTkMxclJGcFFRbWx4Wm5kRGIxRRAB",
+                    "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tKcE9WVk9kRlpCTkMxclJGcFFRbWx4Wm5kRGIxRRAB!2m1!1s0x0:0xcbbc2e8d7d003e06!3m1!1s2@1:CAIQACodChtycF9oOkJpOVVOdFZBNC1rRFpQQmlxZndDb1E%7C0cMkIwtdQw1%7C?hl=en",
+                    "name": "Teodora Mechea",
+                    "reviewer_id": "111222101676495869153",
+                    "reviewer_profile": "https://www.google.com/maps/contrib/111222101676495869153?hl=en",
+                    "rating": 4,
+                    "review_text": null,
+                    "published_at": "3 months ago",
+                    "published_at_date": "2025-06-27T20:54:20",
+                    "response_from_owner_text": null,
+                    "response_from_owner_ago": null,
+                    "response_from_owner_date": null,
+                    "total_number_of_reviews_by_reviewer": 153,
+                    "total_number_of_photos_by_reviewer": 415,
+                    "is_local_guide": true,
+                    "review_translated_text": null,
+                    "response_from_owner_translated_text": null,
+                    "experience_details": [
+                        {
+                            "name": "Food",
+                            "value": 4
+                        },
+                        {
+                            "name": "Service",
+                            "value": 4
+                        },
+                        {
+                            "name": "Atmosphere",
+                            "value": 4
+                        }
+                    ],
+                    "review_photos": []
+                },
+                {
+                    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT205bVpEQjRNa1pSUTNrNU5WcDFVMU40VTE5ZlZuYxAB",
+                    "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT205bVpEQjRNa1pSUTNrNU5WcDFVMU40VTE5ZlZuYxAB!2m1!1s0x0:0xcbbc2e8d7d003e06!3m1!1s2@1:CAIQACodChtycF9oOm9mZDB4MkZRQ3k5NVp1U1N4U19fVnc%7C0cKMlP1Pasr%7C?hl=en",
+                    "name": "john wilkes",
+                    "reviewer_id": "105603626919803672092",
+                    "reviewer_profile": "https://www.google.com/maps/contrib/105603626919803672092?hl=en",
+                    "rating": 5,
+                    "review_text": null,
+                    "published_at": "4 months ago",
+                    "published_at_date": "2025-06-20T15:20:58",
+                    "response_from_owner_text": null,
+                    "response_from_owner_ago": null,
+                    "response_from_owner_date": null,
+                    "total_number_of_reviews_by_reviewer": 819,
+                    "total_number_of_photos_by_reviewer": 2444,
+                    "is_local_guide": true,
+                    "review_translated_text": null,
+                    "response_from_owner_translated_text": null,
+                    "experience_details": [
+                        {
+                            "name": "Food",
+                            "value": 5
+                        },
+                        {
+                            "name": "Service",
+                            "value": 5
+                        },
+                        {
+                            "name": "Atmosphere",
+                            "value": 4
+                        },
+                        {
+                            "name": "Noise level",
+                            "value": "Quiet, easy to talk"
+                        },
+                        {
+                            "name": "Group size",
+                            "value": "Suitable for all group sizes"
+                        },
+                        {
+                            "name": "Wait time",
+                            "value": "No wait"
+                        }
+                    ],
+                    "review_photos": []
+                },
+                {
+                    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xaTFJWcDNVa1ZqUkhsZk5uY3lRM2MwU1ZwRFZYYxAB",
+                    "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xaTFJWcDNVa1ZqUkhsZk5uY3lRM2MwU1ZwRFZYYxAB!2m1!1s0x0:0xcbbc2e8d7d003e06!3m1!1s2@1:CAIQACodChtycF9oOlZLRVp3UkVjRHlfNncyQ3c0SVpDVXc%7C0cHSfgSQgC7%7C?hl=en",
+                    "name": "Evelina Caspersson",
+                    "reviewer_id": "102282671683606573160",
+                    "reviewer_profile": "https://www.google.com/maps/contrib/102282671683606573160?hl=en",
+                    "rating": 5,
+                    "review_text": "Super professional and friendly service. The food was so delicious and fresh, very good place. Highly recommend!",
+                    "published_at": "4 months ago",
+                    "published_at_date": "2025-06-11T19:37:16",
+                    "response_from_owner_text": null,
+                    "response_from_owner_ago": null,
+                    "response_from_owner_date": null,
+                    "total_number_of_reviews_by_reviewer": 2,
+                    "total_number_of_photos_by_reviewer": 3,
+                    "is_local_guide": false,
+                    "review_translated_text": null,
+                    "response_from_owner_translated_text": null,
+                    "experience_details": [
+                        {
+                            "name": "Food",
+                            "value": 5
+                        },
+                        {
+                            "name": "Service",
+                            "value": 5
+                        },
+                        {
+                            "name": "Atmosphere",
+                            "value": 5
+                        }
+                    ],
+                    "review_photos": [
+                        {
+                            "id": "CIABIhACAzxO6au_0RYKCiJ_1ny-",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38vZlM0rpoVO3s1HSbul9UOnL4mV5FUu-h7X4LelFdnwm8VtIkcneRVCZ--cc38sDSqgzlG_v0px0XAVNZSRq6ch7p2YH2v6pCtmv_yQh353t6_Gq0Ew4rfimEEGttZiW_Pu_NcxNWyJBhuF=s1024",
+                            "caption": null,
+                            "width": 4284,
+                            "height": 5712
+                        },
+                        {
+                            "id": "CIABIhC5RT3twN9DlFgSWzm4xCzT",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38vCUKeZFT1yGJI5Hj0Oc6BeNonSA-fMKI498p8jcgWAYOp4UQPh3iMNpbMdxJTFnpkIADb-KNRLaIViDRbsZSqxxdmZ716NdAMtOpBmx5QYGNITZzTE8mUMFfy2kWXO9HzmOLGubk5CWmQ=s1024",
+                            "caption": null,
+                            "width": 3024,
+                            "height": 4032
+                        },
+                        {
+                            "id": "CIABIhB7JWfKr2sndrHJwIs4ZDMK",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38vQG8TiQPE1H4EkBlAWtTVzA0ivyglCy93fmqs_E1n2xY21qHfld1CF2OfydKDrjYVPZ9DCksQWkhKFW9DmJGcF0DTXFKVWwpsr6zWgaQBc--c4iuRxT82583MgnlDnALz3ToMgcKUiSsXI=s1024",
+                            "caption": null,
+                            "width": 4284,
+                            "height": 5712
+                        }
+                    ]
+                },
+                {
+                    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pOTGVYQkxZMjVsUW1VdFUxaE5TRXB6TVRCT2JGRRAB",
+                    "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pOTGVYQkxZMjVsUW1VdFUxaE5TRXB6TVRCT2JGRRAB!2m1!1s0x0:0xcbbc2e8d7d003e06!3m1!1s2@1:CAIQACodChtycF9oOjNLeXBLY25lQmUtU1hNSEpzMTBObFE%7C0cHSReBA8qf%7C?hl=en",
+                    "name": "Jakob M",
+                    "reviewer_id": "108910093616569310917",
+                    "reviewer_profile": "https://www.google.com/maps/contrib/108910093616569310917?hl=en",
+                    "rating": 5,
+                    "review_text": "Fantastisk mat, fantastisk service!",
+                    "published_at": "4 months ago",
+                    "published_at_date": "2025-06-11T19:21:14",
+                    "response_from_owner_text": null,
+                    "response_from_owner_ago": null,
+                    "response_from_owner_date": null,
+                    "total_number_of_reviews_by_reviewer": 6,
+                    "total_number_of_photos_by_reviewer": 0,
+                    "is_local_guide": false,
+                    "review_translated_text": "Great food, great service!",
+                    "response_from_owner_translated_text": null,
+                    "experience_details": [
+                        {
+                            "name": "Food",
+                            "value": 5
+                        },
+                        {
+                            "name": "Service",
+                            "value": 5
+                        },
+                        {
+                            "name": "Atmosphere",
+                            "value": 5
+                        }
+                    ],
+                    "review_photos": []
+                },
+                {
+                    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pnNFVrMVNWbmR0ZDBJeFRWWkRObVpGVW1zNVNHYxAB",
+                    "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pnNFVrMVNWbmR0ZDBJeFRWWkRObVpGVW1zNVNHYxAB!2m1!1s0x0:0xcbbc2e8d7d003e06!3m1!1s2@1:CAIQACodChtycF9oOjg4Uk1SVndtd0IxTVZDNmZFUms5SGc%7C0cHSQ9_Qsfw%7C?hl=en",
+                    "name": "Richard Sjölin",
+                    "reviewer_id": "100338219267644647222",
+                    "reviewer_profile": "https://www.google.com/maps/contrib/100338219267644647222?hl=en",
+                    "rating": 5,
+                    "review_text": "Fantastiskt god mat och bra service. Ett stort urval och viner och som grädden på moset, allt är laktosfritt!\n\nHade kunna äta här varje dag! Var noga med att testa majsbrödet, magiskt!",
+                    "published_at": "4 months ago",
+                    "published_at_date": "2025-06-11T19:19:38",
+                    "response_from_owner_text": null,
+                    "response_from_owner_ago": null,
+                    "response_from_owner_date": null,
+                    "total_number_of_reviews_by_reviewer": 1,
+                    "total_number_of_photos_by_reviewer": 0,
+                    "is_local_guide": false,
+                    "review_translated_text": "Fantastic food and great service. A great selection and wines and to top it all off, everything is lactose free!\n\nCould eat here every day! Be sure to try the cornbread, magical!",
+                    "response_from_owner_translated_text": null,
+                    "experience_details": [
+                        {
+                            "name": "Food",
+                            "value": 5
+                        },
+                        {
+                            "name": "Service",
+                            "value": 5
+                        },
+                        {
+                            "name": "Atmosphere",
+                            "value": 5
+                        },
+                        {
+                            "name": "Noise level",
+                            "value": "Quiet, easy to talk"
+                        }
+                    ],
+                    "review_photos": []
+                },
+                {
+                    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21KSGN6aHBNVGxsUlY5c0xXeDVUa0l4U0VGdWMwRRAB",
+                    "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21KSGN6aHBNVGxsUlY5c0xXeDVUa0l4U0VGdWMwRRAB!2m1!1s0x0:0xcbbc2e8d7d003e06!3m1!1s2@1:CAIQACodChtycF9oOmJHczhpMTllRV9sLWx5TkIxSEFuc0E%7C0cHSL1KtWNT%7C?hl=en",
+                    "name": "Alexander Palbark",
+                    "reviewer_id": "112121813351273781052",
+                    "reviewer_profile": "https://www.google.com/maps/contrib/112121813351273781052?hl=en",
+                    "rating": 5,
+                    "review_text": null,
+                    "published_at": "4 months ago",
+                    "published_at_date": "2025-06-11T19:14:10",
+                    "response_from_owner_text": null,
+                    "response_from_owner_ago": null,
+                    "response_from_owner_date": null,
+                    "total_number_of_reviews_by_reviewer": 1,
+                    "total_number_of_photos_by_reviewer": 0,
+                    "is_local_guide": false,
+                    "review_translated_text": null,
+                    "response_from_owner_translated_text": null,
+                    "experience_details": [],
+                    "review_photos": []
+                },
+                {
+                    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2kxQ1VUVTFWSHAxTlV0dmNuUkRaMUZrWWtaTVZGRRAB",
+                    "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2kxQ1VUVTFWSHAxTlV0dmNuUkRaMUZrWWtaTVZGRRAB!2m1!1s0x0:0xcbbc2e8d7d003e06!3m1!1s2@1:CAIQACodChtycF9oOi1CUTU1VHp1NUtvcnRDZ1FkYkZMVFE%7C0cH88EUzClY%7C?hl=en",
+                    "name": "Hans Axel",
+                    "reviewer_id": "103783081668694117284",
+                    "reviewer_profile": "https://www.google.com/maps/contrib/103783081668694117284?hl=en",
+                    "rating": 4,
+                    "review_text": "Splendid dinner, top service, intense happy atmosphere among the guests",
+                    "published_at": "4 months ago",
+                    "published_at_date": "2025-06-10T20:15:11",
+                    "response_from_owner_text": null,
+                    "response_from_owner_ago": null,
+                    "response_from_owner_date": null,
+                    "total_number_of_reviews_by_reviewer": 53,
+                    "total_number_of_photos_by_reviewer": 31,
+                    "is_local_guide": true,
+                    "review_translated_text": null,
+                    "response_from_owner_translated_text": null,
+                    "experience_details": [
+                        {
+                            "name": "Food",
+                            "value": 4
+                        },
+                        {
+                            "name": "Service",
+                            "value": 4
+                        },
+                        {
+                            "name": "Atmosphere",
+                            "value": 4
+                        }
+                    ],
+                    "review_photos": []
+                },
+                {
+                    "review_id": "ChdDSUhNMG9nS0VNUzNzTmYwc1phRXN3RRAB",
+                    "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VNUzNzTmYwc1phRXN3RRAB!2m1!1s0x0:0xcbbc2e8d7d003e06!3m1!1s2@1:CIHM0ogKEMS3sNf0sZaEswE%7CCgwI1fuWwgYQwK6t0QE%7C?hl=en",
+                    "name": "Andrea Gravdal Rummø",
+                    "reviewer_id": "113813269577691267537",
+                    "reviewer_profile": "https://www.google.com/maps/contrib/113813269577691267537?hl=en",
+                    "rating": 4,
+                    "review_text": null,
+                    "published_at": "4 months ago",
+                    "published_at_date": "2025-06-08T16:43:30",
+                    "response_from_owner_text": null,
+                    "response_from_owner_ago": null,
+                    "response_from_owner_date": null,
+                    "total_number_of_reviews_by_reviewer": 6,
+                    "total_number_of_photos_by_reviewer": 0,
+                    "is_local_guide": false,
+                    "review_translated_text": null,
+                    "response_from_owner_translated_text": null,
+                    "experience_details": [
+                        {
+                            "name": "Price per person",
+                            "value": "kr 1,000+"
+                        },
+                        {
+                            "name": "Food",
+                            "value": 5
+                        },
+                        {
+                            "name": "Service",
+                            "value": 4
+                        },
+                        {
+                            "name": "Atmosphere",
+                            "value": 5
+                        },
+                        {
+                            "name": "Reservation",
+                            "value": "Reservations recommended"
+                        }
+                    ],
+                    "review_photos": []
+                },
+                {
+                    "review_id": "ChZDSUhNMG9nS0VQV2I2dFRINVpfVVpnEAE",
+                    "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VQV2I2dFRINVpfVVpnEAE!2m1!1s0x0:0xcbbc2e8d7d003e06!3m1!1s2@1:CIHM0ogKEPWb6tTH5Z_UZg%7CCgwIof6UwgYQ0LvttQE%7C?hl=en",
+                    "name": "Mira Tørres",
+                    "reviewer_id": "115840140761179397121",
+                    "reviewer_profile": "https://www.google.com/maps/contrib/115840140761179397121?hl=en",
+                    "rating": 5,
+                    "review_text": null,
+                    "published_at": "4 months ago",
+                    "published_at_date": "2025-06-08T07:43:29",
+                    "response_from_owner_text": null,
+                    "response_from_owner_ago": null,
+                    "response_from_owner_date": null,
+                    "total_number_of_reviews_by_reviewer": 20,
+                    "total_number_of_photos_by_reviewer": 11,
+                    "is_local_guide": true,
+                    "review_translated_text": null,
+                    "response_from_owner_translated_text": null,
+                    "experience_details": [
+                        {
+                            "name": "Price per person",
+                            "value": "kr 600–700"
+                        },
+                        {
+                            "name": "Food",
+                            "value": 5
+                        },
+                        {
+                            "name": "Service",
+                            "value": 5
+                        },
+                        {
+                            "name": "Atmosphere",
+                            "value": 5
+                        },
+                        {
+                            "name": "Wait time",
+                            "value": "No wait"
+                        }
+                    ],
+                    "review_photos": []
+                },
+                {
+                    "review_id": "ChdDSUhNMG9nS0VMZWEzOVB2aUlUZm1RRRAB",
+                    "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VMZWEzOVB2aUlUZm1RRRAB!2m1!1s0x0:0xcbbc2e8d7d003e06!3m1!1s2@1:CIHM0ogKELea39PviITfmQE%7CCgwI9cKNwgYQwJb9swM%7C?hl=en",
+                    "name": "Ken H",
+                    "reviewer_id": "111354852383888889304",
+                    "reviewer_profile": "https://www.google.com/maps/contrib/111354852383888889304?hl=en",
+                    "rating": 5,
+                    "review_text": null,
+                    "published_at": "4 months ago",
+                    "published_at_date": "2025-06-06T21:45:25",
+                    "response_from_owner_text": null,
+                    "response_from_owner_ago": null,
+                    "response_from_owner_date": null,
+                    "total_number_of_reviews_by_reviewer": 1,
+                    "total_number_of_photos_by_reviewer": 0,
+                    "is_local_guide": false,
+                    "review_translated_text": null,
+                    "response_from_owner_translated_text": null,
+                    "experience_details": [],
+                    "review_photos": []
+                },
+                {
+                    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xsbFpuQk5iV1JZYzFoUVFXd3hSVEF0Um00M2RWRRAB",
+                    "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xsbFpuQk5iV1JZYzFoUVFXd3hSVEF0Um00M2RWRRAB!2m1!1s0x0:0xcbbc2e8d7d003e06!3m1!1s2@1:CAIQACodChtycF9oOlllZnBNbWRYc1hQQWwxRTAtRm43dVE%7C0cFSMgA3eat%7C?hl=en",
+                    "name": "Annalisa Billhamn Mejdahl",
+                    "reviewer_id": "107228012652877445895",
+                    "reviewer_profile": "https://www.google.com/maps/contrib/107228012652877445895?hl=en",
+                    "rating": 5,
+                    "review_text": "Chambers separe vinkällaren var ett utmärkt val för en privat middag. Servicen var ypperlig, servitrisen var mycket proffsig och vänlig. Maten var god och vi är så nöjda att vi valde denna resturang. Stort tack! Vi kommer gärna tillbaka om tillfället dyker upp igen.",
+                    "published_at": "4 months ago",
+                    "published_at_date": "2025-06-05T17:37:48",
+                    "response_from_owner_text": null,
+                    "response_from_owner_ago": null,
+                    "response_from_owner_date": null,
+                    "total_number_of_reviews_by_reviewer": 8,
+                    "total_number_of_photos_by_reviewer": 0,
+                    "is_local_guide": false,
+                    "review_translated_text": "Chambers separate wine cellar was an excellent choice for a private dinner. The service was excellent, the waitress was very professional and friendly. The food was delicious and we are so happy that we chose this restaurant. Many thanks! We will be happy to return if the opportunity arises again.",
+                    "response_from_owner_translated_text": null,
+                    "experience_details": [
+                        {
+                            "name": "Price per person",
+                            "value": "kr 1,000+"
+                        },
+                        {
+                            "name": "Food",
+                            "value": 4
+                        },
+                        {
+                            "name": "Service",
+                            "value": 5
+                        },
+                        {
+                            "name": "Atmosphere",
+                            "value": 5
+                        },
+                        {
+                            "name": "Noise level",
+                            "value": "Quiet, easy to talk"
+                        },
+                        {
+                            "name": "Group size",
+                            "value": "Suitable for all group sizes"
+                        },
+                        {
+                            "name": "Wait time",
+                            "value": "No wait"
+                        }
+                    ],
+                    "review_photos": []
+                },
+                {
+                    "review_id": "ChdDSUhNMG9nS0VMV1k2LVdZakxpRXVBRRAB",
+                    "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VMV1k2LVdZakxpRXVBRRAB!2m1!1s0x0:0xcbbc2e8d7d003e06!3m1!1s2@1:CIHM0ogKELWY6-WYjLiEuAE%7CCgsIt5GswQYQ0KOjfQ%7C?hl=en",
+                    "name": "Will",
+                    "reviewer_id": "107426963532545247359",
+                    "reviewer_profile": "https://www.google.com/maps/contrib/107426963532545247359?hl=en",
+                    "rating": 5,
+                    "review_text": "Fantastisk restaurang!",
+                    "published_at": "5 months ago",
+                    "published_at_date": "2025-05-19T10:32:23",
+                    "response_from_owner_text": null,
+                    "response_from_owner_ago": null,
+                    "response_from_owner_date": null,
+                    "total_number_of_reviews_by_reviewer": 44,
+                    "total_number_of_photos_by_reviewer": 2,
+                    "is_local_guide": true,
+                    "review_translated_text": "Fantastic restaurant!",
+                    "response_from_owner_translated_text": null,
+                    "experience_details": [
+                        {
+                            "name": "Food",
+                            "value": 5
+                        },
+                        {
+                            "name": "Service",
+                            "value": 5
+                        },
+                        {
+                            "name": "Atmosphere",
+                            "value": 5
+                        }
+                    ],
+                    "review_photos": []
+                },
+                {
+                    "review_id": "ChZDSUhNMG9nS0VOSGFyNXZkblB1X1pREAE",
+                    "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VOSGFyNXZkblB1X1pREAE!2m1!1s0x0:0xcbbc2e8d7d003e06!3m1!1s2@1:CIHM0ogKENHar5vdnPu_ZQ%7CCgwIuriewQYQ0Mr4hgE%7C?hl=en",
+                    "name": "Philip Burenstam Linder",
+                    "reviewer_id": "102467774513984249883",
+                    "reviewer_profile": "https://www.google.com/maps/contrib/102467774513984249883?hl=en",
+                    "rating": 3,
+                    "review_text": "Väldigt gott men en alldeles för liten portion",
+                    "published_at": "5 months ago",
+                    "published_at_date": "2025-05-16T20:12:42",
+                    "response_from_owner_text": null,
+                    "response_from_owner_ago": null,
+                    "response_from_owner_date": null,
+                    "total_number_of_reviews_by_reviewer": 9,
+                    "total_number_of_photos_by_reviewer": 2,
+                    "is_local_guide": false,
+                    "review_translated_text": "Very good but a much too small portion",
+                    "response_from_owner_translated_text": null,
+                    "experience_details": [
+                        {
+                            "name": "Food",
+                            "value": 3
+                        },
+                        {
+                            "name": "Service",
+                            "value": 4
+                        },
+                        {
+                            "name": "Atmosphere",
+                            "value": 4
+                        }
+                    ],
+                    "review_photos": []
+                },
+                {
+                    "review_id": "ChdDSUhNMG9nS0VNcWZsZVBkdll1ejNnRRAB",
+                    "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VNcWZsZVBkdll1ejNnRRAB!2m1!1s0x0:0xcbbc2e8d7d003e06!3m1!1s2@1:CIHM0ogKEMqflePdvYuz3gE%7CCgwI8fOXwQYQ-J_JuwI%7C?hl=en",
+                    "name": "Alia Alrashed",
+                    "reviewer_id": "104878972110423270009",
+                    "reviewer_profile": "https://www.google.com/maps/contrib/104878972110423270009?hl=en",
+                    "rating": 5,
+                    "review_text": "Loved the food! I asked for their recommendation and just said that I love strongly flavored food and the duck choice was spectacular! BTW, the corn bread was amazing don’t miss it",
+                    "published_at": "5 months ago",
+                    "published_at_date": "2025-05-15T14:28:01",
+                    "response_from_owner_text": null,
+                    "response_from_owner_ago": null,
+                    "response_from_owner_date": null,
+                    "total_number_of_reviews_by_reviewer": 16,
+                    "total_number_of_photos_by_reviewer": 13,
+                    "is_local_guide": true,
+                    "review_translated_text": null,
+                    "response_from_owner_translated_text": null,
+                    "experience_details": [],
+                    "review_photos": [
+                        {
+                            "id": "CIHM0ogKEMvlxp6PsN2DHA",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38tz8HFtSxQ4yVig_WTJMveJYO-IKdNGtgI-ytGqEqEYgbEGYbDBFe-iSlaxhU6Y8_W9itCmrM-fWfoB3yXGP7-m2ePeoYUv2mY2Gsah54T-UzZDZ1c5tV33zdPzNvgKhmZEID3V=s1024",
+                            "caption": null,
+                            "width": 3024,
+                            "height": 4032
+                        },
+                        {
+                            "id": "CIHM0ogKEImsn4z7l6XGlgE",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38t-0iKv1n8Y9SivL9hdVBLFq_KJun1gKcFMJIxHZoAwmTJtIw3XA2se9n1XIien-hk5IoSjHmUxTX99oPOCCk1Y1bRdai2NcUJCFQFEdgh_nXG6BF5v0VVxSCqcs0Cy0G4Cjh_c=s1024",
+                            "caption": null,
+                            "width": 3024,
+                            "height": 4032
+                        }
+                    ]
+                },
+                {
+                    "review_id": "ChdDSUhNMG9nS0VJQ0FnTUNvbzVxZHZnRRAB",
+                    "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnTUNvbzVxZHZnRRAB!2m1!1s0x0:0xcbbc2e8d7d003e06!3m1!1s2@1:CIHM0ogKEICAgMCoo5qdvgE%7CCgwIluCOwAYQiOuc9AI%7C?hl=en",
+                    "name": "Juliet Bond",
+                    "reviewer_id": "115188949363548035303",
+                    "reviewer_profile": "https://www.google.com/maps/contrib/115188949363548035303?hl=en",
+                    "rating": 5,
+                    "review_text": "Amazing food and atmosphere 😊",
+                    "published_at": "6 months ago",
+                    "published_at_date": "2025-04-19T14:15:50",
+                    "response_from_owner_text": null,
+                    "response_from_owner_ago": null,
+                    "response_from_owner_date": null,
+                    "total_number_of_reviews_by_reviewer": 32,
+                    "total_number_of_photos_by_reviewer": 40,
+                    "is_local_guide": true,
+                    "review_translated_text": null,
+                    "response_from_owner_translated_text": null,
+                    "experience_details": [
+                        {
+                            "name": "Service",
+                            "value": "Dine in"
+                        },
+                        {
+                            "name": "Meal type",
+                            "value": "Dinner"
+                        },
+                        {
+                            "name": "Price per person",
+                            "value": "kr 500–600"
+                        },
+                        {
+                            "name": "Food",
+                            "value": 5
+                        },
+                        {
+                            "name": "Service",
+                            "value": 5
+                        },
+                        {
+                            "name": "Atmosphere",
+                            "value": 5
+                        }
+                    ],
+                    "review_photos": []
+                },
+                {
+                    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUR1eHNEUVhBEAE",
+                    "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUR1eHNEUVhBEAE!2m1!1s0x0:0xcbbc2e8d7d003e06!3m1!1s2@1:CIHM0ogKEICAgIDuxsDQXA%7CCgsIo6n9vwYQ2MT8YA%7C?hl=en",
+                    "name": "Erik",
+                    "reviewer_id": "108320777738444683262",
+                    "reviewer_profile": "https://www.google.com/maps/contrib/108320777738444683262?hl=en",
+                    "rating": 2,
+                    "review_text": "Okej mat men dålig service. Missade på enkla saker som att komma ihåg att man beställt en öl. Detta under lunchtid med få gäster.\n\nUppdatering: varit här två gånger på middag nu. Service har varit värdelös varje gång. Trevlig personal men helt värdelösa på allt annat.",
+                    "published_at": "Edited 6 months ago",
+                    "published_at_date": "2022-08-19T11:45:08",
+                    "response_from_owner_text": null,
+                    "response_from_owner_ago": null,
+                    "response_from_owner_date": null,
+                    "total_number_of_reviews_by_reviewer": 44,
+                    "total_number_of_photos_by_reviewer": 26,
+                    "is_local_guide": true,
+                    "review_translated_text": "Okay food but poor service. Missed out on simple things like remembering to order a beer. This was during lunchtime with few guests.\n\nUpdate: been here twice for dinner now. Service has been useless each time. Nice staff but completely useless at everything else.",
+                    "response_from_owner_translated_text": null,
+                    "experience_details": [
+                        {
+                            "name": "Service",
+                            "value": "Dine in"
+                        },
+                        {
+                            "name": "Meal type",
+                            "value": "Lunch"
+                        },
+                        {
+                            "name": "Price per person",
+                            "value": "kr 200–300"
+                        },
+                        {
+                            "name": "Food",
+                            "value": 4
+                        },
+                        {
+                            "name": "Service",
+                            "value": 1
+                        },
+                        {
+                            "name": "Atmosphere",
+                            "value": 4
+                        }
+                    ],
+                    "review_photos": []
+                }
+            ],
+            "query": "copine stockholm"
+        }
+    ]
+}

@@ -1,0 +1,337 @@
+{
+  "restaurant": {
+    "id": "ChIJC56Z2HCdX0YRON7G_0SVF9s",
+    "name": "Nook Restaurang",
+    "rating": 4.9,
+    "totalReviews": 61,
+    "address": "Högbergsgatan 62, 118 54 Stockholm",
+    "category": "Restaurant",
+    "coordinates": {
+      "latitude": 59.3155836,
+      "longitude": 18.0633274
+    }
+  },
+  "ai": {
+    "summary": "Nook Restaurang keeps getting praised for fish dishes in recent reviews. Expect flavor‑forward dishes, warm, attentive staff, and a relaxed, stylish setting. Room feel: design‑forward interior · cozy, intimate room. Best for sharing: order a couple of signatures and pass plates.",
+    "positiveKeywords": [
+      "great food",
+      "warm, attentive service",
+      "cozy, stylish atmosphere"
+    ],
+    "negativeKeywords": [
+      "some inconsistency in dishes"
+    ],
+    "negativeDetails": [],
+    "keyLines": [
+      "I appreciate the limited choice of the menu we went for a fish dinner with mackerel and pike perch followed by an amazing hazelnut dessert.",
+      "The place looks great, with a warm and stylish atmosphere.",
+      "The set menu is well composed, full of seasonal flavors, and beautifully balanced.",
+      "Price to quality ratio was excellent, every dish was delicious - staff incredibly friendly and super knowledge about wine pairings.",
+      "The food is as delicious and finely balanced as ever — thoughtful textures, precise flavors, and an ease that makes it feel both refined and relaxed.",
+      "The staff was very nice but be aware CASH ONLY!!",
+      "One of the best restaurants in town, finally back!",
+      "Amazing food and service, thank you for a great evening"
+    ],
+    "avgRatingFromReviews": 4.648648648648648
+  },
+  "reviews": [
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25aSWQyUmhRakJtZDFBMFN6QkxjV3BOV25KcE5tYxAB",
+      "author": "Massimiliano C",
+      "rating": 5,
+      "text": "I haven’t been to the previous Nook but came here with a colleague following G recommendation. I appreciate the limited choice of the menu we went for a fish dinner with mackerel and pike perch followed by an amazing hazelnut dessert. Good flavors and many herbs enriched the experience. I will come back for sure as I had one of the best dinner in Stockholm for this year.",
+      "date": "a month ago",
+      "helpful": 366
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25Ca1kwcEhOVzl2TWtSTGQxTjVSRzFYV0VjdFZFRRAB",
+      "author": "Antonello Masciolini",
+      "rating": 5,
+      "text": "So happy to see Nook reopen! The place looks great, with a warm and stylish atmosphere. The staff are just as friendly, attentive, and professional as ever—truly a pleasure.\nThe food was outstanding. I went for menu number 2, which started with a lobster and crayfish taco—fresh and flavorful. Then came a perfectly cooked entrecôte, followed by the star of the show: monkfish served with a mix of local vegetables. Every dish was beautifully presented and delicious.\nThe wine list is well curated, matching the menu perfectly and offering great quality selections. I highly recommend Nook to anyone looking for a memorable dining experience in Stockholm.",
+      "date": "2 weeks ago",
+      "helpful": 83
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2s5TWJrUm5hRlZPWkhaWmJscHpiMkV0UmpkV1ZYYxAB",
+      "author": "Alex",
+      "rating": 5,
+      "text": "Third time’s a charm, Nook is back for its third run, now in a smaller and more intimate space. High ambitions with great execution. The set menu is well composed, full of seasonal flavors, and beautifully balanced. Less Asian-inspired than before, but the bao remains on the side menu as a nod to their legacy. Good food, good vibe.",
+      "date": "a month ago",
+      "helpful": 131
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2t3MVZuaG9lRU5vTFdsSmRXZ3hiekpRUkhCRmNVRRAB",
+      "author": "Charlie Logan",
+      "rating": 5,
+      "text": "Price to quality ratio was excellent, every dish was delicious - staff incredibly friendly and super knowledge about wine pairings. Treated like a local, authentic Swedish experience with added flare on flavours",
+      "date": "a month ago",
+      "helpful": 50
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2padVV6aDFjVXd4WlZablYzZHpaMDlzZUZCMmMyYxAB",
+      "author": "Petter Bäcklund",
+      "rating": 5,
+      "text": "So good to see Nook open its doors again, this time on Högbergsgatan. The food is as delicious and finely balanced as ever — thoughtful textures, precise flavors, and an ease that makes it feel both refined and relaxed. A neighborhood restaurant in Södermalm that truly feels like a place to return to.",
+      "date": "2 months ago",
+      "helpful": 15
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21sSk1uWkdRVXczTVdwdlVHRlVaRlYxYTJ0Tk5uYxAB",
+      "author": "Josh Nathanson",
+      "rating": 1,
+      "text": "We tried to eat there but after we arrived they said it was cash only …. I went off to find atm (they gave me the wrong location for the atm). The one atm in the neighborhood only allows $200 withdrawal so in the end we were not able to eat there. The staff was very nice but be aware CASH ONLY!!",
+      "date": "a month ago",
+      "helpful": 24
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2paVGRHazNTVzFNUzFGWE1UbHlPWEExUm1reVVXYxAB",
+      "author": "Hampus",
+      "rating": 5,
+      "text": "One of the best restaurants in town, finally back!",
+      "date": "2 months ago",
+      "helpful": 8
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tSME1FcGlUbkkwYmxsUGVYQXhUa0ZKWmpFMlgzYxAB",
+      "author": "Ben Atkinson",
+      "rating": 5,
+      "text": "Amazing food and service, thank you for a great evening",
+      "date": "9 hours ago",
+      "helpful": 1
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tSME1FcGlUbkkwYmxsUGVYQXhUa0ZKWmpFMlgzYxAB",
+      "author": "Ben Atkinson",
+      "rating": 5,
+      "text": "Amazing food and service, thank you for a great evening",
+      "date": "9 hours ago",
+      "helpful": 1
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25CdVMxVm5TMDV3Vm1SRWQxTXljbWxwZVhSamVWRRAB",
+      "author": "Peter Rose",
+      "rating": 5,
+      "text": "Superskön restaurang med 2 fasta menyer med 3 rätter vardera för runt 600, som det gick bra att byta dessert mellan. Grymt goda smaker, ganska enkla och råvarubaserade. Hur gott som helst. Skön stämning och mysig lokal. Kan varmt rekommenderas!",
+      "date": "a week ago",
+      "helpful": 9
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25Ca1kwcEhOVzl2TWtSTGQxTjVSRzFYV0VjdFZFRRAB",
+      "author": "Antonello Masciolini",
+      "rating": 5,
+      "text": "So happy to see Nook reopen! The place looks great, with a warm and stylish atmosphere. The staff are just as friendly, attentive, and professional as ever—truly a pleasure.\nThe food was outstanding. I went for menu number 2, which started with a lobster and crayfish taco—fresh and flavorful. Then came a perfectly cooked entrecôte, followed by the star of the show: monkfish served with a mix of local vegetables. Every dish was beautifully presented and delicious.\nThe wine list is well curated, matching the menu perfectly and offering great quality selections. I highly recommend Nook to anyone looking for a memorable dining experience in Stockholm.",
+      "date": "2 weeks ago",
+      "helpful": 83
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xoUmRHNHdjMVZoYUdzelpEbFJNM1JoWDJOd01rRRAB",
+      "author": "Anders Brant",
+      "rating": 5,
+      "text": "Det här är mat på en annan nivå.",
+      "date": "3 weeks ago",
+      "helpful": 91
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2t3MVZuaG9lRU5vTFdsSmRXZ3hiekpRUkhCRmNVRRAB",
+      "author": "Charlie Logan",
+      "rating": 5,
+      "text": "Price to quality ratio was excellent, every dish was delicious - staff incredibly friendly and super knowledge about wine pairings. Treated like a local, authentic Swedish experience with added flare on flavours",
+      "date": "a month ago",
+      "helpful": 50
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25aSWQyUmhRakJtZDFBMFN6QkxjV3BOV25KcE5tYxAB",
+      "author": "Massimiliano C",
+      "rating": 5,
+      "text": "I haven’t been to the previous Nook but came here with a colleague following G recommendation. I appreciate the limited choice of the menu we went for a fish dinner with mackerel and pike perch followed by an amazing hazelnut dessert. Good flavors and many herbs enriched the experience. I will come back for sure as I had one of the best dinner in Stockholm for this year.",
+      "date": "a month ago",
+      "helpful": 366
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21Ka2NHWllaa1JRTTE4NVQwUlRUMUkzVkhReWFHYxAB",
+      "author": "MalinJacobs",
+      "rating": 5,
+      "text": "Underbar service, god mat och underbara viner",
+      "date": "a month ago",
+      "helpful": 1
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2s0eGIyazFkMHRGWlZKdWVEQnBUbXBVVUhoalMzYxAB",
+      "author": "Per",
+      "rating": 5,
+      "text": "Alltid lika gott!",
+      "date": "a month ago",
+      "helpful": 4
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21sWE5rVnNVV0pPZUY5Uk0yMHlXRWxyWlhCaVMyYxAB",
+      "author": "capucine coulon",
+      "rating": 5,
+      "text": "Juste superbe ! Du service à l’assiette …",
+      "date": "a month ago",
+      "helpful": 8
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2w5dmNtWTFhVWRSYkdkdFpUbHFZeloxTkRKNU9GRRAB",
+      "author": "Erik Borälv",
+      "rating": 5,
+      "text": "Ny lokal, samma stil och service. Två fasta menyer är fortfarande en utmärkt idé och bra för både kund och restaurang. Trevlig service.",
+      "date": "a month ago",
+      "helpful": 26
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21KQmJFZDJSVjlvYzFaSWNHRnpTVmxEUjNCRlQyYxAB",
+      "author": "jennifer magnusson",
+      "rating": 5,
+      "text": "Var rätt skeptisk mot de två menyerna då jag avskyr zucchini och sallad bland annat. ALLT var 10/10. Bästa middagen. Skynda och boka bord medans du kan!!!",
+      "date": "a month ago",
+      "helpful": 4
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21sSk1uWkdRVXczTVdwdlVHRlVaRlYxYTJ0Tk5uYxAB",
+      "author": "Josh Nathanson",
+      "rating": 1,
+      "text": "We tried to eat there but after we arrived they said it was cash only …. I went off to find atm (they gave me the wrong location for the atm). The one atm in the neighborhood only allows $200 withdrawal so in the end we were not able to eat there. The staff was very nice but be aware CASH ONLY!!",
+      "date": "a month ago",
+      "helpful": 24
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2s5TWJrUm5hRlZPWkhaWmJscHpiMkV0UmpkV1ZYYxAB",
+      "author": "Alex",
+      "rating": 5,
+      "text": "Third time’s a charm, Nook is back for its third run, now in a smaller and more intimate space. High ambitions with great execution. The set menu is well composed, full of seasonal flavors, and beautifully balanced. Less Asian-inspired than before, but the bao remains on the side menu as a nod to their legacy. Good food, good vibe.",
+      "date": "a month ago",
+      "helpful": 131
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2padVV6aDFjVXd4WlZablYzZHpaMDlzZUZCMmMyYxAB",
+      "author": "Petter Bäcklund",
+      "rating": 5,
+      "text": "So good to see Nook open its doors again, this time on Högbergsgatan. The food is as delicious and finely balanced as ever — thoughtful textures, precise flavors, and an ease that makes it feel both refined and relaxed. A neighborhood restaurant in Södermalm that truly feels like a place to return to.",
+      "date": "2 months ago",
+      "helpful": 15
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xFMk5YTkNjalJOWTI1RWIzTnRSVGhXTlcxRWNIYxAB",
+      "author": "Pontus karlsson",
+      "rating": 5,
+      "text": "Besökte Nook igår och kan verkligen rekommendera att gå dit.\nBra service och trevlig miljö. Vi satt i baren vilket var en upplevelse då man ser hur de förbereder maten.\nMaten var fantastisk. Otroliga smaker och spännande rätter på menyn. Vi var 2 personer och testade en av varje av deras 3-rätters meny. Stark rekommendation!",
+      "date": "2 months ago",
+      "helpful": 3
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2paVGRHazNTVzFNUzFGWE1UbHlPWEExUm1reVVXYxAB",
+      "author": "Hampus",
+      "rating": 5,
+      "text": "One of the best restaurants in town, finally back!",
+      "date": "2 months ago",
+      "helpful": 8
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUN4aThDeDhBRRAB",
+      "author": "Sophia Fransson",
+      "rating": 5,
+      "text": "Gått till Rebecca i över ett år nu, hon är bäst!",
+      "date": "2 years ago",
+      "helpful": 2
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUNCd2RXZE53EAE",
+      "author": "Maria H",
+      "rating": 5,
+      "text": "Alltid nöjd efter ett besök på Nook! Gått till både Emelie och Rebecca och känner mig alltid trygg i deras kompetenta händer.",
+      "date": "2 years ago",
+      "helpful": 8
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUNNazZEUDJ3RRAB",
+      "author": "Isabelle Brofjorden",
+      "rating": 5,
+      "text": "Har haft samma frisör i 10 år. Alltid lika nöjd! Men alla där är värda priset!",
+      "date": "5 years ago",
+      "helpful": 104
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUMwX3VPSmJnEAE",
+      "author": "Anci Karlsson",
+      "rating": 5,
+      "text": "Överlägset BÄSTA i stan å VÄRLDENS BÄSTA tjejer  ..5 plus ....skulle ge 10 plus om det gick ♥️",
+      "date": "6 years ago",
+      "helpful": 28
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUNVdDZIM2dBRRAB",
+      "author": "Peter Hagelin",
+      "rating": 5,
+      "text": "Super trevliga och duktiga",
+      "date": "6 years ago",
+      "helpful": 2
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSURZX3V2eHFBRRAB",
+      "author": "Sara Renberg",
+      "rating": 5,
+      "text": "Efter många års hoppande mellan olika salonger så hamnade jag efter rekommendation hos Rebecca på Nook och glad är jag för det. Jättefräscha lokaler! Supertrevlig personal som alltid ger dig ett glatt välkomnande när du stiger in. \"Min\" frisör Rebecca är den bästa man kan ha! Jag har aldrig en klar uppfattning om vilken frisyr eller färg jag vill ha. Därför har hon alltid \"en plan\" och nya idéer på vad vi ska göra med håret och jag är lika nöjd varje gång jag går därifrån!\nRiktigt bra och rekommenderas varmt!",
+      "date": "6 years ago",
+      "helpful": 9
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSURvNU9DSzNBRRAB",
+      "author": "Andrea Norell",
+      "rating": 5,
+      "text": "Så nöjd att jag hittat Emmeli för klippning, gjorde Balayage för första gången i mitt liv förra året, så sjukt nöjd med resultatet. Det är fräscht och vänligt hos NOOK. Rekommenderas varmt!",
+      "date": "6 years ago",
+      "helpful": 16
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUNvejRtNkRBEAE",
+      "author": "Mikael Svensson",
+      "rating": 4,
+      "text": "God mat",
+      "date": "6 years ago",
+      "helpful": 1053
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUNJc3ZHRTBnRRAB",
+      "author": "S J",
+      "rating": 5,
+      "text": "Gått till salongen länge och är så oootroligt nöjd. Bäst på att skapa en naturlig blond känsla utan att slita på håret. Kommer aldrig vilja byta frisör igen!",
+      "date": "6 years ago",
+      "helpful": 3
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUR3eU56clVREAE",
+      "author": "Titti Schultz",
+      "rating": 5,
+      "text": "Är så himla nöjd. Varit kund i evigheter, alltid lyhördhet och professionalism. Glad och varm stämning. Gott kaffe!",
+      "date": "7 years ago",
+      "helpful": 3
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUN3djd1OGFBEAE",
+      "author": "Halima Rachid",
+      "rating": 5,
+      "text": "Stockholms bästa frisör finns där 🔥",
+      "date": "7 years ago",
+      "helpful": 12
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUN3dl9uMXZnRRAB",
+      "author": "linda Tornblad",
+      "rating": 5,
+      "text": "Fantastiska tjejer som arbetar där! SUPERNÖJD varje gång jag varit där! Rekommenderar starkt!!",
+      "date": "7 years ago",
+      "helpful": 3
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUN3dl9MZF9RRRAB",
+      "author": "Cassandra Halfvards",
+      "rating": 1,
+      "text": "Jag gick till Nook Stockholm och fick mitt hår förstört eftersom frisören lät blekningen sitta i alldeles för länge, utan att en enda gång titta hur mycket håret hade blekts. Vi hade kommit överens om att jag ville behålla mitt mörka hår men göra en lätt solblekning i längderna. Resultatet blev att jag gick därifrån blond med totalförstört hår som blev så slitet efter den långa kemiska behandlingen. Efteråt fick frisören justera det blonda genom att utsätta mitt hår för ännu mer slitage. Nu sitter jag här med det resultat vi bestämde första gången men till priset av att mitt hår fått genomgå betydligt större påfrestning än vad en professionell frisör hade kunnat lösa från början. Till följd av det kommer jag nu tvingas klippa av stora delar av håret. Frisören är otrevlig och vägrar ta på sig något ansvar. Jag skulle inte rekommendera någon att gå hit!",
+      "date": "7 years ago",
+      "helpful": 1
+    }
+  ],
+  "scrapedAt": "2025-10-29T19:39:56.559Z",
+  "source": "google_maps_scraper"
+}

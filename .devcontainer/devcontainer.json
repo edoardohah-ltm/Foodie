@@ -1,0 +1,23 @@
+{
+  "name": "Foodie App Dev",
+  "image": "mcr.microsoft.com/devcontainers/typescript-node:20",
+  "features": {
+    "ghcr.io/devcontainers/features/node:1": {
+      "version": "20"
+    },
+    "ghcr.io/devcontainers/features/git:1": {}
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "dbaeumer.vscode-eslint",
+        "esbenp.prettier-vscode"
+      ]
+    }
+  },
+  "postCreateCommand": "bash -lc \"if command -v pnpm >/dev/null 2>&1; then :; else corepack enable && corepack prepare pnpm@latest --activate; fi; if [ -f pnpm-lock.yaml ]; then pnpm install; elif [ -f package-lock.json ]; then npm ci; elif [ -f yarn.lock ]; then corepack enable && yarn install --frozen-lockfile; fi\"",
+  "forwardPorts": [3000, 5173],
+  "remoteUser": "node"
+}
+
+

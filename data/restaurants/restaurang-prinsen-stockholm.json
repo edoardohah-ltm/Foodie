@@ -1,0 +1,442 @@
+{
+  "restaurant": {
+    "id": "ChIJjSueX_l3X0YRUCBOFOOEdLo",
+    "name": "Restaurang Prinsen",
+    "rating": 4.4,
+    "totalReviews": 2756,
+    "address": "Mäster Samuelsgatan 4, 111 44 Stockholm",
+    "category": "European restaurant",
+    "coordinates": {
+      "latitude": 59.3343917,
+      "longitude": 18.073294399999998
+    }
+  },
+  "ai": {
+    "summary": "Restaurang Prinsen keeps getting praised for meatballs, fish dishes, steak in recent reviews. Expect flavor‑forward dishes, warm, attentive staff, and a relaxed, stylish setting. Room feel: cozy, intimate room · bustling energy · design‑forward interior. If there’s a rub: queues or slower pacing at peak hours; a busier, noisier room at times; prices that can feel high; generous portions that help value. Some diners note price can feel high for what you get and food arrived cold. Gather a few friends and lean into the house favorites.",
+    "positiveKeywords": [
+      "standout signature dishes",
+      "great food",
+      "warm, attentive service",
+      "cozy, stylish atmosphere",
+      "generous portions, good value"
+    ],
+    "negativeKeywords": [
+      "can feel pricey",
+      "some inconsistency in dishes",
+      "queues / slower service at peak",
+      "busy and noisy at times"
+    ],
+    "negativeDetails": [
+      "price can feel high for what you get",
+      "food arrived cold",
+      "service can feel unfriendly"
+    ],
+    "keyLines": [
+      "This was the first place to try actual Swedish meatball.",
+      "Restaurang Prinsen offers an excellent introduction to traditional Swedish cuisine in a warm and elegant setting.",
+      "We had dinner with friends and really enjoyed the warm, classic atmosphere.",
+      "We've been there twice, and both time the food has been outstanding.",
+      "Lovely restaurant in central Stockholm with the friendliest staff.",
+      "Prinsen is Swedish old-school at its absolute best.",
+      "Specially good is their bread and butter which is served artistically at the start.",
+      "The service was very friendly, and the space has plenty of indoor and outdoor seating."
+    ],
+    "avgRatingFromReviews": 4.040816326530612
+  },
+  "reviews": [
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tsMU5GRmZaR2RETm5SdFZsWm9Na3RoYVVOTWRFRRAB",
+      "author": "K. Chan",
+      "rating": 4,
+      "text": "This was the first place to try actual Swedish meatball. I thought it was horrible, it was really dense and not juicy at all. Luckily I got to try better meatballs during my trip.  We sat outside because they said they couldn't accommodate having a stroller which is fine since it wasn't that cold and we were under heater lamps. The problem is when I went in to use the restrooms, I notice they had plenty of empty seats and ample space, soooooo why so rude about letting us in with a stroller. (We had a sleeping baby.)\n\nThe food was alright. For apps, we got the toast skagen which others thought was amazing but I thought it tasted fishy and iron-y. Then the chanterelles toast was really nice and had plenty of chanterelles. They gave us free rolls and I enjoyed the presentation and the butter was also really good. I had the potato dumpling stuffed with mushroom that came with more chanterelles and crunchy nuts, root celery and pumpkin pieces. Next was the arctic char which I was told was good but I forgot photo of. Next is the venison with the wild boar sausage and that person said war delicious. I had a tiny piece of venison which I'm not a fan of but tasted fine. And finally the duck, which was soft and not as gamey as expected.\n\nOverall good was pretty good but service was annoying since they wouldn't seat us with a sleeping baby in a stroller and it was just a nice dinner.",
+      "date": "2 weeks ago",
+      "helpful": 20
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2s5WVNHMUNNMHByVlY5SFR6aHRPVU5xTlhWNk9WRRAB",
+      "author": "Kris",
+      "rating": 5,
+      "text": "Restaurang Prinsen offers an excellent introduction to traditional Swedish cuisine in a warm and elegant setting. My overall experience here was fantastic. The Swedish meatballs were perfectly cooked — tender, flavorful, and served with all the classic accompaniments. The lobster soup was also a highlight, rich and well-balanced with a depth of flavor that made it truly memorable.\n\nThe service was attentive and welcoming, with staff who were both professional and friendly, adding to the comfort of the evening. The atmosphere of the restaurant is cozy yet stylish, combining a touch of history with a lively dining vibe, making it a great spot for both locals and visitors.\n\nIf you’re looking to enjoy authentic Swedish dishes in Stockholm with great food, service, and ambiance, I highly recommend Prinsen.",
+      "date": "2 months ago",
+      "helpful": 141
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xoSlQzRkxaREJVVGxKNFVIaHRiSGhTUWtSb1dGRRAB",
+      "author": "Katarina Hansen",
+      "rating": 5,
+      "text": "My first visit at Restaurant Prinsen was such a great experience! We had dinner with friends and really enjoyed the warm, classic atmosphere. The decor feels elegant and timeless, and the service was excellent – friendly and attentive.\n\nThe menu offers traditional Swedish cuisine. It’s a bit on the expensive side, but absolutely worth it for the quality and experience. I especially loved my fresh salad with shrimp, pumpkin, and mustard dressing – so flavorful and well-balanced.\n\nWe had several tasty drinks with the food, and ended the evening with a delicious pavlova.\n\nA perfect spot for a relaxed, upscale dinner in the heart of Stockholm. Can’t wait to go back! 🥰",
+      "date": "3 months ago",
+      "helpful": 115
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT204d1ZqSjBTRWh5TlhGMVkxOVljbXhDTFVaQ1UzYxAB",
+      "author": "Diane Hoefer",
+      "rating": 5,
+      "text": "We've been there twice, and both time the food has been outstanding.  Night one we ate Arctic char and Swedish meatballs, with the pavlova for dessert.  The second night we had the duck breast and Steak frites, with a chocolate and hazelnut dessert.",
+      "date": "a month ago",
+      "helpful": 42
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21sYVMyZFViVFJzWjNkU2FVZDRaVmRFVERSSVEwRRAB",
+      "author": "Susan X",
+      "rating": 5,
+      "text": "Lovely restaurant in central Stockholm with the friendliest staff. They have a great lunch menu option with a starter and main until 4:30pm or you have a great selection on the a la carte menu. The standout was the toast skagen which was absolutely gorgeous! Would highly recommend.",
+      "date": "a month ago",
+      "helpful": 309
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2toWWR6ZHNOa3hvUW1oQlZETklkVVJCTnpnMGIxRRAB",
+      "author": "J.F. Sebastian",
+      "rating": 5,
+      "text": "Prinsen is Swedish old-school at its absolute best. If you’re in the mood for classics like perfectly done meatballs or a proper toast Skagen, this is the place to go. It feels like stepping back 50 years, but in all the right ways - timeless atmosphere, a sense of tradition, and an elegance that’s rare today. Unlike many places nearby, the staff here are genuinely warm and attentive, which makes the whole experience even better. If you want old-school and super good, Prinsen delivers.",
+      "date": "a month ago",
+      "helpful": 189
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pkV04wOURSMjk0WkVSSk5IbzVWME42Ym1aTlNVRRAB",
+      "author": "Anvay Borwankar",
+      "rating": 5,
+      "text": "Great steak dinner here. Specially good is their bread and butter which is served artistically at the start.\n\nSteak was good. Was soft and not chewy.\n\nService and staff was excellent.\n\nWould like to come back here again.",
+      "date": "a month ago",
+      "helpful": 272
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25OR1p6WnJWVUY2ZGw5c1JGcE5WMlZ2TlVGMlpFRRAB",
+      "author": "Rylan Gordon",
+      "rating": 4,
+      "text": "We had a lovely dinner here. The service was very friendly, and the space has plenty of indoor and outdoor seating.\n\nThe complimentary bread was delicious!! I ordered the Swedish meatballs and thought they were fantastic — I’d absolutely recommend trying them. I also had the beef ribeye (Biff Rydberg), which was just okay. It looked nicely cooked on the outside, but I didn’t realize it would be very rare in the center — something to keep in mind if that’s not your preference.\n\nOverall, I’d definitely recommend Prinsen if you’re looking for traditional Swedish cuisine in a nice ambience with high-quality food.",
+      "date": "3 months ago",
+      "helpful": 511
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUNmbllUVUJBEAE",
+      "author": "Louise Sandstroem",
+      "rating": 4,
+      "text": "Updated review:\nWe were offered a free dinner from Prinsen as the New Years Eve dinner was below our expectations. During this time we were seated in a much better place in the restaurant and we chose their classic items like Toast Skagen and their Swedish Meatballs. There were amazing and I could go back to eat those items again.\n\nArrived for the New Years Eve dinner at Prinsen with high expectations. However, we were very disappointed with the food, ambiance, and service. It was very loud, and we sat at a table right by the kitchen, so there was constant movement and talking behind us during the entire dinner. The food itself was bland and not worth the premium we were paying for it. We will not be back.",
+      "date": "Edited 3 days ago",
+      "helpful": 6
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xSeE9WZzBibWxmYkRaamJqVkRUbXBmU1RGV1owRRAB",
+      "author": "Kevin Folsom",
+      "rating": 5,
+      "text": "Wonderful restaurant! Servers were very attentive and kind. Food was delicious!",
+      "date": "3 days ago",
+      "helpful": 22
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSURlMU43dVVBEAE",
+      "author": "Grazatfahrer",
+      "rating": 5,
+      "text": "Hyggelig atmosfære og veldig god mat. Bra betjening",
+      "date": "Edited 4 days ago",
+      "helpful": 127
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pkVlVETmlTMmxqUzFOcVRESTRkM0pFU3pRNE4xRRAB",
+      "author": "Sunil Daswani",
+      "rating": 1,
+      "text": "Sin comentarios\nMal servicio\nExperiencia nada grata\nY eso que no me suelo quejar",
+      "date": "6 days ago",
+      "helpful": 73
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21wMmFWSkllVU5TWlhkWFNVRnFZM2xwTlMxclJuYxAB",
+      "author": "Pınar Yolum",
+      "rating": 4,
+      "text": "The cod was excellent as was the side. The atmosphere is vibrant with lots of locals having casual dinner. They don’t have children portions. Overall expensive.",
+      "date": "a week ago",
+      "helpful": 36
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21SUUxUUllaaTFCUjFKYVUybDVObVZDZDBGVVgyYxAB",
+      "author": "Metin Ercan",
+      "rating": 3,
+      "text": "Yiyecekler özellikleri bir şey değil Bitlis'te değil hizmet bence beş para etmez garson kız güzel ama küstah yesinde bitsin yeni müşteriler gelsin düşüncesinde hiç müşteri odaklı değil menülerde yardımcı bile olması atmosfer çok kalabalık ve gürültülü masaları ic ice..",
+      "date": "a week ago",
+      "helpful": 161
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xwRmFITlZTVW90VVZKb1ozRlRZbVJSYldkUVFVRRAB",
+      "author": "ZAFER EMEKLIER",
+      "rating": 2,
+      "text": "Düşük puan verdim sebepleri\n1  mekan güzel ancak çok küçük ve kalabalıkta gürültüden rahatsız olduk\n2 servis görevlisinin davranışlarından hiç memnun kalmadık menüyü anlamakta zorlanınca maalesef hiç yardımcı olmadı\n3 Ana yemek olarak biftek ve ördek siparişi verdik biftek güzeldi ancak Ördek maalesef hiç hoşumuza gitmedi soğuk servis edildi\n4 Yemek sonrası masada sohbet ederken biz istemeden hesabı getirip önümüze koydular sanki bir an evvel ödeyin gidin der gibiydiler hiç hoş olmadı\n\nSonuç olarak bölgede çok fazla alternatif varken tavsiye edebileceğim bir restoran değil",
+      "date": "a week ago",
+      "helpful": 15
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tsMU5GRmZaR2RETm5SdFZsWm9Na3RoYVVOTWRFRRAB",
+      "author": "K. Chan",
+      "rating": 4,
+      "text": "This was the first place to try actual Swedish meatball. I thought it was horrible, it was really dense and not juicy at all. Luckily I got to try better meatballs during my trip.  We sat outside because they said they couldn't accommodate having a stroller which is fine since it wasn't that cold and we were under heater lamps. The problem is when I went in to use the restrooms, I notice they had plenty of empty seats and ample space, soooooo why so rude about letting us in with a stroller. (We had a sleeping baby.)\n\nThe food was alright. For apps, we got the toast skagen which others thought was amazing but I thought it tasted fishy and iron-y. Then the chanterelles toast was really nice and had plenty of chanterelles. They gave us free rolls and I enjoyed the presentation and the butter was also really good. I had the potato dumpling stuffed with mushroom that came with more chanterelles and crunchy nuts, root celery and pumpkin pieces. Next was the arctic char which I was told was good but I forgot photo of. Next is the venison with the wild boar sausage and that person said war delicious. I had a tiny piece of venison which I'm not a fan of but tasted fine. And finally the duck, which was soft and not as gamey as expected.\n\nOverall good was pretty good but service was annoying since they wouldn't seat us with a sleeping baby in a stroller and it was just a nice dinner.",
+      "date": "2 weeks ago",
+      "helpful": 20
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT214eVVqZEVWVlJTVUY5TmRsVjRSa1J2ZUdKblVVRRAB",
+      "author": "Matteo Del Balzo",
+      "rating": 4,
+      "text": "Ristorante tipico svedese non troppo turistico (ho notato più locals che turisti). Menu ampio con tutti i piatti della tradizione, tutto molto buono contornato da un servizio veloce e cortese e prezzi onesti. Consiglio di prenotare.",
+      "date": "2 weeks ago",
+      "helpful": 235
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pWMlVqRTNUa3REZVRKM00zaGhRME5SZUVoNFExRRAB",
+      "author": "P M",
+      "rating": 3,
+      "text": "Har besökt prinsen många gånger. Baren i källaren är ett tryggt vattenhål. Wallenbergaren är ett säkert kort . Rödingen var dock ett riktigt nerköp detta besök. Missöde i köket kanske.",
+      "date": "2 weeks ago",
+      "helpful": 21
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21kS05HMTJkSFJMZGxVNFZsSXpWMGhhV21OcE5YYxAB",
+      "author": "Limerence SGN",
+      "rating": 2,
+      "text": "Vi åt på restaurangen och maten var god, men vår upplevelse blev mycket obehaglig på grund av en äldre manlig anställd. Han kunde inte sluta stirra på oss – från det ögonblick vi kom in tills vi gick därifrån. När jag tog några bilder började han dessutom skratta och skämta om mig med svenska gäster precis bakom mig, antagligen för att han trodde att vi inte förstod svenska.\n\nRestaurangen var nästan tom eftersom vi kom runt kl. 15. Efter att vi ätit klart ville vi sitta kvar en stund och prata, men han gick fram och tillbaka flera gånger precis vid vårt bord som om han ville kontrollera oss – trots att restaurangen var helt lugn och vi bara hade suttit där lite över en timme. Det kändes väldigt obehagligt, nästan som att han försökte få oss att gå.\n\nDet värsta var att innan vi lämnade restaurangen gick vi, som är kvinnor, till toaletten – och efter en stund gick han in i toaletten också. Det var extremt opassande, oartigt och helt oacceptabelt beteende.\n\nVi kommer aldrig att komma tillbaka hit.",
+      "date": "2 weeks ago",
+      "helpful": 1
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21WTFJscEpaRk5NUzFsaGJsRjJRWGwwYjBWQk5WRRAB",
+      "author": "Raphael Steigmeier",
+      "rating": 5,
+      "text": "Probably one of the best restaurants if you want to enjoy traditional swedish dishes in a classy restaurant. We really enjoyed our visit.",
+      "date": "2 weeks ago",
+      "helpful": 27
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT205eFkyUkVjVlpKUVhGM1R6TlBWR3hWWVY5RGRVRRAB",
+      "author": "Elis Nemes",
+      "rating": 5,
+      "text": "One of the best places for business lunch or cosy dinner with friends",
+      "date": "2 weeks ago",
+      "helpful": 1
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tkUldGWjRkVUZNZEV0dGIxSkhTWE5MYmtsRFpYYxAB",
+      "author": "Patrik Holm Thisner",
+      "rating": 4,
+      "text": "synnerligen trevlig personal och riktigt god mat. Lite högljutt när det är mycket gäster. Men det uppvägs av den härliga atmosfären.",
+      "date": "3 weeks ago",
+      "helpful": 3
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tobU1HZEZMVE5GWDJvemJERjFZMnBOVEU1Q2FFRRAB",
+      "author": "BigJT Q",
+      "rating": 4,
+      "text": "Took just a beer.\nThe food looks good however, didn't try it",
+      "date": "3 weeks ago",
+      "helpful": 157
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2poWE5qSTNWVkZHYkV4VWJFazFNbk5TUTNkWVRWRRAB",
+      "author": "Ulrich Thorsen",
+      "rating": 5,
+      "text": "Fantastisk oplevelse",
+      "date": "3 weeks ago",
+      "helpful": 6
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tseFpUWlVXRWszVjFWcFVYcGljVmt3ZG14SE1VRRAB",
+      "author": "Sebastian",
+      "rating": 4,
+      "text": "Jag besökte Restaurang Prinsen på Mäster Samuelsgatan och beställde deras klassiska köttbullar med potatismos. Tallriken var generös och vällagad – saftiga köttbullar med fin stekyta, krämigt mos och den obligatoriska lingonen och pressgurkan vid sidan. Smakerna satt som de skulle, tydligt hantverk bakom varje komponent.\n\nAtmosfären var precis vad man förväntar sig av Prinsen – livlig men ändå ombonad, med en känsla av anrik Stockholmskrog. Servicen var uppmärksam utan att kännas påträngande, och hela upplevelsen bar på en balans mellan tradition och kvalitet.\n\nSammanfattningsvis: ett besök som bekräftar varför Prinsen är en institution när det gäller svensk husmanskost. Köttbullarna lever upp till sitt rykte och är värda att beställa om man vill ha en trygg klassiker i elegant miljö.",
+      "date": "3 weeks ago",
+      "helpful": 126
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSURVMnU2UFN3EAE",
+      "author": "Jon Edäng",
+      "rating": 5,
+      "text": "Prinsen är en favorit i Stockholm, alltid välkomnande och bra service, mat och dryck i bästa nivå!",
+      "date": "Edited 4 weeks ago",
+      "helpful": 58
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2psWlNUTjNkRzF4YmtsdlNqSmpVVXhDYTJWdlVGRRAB",
+      "author": "Andreas Möller",
+      "rating": 4,
+      "text": "Prinsen är en av de mest anrika restaurangerna vi har i Stockholm och är det ställe som förkroppsligar klassisk svensk husmanskost på ett otroligt fint sätt. Maten här är absolut högre prissatt än många andra krogar i stadskärnan, men miljön, kvaliteten och framförallt servicen är något annat. Du får vad du betalar för helt enkelt.\n\nJag gick nyligen Prinsen med några kunder och hade en riktigt trevlig lunch. Där reagerade jag däremot på att utbudet av champagne var rätt uppdelat - det fanns ett antal N.V-viner för ~2000kr, därefter var nästa steg upp en 2012 Dom Perignon för ~5000kr. I det läget hade jag uppskattat ett något mer utbyggt utbud av viner i 3-4000kr-klassen. Nu gick vi på en N.V. Ruinart BdB för 2900kr som vi var mycket nöjda med.",
+      "date": "a month ago",
+      "helpful": 47
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25OQ2MxZFJPR295WDFOV2FIVmZVVTE2TkVseVgxRRAB",
+      "author": "Kalle 1",
+      "rating": 2,
+      "text": "Små portioner, ta med guld kortet när ni ska äta och dricka. Inte värt ett besök.",
+      "date": "a month ago",
+      "helpful": 18
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2s1R1JraDBkRGhKTkZSTFkyWkxXbFZzY1RKc2MyYxAB",
+      "author": "David Tovell",
+      "rating": 2,
+      "text": "The only reason this isn't a 1 star review is because they didn't charge us in the end.\n\nWe ordered two mains and a starter. After about 25mins somebody came over and apologised and said our food would be out in 10mins. 15 minutes later our mains arrived. When I asked about the starter there was a lot of confusion and they were instant that we had eaten it and that I was pulling some kind of joke on them. Once they believed us I told them to leave it, it was already getting late.\n\nUnfortunately my main was terrible when it arrived. Cooking of the duck I had was rushed. Rubbery fat and chewy metallic tasting meat, not pleasant at all. The meatballs were ok but not the hype that I had read online.\n\nWe wereoffer a free desert for our trouble but declined as It was now very late and we didn't want to wait another 30mins for it. In the end they said we didn't have to pay, which was good that they recognised their mistake but the whole experience was still awful and I had to leave pretty hungry.\n\nIt feels like the whole place is understaffed, the quality has suffered for thia. Given how much they charge for a plate it's really not worth it.",
+      "date": "a month ago",
+      "helpful": 4
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tGQ01HMXVWakpIYWxSdU9YVnNTSEk0ZFZwQlQzYxAB",
+      "author": "Nassim Zahaf",
+      "rating": 1,
+      "text": "Bueno, qué decir de este restaurante… Si lo que buscaba era pagar precios de lujo por vivir una experiencia culinaria digna de un comedor escolar pero con peor servicio, ¡acerté de pleno! 👏\n\nLa carta parecía escrita para un premio Michelin, pero cuando llegó el plato, tuve que mirar dos veces para comprobar que no era una broma de cámara oculta. Por cierto, enhorabuena al chef: conseguir que algo insípido sepa además caro no está al alcance de cualquiera.\n\nEl servicio… una obra maestra de indiferencia. Esa habilidad de traer los platos con desgana, como si te estuvieran haciendo un favor, debería estar patentada. Y las sonrisas, escasas, pero bueno, tampoco quería abusar de su generosidad.\n\nEn resumen: un lugar perfecto para quienes quieran pagar mucho, comer poco y salir enfadados, pero con clase. Sin duda, una experiencia inolvidable… porque nunca volveré.",
+      "date": "a month ago",
+      "helpful": 5
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xrM2JUQkRjREp2VVdkd1VrWlNTMWxRU0U5T1FXYxAB",
+      "author": "J L Fabra",
+      "rating": 2,
+      "text": "No saben cocina, mezclan sabores sin sentido. Además es carísimo, no tienen ni idea.",
+      "date": "a month ago",
+      "helpful": 9
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2t4dU56WnBiV0pNV1dFd2IxVmxZalpLZG10UU1GRRAB",
+      "author": "Loredana Iorgu",
+      "rating": 5,
+      "text": "The food was delicious, especially the Swedish meatballs, which were full of flavor and perfectly cooked. However, the restaurant itself is quite small and the tables are rather close to each other, so it can feel a bit cramped. Overall, a good place to enjoy tasty food, but not the most comfortable spot if you’re looking for a relaxed dining experience.",
+      "date": "a month ago",
+      "helpful": 35
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnTUNBcFpYSlZREAE",
+      "author": "Thomas Shen",
+      "rating": 1,
+      "text": "Ridiculously overrated and terrible services",
+      "date": "Edited a month ago",
+      "helpful": 2
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21wbGVuVnFSelpEYWtGVWNuZHNkbGRTTURSa1lrRRAB",
+      "author": "Eric Brooke",
+      "rating": 5,
+      "text": "High quality food both the duck and meatballs were delicious, enjoyed the fruit and the respective side dish’s. The pavlova was exquisite balance of flavours and not overly sweet\n\nOur server “Hampus” was joy",
+      "date": "a month ago",
+      "helpful": 82
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tVNWNVcDJNbmRHTkMxb2VXZGtaVWhXVG1sQ05GRRAB",
+      "author": "Geoff Wilson",
+      "rating": 5,
+      "text": "Excellent food served by very attentive and friendly staff. Will definitely try to book next time in Stockholm.",
+      "date": "a month ago",
+      "helpful": 49
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pGMllrUTVZa1ZDWDJsamRuazFVMXBwVUV0emVuYxAB",
+      "author": "Carl-Valdemar Frisk",
+      "rating": 5,
+      "text": "Maten:\nRiktigt god mat, alla rätterna var goda. Blev otroligt överraskad av förrätten. Den var faktiskt suverän.\n\nAtmosfären/Service:\nSnabb och bra service. Personalen var trevlig och hjälpsam. Det var en relativt lugn och trevlig stämning. Rekommenderar starkt att komma hit och prova gärna deras sparris.\n\nHöjdpunkter:\n-God mat\n-Bra stämning\n-Trevlig personal",
+      "date": "a month ago",
+      "helpful": 101
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tSbFoyMVhkek5sUkU5cVV5MUJTRVF6TFROck5tYxAB",
+      "author": "Rochele Ann Rulloda",
+      "rating": 5,
+      "text": "Great dinner. Love the vibe and the staff were all friendly. The food is great.",
+      "date": "a month ago",
+      "helpful": 360
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2taTWRWazFTV2hLVkRSblpqbE1kWFl5Tm13ek5FRRAB",
+      "author": "K B",
+      "rating": 5,
+      "text": "Wirklich schönes Ambiente. Wie in einer anderen Zeit. Sehr aufmerksames Personal und leckeres authentisches Essen. Die Karte ist nicht besonders groß aber es hat uns gut geschmeckt.",
+      "date": "a month ago",
+      "helpful": 22
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21WeE5IbHNPSFo2VkZGRU1uTldaRXd6VkVGNFQxRRAB",
+      "author": "Loris Lysiotis",
+      "rating": 5,
+      "text": "Delicious meatballs and great service!",
+      "date": "a month ago",
+      "helpful": 103
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21sYVMyZFViVFJzWjNkU2FVZDRaVmRFVERSSVEwRRAB",
+      "author": "Susan X",
+      "rating": 5,
+      "text": "Lovely restaurant in central Stockholm with the friendliest staff. They have a great lunch menu option with a starter and main until 4:30pm or you have a great selection on the a la carte menu. The standout was the toast skagen which was absolutely gorgeous! Would highly recommend.",
+      "date": "a month ago",
+      "helpful": 309
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25KRmMxQnRTbEJDVTJKVWNUWTFPR3czT0VaMUxXYxAB",
+      "author": "Seda A",
+      "rating": 5,
+      "text": "Attentive and fast service, delicious food. Thanks for the dinner.",
+      "date": "a month ago",
+      "helpful": 9
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2toWWR6ZHNOa3hvUW1oQlZETklkVVJCTnpnMGIxRRAB",
+      "author": "J.F. Sebastian",
+      "rating": 5,
+      "text": "Prinsen is Swedish old-school at its absolute best. If you’re in the mood for classics like perfectly done meatballs or a proper toast Skagen, this is the place to go. It feels like stepping back 50 years, but in all the right ways - timeless atmosphere, a sense of tradition, and an elegance that’s rare today. Unlike many places nearby, the staff here are genuinely warm and attentive, which makes the whole experience even better. If you want old-school and super good, Prinsen delivers.",
+      "date": "a month ago",
+      "helpful": 189
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pkV04wOURSMjk0WkVSSk5IbzVWME42Ym1aTlNVRRAB",
+      "author": "Anvay Borwankar",
+      "rating": 5,
+      "text": "Great steak dinner here. Specially good is their bread and butter which is served artistically at the start.\n\nSteak was good. Was soft and not chewy.\n\nService and staff was excellent.\n\nWould like to come back here again.",
+      "date": "a month ago",
+      "helpful": 272
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21oQlUwUm1OblowZUVsNlRFWmlTbEpKZUZkQmVYYxAB",
+      "author": "magic_tbone",
+      "rating": 1,
+      "text": "God mat og hyggelig stemning i restauranten, men dessverre ble opplevelsen ødelagt av en svært dårlig ankomst. Hovmesteren virket uinteressert og lite imøtekommende, noe som satte tonen for kvelden. Vi hadde gledet oss til toppviner, men det ble aldri helt som planlagt. Til slutt valgte vi å dra videre for å fortsette kvelden et annet sted. Med en mer engasjert mottakelse og bedre oppfølging kunne dette blitt en flott opplevelse.",
+      "date": "a month ago",
+      "helpful": 12
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21ScGQzaEJNVEpOTjA5aVdIcDZNMnhKZUhsVVFuYxAB",
+      "author": "Sue C",
+      "rating": 4,
+      "text": "Gorgeous traditional restaurant. It was extremely busy (midweek). Tables very close together and the atmosphere was bustling and efficient but certainly not intimate and romantic. The food was tasty and beautifully presented. We would go again.",
+      "date": "a month ago",
+      "helpful": 12
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21GRlNXUjZjWEpsUVRCSFJVdzFhWGhKZWtOdWQyYxAB",
+      "author": "Ralf Schoenbrunner",
+      "rating": 4,
+      "text": "Good traditional food. Service was rushed",
+      "date": "a month ago",
+      "helpful": 133
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT205aGRqUkVaSGRtTFdkVU9YZFNibVpLTUZvM1EwRRAB",
+      "author": "I am Q",
+      "rating": 5,
+      "text": "Restaurang Prinsen is an excellent place to try some of the most famous dishes from Swedish cuisine. The interior is warm, elegant and slightly dimly lit. The walls are like an art exhibition, which significantly increases the coziness factor. My Råbiff of beef fillet was perfectly and tastefully cooked - it melted easily in my mouth. For the main course I had chosen Steak Frites, which was equally flavorful and delicious, which was served with fried potatoes, a small tomato salad and bearnaise sauce. If I had to criticize anything, it would be the attentiveness of the staff. At first it felt as if we were invisible, but that feeling gradually disappeared as the delicious flavors emerged.",
+      "date": "a month ago",
+      "helpful": 1636
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25JNWVVeHNNRUY2YlRSR2VuUk1aRTVYVUd4UmEyYxAB",
+      "author": "Elke Weis",
+      "rating": 5,
+      "text": "Wir besuchen das Prinsen jedes Jahr, wenn wir in Stockholm sind. Es ist ein Traditionshaus mit schönem alten Ambiente. Etwas Abzug gibt es, weil die Tische leider eng an eng \"gestopft\" werden und man direkt neben den Nachbarn sitzt. Wir hatten Glück und konnte etwas erhöht am Fenster sitzen. Die Köttbullar sind Jahr für Jahr ein Genuss. Der Service ist sehr zuvorkommend und schnell - hat für alles ein Auge. wir kommen sicher wieder!",
+      "date": "a month ago",
+      "helpful": 17
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT204d1ZqSjBTRWh5TlhGMVkxOVljbXhDTFVaQ1UzYxAB",
+      "author": "Diane Hoefer",
+      "rating": 5,
+      "text": "We've been there twice, and both time the food has been outstanding.  Night one we ate Arctic char and Swedish meatballs, with the pavlova for dessert.  The second night we had the duck breast and Steak frites, with a chocolate and hazelnut dessert.",
+      "date": "a month ago",
+      "helpful": 42
+    }
+  ],
+  "scrapedAt": "2025-10-29T19:37:00.576Z",
+  "source": "google_maps_scraper"
+}

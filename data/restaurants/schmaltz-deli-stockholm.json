@@ -1,0 +1,392 @@
+{
+  "restaurant": {
+    "id": "ChIJ-7WWeqmdX0YRAMLw4_FRDCM",
+    "name": "Schmaltz Bar & Delicatessen",
+    "rating": 4.5,
+    "totalReviews": 339,
+    "address": "Nybrogatan 19, 114 39 Stockholm",
+    "category": "Restaurant",
+    "coordinates": {
+      "latitude": 59.3351477,
+      "longitude": 18.0773924
+    }
+  },
+  "ai": {
+    "summary": "Schmaltz Bar & Delicatessen keeps getting praised for fish dishes, steak in recent reviews. Expect flavor‑forward dishes, warm, attentive staff, and a relaxed, stylish setting. Room feel: cozy, intimate room · bustling energy. Worth noting: prices that can feel high. Occasional feedback calls out food arrived cold and smaller portions than expected. Great when coffee quality matters as much as brunch.",
+    "positiveKeywords": [
+      "cozy, stylish atmosphere",
+      "great food",
+      "warm, attentive service",
+      "standout signature dishes",
+      "excellent coffee & pastries"
+    ],
+    "negativeKeywords": [
+      "can feel pricey",
+      "some inconsistency in dishes"
+    ],
+    "negativeDetails": [
+      "food arrived cold",
+      "smaller portions than expected",
+      "service can feel unfriendly"
+    ],
+    "keyLines": [
+      "The food was absolutely delicious – the flavors were spot on!",
+      "The place is small but cozy, with a warm atmosphere, and the service was attentive and friendly.",
+      "Overall a decent experience in terms of food quality, the vibes and service were really good.",
+      "A bit expensive for the quite small portions of food- but excellent tasty cocktails and food",
+      "The food and service were exemplary and unpretentious.",
+      "Asked the waiter what he would pick out of 3 options, he didn’t hesitate and he was correct.",
+      "Excellent food and cozy ambiance 👌🏻 good service 👍🏼 Overall, a place worth to try 🤗",
+      "Quick service, cool vibe, delicious food."
+    ],
+    "avgRatingFromReviews": 4.558139534883721
+  },
+  "reviews": [
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25oclkxWlZOVk5HYzJ0Q2FtRnJjMGRIZVhobVZWRRAB",
+      "author": "Monika Graj",
+      "rating": 4,
+      "text": "The food was absolutely delicious – the flavors were spot on! On the downside, the service felt a bit cold and impersonal. The waiter handled the salami that felt of the playe with his hand, we didn’t get a small dish for the finished olives, and nobody checked in to ask how we liked the food or offered any recommendations.",
+      "date": "a month ago",
+      "helpful": 157
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21SME5FSnJSbTFDYjFaT2JFWmlNVXR5YTIwMGFHYxAB",
+      "author": "Matilde Ferri",
+      "rating": 5,
+      "text": "The food was very good. We ordered the Reuben sandwich and really enjoyed the pastrami, which was flavorful and well-prepared. The place is small but cozy, with a warm atmosphere, and the service was attentive and friendly. I would recommend booking in advance, as the restaurant was full and we only had our table inside for 50 minutes.",
+      "date": "2 months ago",
+      "helpful": 20
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VMLVlwTmJucXBXai1BRRAB",
+      "author": "H G",
+      "rating": 4,
+      "text": "Overall a decent experience in terms of food quality, the vibes and service were really good. We had a reubin, chicken soup and fish cakes, all pretty good but what you would typically expect from a diner or lunch spot. A place you can’t go wrong but also won’t blow your tastebuds away either.",
+      "date": "5 months ago",
+      "helpful": 219
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pGWVQwUnBhVzVVV2xGblVXOW1TbEJOUjI5WU0yYxAB",
+      "author": "Hans Lind",
+      "rating": 5,
+      "text": "Well this was nice. Brilliant service. Good good. A bit expensive for the quite small portions of food- but excellent tasty cocktails and food",
+      "date": "2 months ago",
+      "helpful": 652
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25OVVMxQjBZV1ZOV1ROcWJHMVFOVEJyZDE5SlQzYxAB",
+      "author": "Jonah Lindroos Nowell",
+      "rating": 5,
+      "text": "We had the duck confit and the kugel. The food and service were exemplary and unpretentious. Even though it was a busy Saturday evening we were promptly seated. The waiter gave us good pairing suggestions for the food. The atmosphere on Saturday night was (as expected) quite lively as the bar was completely full with guests out for a drink. If you want a quiet dinner maybe choose an early slot on the weekend or come on a quieter day.",
+      "date": "3 weeks ago",
+      "helpful": 10
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pVelVWVTBSVVUwVDJSdFZtUmtWa2h0Y0VWM2NGRRAB",
+      "author": "Bennet Simonton",
+      "rating": 5,
+      "text": "Yes. Everything on point. Asked the waiter what he would pick out of 3 options, he didn’t hesitate and he was correct. I would highly suggest for any occasion. Lunch, a dinner before going out for a some drink, a late night dinner after some drinks. It’s amazing food, with a classy and upbeat vibe. Steak house service with low key rap music and dank food that is rustic and charming yet elevated. Ten out of ten.  Note… also an @topjaw referral.",
+      "date": "a week ago",
+      "helpful": 63
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25aUk1VTmpOV3BIUjJReWRHVjBaV1ptVjNrM1ZuYxAB",
+      "author": "Jen",
+      "rating": 5,
+      "text": "Excellent food and cozy ambiance 👌🏻 good service 👍🏼 Overall, a place worth to try 🤗",
+      "date": "a month ago",
+      "helpful": 18
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2kxamVuSlZRbmRpYVhoUlFVNVFXVmhUYlZKNFRrRRAB",
+      "author": "Jemima Chamberlain-Adams",
+      "rating": 5,
+      "text": "Went for a solo dinner on a work trip - perfect for dining alone. Quick service, cool vibe, delicious food. Wish I could go back again to try more on the menu!",
+      "date": "a month ago",
+      "helpful": 2
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2sxdGJsRkdla0ZOU1RWcFZtMWxTM3B1UTJWdmQyYxAB",
+      "author": "Nora Lyngved Hauge",
+      "rating": 5,
+      "text": "Very cosy and warm little venue with great service and a lot of tempting dishes - can highly recommend the anchovies with bread and the gherkins. Great flavors and charming, sophisticated interior - will come back!",
+      "date": "a day ago",
+      "helpful": 78
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25OWGVuSlpNMGN4ZG1GWlZHOU5TakZsV2t4bVYyYxAB",
+      "author": "Samuel NU (TRIMMER)",
+      "rating": 4,
+      "text": "Mitt första möte med en reuben. Denna fick mig bara vilja äta fler. Grymt go macka med balanserade smaker.\nRekommenderas!",
+      "date": "4 days ago",
+      "helpful": 111
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xjM1lVMVRTVGd3UlVSVllXMDFTMmN5WjFadE1IYxAB",
+      "author": "Yasin Mumcuoglu",
+      "rating": 5,
+      "text": "Definitely worth a visit",
+      "date": "4 days ago",
+      "helpful": 28
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pVelVWVTBSVVUwVDJSdFZtUmtWa2h0Y0VWM2NGRRAB",
+      "author": "Bennet Simonton",
+      "rating": 5,
+      "text": "Yes. Everything on point. Asked the waiter what he would pick out of 3 options, he didn’t hesitate and he was correct. I would highly suggest for any occasion. Lunch, a dinner before going out for a some drink, a late night dinner after some drinks. It’s amazing food, with a classy and upbeat vibe. Steak house service with low key rap music and dank food that is rustic and charming yet elevated. Ten out of ten.  Note… also an @topjaw referral.",
+      "date": "a week ago",
+      "helpful": 63
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25OVVMxQjBZV1ZOV1ROcWJHMVFOVEJyZDE5SlQzYxAB",
+      "author": "Jonah Lindroos Nowell",
+      "rating": 5,
+      "text": "We had the duck confit and the kugel. The food and service were exemplary and unpretentious. Even though it was a busy Saturday evening we were promptly seated. The waiter gave us good pairing suggestions for the food. The atmosphere on Saturday night was (as expected) quite lively as the bar was completely full with guests out for a drink. If you want a quiet dinner maybe choose an early slot on the weekend or come on a quieter day.",
+      "date": "3 weeks ago",
+      "helpful": 10
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tObE16Vm5PVjg1TWs1UVNtRXRiMWw0TUdaVFJVRRAB",
+      "author": "Joel",
+      "rating": 4,
+      "text": "Skön atmosfär. God mat. Tunna ölglas är alltid ett plus.",
+      "date": "3 weeks ago",
+      "helpful": 26
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2w5MVMyWlRWWEJuYVV3eGVGZE9TSFJOY1hWQ1JHYxAB",
+      "author": "Alex Yang",
+      "rating": 5,
+      "text": "Lovely space for a solo drink or friend catch up. The outdoor sitting space has heating and blankets",
+      "date": "4 weeks ago",
+      "helpful": 20
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25OcFRsSnlUVGxwZUZVd2RWcGxTVzR3TUhBeFZFRRAB",
+      "author": "Mats Nilsson",
+      "rating": 2,
+      "text": "Went there for fika. Service felt arrogant and the coffee was tasteless. Good Ostkaka and nice environment.",
+      "date": "a month ago",
+      "helpful": 4
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2kxamVuSlZRbmRpYVhoUlFVNVFXVmhUYlZKNFRrRRAB",
+      "author": "Jemima Chamberlain-Adams",
+      "rating": 5,
+      "text": "Went for a solo dinner on a work trip - perfect for dining alone. Quick service, cool vibe, delicious food. Wish I could go back again to try more on the menu!",
+      "date": "a month ago",
+      "helpful": 2
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25aUk1VTmpOV3BIUjJReWRHVjBaV1ptVjNrM1ZuYxAB",
+      "author": "Jen",
+      "rating": 5,
+      "text": "Excellent food and cozy ambiance 👌🏻 good service 👍🏼 Overall, a place worth to try 🤗",
+      "date": "a month ago",
+      "helpful": 18
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT210dk9YVlRUMUZxYkU1T1QzWlJXRTh5YlV0dE9FRRAB",
+      "author": "K B",
+      "rating": 5,
+      "text": "Wir waren zur Mittagszeit da und haben wundervolles Krabbenbrot gegessen. Man kann toll draußen in der Fußgängerzone sitzen und die Leute beobachten oder bei schlechtem Wetter in der Saluhallen.",
+      "date": "a month ago",
+      "helpful": 22
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT210c1YydFhYMlpGVEcxNVRWOWFSRFU1TWpZd05IYxAB",
+      "author": "Mxrtin X",
+      "rating": 5,
+      "text": "Riktigt bra ställe med härlig personal som tar sig tid att umgås med kunderna. Bästa Reuben jag ätit i Sverige och väldigt goda drinkar och vin.\n\nHärligt atmosfär både inomhus och utomhus. Kommer garanterat komma tillbaka när min Reuben-tarm börjar vibrera igen.",
+      "date": "a month ago",
+      "helpful": 168
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25oclkxWlZOVk5HYzJ0Q2FtRnJjMGRIZVhobVZWRRAB",
+      "author": "Monika Graj",
+      "rating": 4,
+      "text": "The food was absolutely delicious – the flavors were spot on! On the downside, the service felt a bit cold and impersonal. The waiter handled the salami that felt of the playe with his hand, we didn’t get a small dish for the finished olives, and nobody checked in to ask how we liked the food or offered any recommendations.",
+      "date": "a month ago",
+      "helpful": 157
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT200eFNtdGZaek5xZG5OUVZ6TkdUSFJLZGt0b2VuYxAB",
+      "author": "Dieter Loraine",
+      "rating": 5,
+      "text": "We really enjoyed this spot! The food was outstanding. The atmosphere is lively without being overwhelming, and the staff are friendly and welcoming. A real gem in Stockholm!",
+      "date": "2 months ago",
+      "helpful": 20
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21SME5FSnJSbTFDYjFaT2JFWmlNVXR5YTIwMGFHYxAB",
+      "author": "Matilde Ferri",
+      "rating": 5,
+      "text": "The food was very good. We ordered the Reuben sandwich and really enjoyed the pastrami, which was flavorful and well-prepared. The place is small but cozy, with a warm atmosphere, and the service was attentive and friendly. I would recommend booking in advance, as the restaurant was full and we only had our table inside for 50 minutes.",
+      "date": "2 months ago",
+      "helpful": 20
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2s1ZlNtVlRiMnhQZGxSSk56UnhjSFF5U0dodmRtYxAB",
+      "author": "Clara Björk",
+      "rating": 5,
+      "text": "Fantastisk upplevelse i centrala Stockholm. Bra vin! Ser gärna ett ytterligare vegetariskt alternativ framöver.",
+      "date": "2 months ago",
+      "helpful": 46
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2w4MGF6RkRkWG90ZWtGbU5XTnRRbWhvZUVGb1lYYxAB",
+      "author": "David Winer",
+      "rating": 5,
+      "text": "Small place, very well done food and pleasant staff. Nice job all around",
+      "date": "2 months ago",
+      "helpful": 74
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xaaWFHeFFPRFJQYlhWemNYZDNkR05tWDJkQlNtYxAB",
+      "author": "J C",
+      "rating": 5,
+      "text": "Sensational service and amazing simple food. In a lovely little restaurant, what more could you want?",
+      "date": "2 months ago",
+      "helpful": 30
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pGWVQwUnBhVzVVV2xGblVXOW1TbEJOUjI5WU0yYxAB",
+      "author": "Hans Lind",
+      "rating": 5,
+      "text": "Well this was nice. Brilliant service. Good good. A bit expensive for the quite small portions of food- but excellent tasty cocktails and food",
+      "date": "2 months ago",
+      "helpful": 652
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xGbU5uWjVSM1Z1Umw5Q1VVSXRRMW8yUmxoc2JuYxAB",
+      "author": "Andreas Bergman",
+      "rating": 3,
+      "text": "Mer hippt och dyrt än prisvärt.",
+      "date": "2 months ago",
+      "helpful": 20
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21oMmJHWnRPRTVtYjFOTFkyWmtWSGRSZDJoV1gyYxAB",
+      "author": "İlayda Kiremitci",
+      "rating": 3,
+      "text": "Menüdeki comboyu seçtik; half reuben sandwich, half chicken soup. Lezzeti hakkında çok olumlu yorumlar vardı fakat benim damak zevkime uygun değildi sanırım ben lezzetlerini beğenemedim. Ayrıca baya da bir sıra bekledik. Rezervasyon yoktu.",
+      "date": "3 months ago",
+      "helpful": 50
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pWM1VuWkJibFpQU0RKUlZUVkdOVkYwVVZWcVVGRRAB",
+      "author": "Frans Ekman",
+      "rating": 5,
+      "text": "Bästa saltgurkan!",
+      "date": "3 months ago",
+      "helpful": 6
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xkSVJVSlZNVEZFY1ZCbGFHVnRlV2t5TTI4NFRtYxAB",
+      "author": "Magnus Hedlund",
+      "rating": 4,
+      "text": "Great service, very friendly staff that knows what it means to work in a restaurant.\n\nHad the reuben sandwhich. Was good, not the best I’ve ever had. But I liked it. Can highly recommend",
+      "date": "3 months ago",
+      "helpful": 129
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21SQlIxcDVaMUpXUW5wTmFXcGZWbWxPVWtodWRWRRAB",
+      "author": "Robert Eklund",
+      "rating": 3,
+      "text": "Åt en fin och god lunch i form av en reuben. Vacker lokal och fina bestick samt kylda tunna glas och trevlig uteservering. Mackan var god men valet av hårt surdegsbröd gör ont i munnen och kräver mer vätska. Pris för mackan var ca 230 kr vilket är ok, men då måste man klå saluhallarna. Vi beställde även makrill som serverades lite väl spartanskt. Ölen serverades i 33cl vilket också är ett udda val, särskilt med tanke på prislappen. Det är god mat, men inramningen och priset gör att man förväntar sig lite mer än vad som erbjuds, så därav 3:an. Det blir lite kuliss av det hela, men det är ett vackert ställe att sitta på om man bara vill ha nåt enkelt och inte är lika snål som jag!",
+      "date": "3 months ago",
+      "helpful": 35
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25GWVUwNUVVVGg2TjJsUVp6aFBjMFZUVGt3eU4xRRAB",
+      "author": "Lynda",
+      "rating": 5,
+      "text": "Excellent Rueben sandwich and Polish cheesecake. Cute casual place for lunch",
+      "date": "3 months ago",
+      "helpful": 25
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21zMGVHOTNSbnBQYkRaamJIZEpNRE5SZEhkSWVGRRAB",
+      "author": "Halvor Lukerstuen",
+      "rating": 4,
+      "text": "Stopped by Schmaltz Bar & Delicatessen after work, and it was just right for an early snack and drink. Located at Nybrogatan 19 in Östermalm, they offer lovely outdoor tables right on the sunny pedestrian street—perfect for people-watching and unwinding.\n\nWe ate cheese and charcuterie boards paired with wine and a drink, and the flavors met expectation.\n\nService was a mixed bag. Our first server was almost rude—disinterested and without much guidance—but at least efficient. Midway through, another staff member stepped in and was much friendlier, which improved the experience.",
+      "date": "3 months ago",
+      "helpful": 8
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tJMldVSkVSbkpCT0dGblFtZHdPRVp2T0RrdFJsRRAB",
+      "author": "Jull Stefanska",
+      "rating": 3,
+      "text": "Stället är okej. Rubenmackan kunde ha haft mer kött och ost. Ostkakan var bränd på toppen, när jag påpekade det sa det att det ska vara så😂.",
+      "date": "4 months ago",
+      "helpful": 1
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25KcWNscGlTR0pMYmxWTloxcHlUMlJyV1Y5amFXYxAB",
+      "author": "Mariano Trinidad",
+      "rating": 5,
+      "text": "👍🏽👍🏽👍🏽",
+      "date": "4 months ago",
+      "helpful": 318
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VMLVlwTmJucXBXai1BRRAB",
+      "author": "H G",
+      "rating": 4,
+      "text": "Overall a decent experience in terms of food quality, the vibes and service were really good. We had a reubin, chicken soup and fish cakes, all pretty good but what you would typically expect from a diner or lunch spot. A place you can’t go wrong but also won’t blow your tastebuds away either.",
+      "date": "5 months ago",
+      "helpful": 219
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VQTHB2Skt0OEl1blhREAE",
+      "author": "K B",
+      "rating": 5,
+      "text": "I have never enjoyed a restaurant this much. Food was excellent",
+      "date": "5 months ago",
+      "helpful": 203
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VOckkyZXJGZ00zdmpRRRAB",
+      "author": "Antonio Castro",
+      "rating": 5,
+      "text": "👈🏻❤️👉🏻",
+      "date": "5 months ago",
+      "helpful": 53
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VPSzd4cjNJaU5yRUN3EAE",
+      "author": "Mozes Janse",
+      "rating": 5,
+      "text": "Just great. Great service, really delicious food, had the Reuben and chicken soup. Very very pleasant and highly recommend location",
+      "date": "5 months ago",
+      "helpful": 22
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnTUNZOEpfSVJBEAE",
+      "author": "Inga Nilsson",
+      "rating": 5,
+      "text": "Toppenbra ställe dit vi gärna återkommer! Vi känner oss väl omhändertagna; servicen är både omtänksam och effektiv. Allt är så omsorgsfullt genomtänkt och trivsamt på Schmaltz: inredningen, besticken, glasen, musiken och förstås: maten! Vi äter goda combon Reuben sandwich & kycklingsoppa, och pajen med oxsvans & grönsallad! Stället passar lika bra för lunch som för middag. Eller att bara ta en kaffe i baren, eller en öl på uteserveringen. Idag avslutade vi med olika téer och utsökta hallongrottor!",
+      "date": "5 months ago",
+      "helpful": 4
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTUNveUlmNzl3RRAB",
+      "author": "Malgorzata Guggenheim",
+      "rating": 5,
+      "text": "Utsökt mat, råvaror och service; extra stjärna för att man dukar upp även med en liten gaffel till desserten (ganska sällsynt tyvärr).",
+      "date": "6 months ago",
+      "helpful": 10
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnTUNJakpHZ1RBEAE",
+      "author": "Brandy",
+      "rating": 5,
+      "text": "Ruben was great, good portion.",
+      "date": "6 months ago",
+      "helpful": 66
+    }
+  ],
+  "scrapedAt": "2025-10-29T19:38:37.181Z",
+  "source": "google_maps_scraper"
+}

@@ -1,0 +1,375 @@
+{
+  "restaurant": {
+    "id": "ChIJUSvGB2KdX0YRQ8sR3lvwQD8",
+    "name": "Spesso",
+    "rating": 4.2,
+    "totalReviews": 542,
+    "address": "Malmskillnadsgatan 38B, 111 57 Stockholm",
+    "category": "Restaurant",
+    "coordinates": {
+      "latitude": 59.3334177,
+      "longitude": 18.0664522
+    }
+  },
+  "ai": {
+    "summary": "Spesso keeps getting praised for chanterelle toast, risotto, steak in recent reviews. Expect flavor‑forward dishes, warm, attentive staff, and a relaxed, stylish setting. Room feel: rooftop views · design‑forward interior · classic, historic feel. If there’s a rub: prices that can feel high. Some diners note doneness issues on some dishes and service can feel unfriendly. Gather a few friends and lean into the house favorites.",
+    "positiveKeywords": [
+      "warm, attentive service",
+      "great food",
+      "cozy, stylish atmosphere",
+      "standout signature dishes"
+    ],
+    "negativeKeywords": [
+      "some inconsistency in dishes",
+      "can feel pricey"
+    ],
+    "negativeDetails": [
+      "doneness issues on some dishes",
+      "service can feel unfriendly",
+      "sauces can feel heavy"
+    ],
+    "keyLines": [
+      "Service was good and the food did not disappoint that evening.",
+      "Excellent service, creative cocktails, fabulous wine list, even better views (landscape + people), and delicious food.",
+      "The place itself is absolutely beautiful stunning rooftop, amazing view over Stockholm, and a very elegant atmosphere.",
+      "Amazing delicious food and a great roof top place in Stockholm.",
+      "A very international restaurant located on a rooftop.",
+      "This is a must-stop in Sweden, it’s got the coolest vibe and the staff is so kind.",
+      "The service was wonderful and the beverages ordered were spectacular!",
+      "It is located on the 12th floor with a very nice view."
+    ],
+    "avgRatingFromReviews": 3.926829268292683
+  },
+  "reviews": [
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUNucll5NnpBRRAB",
+      "author": "Sven Rajala",
+      "rating": 5,
+      "text": "Had dinner with a group of 13. Service was good and the food did not disappoint that evening. All the dishes were freshly prepared and served. It was a great selection of dishes to try. There is a lounge bar area as well that has great views of Stockholm.\n\nThe only issue I had was finding the place. Google maps had me close, but I had to pay particular attention to the address and then find the door to get in. Then you need to take an elevator up to the top floor.",
+      "date": "a year ago",
+      "helpful": 208
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25sMUxXTTBTbWxQU1V0TGNuQk5Va1pZTTNNeFdHYxAB",
+      "author": "Micha Rains",
+      "rating": 5,
+      "text": "Excellent service, creative cocktails, fabulous wine list, even better views (landscape + people), and delicious food. Loved our evening even more due to Emma.",
+      "date": "4 months ago",
+      "helpful": 168
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xKNVRrcHFiQzAxYkhKb2EwMUdWbDlSYTFJM1VGRRAB",
+      "author": "J S",
+      "rating": 1,
+      "text": "The place itself is absolutely beautiful stunning rooftop, amazing view over Stockholm, and a very elegant atmosphere. The service is kind and professional as well.\nUnfortunately, the food is a huge disappointment. The restaurant presents itself as “Italian,” but the cuisine has nothing to do with real Italian food. Almost every dish is overloaded with sauces, mayonnaise, and parmesan  even where they don’t belong. Everything feels heavy and overly fried, as if the sauces were used to cover the lack of genuine flavor.\nItalian cuisine is about simplicity and the quality of ingredients, not about mixing sauces and toppings everywhere.\nSuch a pity, because the location is truly wonderful, but the food experience doesn’t live up to it at all.",
+      "date": "a week ago",
+      "helpful": 6
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUR1MEplXzFBRRAB",
+      "author": "Niklas Hammarström",
+      "rating": 5,
+      "text": "Amazing delicious food and a great roof top place in Stockholm. The steak tartare is among the best ones I’ve had. They also had a couple or really nice chanterelle dishes. Loved the place. Will visit again next time we’re in Sweden.",
+      "date": "3 years ago",
+      "helpful": 175
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUNtcTg3X1FBEAE",
+      "author": "Toni Schmidt",
+      "rating": 5,
+      "text": "A very international restaurant located on a rooftop. Amazing food, taking traditional cooking to the next level. Amazing to see Italian-Swedish fusion kitchen. Great wine pairings and very friendly and cool service. A very cool vibe in the restaurant with lots of trendy people. A must go in Stockholm! Can't wait to get back.",
+      "date": "3 years ago",
+      "helpful": 28
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnTUNBbTdUTEV3EAE",
+      "author": "Clara Showalter",
+      "rating": 5,
+      "text": "This is a must-stop in Sweden, it’s got the coolest vibe and the staff is so kind. The food was divine and unique, I will definitely be back.",
+      "date": "8 months ago",
+      "helpful": 14
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUN4c3JUakRREAE",
+      "author": "Jaye Thompson",
+      "rating": 5,
+      "text": "Very nice rooftop bar! The service was wonderful and the beverages ordered were spectacular! We didn't know what to order so we asked the staff for recommendations. We enjoyed the beverages so much we ordered a second round of the same items. We arrived later in the evening so we were not able to see the daytime views and the kitchen closed at 10pm, but we still enjoyed ourselves. I'll definitely will go back during my next visit! Give me a thumbs up if this description was helpful. Thanks and enjoy!",
+      "date": "Edited 2 years ago",
+      "helpful": 67
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUM3cXMzTWl3RRAB",
+      "author": "Sten Sun",
+      "rating": 4,
+      "text": "It is located on the 12th floor with a very nice view.\nI’m so into the scenery that the food tastes better.\nBut the food itself tastes great as well.",
+      "date": "a year ago",
+      "helpful": 175
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xKNVRrcHFiQzAxYkhKb2EwMUdWbDlSYTFJM1VGRRAB",
+      "author": "J S",
+      "rating": 1,
+      "text": "The place itself is absolutely beautiful stunning rooftop, amazing view over Stockholm, and a very elegant atmosphere. The service is kind and professional as well.\nUnfortunately, the food is a huge disappointment. The restaurant presents itself as “Italian,” but the cuisine has nothing to do with real Italian food. Almost every dish is overloaded with sauces, mayonnaise, and parmesan  even where they don’t belong. Everything feels heavy and overly fried, as if the sauces were used to cover the lack of genuine flavor.\nItalian cuisine is about simplicity and the quality of ingredients, not about mixing sauces and toppings everywhere.\nSuch a pity, because the location is truly wonderful, but the food experience doesn’t live up to it at all.",
+      "date": "a week ago",
+      "helpful": 6
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT200MlpDMUJaa0Z4Um5oWGVsQnFWM1JXU1ROelVXYxAB",
+      "author": "Thereze",
+      "rating": 5,
+      "text": "Vilket underbart ställe, vilken service! Vilken god mat! Kan varmt rekommendera Spesso! Tack för att vi fick en speciell och underbar kväll hos er!",
+      "date": "4 weeks ago",
+      "helpful": 231
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xwSlExbDViSFZDUm10SGN6QXdaWEpvTVhJNVNrRRAB",
+      "author": "ben Ms",
+      "rating": 5,
+      "text": "Version un peu plus détaillée et élégante :\n“Un lieu magnifique ! Spesso allie charme, ambiance conviviale et une atmosphère qui donne envie d’y revenir. Un vrai plaisir à chaque fois.",
+      "date": "4 weeks ago",
+      "helpful": 19
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT205VE5uUjZaa05uZFVkbFRtUkJWSGhxU1ROTGFrRRAB",
+      "author": "Marianthi Derefeldt",
+      "rating": 5,
+      "text": "En av de bästa takbarerna jag varit på igår i Stockholm, skulle jag säga.❤️\nFantastisk utsikt över Stockholm. En oas av buskar/träd som de planterat överallt.\nStora ytor, som de delat upp, så att det känns som ”olika” rum.\nDet finns även möjlighet att dra upp glasskivorna och täcka taket vid dåligt väder.",
+      "date": "a month ago",
+      "helpful": 382
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21vdFgwbDRSSE5QVUhZMGJWOXhVR0pmUlRCQ1YxRRAB",
+      "author": "Andrzej Kostrubala",
+      "rating": 1,
+      "text": "We were a group of 10 people. The fact that we were forced to choose one of the two provided menu options (none of which included meat in the main dish) for the whole group, with disclosure of no meal sharing, was quite surprising and not really customer friendly. The staff acted quite rude, especially the bald waiter with burnt scalp who looked like he was irritated he has to work. For starters we had Burrata, which just looked pathetic on the plate. A few slices of cucumber and some specks of burrata. For the second meal, we had truffle pasta. Some people received pasta basically swimming in the sauce, making it impossible to eat due to the saltiness. I was lucky enough to get moderate amount of sauce. The only part that was truly enjoyable was the chocolate cake, though even there, the slice was as thin as they could cut it. View from the terrace is on the 4 office buildings, so even that part was bad.\n\n625 SEK per person for this joke of a meal, stiff staff and a view from the terrace that was nothing special is a rip off.",
+      "date": "a month ago",
+      "helpful": 44
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUNWbDk3VURREAE",
+      "author": "Farhad Jabbari",
+      "rating": 4,
+      "text": "God mat, servicen kan förbättras. Fin miljö för affärslunch",
+      "date": "Edited a month ago",
+      "helpful": 12
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21NdFVVeHlXVlpaYmxCeFRVRlZkRFJTTFdscVMxRRAB",
+      "author": "Sara Aghaee",
+      "rating": 5,
+      "text": "Lyx och trevlig ställe 🌟",
+      "date": "Edited 2 months ago",
+      "helpful": 11
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT201bWVHZGFjRTB6UkdOVU9Yb3hSSEUyVFdkSVRFRRAB",
+      "author": "Christer Andersson",
+      "rating": 4,
+      "text": "Nice roof terrace",
+      "date": "2 months ago",
+      "helpful": 192
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2toR1NWcHFiR3hEYTI5WlNGcDNjSGhsWlZadlIzYxAB",
+      "author": "Anna Hagman",
+      "rating": 5,
+      "text": "Allt var toppen. Rekommenderas starkt!",
+      "date": "2 months ago",
+      "helpful": 21
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pnMll6bG9PV2RUYlVWZk5rbGZiM2xITjNKTlUwRRAB",
+      "author": "Björn Edström",
+      "rating": 3,
+      "text": "The place is ok. Typical \"believes it's better than it is\" place found in the commercial district of all large cities. Food is largely unmemorable but they do a great pre batched dry Martini and the venue has good aoucustics, so no need to shout to ones company.",
+      "date": "2 months ago",
+      "helpful": 3
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21oamRuTnVVRmd6T0RWdGVGOHpaRzUyT0RCR2NVRRAB",
+      "author": "Sergey Pigarev",
+      "rating": 2,
+      "text": "Very rude guys at entrance",
+      "date": "3 months ago",
+      "helpful": 20
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2psdmRWSkJaMEZ5YlVSSWIzbEtWazh5UXpZMFduYxAB",
+      "author": "Erik B",
+      "rating": 4,
+      "text": "God mat med en underbar utsikt ut över Stockholm.",
+      "date": "3 months ago",
+      "helpful": 269
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2t4T2EwdGxUM1k0Wmtaa1lYVTVhbEZqTURGeFgzYxAB",
+      "author": "isabell edqvist",
+      "rating": 1,
+      "text": "Vi är två stycken.\nBokar bord\n1 bröd 1 h senare får vi Oliver som inte smakar något alls för att köket inte var förberedd\n\nBurratan…. Vi är två personer. Vi fick inte ens en halv var. ?? Delar På 4 halvor. Betalar man det för priset som vi gör så borde man få mer. Varmrätten är god",
+      "date": "4 months ago",
+      "helpful": 4
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25sMUxXTTBTbWxQU1V0TGNuQk5Va1pZTTNNeFdHYxAB",
+      "author": "Micha Rains",
+      "rating": 5,
+      "text": "Excellent service, creative cocktails, fabulous wine list, even better views (landscape + people), and delicious food. Loved our evening even more due to Emma.",
+      "date": "4 months ago",
+      "helpful": 168
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xkT1JFczRNRTAwUVhwRGJtOXVXREJJZVdKMGQyYxAB",
+      "author": "NangNee Pluemkamon",
+      "rating": 5,
+      "text": "Good service",
+      "date": "4 months ago",
+      "helpful": 12
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2t4eGFVNXJTblpEZVhrd2IyOVhXV0pJZEhCU2EzYxAB",
+      "author": "Marco",
+      "rating": 4,
+      "text": "Das Essen ist hervorragend.",
+      "date": "4 months ago",
+      "helpful": 33
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pkSGVuVmpWMlZSTlRoeFdFbDRRVk50Tm5oRmFWRRAB",
+      "author": "Qz x",
+      "rating": 1,
+      "text": "The bartender doesn’t know how to make drinks and the waitress was rude. Basically it’s a scam. There are better rooftop bars in Stockholm.",
+      "date": "4 months ago",
+      "helpful": 25
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJbW5zNTYyNWZuOGVBEAE",
+      "author": "Carina Lindbäck",
+      "rating": 5,
+      "text": "Trevliga kypare, god mat och dryck",
+      "date": "4 months ago",
+      "helpful": 22
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VPbktpZHl4LWR1YlN3EAE",
+      "author": "Kevin Rich",
+      "rating": 2,
+      "text": "This was pretty bad, unfortunately.  Service took absolutely ages, and then the elder gentleman serving our table was crassly engaging with the table of four young women next to us, while barely giving us much attention.  Slapped the card reader on our table at the end without a word to us, while looming over the women next to us, brushing his rear end against one of our guests repeatedly.  Just made the whole experience feel really awkward and uncomfortable.",
+      "date": "5 months ago",
+      "helpful": 17
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VQeUd4dnEzb1kzVkdBEAE",
+      "author": "Mattias A",
+      "rating": 4,
+      "text": "Fantastisk lokal med tilltalande arkitektur och estetiska drinkar. Kommer gärna tillbaka för att avnjuta en måltid.",
+      "date": "5 months ago",
+      "helpful": 42
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VKVGdqYXl2LWF5eEpREAE",
+      "author": "C V",
+      "rating": 5,
+      "text": "Vraiment top. T-Bone de boeuf suédois à tomber. Le reste vraiment excellent également",
+      "date": "5 months ago",
+      "helpful": 102
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VQUFZ3ZE80dHJmaUhnEAE",
+      "author": "Henrik Johansson",
+      "rating": 5,
+      "text": "Just perfect. Spesso comes with a fantastic outdoor terrace and attentive staff.",
+      "date": "5 months ago",
+      "helpful": 40
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTUNJdzhHZjRRRRAB",
+      "author": "Kristina Engström",
+      "rating": 4,
+      "text": "Vi delade på San Marzano och burrata till förrätt. Till huvudrätt träkolsgrillad entrecôte. Köttet hade en tydlig av grillat och var, enligt mig, perfekt tillagat.\n\nPersonalen var trevlig och kunnig om både mat och dryck på menyn.\n\nAtmosfären känns fin och lyxig, lite högljutt av och till.\n\nEtt ställe jag definitivt kommer återvända till, antingen för att äta på restaurangen eller dricka i baren.",
+      "date": "Edited 5 months ago",
+      "helpful": 11
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTURvczk3QTh3RRAB",
+      "author": "Fredrik Langen",
+      "rating": 5,
+      "text": "En av Stockholms bättre takbaren med smakfull inredning, trevlig personal och oftast riktigt bra musik 😍\nLika mysigt att sitta inne en mörk höstkväll som att sitta ute på sommarn.",
+      "date": "6 months ago",
+      "helpful": 22
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTURvamJDRzFBRRAB",
+      "author": "Ambari Rosenberg",
+      "rating": 4,
+      "text": "Provat Spesso två gånger nu.  Menybyte har nyligen skett. Lammet var inte helt det jag hade förväntat mig. Hade velat ha mer sås och godare gnocchi.  Tyckte int3 det levde upp till dom höga priserna. På plussidan var drinkarna och vinet servicen valde ut var mycket goda. Atmosfären härligt och trevlig personal.",
+      "date": "6 months ago",
+      "helpful": 4
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnTUNvOFlpX1FREAE",
+      "author": "Omar Bah",
+      "rating": 5,
+      "text": "The workers were so welcoming and the service was spot on.For sure we gonna be back💪🏿",
+      "date": "6 months ago",
+      "helpful": 2
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnTURJOHZ1X1dBEAE",
+      "author": "Luis Lizarraga",
+      "rating": 2,
+      "text": "What gives this a bad review and im definitely not coming back for dinner (i would come back for drinks) is that at the time of paying (we were 5 people from work) they refused to split the bill in individuals bills, so everyone pay for their own consumption. At the end they agreed to separate the alcohol from the food.\nThis is a standard now days, and specially in such a high class restaurant a total dissapointment.\n\nA terrible and stupid/cheap way to loose clients. Buh!\n\nLocation and view are really good. Atmosphere very nice. Food OK, but i would really expect much better for the meat that was about 500 SEK",
+      "date": "6 months ago",
+      "helpful": 5
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTUR3bTZHal9nRRAB",
+      "author": "Per Jonsson",
+      "rating": 4,
+      "text": "Mycket fina lokaler högst upp med utsikt över Stockholm! Modernt och fräscht med en stor bardel och restaurangdel. Mycket bra och god mat där svamprisotton stack ut som en vinnare tillsammans med köttet.",
+      "date": "7 months ago",
+      "helpful": 595
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTUR3NUxEeDhBRRAB",
+      "author": "Rikard",
+      "rating": 4,
+      "text": "Trevligt ställe för en drink.\nVi åt inte, så maten kan jag inte bedöma.",
+      "date": "7 months ago",
+      "helpful": 443
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTUN3NnYzRDdBRRAB",
+      "author": "Karin Hedén",
+      "rating": 3,
+      "text": "Jag har varit på Spesso förut men igår var jag besviken. Trots en halvfull restaurant fick vi vänta länge och alltid vinka och nästa hämta servitören för att får hjälp. Att de dessutom tar sjukt mycket betalt för vanligt vatten känns snålt.  Jag dricker varmt vatten istället för kallt och fick betala 50 kr per glad. Det har aldrig hänt mig på restaurang tidigare. Tråkigt och gör att jag sänker betyget.",
+      "date": "7 months ago",
+      "helpful": 3
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnTURRcmZ2ekFnEAE",
+      "author": "Rickard Johansson",
+      "rating": 5,
+      "text": "Kanonbra mat, trevlig personal,\nLite för mörkt i lokalen",
+      "date": "7 months ago",
+      "helpful": 78
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTURRNXEyQS1nRRAB",
+      "author": "Christian Bergenstrahle",
+      "rating": 4,
+      "text": "A bit pricey but ok. Food average but an overall good experience.",
+      "date": "7 months ago",
+      "helpful": 253
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnTUNBbTdUTEV3EAE",
+      "author": "Clara Showalter",
+      "rating": 5,
+      "text": "This is a must-stop in Sweden, it’s got the coolest vibe and the staff is so kind. The food was divine and unique, I will definitely be back.",
+      "date": "8 months ago",
+      "helpful": 14
+    }
+  ],
+  "scrapedAt": "2025-10-29T19:34:53.521Z",
+  "source": "google_maps_scraper"
+}

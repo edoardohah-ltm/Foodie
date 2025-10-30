@@ -1,0 +1,433 @@
+{
+  "restaurant": {
+    "id": "ChIJBz7hJkFCX0YROzC0Oj37GyI",
+    "name": "Restaurang Slipen",
+    "rating": 4.3,
+    "totalReviews": 1113,
+    "address": "Beckholmsvägen 26, 115 21 Stockholm",
+    "category": "Restaurant",
+    "coordinates": {
+      "latitude": 59.3223377,
+      "longitude": 18.1017094
+    }
+  },
+  "ai": {
+    "summary": "Restaurang Slipen keeps getting praised for steak in recent reviews. Expect flavor‑forward dishes, warm, attentive staff, and a relaxed, stylish setting. Room feel: design‑forward interior · rooftop views · classic, historic feel. Worth noting: prices that can feel high; generous portions that help value. Occasional feedback calls out food arrived cold and service can feel unfriendly. Great when coffee quality matters as much as brunch.",
+    "positiveKeywords": [
+      "cozy, stylish atmosphere",
+      "great food",
+      "warm, attentive service",
+      "excellent coffee & pastries",
+      "standout signature dishes",
+      "generous portions, good value"
+    ],
+    "negativeKeywords": [
+      "some inconsistency in dishes",
+      "can feel pricey"
+    ],
+    "negativeDetails": [
+      "food arrived cold",
+      "service can feel unfriendly",
+      "price can feel high for what you get"
+    ],
+    "keyLines": [
+      "Really beautiful restaurant but my main remark is that it was very cold inside.",
+      "Amazing food, friendly service, everything is perfect and I cannot ask for more.",
+      "The atmosphere feels like dining inside a Scandinavian poem.",
+      "The service here was fantastic and we felt very welcomed as tourists, even though we may be underdressed for the occasion.",
+      "Really nice restaurant good atmosphere good food efficient service fresh and pasta good wine 🍷 a nice setting",
+      "Beautiful place, nice team & amazing food",
+      "There are also a few small appetizers offered for us for a free tasting.",
+      "The food was so good - we took both fish and steak."
+    ],
+    "avgRatingFromReviews": 3.75
+  },
+  "reviews": [
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21VMU5uSnFkemt4ZEhWc09FeGhVVEoxTkhZM1FtYxAB",
+      "author": "Jovan Celebic",
+      "rating": 4,
+      "text": "Really beautiful restaurant but my main remark is that it was very cold inside. Meals were good but small. Stuff is very polite and helpful. Value for money was not okay.",
+      "date": "a week ago",
+      "helpful": 30
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tGSllrMU1jMjAwWWt0M09XVlVUM3BvVms5dFlsRRAB",
+      "author": "Yuki Lim",
+      "rating": 5,
+      "text": "This is simply one of the best restaurants I have visited in Stockholm.\n\nAmazing food, friendly service, everything is perfect and I cannot ask for more.",
+      "date": "2 months ago",
+      "helpful": 8
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2w5M01XTTNRelUzTVVSUE9Yb3RNWEo1VlV4TFprRRAB",
+      "author": "Silver Gold Luxury & Spiritual Maps Guide",
+      "rating": 5,
+      "text": "Oaxen Krog breathes with the rhythm of the sea and forest. Each ingredient comes from Sweden’s soul — moss, birch, wild fish, and memory. The atmosphere feels like dining inside a Scandinavian poem. Thank you for showing that sustainability can be both elegant and deeply human.",
+      "date": "a week ago",
+      "helpful": 314
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSURwLThIV2t3RRAB",
+      "author": "Luke Phang",
+      "rating": 5,
+      "text": "We visited this place for a fancy dinner after a day of visiting museums. The service here was fantastic and we felt very welcomed as tourists, even though we may be underdressed for the occasion. The resident dog was friendly as well and added to the overall experience.\n\nThe food was great, but the ones that blew our mind away were the starters. We ordered the octopus and scallop, both which were fresh and tasted heavenly. The scallop melted in our mouth while the octopus was tender. Paired with the seasoning, they were the highlight of our meal.\n\nWe ordered the steak to share as our main. The beef was done to medium on default, which may have tasted tough to some people, and the cutting had a fatty portion that not many people may enjoy. Still it tasted decent, though it would not be the one of the highly rated beef we have tasted.\n\nThe interior itself was romantic, the ceiling height windows really added to the atmosphere. Good place to bring a date, with the sea view.\n\nOverall, it was an enjoyable experience. Definitely made our trip memorable.",
+      "date": "2 years ago",
+      "helpful": 1197
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25OTFQzTjBXR0oxZDFRMVdUQXpUakJZVDJ3NE1FRRAB",
+      "author": "Gilles Feith",
+      "rating": 5,
+      "text": "Really nice restaurant good atmosphere good food efficient service fresh and pasta good wine 🍷 a nice setting",
+      "date": "a month ago",
+      "helpful": 543
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xCSVUySnFVMHQ0VDNJMVQzSnJWRU5FV2pSaVFuYxAB",
+      "author": "Andre Freller",
+      "rating": 5,
+      "text": "Beautiful place, nice team & amazing food",
+      "date": "2 months ago",
+      "helpful": 92
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUR1LUxXeGRBEAE",
+      "author": "Yoyo HU",
+      "rating": 5,
+      "text": "Super fancy and tasty. Interesting experience. We ordered nine-course menu for each. There are also a few small appetizers offered for us for a free tasting. The dinner took around four hours... I almost fall asleep in the end😂 After the dinner, everyone got a box of selected chocolates as a souvenir. Highly recommended.",
+      "date": "3 years ago",
+      "helpful": 42
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSURwbnRuaFFnEAE",
+      "author": "Shaina Kuo",
+      "rating": 5,
+      "text": "Absolutely amazing experience!\nThe food was so good - we took both fish and steak. Honestly, one of the best steak frites ever. Classic dishes with a very innovative and special twist. They have a nice wine list to choose from. The location is stunning! Special thanks to Bella for the best service ever :)",
+      "date": "2 years ago",
+      "helpful": 22
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pCRWNVMU9Ta1V3VG05WVJUVnJWVTF3ZVc1NWNIYxAB",
+      "author": "FERHAT YENGİLOĞLU",
+      "rating": 5,
+      "text": "Muhteşem bir akşam yemeğini güler yüzlü personeli taçlandırdı . Her şey için teşekkür ederim. Çok lezzetli yemekler herkese tavsiye ederim",
+      "date": "9 hours ago",
+      "helpful": 637
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21VMU5uSnFkemt4ZEhWc09FeGhVVEoxTkhZM1FtYxAB",
+      "author": "Jovan Celebic",
+      "rating": 4,
+      "text": "Really beautiful restaurant but my main remark is that it was very cold inside. Meals were good but small. Stuff is very polite and helpful. Value for money was not okay.",
+      "date": "a week ago",
+      "helpful": 30
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25OS2NXTjRla053YWsxdFZGRm9TMWR6Y1hGblZFRRAB",
+      "author": "Sven Ljung",
+      "rating": 5,
+      "text": "Åt en avsmaksmeny via Moveat, oxfilepasta o ett utsökt rött vin.kanon",
+      "date": "a week ago",
+      "helpful": 27
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2w5M01XTTNRelUzTVVSUE9Yb3RNWEo1VlV4TFprRRAB",
+      "author": "Silver Gold Luxury & Spiritual Maps Guide",
+      "rating": 5,
+      "text": "Oaxen Krog breathes with the rhythm of the sea and forest. Each ingredient comes from Sweden’s soul — moss, birch, wild fish, and memory. The atmosphere feels like dining inside a Scandinavian poem. Thank you for showing that sustainability can be both elegant and deeply human.",
+      "date": "a week ago",
+      "helpful": 314
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xoaE9UUjFSelZzVVhWR1NVVnBNWE5TWDFBNWEyYxAB",
+      "author": "Damla Arslan",
+      "rating": 5,
+      "text": "Mekanın atmosferi, manzarası, karidesli ve patlıcanlı makarnalarını çok beğendik. Bizimle ilgilenen garson kız çok tatlı ve ilgiliydi. Teşekkürler ☺️",
+      "date": "3 weeks ago",
+      "helpful": 8
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21KRVJ6SlJTa1puYTJZM1J6WnJTRkZsY25OR01IYxAB",
+      "author": "Ulf Cavamannen Drakenberg",
+      "rating": 2,
+      "text": "Tyvärr inte vad det har varit. Mysig atmosfär men resten föll kort.\nVärdskapet som dom tidigare hade är utbytt mot ungpersonal utan kunskap.\nHoppas dom kommer tillbaka till vad det var 👌",
+      "date": "a month ago",
+      "helpful": 263
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUN2MDl5b1lBEAE",
+      "author": "Cathryn Trollsås",
+      "rating": 1,
+      "text": "Vi hade gjort det stora misstaget att boka in julbord på Slipen innan en föreställning på Cirkus och det borde vi aldrig ha gjort! \"Julbordet\" erbjöd ungefär samma urval som när man gick i skolan, det småvarma var upplagt i skålar utan värme och blev helt iskallt på  5 min. Personalen var unga och tafatta. Jag skulle kunna fortsätta hur länge som helst, men ni förstår säkert. Dessutom, priset! 999 kr per person...",
+      "date": "Edited a month ago",
+      "helpful": 7
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25OTFQzTjBXR0oxZDFRMVdUQXpUakJZVDJ3NE1FRRAB",
+      "author": "Gilles Feith",
+      "rating": 5,
+      "text": "Really nice restaurant good atmosphere good food efficient service fresh and pasta good wine 🍷 a nice setting",
+      "date": "a month ago",
+      "helpful": 543
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT205eGQxSjFXRGxIVG5KeFZFMDNlbWM1ZUdkZk5YYxAB",
+      "author": "Faded",
+      "rating": 5,
+      "text": "Wonderful location and design. It's worth a visit for that alone. It's a shame the food is only Italian (I'm speaking as an Italian tourist visiting Stockholm).",
+      "date": "2 months ago",
+      "helpful": 3
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tGSllrMU1jMjAwWWt0M09XVlVUM3BvVms5dFlsRRAB",
+      "author": "Yuki Lim",
+      "rating": 5,
+      "text": "This is simply one of the best restaurants I have visited in Stockholm.\n\nAmazing food, friendly service, everything is perfect and I cannot ask for more.",
+      "date": "2 months ago",
+      "helpful": 8
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pGS2JVSkdOMEYzY21aZmNFNU5OVWREWWtSdE5YYxAB",
+      "author": "Henrik Wickström",
+      "rating": 1,
+      "text": "Stor varning!! Köttet hade nog passerat bäst före-datum med stor marginal. Hygienen verkar vara eftersatt. Verkar ha problem med skadedjur. Ångrar att jag inte läste recensioner innan vi åt där. Måste vara en av Stockholm sämsta restauranger.",
+      "date": "2 months ago",
+      "helpful": 1
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2sxS1JFazJPWEIyTVhwRFpsZE1WRzVRTjFNemVGRRAB",
+      "author": "Christine Kain",
+      "rating": 4,
+      "text": "Zufällig entdeckten wir diesen netten Ort für ein Fika, also Kaffee und Kanelbulla. Selbstbedienung, alles frisch und lecker.  Man kann direkt am Wasser im Freien sitzen und die Zeit genießen. Service sehr nett.",
+      "date": "2 months ago",
+      "helpful": 569
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xCSVUySnFVMHQ0VDNJMVQzSnJWRU5FV2pSaVFuYxAB",
+      "author": "Andre Freller",
+      "rating": 5,
+      "text": "Beautiful place, nice team & amazing food",
+      "date": "2 months ago",
+      "helpful": 92
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT205MU5IVldTR3cyWmpkMVpXYzRXbGx6WjFaTWRHYxAB",
+      "author": "Michael Espitia",
+      "rating": 5,
+      "text": "Nice outdoor area to enjoy views of the harbor and enjoy your freshly baked pastry.",
+      "date": "2 months ago",
+      "helpful": 75
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUNEbjZlLXZBRRAB",
+      "author": "Johan Hörman",
+      "rating": 5,
+      "text": "Var där och fikade på fiket som är ihopbyggt med restaurangen. Helt enkelt stort mys med fin utsikt. Åt en mandelbulle och kaffe till det. Jättegod nybakad bulle och bra att man tar kaffe och vatten på utsidan av butiken. Stänger kl 17 vilket är väl tidigt på sommaren.",
+      "date": "Edited 3 months ago",
+      "helpful": 538
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xGNGFuaElNMmx0U3pSRk0xRTRNVUZ1T1MxaU0wRRAB",
+      "author": "S C",
+      "rating": 4,
+      "text": "Very nice and cozy place to have good food. Probably the selection is limited but quality is outstanding! With nice weather, you have a view over the harbour, totally worth it!",
+      "date": "3 months ago",
+      "helpful": 118
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xRd1RsUjROMGgzYTNkdlJYSTRkMUZtWVRCMmRIYxAB",
+      "author": "Jascha Gesenhaus",
+      "rating": 5,
+      "text": "Tolle Auswahl an hausgemachten Gebäck und Kuchen.\nSehr schöne Aussicht.",
+      "date": "3 months ago",
+      "helpful": 51
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT214eWVpMHRTV1JwTkhoa2MzcFFTRmROYmkxQmJXYxAB",
+      "author": "Fabrice Detandt",
+      "rating": 5,
+      "text": "Très bon et très beau restaurant ! Le plaisir est de le rechercher, puis de le trouver et puis de le découvrir !",
+      "date": "3 months ago",
+      "helpful": 17
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xVMlVEVkhPRWhDYkZsWGIwazVTalprYWtsVlYwRRAB",
+      "author": "Bente Hegstad",
+      "rating": 5,
+      "text": "Spiste nydelig lamme indrefilet. Litt salt, men nydelig. Veldig hyggelig betjening. Fantastisk beliggenhet.",
+      "date": "3 months ago",
+      "helpful": 95
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xoaVFrOU5WMmRRUWtvMlNHVkRRVWRXVDFSNVZWRRAB",
+      "author": "Kenneth L",
+      "rating": 5,
+      "text": "A superb find recommended by Grok whilst I visited the area. Close to ABBA Museum.",
+      "date": "4 months ago",
+      "helpful": 55
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25GWlpGbGxPV3BmYmt4MVJWcElWMWQ1WmxSS1VuYxAB",
+      "author": "Michael Kollig",
+      "rating": 5,
+      "text": "Amazing experience with one of the best chefs in Sweden",
+      "date": "4 months ago",
+      "helpful": 25
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VKanotc0dfdE9fS1BREAE",
+      "author": "Alexander Kristiansson",
+      "rating": 5,
+      "text": "Jättegod men lite dyrt och inte så stora portioner. Fortfarande värt 5 stjärnor trotts det! 😁",
+      "date": "4 months ago",
+      "helpful": 87
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VKQ05xc2JVdEkyWEVnEAE",
+      "author": "Catharina Holmström",
+      "rating": 2,
+      "text": "Väldigt dålig service. Vi var ett sällskap på 17 pers och det kunde de inte hantera. Alla fick inte dricka, maten kom in sporadiskt. Kaffet var ett kaos och Irish Coffee kunde de inte servera för ”personalen är ny”?? Så avancerat kunde det inte vara.",
+      "date": "4 months ago",
+      "helpful": 2
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xKYU1ISkxTbFJmYjNrMVJGUjNUMHBSVmtReU9XYxAB",
+      "author": "Matthias Roth",
+      "rating": 5,
+      "text": "The food and personal was expectional good!",
+      "date": "4 months ago",
+      "helpful": 6
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VKdno2THZvb3BuanpRRRAB",
+      "author": "Lincoln England",
+      "rating": 5,
+      "text": "Had a lovely lunch here, food and service was excellent. The staff were particularly nice especially the young lady who'd lived in Australia and it made for a wonderful day. Highly recommended! Thanks.",
+      "date": "5 months ago",
+      "helpful": 16
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUQteHR6NVB3EAE",
+      "author": "Hans Öström",
+      "rating": 3,
+      "text": "Åt middag en kväll, maten var rätt medioker och tjejen som serverade var trevlig men oerfaren.\nJag hade hoppats att de nya ägarna hade lyckats hålla kvar restaurangens tidigare kvalitet och service, men det har de tyvärr inte.",
+      "date": "Edited 5 months ago",
+      "helpful": 144
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VMNnEtWW1lXzR1Tk9BEAE",
+      "author": "Ay Bil",
+      "rating": 1,
+      "text": "Vi satt på cafeterian vid sidan av resturangen, Unga tjejer som ännu inte vet hur en service funkar😩beställde Chèvresallad OMG gammal sallad som va geggigt och en liten ost mitten(se bild), liten portion. Priset va inte alls billigt heller. Har ätit mycket bätre chèvresallad på andra ställen. Rekommenderar inte alls salladen men platsen och utsikt va okej 😊",
+      "date": "5 months ago",
+      "helpful": 22
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnTURvcmRLaEl3EAE",
+      "author": "Måns Wallin",
+      "rating": 1,
+      "text": "Fin lokal men tyvärr gick det utför med resten. Personalen var trevliga men kanske inte helt motiverade till sitt jobb. Var mer kul att hälsa på kompisar än serva bord. Det blev bortglömda drickor, vin i fel glas och missade brödet, när man satt och var hungrig (när väl detta påtalades var brödet slut så man fick lite tunna frö knäck istället).\nMaten var oerhört små portioner. Lasagnen var av barnportions storlek och var knappt ljummen så fick be om en ny. Övervägde att ta ett vitlöksbröd till, men ville inte betala 109kr för det.\nCesarsalladen passar mer som en aptitretare än huvudrätt. Lite kyckling strimlor i en sval sallad som toppades med tre krutong kuber.\nEfterrätten skippade vi efter att ha sneglat på bordsgrannarnas beställning.\nTyvärr gick vi alla därifrån hungriga och betydligt fattigare.",
+      "date": "Edited 5 months ago",
+      "helpful": 5
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VPVE4ydXVBMnFUdjNRRRAB",
+      "author": "Heval Özkeskin",
+      "rating": 2,
+      "text": "Små portioner, medelmåttig smak och överdrivna priser.  Atmosfären och perspnal var däremot trevlig.",
+      "date": "5 months ago",
+      "helpful": 27
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJYmYxWnJ2eXBISzNnRRAB",
+      "author": "Ellenor",
+      "rating": 2,
+      "text": "Helhetsupplevelsen drogs ner rejält då det var en fågel där inne som ingen brydde sig om att ta ut, vilket gjorde att det var svårt att slappna av. Maten var okej, men ganska små portioner. Lite mer variation i menyn hade varit bra, mycket pasta nu. Personalen kändes ganska tillgjorda.",
+      "date": "5 months ago",
+      "helpful": 4
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJZTJ5SmZ5MmJ1Qkh3EAE",
+      "author": "Basia garlik",
+      "rating": 5,
+      "text": "Świetne miejsce. Pyszne jedzenie i super klimat.",
+      "date": "5 months ago",
+      "helpful": 88
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTUNZcXRYbmxBRRAB",
+      "author": "Per Susenbeth",
+      "rating": 4,
+      "text": "For the occasional day when weather allows it. Nice outdoor seating with a wiev",
+      "date": "5 months ago",
+      "helpful": 105
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTUNZdE52RDF3RRAB",
+      "author": "Stavros Svensson",
+      "rating": 1,
+      "text": "Extremely depressing pasta and obscenely expensive",
+      "date": "5 months ago",
+      "helpful": 59
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnTURvcWJTalNBEAE",
+      "author": "Jess A",
+      "rating": 4,
+      "text": "Fantastisk pasta och fin lokal och utsikt.Järregullig servitris.",
+      "date": "6 months ago",
+      "helpful": 13
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnTURvdEo2WUNnEAE",
+      "author": "Rachael Wellisch",
+      "rating": 1,
+      "text": "We first tried to go to this restaurant on Fri night, we arrived at 7.30pm and were told that the kitchen was closed, because it was a long weekend and they had no more bookings they were closing. We were staying nearby so I asked must we always make a booking to dine there and she said no. We attempted once again to go for dinner two days later, this time at 6pm. There were a few diners in the restaurant, and many tables empty, but again we were told we could not be seated as we didn’t have a booking and the kitchen was closed. When I questioned her, she said that an hour after the last reservation they close the kitchen. So the people that were eating must have all booked dinner for 5pm? And no more diners allowed? I can’t help but wonder if the owners of the restaurant choose this?",
+      "date": "6 months ago",
+      "helpful": 15
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTUNvNWJmMHF3RRAB",
+      "author": "Electriccity",
+      "rating": 1,
+      "text": "Reservamos. A la entrada nadie nos atendió. Preguntamos y nos sentaron con mala gana. Después de esperar más de 20 minutos y mirar la corta carta nos decidimos a levantarnos e irnos. Pasamos por delante del personal como si nada y nadie se disculpó ni nos preguntó el porqué nos íbamos. Parece un sitio venido a menos.",
+      "date": "6 months ago",
+      "helpful": 9
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnTUNvbW9xblR3EAE",
+      "author": "Christopher Chew",
+      "rating": 1,
+      "text": "Didn’t even get seated at the restaurant because when 3 of us asked to be seated on a Wednesday 16 April 2025 afternoon for lunch, we were told rudely by the staff that she was the only one working today and so we had to wait to be seated. There were only 4 tables occupied but she clearly didn’t want to work. So if you ask me, don’t bother going all the way there. Disappointing.",
+      "date": "6 months ago",
+      "helpful": 3
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnTURJMDZyclF3EAE",
+      "author": "Emmy",
+      "rating": 1,
+      "text": "Väldigt fin lokal, otroligt små portioner. 225kr för en ceasar som var kategoriserad som huvudrätt och bestod av sallad, lök och fem kycklingbitar kändes sådär. Gick därifrån hungrig.",
+      "date": "6 months ago",
+      "helpful": 3
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnTURJcGZDRmNBEAE",
+      "author": "Anton Zinchenko",
+      "rating": 5,
+      "text": "The design is perfect—honestly, the best I’ve ever seen. And the music they had!",
+      "date": "6 months ago",
+      "helpful": 53
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnTURJc2JTclJREAE",
+      "author": "Emma Lovisa Pettersson",
+      "rating": 1,
+      "text": "Helt okej mat! Relativt små portioner i förhållande till pris. & man får champagne om man ber om ett glas bubbel, var observant på det!",
+      "date": "6 months ago",
+      "helpful": 1
+    }
+  ],
+  "scrapedAt": "2025-10-29T19:36:30.508Z",
+  "source": "google_maps_scraper"
+}

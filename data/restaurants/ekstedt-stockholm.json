@@ -1,0 +1,425 @@
+{
+  "restaurant": {
+    "id": "ChIJhThAV1udX0YRWy5QWVtNNWY",
+    "name": "Restaurant Ekstedt",
+    "rating": 4.8,
+    "totalReviews": 855,
+    "address": "Humlegårdsgatan 17, 114 46 Stockholm",
+    "category": "Fine dining restaurant",
+    "coordinates": {
+      "latitude": 59.336786599999996,
+      "longitude": 18.0749207
+    }
+  },
+  "ai": {
+    "summary": "Restaurant Ekstedt keeps getting praised for oysters, fish dishes, steak in recent reviews. Expect flavor‑forward dishes, warm, attentive staff, and a relaxed, stylish setting. Room feel: rooftop views · design‑forward interior · classic, historic feel. Guests point out: queues or slower pacing at peak hours; prices that can feel high. Occasional feedback calls out doneness issues on some dishes and price can feel high for what you get. Ideal for caffeine die‑hards who still want a proper meal.",
+    "positiveKeywords": [
+      "great food",
+      "warm, attentive service",
+      "standout signature dishes",
+      "cozy, stylish atmosphere",
+      "excellent coffee & pastries",
+      "good vegan/veggie options"
+    ],
+    "negativeKeywords": [
+      "some inconsistency in dishes",
+      "can feel pricey",
+      "queues / slower service at peak"
+    ],
+    "negativeDetails": [
+      "doneness issues on some dishes",
+      "price can feel high for what you get"
+    ],
+    "keyLines": [
+      "The way how to show the Swedish culture in the kitchen.",
+      "Everything was perfect- food, wine, service and the amazing tour through the kitchen.",
+      "Vegetables, seafood and local meats will dazzle you starting with four masterful first bites that set the tone for the adventure to follow.",
+      "Spring 2025 The journey and experience are part of the charm here.",
+      "Note: Being from San Francisco, my bar for great restaurants is very high.",
+      "Fun, interesting, excellent, and amazing experience in a Michelin one star restaurant that uses only wood fires to bake and cook all the food.",
+      "The pungent yet delicate taste of smokiness stayed with us throughout the menu.",
+      "Fantastic food creatively put together and even more impressive after you learn that it was all done in the one little kitchen and on a traditional stove top."
+    ],
+    "avgRatingFromReviews": 4.957446808510638
+  },
+  "reviews": [
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2prNWNWTjFOV0ZpYlRoRk1VMVZRbk5CTjNCWGVXYxAB",
+      "author": "Saleh Sogati",
+      "rating": 5,
+      "text": "This the memorable experience, I will not forget in my life. The experience was insane. The way how to show the Swedish culture in the kitchen. The smokey flavour in the place and the food was incredible. Last dessert looks simple but booming flavour. I can guarantee this restaurant. Deserves more than one Michelin star. End of discussion.\nAnd thank you for the team. That they adjust the menu for me. As a Muslim I don’t eat pork or alcohol in the food. Very rare restaurant could do that. And keep the same experience.",
+      "date": "4 months ago",
+      "helpful": 45
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pOSlR6UkpXR3hITUdWSVFXbERjVGhWUzBFNFJIYxAB",
+      "author": "Anna Seemann",
+      "rating": 5,
+      "text": "Excellent combination of flavours - the best in my life. The restaurant deserves one more Michelin star! We had an amazing time! Everything was perfect- food, wine, service and the amazing tour through the kitchen. Highly recommended to visit! Thank you! We will come back!",
+      "date": "2 months ago",
+      "helpful": 9
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tWbGVtZDRObk5EVkhBNVNHWmtUbFpOZEVwNWFHYxAB",
+      "author": "Jeffrey Merrihue",
+      "rating": 5,
+      "text": "Niklas Ekstedt has created a fiery wonderland in the middle of Stockholm. Using birch wood. The team transforms modern Nordic cuisine with smoke, soot, ash and fire using 6 different fiery ovens. Vegetables, seafood and local meats will dazzle you starting with four masterful first bites that set the tone for the adventure to follow. It is easy to forget you are in the middle of a city! The fiery experience is wrapped in warm hospitality that will have you craving to return each season!",
+      "date": "a month ago",
+      "helpful": 540
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJcmF4djMtcjhtUkV3EAE",
+      "author": "Eric",
+      "rating": 5,
+      "text": "Spring 2025\n\nThe journey and experience are part of the charm here. You start the meal in the lounge with two incredible amuse-bouche. Seriously the second one might have been my favorite bite of the night.\n\nYou get to walk into the kitchen for a couple courses and are immediately hit with the intensity of the heat in there. It was spectacular.\n\nAfter witnessing the scorching wood oven they are using, and enjoy an amazing oyster presentation, you get seated in the main dining room. Here you really get to experience the magic and go through another 7-8 courses. Almost every bite I had was amazing.\n\nA couple of the highlights for me were the scallop and mushroom souffle. It was without a doubt one of the best meals I've had. Period.\n\nI'll never forget that kitchen.",
+      "date": "5 months ago",
+      "helpful": 218
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT201bWFVSk1NVkV0Wm1KWlNESkNlSEpJYTBKbU1HYxAB",
+      "author": "David Spector",
+      "rating": 5,
+      "text": "Note: Being from San Francisco, my bar for great restaurants is very high. Hard to understate just how UNIQUE this restaurant is. If you are looking at the Michelin guide of Stockholm and trying to figure out where to go, as we were, go here! This can't be beat and will be one of the most unique restaurants you'll ever go to. Everything cooked with fire!\n\nDeserves more than one Michelin star ⭐️!\n\nAbsolutely incredible.",
+      "date": "2 months ago",
+      "helpful": 33
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnTURvLWZLY1R3EAE",
+      "author": "Claire WithLove",
+      "rating": 5,
+      "text": "Fun, interesting, excellent, and amazing experience in a Michelin one star restaurant that uses only wood fires to bake and cook all the food. Dinner starts in a lounge area near the host stand with small bites and cocktails, wine, or water. Next, you go to the dining room and order a drink pairing or drink choice before you are brought to the kitchen and shown the wood fires and see the heat and heat resistant aprons by the chefs and try delicious appetizers with a flaming show as the chef pours the reindeer fat over the oyster, then you are brought back to the dining room to enjoy the rest of your diner.  There were 12 courses listed on our menu. My husband chose the non-alcohol drink pairing which featured unique and delicious flavors to go with the food. Like the food, to create the non-alcohol pairings and all the time it can take is truly artistic craftsmanship. I have a limited stomach capacity, so I drank water and enjoyed a sip or two of my husband's non-alcohol drink pairings.\n\nBefore coming, I was worried based on a few negative reviews that the food would taste smokey and there would be smoke in the air. Happy to say, food did not have a smokey flavor although there was an item like juniper smoked reindeer (tastes like steak). Also, sensitive to air quality, I did not smell or see any smoke in the restaurant and never coughed or had a problem breathing. The kitchen has an amazing exhaust system. Also, hats off to the chefs working all night on open fires; strong and dedicated!\n\nService was on point and explanations were mostly at a good volume to hear what was being described.  At the end, you might be asked what your favorites were.  Mine were:\n- Roasted hay, dry aged beef tartar and lumpfish roe - served in the lounge\n- Flambadau oyser and beurre blanc - for the wow factor of seeing it prepared\n- Ember baked scallop, spruce shoots and onion\n- seaweed fired langoustine, celeriac and solaris - sweeter, more tender than a small\nlobster\n- Wood oven fired cep mushroom souffle, woodruff and blueberries - dessert and didn't taste like mushrooms which I normally don't like so very interesting\n- Ember baked almond potato and spun sugar - mini volcano\n\nFascinating, surprising, interesting, fun, and tasty sensory experience. For me, Michelin level cooking is about the layers of flavors they infuse into the food.  Ekstedt had that plus in the non-alcohol drink pairing.  Definitely worth booking!",
+      "date": "6 months ago",
+      "helpful": 398
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnTUNRbE5mNlJREAE",
+      "author": "TheEagerDiner",
+      "rating": 5,
+      "text": "A wonderful experience.\n\nThis place lives up to its expectations - that is to create, cook and play around with anything and everything that mother nature has to offer and at the same time -  master the art of fire.\n\nWe began in the lounge area with some delightful appetizers before moving into the kitchen to capture a glimpse of how the fire is used and the intense heat that one has to work in. After this we ate the rest of our meal in the dining room.\n\nI won't go through every meal, rather my journey will be shown in pictures. But all I will say is that everything was just cooked perfectly - I mean close your eyes and melt in your mouth perfect. The pungent yet delicate taste of smokiness stayed with us throughout the menu. All dishes were presented in an elegant manner yet revealed the beauty of what nature has to offer.\n\nThe service was exquisite and the staff's attentiveness to detail was displayed to the highest degree. There's nothing better when it comes to service than never having to ask to have your water or wine glasses topped up.\n\nThank you Ekstedt & staff for a simply sublime meal and for using, and presenting the humble ingredients that our planet has to offer in the way that down right deserves.",
+      "date": "7 months ago",
+      "helpful": 123
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTUNnME9fR3ZnRRAB",
+      "author": "Jonathan Lo",
+      "rating": 5,
+      "text": "The best dining experience I have had in a long time. Fantastic food creatively put together and even more impressive after you learn that it was all done in the one little kitchen and on a traditional stove top. Highly recommended experience. Expect a 3 hour experience.",
+      "date": "8 months ago",
+      "helpful": 234
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2kwNVdHSjJWazltV0dOcWNHeEZha2Q1YXpkeVJuYxAB",
+      "author": "Saga Hedlund",
+      "rating": 5,
+      "text": "Absolutely fantastic experience! Every dish was beautifully prepared and full of flavor. The open-fire cooking added a unique touch that made the meal unforgettable. The staff were friendly, knowledgeable, and made us feel very welcome. Highly recommend this restaurant for anyone visiting Stockholm — worth every krona!",
+      "date": "a week ago",
+      "helpful": 1
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUNaOXZqcFhnEAE",
+      "author": "Valeria",
+      "rating": 5,
+      "text": "My experience here was amazing, I enjoyed every taste of my dinner at Ekstedt. They made my meal gluten-free and dairy free and no beef. Thank you, definitely will come back.",
+      "date": "Edited a week ago",
+      "helpful": 95
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2poMWFGTkhUR2hYVlVScE4wZERNMXBQU2prd2VYYxAB",
+      "author": "Åke Helge",
+      "rating": 5,
+      "text": "Fantastik upplevelse, smakerna var otroliga, prisvärt!",
+      "date": "a week ago",
+      "helpful": 86
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pSaVZHeFpjM2RGY0cxdGVpMUZOMDR6WmtGMGJsRRAB",
+      "author": "Alva Lindgren",
+      "rating": 5,
+      "text": "Fantastisk mat och riktigt kunnig service – en upplevelse utöver det vanliga!",
+      "date": "a week ago",
+      "helpful": 6
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2toM1lWcFJaVUl5Ylhsc1psODJhMDFUV0ZGSVQwRRAB",
+      "author": "Anne Miller",
+      "rating": 5,
+      "text": "Incredible",
+      "date": "a week ago",
+      "helpful": 4
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xwd0xWRkNabWRqTVZjM2IxRmZjV2hDZEZkbGEyYxAB",
+      "author": "Klas-Erik Svensson",
+      "rating": 5,
+      "text": "Grymt!\n\nCoolt med grillen och allt sånt, får det att pirra till i magen på en gubbe som mig. Hade jag fått skulle jag stått inne i det eldade köket hela kvällen. När jag var yngre hade vi faktiskt en likadan vedspis, så klara det hade jag nog, det är jag bombsäker på.",
+      "date": "2 weeks ago",
+      "helpful": 95
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25weVIwdEdla1phWVZWMVlVVk5jM1Y0VkVoaFZXYxAB",
+      "author": "Jeppe Andresen",
+      "rating": 5,
+      "text": "Vanvittig oplevelse...\n\nAlt blev tilberedt over åben ild, og oplevelsen var lige så intens som smagene. En stemning og en aften, jeg altid vil huske.",
+      "date": "3 weeks ago",
+      "helpful": 7
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xSM1lsRmpiekJ0TjFWNlJHWnBRVXBpTFVacGIwRRAB",
+      "author": "Sonnie Eis",
+      "rating": 5,
+      "text": "Et dejligt sted, lækker mad og stemning. Alt mad bliver lavet over åben ild 🔥",
+      "date": "3 weeks ago",
+      "helpful": 67
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tWbGVtZDRObk5EVkhBNVNHWmtUbFpOZEVwNWFHYxAB",
+      "author": "Jeffrey Merrihue",
+      "rating": 5,
+      "text": "Niklas Ekstedt has created a fiery wonderland in the middle of Stockholm. Using birch wood. The team transforms modern Nordic cuisine with smoke, soot, ash and fire using 6 different fiery ovens. Vegetables, seafood and local meats will dazzle you starting with four masterful first bites that set the tone for the adventure to follow. It is easy to forget you are in the middle of a city! The fiery experience is wrapped in warm hospitality that will have you craving to return each season!",
+      "date": "a month ago",
+      "helpful": 540
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tGSGVFazFORXMzUkVkUk0wOVNPVzlDV214UFpWRRAB",
+      "author": "Ergit Paparisto",
+      "rating": 5,
+      "text": "Very immersive experience, great introduction to Swedish food, uses local ingredients in very creative combinations. Love the complex flavors and the staff was friendly and informative 10/10 would come again",
+      "date": "a month ago",
+      "helpful": 11
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xCelRuRk1aalU1VTNZME5YbGZSREZOTkdKeFdYYxAB",
+      "author": "Karl Pilkington",
+      "rating": 5,
+      "text": "Vilken upplevelse, allt va helt fantastiskt, super trevlig personal, fantastisk mat och atmosfär, goda viner som presenterades med grym passion och innlevelse. En kväll och upplevelse jag kommer minnas tillbaka på med glädje länge. Tack!",
+      "date": "a month ago",
+      "helpful": 1
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tKNWVVNHRjbnA2VUhod05uSndTRGx3UldkWVUzYxAB",
+      "author": "Gabriele Graziotti",
+      "rating": 5,
+      "text": "A once in a lifetime experience worth every cents spent.\nIn one word: outstanding",
+      "date": "a month ago",
+      "helpful": 70
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21sNU9ETjVhelJPYWtwRVpsQlFjVU5aVG5KTlNVRRAB",
+      "author": "Charlie",
+      "rating": 5,
+      "text": "We had the loveliest evening here. The staff is incredibly friendly and really ensures that the experience feels personal and comfortable. The entire experience was perfect, from the food to the drinks and chats. I can only recommend this place for a special evening in Stockholm :)\nIncredible food and service!",
+      "date": "2 months ago",
+      "helpful": 116
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tvMGFYWTJhVFZHYVcxSVQxVTNabU4yWTFoelEzYxAB",
+      "author": "Robin Kesselman",
+      "rating": 5,
+      "text": "A perfect and inspiring evening. Comparing it to our dining history there is no question in our minds’ that ekstedt should have at least 2 Michelin stars. Thank you for an unforgettable night!",
+      "date": "2 months ago",
+      "helpful": 14
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21VMk5qTXhkRVpOWW5WS1NsbzFXblJrWWpsTGVtYxAB",
+      "author": "Martin Rohrer",
+      "rating": 5,
+      "text": "Nach meinen Besuch im Januar war ich nicht so zufrieden mit dem Restaurant, also besuchte ich es jetzt im Sommer nochmals. Es war ein ganz anderes Erlebnis. Genauso wie ich das Ekstedt kenne und auch liebe!\n\nDer Service war sehr aufmerksam und freundlich. Alle waren sehr präsent und höchst professionell unterwegs.\n\nDer Abend beginnt im Vorraum des Restaurants. Dort werden Apéro wie auch die ersten Häppchen serviert. Zu Beginn gab es eine kleine Tarte mit Frischkäse, Tomaten und Himbeere. Geschmacklich gut. Es folgte das kleine Tatar vom Rind. Eine richtige Geschmacksexplosion im Mund. Einfach genial.\n\nMan wird abgeholt und in die Küche begleitet.  Es wird das Konzept des Restaurants erklärt und man darf sich die Küche anschauen in der alles mit Feuer zubereitet wird. Es folgen 2 weitere kleine Häppchen welche direkt vor den Gästen zubereitet werden. Erst ein kleines Fladenbrot mit Fischrogen. Geschmacklich hervorragend. Danach folgt das Highlight mit dem Flamadou: es wird ein Metall-Trichter erhitzt bis er glüht. Darin wird Fett geschmolzen und fast schon zum brennen gebracht. Damit wird eine Jakobsmuschel übergossen. Geschmacklich sehr gut.\n\nDie Reise geht weiter und man wird an seinen Tisch gebracht. Ich hatte das Glück wieder am hohen Tresen sitzen zu dürfen und so den Blick in die Küche zu haben. Der Platz hat vor und Nachteile. Gerade wer es zum Beispiel nicht gerne warm hat dürfte sich hier nicht sehr wohl fühlen. Für mich als ambitionierter Hobbykoch der beste Platz im Haus.\n\nAls erster Gang kam der Saibling. Die Komposition ist sehr gelungen und im Gegensatz zum letzten Besuch voller Raffinesse! Letztes Mal dominierten mir die Raucharomen zu stark. Dieses Mal waren sie da aber ausgewogen (bei allen Gängen am Abend). Perfekt. So wie ich es mir gewohnt bin.\n\nDas Brot. Klingt einfach aber es ist einfach fantastisch. Ein Sauerteigbrot mit hausgemachter Butter und dazu einer geräucherten Buttermilch.\n\nEs folgte das Sommergemüse mit Lardo. Sehr lecker und sehr saisonal. Alles hervorragend ausbalanciert.\n\nDas Highlight des Abendessens und das jedes Mal: der Kaisergranat! Dieses Gericht ist eine Geschmackswelt die perfekt harmoniert. Dazu das ganze natürlich perfekt zubereitet. Ich hoffe dieses Gericht wird in jedem Menü auch in Zukunft seinen Platz haben.\n\nDer Fleischgang an diesem Abend bildete die Wachtel. Zuerst schön geräuchert, dann über der offenen Glut nochmals kurz gegrillt. Lecker.\n\nDer optionale Käsegang empfehle ich jedem der gerne Käse isst. Ähnlich wie einem Schweizer Raclette aber mit 2 schwedische Käsesorten und mit Waffeln. Dazu eine Konfitüre von Holunder.\n\nDas Dessert. Es ist zweiteilig. Ein Eis aus der geräucherten Sahne auf Erdbeere mit Fichte. Als überraschende Komponente ein warmes Soufflé von Pilzen. Ein gelungener Abschluss zu einem hervorragenden Menü.\n\nDie Weinbegleitung war hervorragend ausgesucht. Ich empfehle die teurere Variante  der Weinbegleitung zu nehmen, falls man sich auch gerne mit der Geschmackswelt diverser Weinregionen gerne auseinander setzt. Sie ist wirklich hervorragend und auch passend zum Menü gewählt. Obwohl wir gerne und zu Hause ausschliesslich Rotwein trinken, mag ich solche Weinbegleitungen, welche oft sehr viele Weissweine beinhalten. Sozusagen eine Erweiterung meines persönlichen Horizontes.\n\nDer Abschluss des Abends findet wieder im Vorraum statt. Da kann man gemütlich noch einen Kaffee oder Espresso mit den kleinen süssen Häppchen geniessen. Wer mag, so wie wir, kann natürlich hier auch noch ein Digestif geniessen. Wir haben uns dieses Mal für schwedischen Whisky entschieden. Kann ich mir empfehlen, der ist wirklich sehr gut und es gibt davon 4 verschiedene auf der Karte.\n\nZum Schluss wieder meine Frage: würde ich wieder hingehen? Auf jeden Fall. Ich würde sogar sagen es ist eine Reise nach Stockholm wert. Das Essen, wie auch der Service waren hervorragend.",
+      "date": "2 months ago",
+      "helpful": 922
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pOSlR6UkpXR3hITUdWSVFXbERjVGhWUzBFNFJIYxAB",
+      "author": "Anna Seemann",
+      "rating": 5,
+      "text": "Excellent combination of flavours - the best in my life. The restaurant deserves one more Michelin star! We had an amazing time! Everything was perfect- food, wine, service and the amazing tour through the kitchen. Highly recommended to visit! Thank you! We will come back!",
+      "date": "2 months ago",
+      "helpful": 9
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21kaU1HMDFObXB6YVcxVmFWcFhNMXBIVTNKck1uYxAB",
+      "author": "David Winer",
+      "rating": 5,
+      "text": "Great experience, very unique from start to finish. Pricey but worth the expense.",
+      "date": "2 months ago",
+      "helpful": 74
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pKUU4zaHBPRTVvZVZSeVJWOHhNSEF0V0ZOamJYYxAB",
+      "author": "ncnclp81",
+      "rating": 5,
+      "text": "Just amazing!!!",
+      "date": "2 months ago",
+      "helpful": 3
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT201bWFVSk1NVkV0Wm1KWlNESkNlSEpJYTBKbU1HYxAB",
+      "author": "David Spector",
+      "rating": 5,
+      "text": "Note: Being from San Francisco, my bar for great restaurants is very high. Hard to understate just how UNIQUE this restaurant is. If you are looking at the Michelin guide of Stockholm and trying to figure out where to go, as we were, go here! This can't be beat and will be one of the most unique restaurants you'll ever go to. Everything cooked with fire!\n\nDeserves more than one Michelin star ⭐️!\n\nAbsolutely incredible.",
+      "date": "2 months ago",
+      "helpful": 33
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT214NE5GQnRMWFJoZFVwWGNsUmtTelYwWlROM1dWRRAB",
+      "author": "Katja Vehokari",
+      "rating": 5,
+      "text": "Ruoka ja viinit olivat han super! Palvelu tunnelma ja koko kokemus oli loistava. Kiitos.",
+      "date": "2 months ago",
+      "helpful": 9
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT205M1RYUkxjaTFVU1dKelRFNWxXVlI0TlRSaFdrRRAB",
+      "author": "Mel Davenport",
+      "rating": 5,
+      "text": "Great experience, food was excellent, the atmosphere was excellent and the service was excellent 👌",
+      "date": "3 months ago",
+      "helpful": 14
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2taT1Qya3dlbHB5Y0VGUlYxSjRYMGhOYmtodWFYYxAB",
+      "author": "Lars Ganter",
+      "rating": 4,
+      "text": "Das Personal gibt sich grosse Mühe, ist interaktiv (man nimmt 2 Gänge direkt in der Küche ein) und ist durchgehend sehr freundlich. Wir würden jedoch kein 2. Mal kommen, da für uns das Preis-Leistungsverhältnis nicht stimmig ist. Es gibt in Schweden andere Michelins Restaurant, eines sogar mit 2 Sternen welches für bisschen weniger Geld ein Menü mit mehr Hauptgängen anbietet. Insgesamt hätte ich mir mehr Fisch als Hauptprodukt erhofft, nur wenig Gänge haben komplett überzeugt.\n\nAmbiente ist schön, jedoch auch hier im direkten Vergleich zur Konkurrenz zu gross, dadurch zu viele Gäste und erhöhte Unruhe.",
+      "date": "3 months ago",
+      "helpful": 214
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT210cVNEbHllblZIWlRSTWJVdGlUVVkwWmxWVmRuYxAB",
+      "author": "Sharon Papkin",
+      "rating": 5,
+      "text": "This restaurant left me speechless. After two weeks of a culinary trip through Denmark and Sweden, I arrived at your restaurant, and this was undoubtedly the best meal of the trip. The journey you're led on throughout the meal, the attention to every detail, and the fact that everything is cooked with fire – it's amazing that such a small kitchen produces such a work of art. The service is truly personal and pleasant. The ingredients are of very high quality. I hope to return in the near future.",
+      "date": "3 months ago",
+      "helpful": 46
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pkRVdYWXRja1ZrY1cxbE5rZHZTbFJPZVZjMGRHYxAB",
+      "author": "Miles Escow",
+      "rating": 5,
+      "text": "Amazing food for an amazing price",
+      "date": "3 months ago",
+      "helpful": 1
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21WeVdqbFJlRlZFWWs1ck1FODRVSGczY214RVVHYxAB",
+      "author": "Bryan Rubin",
+      "rating": 5,
+      "text": "Truly memorable experience from start to finish",
+      "date": "3 months ago",
+      "helpful": 9
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2w5SlRWZEdSRzh4Y1RWQmNXTmlaRzVqVWsxaFMxRRAB",
+      "author": "Har Man",
+      "rating": 5,
+      "text": "Mycket trevligt besök!",
+      "date": "3 months ago",
+      "helpful": 10
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2prNWNWTjFOV0ZpYlRoRk1VMVZRbk5CTjNCWGVXYxAB",
+      "author": "Saleh Sogati",
+      "rating": 5,
+      "text": "This the memorable experience, I will not forget in my life. The experience was insane. The way how to show the Swedish culture in the kitchen. The smokey flavour in the place and the food was incredible. Last dessert looks simple but booming flavour. I can guarantee this restaurant. Deserves more than one Michelin star. End of discussion.\nAnd thank you for the team. That they adjust the menu for me. As a Muslim I don’t eat pork or alcohol in the food. Very rare restaurant could do that. And keep the same experience.",
+      "date": "4 months ago",
+      "helpful": 45
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VNemotTlREaTd5NTNnRRAB",
+      "author": "Cyrina Chan",
+      "rating": 5,
+      "text": "Staff are friendly and engaging. A great experience",
+      "date": "4 months ago",
+      "helpful": 10
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2twR2IwSnJPVTVSYWt4eE1qWTJXbkE0VFZNeVNXYxAB",
+      "author": "Scott S",
+      "rating": 4,
+      "text": "This wasn't our first fine dining experience with a fixed menu.  Pros: kitchen experience and moving throughout the restaurant was awesome.  Cons: food had little too dramatic of flavors, two of us never received new napkins, there were fruit flies constantly flying around the table, you smelled like fire when you left, wine pairing only gave you a 1/4 glass with no refills and two of the pairings required you to use the same 1/4 glass of wine, \"it would be hard to find one person that would love everything on the tasting menu\".  There are better options in Stockholm.  We would not go back",
+      "date": "4 months ago",
+      "helpful": 25
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSURXeV82dFRBEAE",
+      "author": "Ninh T",
+      "rating": 5,
+      "text": "En riktig smakupplevelse! Den bästa Michelinen jag har varit på än så länge. Perfekt från början till slut och det blev många rätter (10st). Hit måste man tillbaka! väldigt trevlig personal och älskar att man fick gå bakom köket och hälsa på personalen också :). (Gammal recension 3år)",
+      "date": "Edited 4 months ago",
+      "helpful": 22
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VPYXV4c25kN3FUNzhBRRAB",
+      "author": "Hans Isaksson",
+      "rating": 5,
+      "text": "Imponerande att få till den maten med endast en vedspis och öppen eld. Extra plus för det alkoholfria dryckes-paketet.",
+      "date": "5 months ago",
+      "helpful": 3
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VNbWJyc2VBeUpuZndBRRAB",
+      "author": "Jonny Kraft",
+      "rating": 5,
+      "text": "En middag utöver det vanliga. Från första stund kändes det som att kliva in i en annan värld – där varje detalj var genomtänkt, från de subtila dofterna i lokalen till det imponerande hantverket i maten.\n\nVi valde en 14-rätters meny som tog oss genom en kreativ och välsmakande resa, där varje rätt var unik och vackert presenterad. Att få komma så nära köket och till och med äta några serveringar där gjorde upplevelsen ännu mer levande och minnesvärd.\n\nIstället för dryckespaketet valde vi viner på egen hand, vilket fungerade väldigt bra då personalen gärna kom med förslag. Bemötandet var proffsigt men avslappnat – en perfekt balans.\n\nDet här är ett ställe jag gärna återvänder till, och något jag kommer tänka tillbaka på med ett leende länge framöver.",
+      "date": "5 months ago",
+      "helpful": 16
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VMVzEzZVhkNDdfRHF3RRAB",
+      "author": "Shlomi Roise",
+      "rating": 5,
+      "text": "The best ever impressions! Warm hugs to staff",
+      "date": "5 months ago",
+      "helpful": 19
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJcmF4djMtcjhtUkV3EAE",
+      "author": "Eric",
+      "rating": 5,
+      "text": "Spring 2025\n\nThe journey and experience are part of the charm here. You start the meal in the lounge with two incredible amuse-bouche. Seriously the second one might have been my favorite bite of the night.\n\nYou get to walk into the kitchen for a couple courses and are immediately hit with the intensity of the heat in there. It was spectacular.\n\nAfter witnessing the scorching wood oven they are using, and enjoy an amazing oyster presentation, you get seated in the main dining room. Here you really get to experience the magic and go through another 7-8 courses. Almost every bite I had was amazing.\n\nA couple of the highlights for me were the scallop and mushroom souffle. It was without a doubt one of the best meals I've had. Period.\n\nI'll never forget that kitchen.",
+      "date": "5 months ago",
+      "helpful": 218
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJakR4WXljcXFTTzRBRRAB",
+      "author": "Kevin Dykeman",
+      "rating": 5,
+      "text": "Ekstedt is a true wonder.  Scandinavian cooking at its finest.  A truly perfect experience. One of only two perfect dinners I’ve ever had.  Wonderful food full of flavour, and wonder wonderful non alcoholic pairing.  Exceptional cuisine and great service.  I cannot wait to be back in Stockholm to eat here again",
+      "date": "5 months ago",
+      "helpful": 20
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnTURvOVlIMGJREAE",
+      "author": "Jakub Karczewski",
+      "rating": 5,
+      "text": "Great evening! Loved how every dish was prepared on the fire! Highly recommend the wine arrangement and the kitchen counter.\nDefinitely coming back.",
+      "date": "6 months ago",
+      "helpful": 28
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnTURvLWZLY1R3EAE",
+      "author": "Claire WithLove",
+      "rating": 5,
+      "text": "Fun, interesting, excellent, and amazing experience in a Michelin one star restaurant that uses only wood fires to bake and cook all the food. Dinner starts in a lounge area near the host stand with small bites and cocktails, wine, or water. Next, you go to the dining room and order a drink pairing or drink choice before you are brought to the kitchen and shown the wood fires and see the heat and heat resistant aprons by the chefs and try delicious appetizers with a flaming show as the chef pours the reindeer fat over the oyster, then you are brought back to the dining room to enjoy the rest of your diner.  There were 12 courses listed on our menu. My husband chose the non-alcohol drink pairing which featured unique and delicious flavors to go with the food. Like the food, to create the non-alcohol pairings and all the time it can take is truly artistic craftsmanship. I have a limited stomach capacity, so I drank water and enjoyed a sip or two of my husband's non-alcohol drink pairings.\n\nBefore coming, I was worried based on a few negative reviews that the food would taste smokey and there would be smoke in the air. Happy to say, food did not have a smokey flavor although there was an item like juniper smoked reindeer (tastes like steak). Also, sensitive to air quality, I did not smell or see any smoke in the restaurant and never coughed or had a problem breathing. The kitchen has an amazing exhaust system. Also, hats off to the chefs working all night on open fires; strong and dedicated!\n\nService was on point and explanations were mostly at a good volume to hear what was being described.  At the end, you might be asked what your favorites were.  Mine were:\n- Roasted hay, dry aged beef tartar and lumpfish roe - served in the lounge\n- Flambadau oyser and beurre blanc - for the wow factor of seeing it prepared\n- Ember baked scallop, spruce shoots and onion\n- seaweed fired langoustine, celeriac and solaris - sweeter, more tender than a small\nlobster\n- Wood oven fired cep mushroom souffle, woodruff and blueberries - dessert and didn't taste like mushrooms which I normally don't like so very interesting\n- Ember baked almond potato and spun sugar - mini volcano\n\nFascinating, surprising, interesting, fun, and tasty sensory experience. For me, Michelin level cooking is about the layers of flavors they infuse into the food.  Ekstedt had that plus in the non-alcohol drink pairing.  Definitely worth booking!",
+      "date": "6 months ago",
+      "helpful": 398
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTURvZ2MzNDBnRRAB",
+      "author": "Mitch Tomulka",
+      "rating": 5,
+      "text": "Hands down - the best restaurant experience I have ever had. The staff, the food, the wine - everything is unbelievable.\n\nThe best part for me was going into the kitchen to 1) see how some dishes were being prepared and 2) to hear and speak with the chef (and obviously eating the two small courses right there that were just prepared for you before your eyes).\n\nIt’s an experience that’s worth every cent.  If you have the opportunity to go here - don't think twice.\n\nTo the restaurant and staff - thank you for a memorable time!",
+      "date": "6 months ago",
+      "helpful": 2
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTURvanIyaDl3RRAB",
+      "author": "Gerome Bender",
+      "rating": 5,
+      "text": "Es war ein fantastisches Menü mit außergewöhnlichen Speisen – wunderbare Röstaromen in perfekter Kombination. Das Dessert war ein Traum, und der Wein hätte nicht besser gewählt sein können. Vielen Dank an das gesamte Team – es war einfach traumhaft!\n\nVielen, vielen Dank für dieses perfekte Erlebnis!\n\nEin herzliches Dankeschön an das gesamte Team – eure Leidenschaft und Liebe zum Detail haben unseren Abend unvergesslich gemacht.",
+      "date": "6 months ago",
+      "helpful": 25
+    }
+  ],
+  "scrapedAt": "2025-10-29T19:35:24.843Z",
+  "source": "google_maps_scraper"
+}

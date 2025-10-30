@@ -1,0 +1,329 @@
+{
+  "restaurant": {
+    "id": "ChIJ2-JnAWadX0YR-aBRIe13v54",
+    "name": "Gast Café",
+    "rating": 4.3,
+    "totalReviews": 1236,
+    "address": "Rådmansgatan 57, 113 60 Stockholm",
+    "category": "Cafeteria",
+    "coordinates": {
+      "latitude": 59.3396724,
+      "longitude": 18.056756999999998
+    }
+  },
+  "ai": {
+    "summary": "Gast Café keeps getting praised for pancakes, eggs Benedict in recent reviews. Expect flavor‑forward dishes, warm, attentive staff, and a relaxed, stylish setting. Worth noting: queues or slower pacing at peak hours; a busier, noisier room at times; prices that can feel high. A few reviews specifically mention price can feel high for what you get and tight seating when busy. Ideal for caffeine die‑hards who still want a proper meal.",
+    "positiveKeywords": [
+      "cozy, stylish atmosphere",
+      "great food",
+      "standout signature dishes",
+      "warm, attentive service",
+      "excellent coffee & pastries",
+      "good vegan/veggie options"
+    ],
+    "negativeKeywords": [
+      "can feel pricey",
+      "queues / slower service at peak",
+      "busy and noisy at times",
+      "some inconsistency in dishes"
+    ],
+    "negativeDetails": [
+      "price can feel high for what you get",
+      "tight seating when busy",
+      "loud room/acoustics"
+    ],
+    "avgRatingFromReviews": 3.861111111111111
+  },
+  "reviews": [
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21zMU4zSjJSMmRqTmtOUVpERTVNMW93VDBSTVpXYxAB",
+      "author": "Seboek Ethan",
+      "rating": 5,
+      "text": "Super popular brunch spot with a great vibe and lots of customers. Even though there was a long line, we didn’t have to wait for a table because there’s plenty of seating. The food was really tasty, drinks came out fast, and the lady at the counter was very kind, making it overall a great experience!",
+      "date": "a month ago",
+      "helpful": 47
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VNQzVvWjJtaUtpVjN3RRAB",
+      "author": "May J.",
+      "rating": 3,
+      "text": "Matcha: 4/10, there were clumps and it tasted milky. Left a bit to be desired. Had higher expectations and needs to be whisked or sifted better\n\nCheesecake: 7,10 good but its a little expensive 62 sek\n\noverall had a good atmosphere and the other food sounds delicious",
+      "date": "4 months ago",
+      "helpful": 31
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pKTVV6RmFNbTVzU201cVowRm9jR3hxY2xwbVUwRRAB",
+      "author": "Tatiana R",
+      "rating": 5,
+      "text": "Nice place, good food, very busy on the weekends, a bit hard to find a table. Service could be a bit more welcoming :) Still came here a couple of times, as all was good and tasty. Coconut brownies - to die for!",
+      "date": "4 months ago",
+      "helpful": 232
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2sxM2RsUjViemhGYkcxUVJTMXhiR1Z3UkZSR1kyYxAB",
+      "author": "Jessika",
+      "rating": 5,
+      "text": "Worth the walk! We walked from the ship terminal to Gast and i'm glad we did. They had really nice friendly staff, easy to use English, cozy inside, great accomodating for allergies and could swap in and out ingredients. I enjoyed my matcha and eggs benedict and got inspired to poach eggs in the future. What could be better would be bigger gluten free toast or to double that portion, also the toilet seat was a little dirty and no hand soap.",
+      "date": "3 months ago",
+      "helpful": 6
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VNUzYzSW52NGJYQkhnEAE",
+      "author": "Hana Vrhovšek",
+      "rating": 5,
+      "text": "Sooooo good! Went there 3 days in a row. Lunch and brunch were both amazing. Crispy chicken bowl is spicy, so you know. Avocado toast was crazy good. Matcha was the best I had in a while. Prices are normal for Stockholm. Greetings from Slovenia. 🤎",
+      "date": "5 months ago",
+      "helpful": 8
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJYU14YUMxajYyNkhREAE",
+      "author": "Vahid Geraeinejad",
+      "rating": 5,
+      "text": "Delicious food. One of the best American pancakes I had in Sweden. Nice and friendly staff. The place is not too cozy but great for hanging out, working or studying.",
+      "date": "5 months ago",
+      "helpful": 11
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2t0VGVWaHFVRVZqTFVnM2VqbDNNbkkxTFhaTVozYxAB",
+      "author": "Faye Lam",
+      "rating": 3,
+      "text": "Conclusion: not worth the hype.\nThe pancake itself is good, but way too little banana and way too much Nutella, not a good balance, makes you feel too heavy very soon.\nGood interior but the tables are way too close, therefore way too crowded and noisy, not chill at all.",
+      "date": "2 months ago",
+      "helpful": 10
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pWU01rRjVhell0VFVGS2FscGhOak0zVEZRMldXYxAB",
+      "author": "Britt",
+      "rating": 5,
+      "text": "Beautiful cafe with delicious buns and coffee. I was pleasantly impressed by the quality of their coffee. The interior is a dream and so well curated.",
+      "date": "3 weeks ago",
+      "helpful": 164
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pGTE9GcHdVVEphT0ZGV2NEVldWR1pIU0RZeFZuYxAB",
+      "author": "Ryan Staples",
+      "rating": 5,
+      "text": "Nice interior. Tasty American pancakes. Smooth flat white. Like the best coffees in Stockholm, very smooth",
+      "date": "a day ago",
+      "helpful": 26
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21SVmNXTmFjRmM0TUU0eE1tTlVaMjFKVDNoaFYwRRAB",
+      "author": "Alex L. (Alex)",
+      "rating": 1,
+      "text": "I’m a big fan of specialty coffee, and unfortunately, this café didn’t quite meet my expectations in that regard. I ordered a cappuccino with oat milk (56kr), which tasted more like warm milk than coffee and took a bit longer than expected to arrive. I didn’t try any of the food, so I can’t comment on that aspect.\n\nThe service felt somewhat impersonal — the young staff seemed busy and focused on delivering orders, but there wasn’t much interaction or warmth. The space itself was crowded and quite noisy, which may appeal to those who enjoy a lively atmosphere, but it wasn’t really for me.\n\nOverall, it’s probably a better spot for people looking for a bustling café environment rather than a specialty coffee experience.",
+      "date": "3 days ago",
+      "helpful": 109
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xJM1JHaGhlSFV5TXkxNFVYQlFSRFpGYW1KT1RHYxAB",
+      "author": "Adriana B",
+      "rating": 2,
+      "text": "I don't understand how the place is so highly rated. The eggs benedict were pretty average for the price. The sauce was overpowering everything else on the plate.",
+      "date": "a week ago",
+      "helpful": 1
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25SbVN6WkJWbWRZTkRCc1lWUnNSMGx3TlhWSlVWRRAB",
+      "author": "Andrei M",
+      "rating": 2,
+      "text": "Eggs benedict were pretty underwhelming for 185kr.",
+      "date": "a week ago",
+      "helpful": 2
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2paUVN6ZHBiRkpxTVUxS1lsOXhNbEp5YjBoRFFWRRAB",
+      "author": "Anna Carlson",
+      "rating": 5,
+      "text": "Det kändes lite kul att kliva in här, lite udda namn och snabbt såg jag att det fanns mycket roligt på menyn. Eftersom jag var med min dotter beställde vi amerikanska pannkakor med lönnsirap och bacon,hon fick färskpressad juice och jag tog en matcha latte.\nDet tog en stund för pannkakorna, men det var värt att vänta på. Härligt fluffiga, krispigt bacon och generöst med lönnsirap i en liten tillbringare.\nBåde jag och min dotter gick nöjda därifrån.",
+      "date": "a week ago",
+      "helpful": 32
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25Cck1sOXdkMmRUZGpKYVFVVmxWM1J4UlUxTWIxRRAB",
+      "author": "Jariya Pinchanchaiyut",
+      "rating": 5,
+      "text": "ร้านมีที่นั่งเยอะ คนเข้าตลอด พนักงานน้อย 1 คนทำทุกอย่าง รับออเดอร์ ทำกาแฟ เสิร์ฟ ทำให้รอนานหน่อย แต่อาหารอร่อย สบัดไก่ทอดอร่อยมาก มีใส่พริกกับผักชีด้วย รสชาติจีดจ้านดีเลย Egg Benedict with pork belly ก็อร่อย ซอสมีรสเผ็ดๆด้วย  กาแฟดี ของหวานยังเฉยๆ",
+      "date": "2 weeks ago",
+      "helpful": 474
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25SUk1HaEpURlZDVm5kQlZXSkZTMlpMU2xkWWRtYxAB",
+      "author": "Ava",
+      "rating": 5,
+      "text": "Carefully made. Good people",
+      "date": "3 weeks ago",
+      "helpful": 83
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pWU01rRjVhell0VFVGS2FscGhOak0zVEZRMldXYxAB",
+      "author": "Britt",
+      "rating": 5,
+      "text": "Beautiful cafe with delicious buns and coffee. I was pleasantly impressed by the quality of their coffee. The interior is a dream and so well curated.",
+      "date": "3 weeks ago",
+      "helpful": 164
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21KWmMyeHhla3BKTlRScFRIbzFXbFY0WDJKSlZIYxAB",
+      "author": "Olle Sjoberg",
+      "rating": 2,
+      "text": "Very nice staff but disgustingly unclean and full of flies.",
+      "date": "3 weeks ago",
+      "helpful": 34
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25VMVltZE9iVWhsVUhJd1NqSkxVa1ZaZEZKVFVuYxAB",
+      "author": "Thomas Mellgren",
+      "rating": 4,
+      "text": "Trevlig restaurang med god mat, tyvärr lite för lång väntetid på lunchen, drygt 30 min innan vi fick vår mat. Men även flera goda bakverk till fikat.",
+      "date": "4 weeks ago",
+      "helpful": 13
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pOcE5ta3pjRTAzYTJkeFppMVJPVkJtZDNWRWFHYxAB",
+      "author": "hussain marafie",
+      "rating": 4,
+      "text": "Service & Atmosphere are amazing ✔️ 5/5\n\nFood is fine and delicious 4/5, this is the 2nd visit to Gast Cafe",
+      "date": "a month ago",
+      "helpful": 139
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tORU5tTXRWRkpmVTNsWGJVVjZTVk53YW5SWVYxRRAB",
+      "author": "松村美香",
+      "rating": 4,
+      "text": "ちょっと小高い場所にあります。\n前から行きたいと思ってやっと来れました。\nお昼どきだったので混雑していましたが、手際がよく、オペレーションは良かったです。パンケーキとシ－ザ－サラダをオ－ダ－しましたが、どちらも美味しくて満足です。\nオバケマ－クが可愛いですね。",
+      "date": "a month ago",
+      "helpful": 28
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2sxVmFIWkNhSEZOV0RkclNXZHBUalpUYmxkSlgxRRAB",
+      "author": "Lily Dickson",
+      "rating": 1,
+      "text": "UNDVIK!\n\nRiktigt bottennapp. Blaskigt kaffe gick för 50 kronor. Ostkakan var översötad och smakade ungefär som Kessella med vaniljsmak. Inte god. Och extremt dyr. Fika för två personer gick för 220 kronor. För den prislappen förväntade vi oss lite mer än kaffe som tycktes komma direkt från automaten.\n\nDet värsta av allt var servicen. Som betalande kunder utgick vi ifrån att vår törstiga lilla Eurasiervalp kunde få lite vatten. \"Vi kommer ut med det\", sa personalen, men inget vatten kom. Min kompis gick fram flera gånger och frågade varpå personalen började göra en poäng av att aktivt ignorera henne. Det var så tydligt och så oerhört otrevligt!\n\nDet är ett närmast psykopatiskt beteende att neka en törstig liten valp vatten. Han är 10 veckor gammal! Vad är det för fel på er, Gast?! Kommer aldrig tillbaka!",
+      "date": "Edited a month ago",
+      "helpful": 43
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21SeGRVRTVWbTB0Wkhsb1NHWnRaMEpFWWtORFRGRRAB",
+      "author": "Eray Chalashkan",
+      "rating": 3,
+      "text": "Well, overall the taste was good but I think it would have been nicer with a proper slice. This one I had receive was literally half of a slice.",
+      "date": "a month ago",
+      "helpful": 4
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pjME5GcFlSMFpUVG1wUE1reG1jRVowVW5Cck0zYxAB",
+      "author": "Stef St",
+      "rating": 5,
+      "text": "Such a cozy place, with amazing coffee and matcha options. Outside lunch hours, you may use your laptop and work whilst sipping great coffee",
+      "date": "a month ago",
+      "helpful": 174
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21oblVFVmxWa0o0U1cxelRrRmtURzQxVkRoWVdVRRAB",
+      "author": "Agnieszka Sienicka",
+      "rating": 5,
+      "text": "Smaczne śniadanie, bardzo ładnie podane.",
+      "date": "a month ago",
+      "helpful": 45
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xrd1VrZGtNblZwWW01VFYzQmtObXgyTkdzMlNXYxAB",
+      "author": "Esra Doğan",
+      "rating": 5,
+      "text": "Her geldiğimde uğruyorum her defasında da çok memnun ayrılıyorum.",
+      "date": "a month ago",
+      "helpful": 186
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25wSFJGbDJMVFJGTWtwbWFtWnlOV1ZoVjFkWGRuYxAB",
+      "author": "amalia hellwig",
+      "rating": 5,
+      "text": "absolutely great location, excellent food and  good vibes",
+      "date": "a month ago",
+      "helpful": 4
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21oWVN6SktjbkJJTUhKT1ZVbDNRazVCVUdjM1ZVRRAB",
+      "author": "Jonna Runheimer",
+      "rating": 4,
+      "text": "En fullpackad brunch! Beställ enligt tavlan och sen bara njut.",
+      "date": "a month ago",
+      "helpful": 111
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2t0M1JtUTVhVVJUYUdkUWEwOTBWRXBvYlhKWk5WRRAB",
+      "author": "Åbro",
+      "rating": 5,
+      "text": "Kick-ass breakfast and lunch place!\nThe green juice is a life saver.\nBeware of the steep climb to reach this place, it makes you earn the food!",
+      "date": "a month ago",
+      "helpful": 11
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21zMU4zSjJSMmRqTmtOUVpERTVNMW93VDBSTVpXYxAB",
+      "author": "Seboek Ethan",
+      "rating": 5,
+      "text": "Super popular brunch spot with a great vibe and lots of customers. Even though there was a long line, we didn’t have to wait for a table because there’s plenty of seating. The food was really tasty, drinks came out fast, and the lady at the counter was very kind, making it overall a great experience!",
+      "date": "a month ago",
+      "helpful": 47
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25sUFpFSm5VbnAxUlhKd2JURXdZVkpUZUdWSVpHYxAB",
+      "author": "Galina Babakokhyan",
+      "rating": 3,
+      "text": "были здесь один раз в марте очень понравилось, но недавно посещали и заказали бенедикт и это был очень не вкусно. булочка была деревянная, зачем-то шрирачу намазали на нее и соус был тоже не о чем",
+      "date": "2 months ago",
+      "helpful": 7
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25KRVoxSlRZMTlzTFZoSWJqRXlSbEpVYmpVMWRHYxAB",
+      "author": "Eduardo Vázquez",
+      "rating": 4,
+      "text": "Una cafetería preciosa con un local amplio y decorado con mucho gusto.\nEl café de especialidad y su bollería, aunque caros, estaban bastante buenos.\n\nNos dio la sensación de que era ideal para probar el brunch.\nSi te pilla de paso y no te importa pagar por un café de especialidad, disfrutarás de su atmósfera.",
+      "date": "2 months ago",
+      "helpful": 168
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2t0VGVWaHFVRVZqTFVnM2VqbDNNbkkxTFhaTVozYxAB",
+      "author": "Faye Lam",
+      "rating": 3,
+      "text": "Conclusion: not worth the hype.\nThe pancake itself is good, but way too little banana and way too much Nutella, not a good balance, makes you feel too heavy very soon.\nGood interior but the tables are way too close, therefore way too crowded and noisy, not chill at all.",
+      "date": "2 months ago",
+      "helpful": 10
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xJellqSTBTbmc1VkRWVWNqVnViazlzTW5GVVMyYxAB",
+      "author": "オオツヨシヒサ",
+      "rating": 4,
+      "text": "超人気店で超満員でした。雰囲気の良いカフェでゆったりした時間が過ごせます。",
+      "date": "2 months ago",
+      "helpful": 94
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pKNk4ydHpTVXhwTTJGd1MzSkZiVlpYVkdsNVdFRRAB",
+      "author": "Sairindri Gita",
+      "rating": 1,
+      "text": "The most disorganised brunch place. We waited for more than one hour to get our food, which was overpriced and average.",
+      "date": "2 months ago",
+      "helpful": 2
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tObldUQXRjbXhqUmxGSmVFSnZkRjkwYTNWUVpFRRAB",
+      "author": "katerina Gal",
+      "rating": 5,
+      "text": "Such a cool place for brunch or breakfast! The staff is friendly and there are many brunch options! I highly recommend the pancakes 🥞",
+      "date": "2 months ago",
+      "helpful": 391
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pjeFFqRTFTMngxYkVwRGQzYzBXWGxxZGxKbU5GRRAB",
+      "author": "Karhel",
+      "rating": 1,
+      "text": "Waited 40 minutes for Eggs Ben and pancakes. When the Eggs Ben came, it was not even half cooked.",
+      "date": "2 months ago",
+      "helpful": 4
+    }
+  ],
+  "scrapedAt": "2025-10-29T18:29:09.109Z",
+  "source": "google_maps_scraper"
+}

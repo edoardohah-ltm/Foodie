@@ -1,0 +1,439 @@
+{
+  "restaurant": {
+    "id": "ChIJf_YXi0SdX0YRwA9jm_ttIj4",
+    "name": "Trattoria Montanari",
+    "rating": 4.4,
+    "totalReviews": 986,
+    "address": "Grev Turegatan 56, 114 38 Stockholm",
+    "category": "Italian restaurant",
+    "coordinates": {
+      "latitude": 59.3395854,
+      "longitude": 18.079033799999998
+    }
+  },
+  "ai": {
+    "summary": "Trattoria Montanari keeps getting praised for fish dishes, risotto in recent reviews. Expect flavor‑forward dishes, warm, attentive staff, and a relaxed, stylish setting. Room feel: bustling energy · loud acoustics · cozy, intimate room. Heads‑up: a busier, noisier room at times. A few reviews specifically mention tight seating when busy and loud room/acoustics. Gather a few friends and lean into the house favorites.",
+    "positiveKeywords": [
+      "warm, attentive service",
+      "great food",
+      "cozy, stylish atmosphere",
+      "standout signature dishes"
+    ],
+    "negativeKeywords": [
+      "busy and noisy at times",
+      "some inconsistency in dishes"
+    ],
+    "negativeDetails": [
+      "tight seating when busy",
+      "loud room/acoustics",
+      "doneness issues on some dishes"
+    ],
+    "keyLines": [
+      "Highly recommend to make a reservation for nice setting table.",
+      "The atmosphere is vibrant but a bit too noisy.",
+      "A hidden gem of Italian cuisine in a cozy and elegant setting!",
+      "Delicious food, wonderful service and great quiet outdoor patio.",
+      "Super cozy classic place with good food and service.",
+      "The atmosphere was cozy, the service super friendly, and the food… wow.",
+      "The service was very kind and helpful with everything.",
+      "The food was good, my pasta dish could use some salt and pepper."
+    ],
+    "avgRatingFromReviews": 4.448979591836735
+  },
+  "reviews": [
+    {
+      "id": "ChZDSUhNMG9nS0VPX25pcEdmNXJHYWZnEAE",
+      "author": "sareeraya vorasaph",
+      "rating": 5,
+      "text": "The best Bruschetta ever!\nGood food. nice ambience.  The menu is quite limited though. Highly recommend to make a reservation for nice setting table.",
+      "date": "4 months ago",
+      "helpful": 73
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tsemVIZFFiWGczZGtkTFYzbGtTRjlSTlRWRUxXYxAB",
+      "author": "Pınar Yolum",
+      "rating": 4,
+      "text": "The food was great. I had white truffle tagliatelle as main and burrrata as first course. Both were delicious. The wine suggestion was spot on. The atmosphere is vibrant but a bit too noisy. The restaurant was full the whole time we were there.",
+      "date": "6 days ago",
+      "helpful": 36
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25saWIyTnFjMWR2V2toWGVXRTVSbmhUUWxnNE5XYxAB",
+      "author": "Artenisa Blloshmi",
+      "rating": 5,
+      "text": "A hidden gem of Italian cuisine in a cozy and elegant setting!\nTrattoria Montanari truly impressed me with its authentic food, warm service, and charming atmosphere. The décor feels both classic and modern like a little slice of Italy. Frutti di mare was perfectly cooked, and the wine selection was excellent. Staff were friendly and attentive without being intrusive. Definitely a place I’d return to for a relaxed and delicious dinner.",
+      "date": "2 months ago",
+      "helpful": 2
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pCVE1rTlVURWR0ZFdKdlkyWm5WREpDU0VrMGRrRRAB",
+      "author": "Alireza Mojibian",
+      "rating": 5,
+      "text": "Delicious food, wonderful service and great quiet outdoor patio.",
+      "date": "3 months ago",
+      "helpful": 19
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTURnOHItdDVnRRAB",
+      "author": "Alessia S",
+      "rating": 5,
+      "text": "Super cozy classic place with good food and service. Had burrata as a starter, followed by Tagliatelle al Ragu and melanzane alla parmigiana, shared a cotoletta Bolognese. Good food and wine, great service team. Highly recommended.",
+      "date": "8 months ago",
+      "helpful": 5
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tkcU1rNUpTMmxGV2xsbFkwMWhUV2hrWkRkNlpIYxAB",
+      "author": "Fuada Mece",
+      "rating": 5,
+      "text": "I had dinner here recently and was genuinely impressed. The atmosphere was cozy, the service super friendly, and the food… wow. I ordered the carbonara and it was honestly the best I’ve ever had – perfectly creamy, full of flavor, and cooked just right. You can tell they care about quality and authenticity.",
+      "date": "3 months ago",
+      "helpful": 2
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSURKN3NhcFZnEAE",
+      "author": "C S",
+      "rating": 5,
+      "text": "Excellent!\nLovely on all levels. The service was very kind and helpful with everything. 🫶🏼 He had good recommendations and was fit with any of the questions we had! The inside of the restaurant is quite small so I recommend to book a table in advance. However the space inside is so adorable 🥰 Many pictures on the walls and a true Italian feeling!\nPasta was lovely and rich in flavour!\nDefinitely recommend coming here!! ❤️",
+      "date": "2 years ago",
+      "helpful": 432
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VKTzl2T3FBeU51MGJREAE",
+      "author": "Eddie Thelandersson",
+      "rating": 4,
+      "text": "The food was good, my pasta dish could use some salt and pepper.\nService was good, our table was missing olive oil which we noticed after we ate our bread. But we got some after asking.\nQuite small space and crowded. They made space for our stroller but I wouldn't recommend bringing one.",
+      "date": "4 months ago",
+      "helpful": 34
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tsemVIZFFiWGczZGtkTFYzbGtTRjlSTlRWRUxXYxAB",
+      "author": "Pınar Yolum",
+      "rating": 4,
+      "text": "The food was great. I had white truffle tagliatelle as main and burrrata as first course. Both were delicious. The wine suggestion was spot on. The atmosphere is vibrant but a bit too noisy. The restaurant was full the whole time we were there.",
+      "date": "6 days ago",
+      "helpful": 36
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2kwd2VtbFNaVUZ1YTFkaWVHMVFSbkZQWDJoVlFYYxAB",
+      "author": "Emma Andersson",
+      "rating": 3,
+      "text": "Jättegod mat men herregud vilken ljudvolym. Vi åt upp och bytte ställe direkt, vilken va synd… Väldigt litet och trångt ställe med för mycket folk..",
+      "date": "3 weeks ago",
+      "helpful": 12
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25weE5XcE5URk16TURBMllWZFlXVWhEYVVwaGIzYxAB",
+      "author": "Emil Ciepielewski",
+      "rating": 5,
+      "text": "Lovey restaurant. Very crowded in a positive way. Professional and friendly staff. Feels lika a family restaurant. The food was excellent.",
+      "date": "3 weeks ago",
+      "helpful": 134
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21acWNVa3RWSEpOWlU4d05GVjZVSFZ6UldoR2RsRRAB",
+      "author": "Iris Tsouma",
+      "rating": 5,
+      "text": "Υπέροχο μέρος, εξεταστικό σέρβις! Το φαγητό απίστευτο! Grazie mille!",
+      "date": "3 weeks ago",
+      "helpful": 8
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pkME9GTkdTVUpRTTBZNWMyZGFOelJwT0VkcE1YYxAB",
+      "author": "Joakim Alpius",
+      "rating": 5,
+      "text": "Italiensk pärla",
+      "date": "4 weeks ago",
+      "helpful": 3
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2poQ2FXZHdVRU15WjBseFgwSjBTeTFuTjFJeWIxRRAB",
+      "author": "José Luis Escobar",
+      "rating": 5,
+      "text": "Auténtica comida italiana. La pasta excelente. De los mejores restaurantes italianos de Estocolmo. ¡Repetiría sin duda!",
+      "date": "a month ago",
+      "helpful": 49
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xwamFVUnFja1JrYXpoNlJtWkliakZrWjJkRWVXYxAB",
+      "author": "Katie O' Connell",
+      "rating": 5,
+      "text": "Such a great experience. Lovely food. Staff very friendly and accommodated our toddler.",
+      "date": "a month ago",
+      "helpful": 45
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25vMmVHZ3RZbTVOVTBOUVZ6TlZkalJHVjNCNU5VRRAB",
+      "author": "Jonas T",
+      "rating": 5,
+      "text": "Mycket trevlig italiensk restaurang. Varierad meny med klassisk italiensk mat.",
+      "date": "a month ago",
+      "helpful": 125
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tadkxXWkJkVUZhTFRaT1Vsa3pNMU5wVTNselVuYxAB",
+      "author": "Gh0zT_ GaminG",
+      "rating": 5,
+      "text": "Maten var superbra och servicen var utmärkt. Något höljudt inne i matsalen då det var lite trångt, mysigt familjeställe med mycke spring men kan definitivt rekommendera att äta där.",
+      "date": "2 months ago",
+      "helpful": 3
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21KYVJsZDFXRVZpTURaM05GUldSV3A2TFVKNlZGRRAB",
+      "author": "Tina Linde",
+      "rating": 5,
+      "text": "Som alltid en väldig trevlig kväll med fantastiskt god mat och omsorg i servicen! Genuina rätter där råvarorna på ett okomplicerat får fram de klassiska italienska smakerna. Miljön är familjär och intim utan att vara påträngande.",
+      "date": "2 months ago",
+      "helpful": 6
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pScExYQllNbFEzZVhnelNYQjNUV05YTVRGS1duYxAB",
+      "author": "Daniel Kåberg",
+      "rating": 5,
+      "text": "Liten mysig restaurang med genuin Italiensk känsla. Mycket god mat.",
+      "date": "2 months ago",
+      "helpful": 4
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21aalVuUnVVVlF3VVRaNVpHOURUVGt6ZVdvM01tYxAB",
+      "author": "Ngoc Kim",
+      "rating": 4,
+      "text": "Frutti di mare had way too little pasta compared to the seafood, but otherwise decent taste. Tiramisu was nice!",
+      "date": "2 months ago",
+      "helpful": 172
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25OeVFVVTFVSE5HYmxJdFRFdG5aa2RFVEd0dWRVRRAB",
+      "author": "Linnea Tagesson",
+      "rating": 5,
+      "text": "Fantastisk italiensk mat och supertrevlig personal! 🌟",
+      "date": "2 months ago",
+      "helpful": 1
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25saWIyTnFjMWR2V2toWGVXRTVSbmhUUWxnNE5XYxAB",
+      "author": "Artenisa Blloshmi",
+      "rating": 5,
+      "text": "A hidden gem of Italian cuisine in a cozy and elegant setting!\nTrattoria Montanari truly impressed me with its authentic food, warm service, and charming atmosphere. The décor feels both classic and modern like a little slice of Italy. Frutti di mare was perfectly cooked, and the wine selection was excellent. Staff were friendly and attentive without being intrusive. Definitely a place I’d return to for a relaxed and delicious dinner.",
+      "date": "2 months ago",
+      "helpful": 2
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pKRmIyaFdVM1ZoTVVkeFduZFdURFo0TkhaNmNrRRAB",
+      "author": "Emelie Polits",
+      "rating": 2,
+      "text": "Trångt och riktigt dåligt bord för fem personer. Maten tog extremt lång tid och direkt säger servitrisen vi måste lämna bordet. Riktigt dåligt",
+      "date": "2 months ago",
+      "helpful": 70
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pGYVYzWTRlVzVsWVdZM1pWTnpiR054TUZOWmFsRRAB",
+      "author": "Sasha Gandolfi Vannini",
+      "rating": 5,
+      "text": "Un’esperienza unica, grande attenzione sui prodotti, servizio da cinque stelle, atmosfera stupenda, una bellissima sorpresa trovare una qualità così alta di cucina italiana a Stoccolma, consigliatissimo!!!",
+      "date": "2 months ago",
+      "helpful": 41
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT205eFJucG9aSGxUY3poaGJFWnVOM2hEVlY5MU5tYxAB",
+      "author": "Helmi Ollikainen",
+      "rating": 5,
+      "text": "Food was amazing and the feeling in the restaurant was cozy. The waiter was active and professional. Big  recommedation!",
+      "date": "3 months ago",
+      "helpful": 2
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT214cWJrdzFVQzFDU0RGMGEyczFaVmxvVkZZMGRGRRAB",
+      "author": "Stenen 12",
+      "rating": 5,
+      "text": "Vilket fint ställe! Maten var fantastisk och det känns som att man sitter i Italien på en restaurang, skulle verkligen rekommendera🌟",
+      "date": "3 months ago",
+      "helpful": 3
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT214Q1FucE1Za1ZvVW5SUGFuZE9lRVJZT0hVMGNrRRAB",
+      "author": "Arsen Pavuk",
+      "rating": 5,
+      "text": "Carbonara is perfect",
+      "date": "3 months ago",
+      "helpful": 97
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21kQmRFMUpZV0ZUTW10TVltaDNabk56Yld4bFRtYxAB",
+      "author": "Tarja Söderlund",
+      "rating": 1,
+      "text": "Deyg personal, inte prisvärt",
+      "date": "3 months ago",
+      "helpful": 3
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25Zd05razJXV1ZhZEdkd1pGQkRXWGxpWTNWU00xRRAB",
+      "author": "Lennart Allard",
+      "rating": 4,
+      "text": "Riktigt God mat. Kanske skulle haft 5or, men man får snåla på dom.",
+      "date": "3 months ago",
+      "helpful": 92
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT20xUVJIWnJWVjl0VlV4TlVrbDJZVUpWVjB4VGEzYxAB",
+      "author": "Fredrik Gustafsson",
+      "rating": 5,
+      "text": "En italiensk pärla som levererade riktigt god italiensk mat. Trevlig personal och bra service.",
+      "date": "3 months ago",
+      "helpful": 35
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xkcU1sSXpTalJYWTNaMU5VUmtkRU5uTVZwQmFHYxAB",
+      "author": "Fredman Fastighet AB",
+      "rating": 5,
+      "text": "Excellent!",
+      "date": "3 months ago",
+      "helpful": 17
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25vNVpucEpYMlJ3UnpkSmEzSm9SMUkxYWtNelNuYxAB",
+      "author": "Sara Gustafsson",
+      "rating": 5,
+      "text": "Mysig trattoria med riktigt god italiensk mat, trevlig personal med bra timing! Nöjd!",
+      "date": "3 months ago",
+      "helpful": 4
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2t3MVVUSmpkRzlJYTBOdmRrVk1lbEpmUzNGYVJIYxAB",
+      "author": "Carlos Wainberg",
+      "rating": 5,
+      "text": "I'm pretty sure this is the best past I've ever had. Wow. You have to try it",
+      "date": "3 months ago",
+      "helpful": 47
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pCVE1rTlVURWR0ZFdKdlkyWm5WREpDU0VrMGRrRRAB",
+      "author": "Alireza Mojibian",
+      "rating": 5,
+      "text": "Delicious food, wonderful service and great quiet outdoor patio.",
+      "date": "3 months ago",
+      "helpful": 19
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xCSWN6SndhMkoyU20xUE4yRllaM1ZRU1hCcU9HYxAB",
+      "author": "Andreas Beck",
+      "rating": 5,
+      "text": "Mycket bra mat, stämning, dricka, dessert. Spännande alternativer. Kan rekomendera innanlår av kalv med citronsås, citronsorbèt med vodka. God service och jättetrevlig personal. Molto bene grazie mille❤️",
+      "date": "3 months ago",
+      "helpful": 3
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xKNWJtVjJTRmRLU0VobmExQnFSVmRQVEhGeWNVRRAB",
+      "author": "Esperanza Ruiz",
+      "rating": 5,
+      "text": "Fresh pasta, great flavors, and friendly service. A cozy spot for authentic Italian food. Will definitely be back!",
+      "date": "3 months ago",
+      "helpful": 24
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tkcU1rNUpTMmxGV2xsbFkwMWhUV2hrWkRkNlpIYxAB",
+      "author": "Fuada Mece",
+      "rating": 5,
+      "text": "I had dinner here recently and was genuinely impressed. The atmosphere was cozy, the service super friendly, and the food… wow. I ordered the carbonara and it was honestly the best I’ve ever had – perfectly creamy, full of flavor, and cooked just right. You can tell they care about quality and authenticity.",
+      "date": "3 months ago",
+      "helpful": 2
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tsbFZtSjNiblpVVG1VNExVcHZSMVpwTm10ZlZsRRAB",
+      "author": "Francisco Martin",
+      "rating": 5,
+      "text": "Had an amazing meal yesterday, delicious food and great service. Really impressed!",
+      "date": "3 months ago",
+      "helpful": 102
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tac2RtWndObGx0YzA1bFlrTlZla3huWlZoVGRXYxAB",
+      "author": "Sara",
+      "rating": 5,
+      "text": "Tusen tack för en fantastiskt god millefoglie som jag hade på mitt bröllop 💕 Den var supergod!!",
+      "date": "4 months ago",
+      "helpful": 5
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pacFVqQXROVVY2T1VadmRHcFlSbXgwVW1OZlRHYxAB",
+      "author": "claritysweden",
+      "rating": 1,
+      "text": "Fullsmockad restaurang. Väldigt högljutt. Medelmåttig mat. Och väldigt otrevlig och dryg personal...besök på egen risk.",
+      "date": "4 months ago",
+      "helpful": 1
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xwQlNIUlVUMWhxTXpSMFZVbzVWWGN6Y1c1R01tYxAB",
+      "author": "Marc Andersson",
+      "rating": 2,
+      "text": "För liten portion pasta för att bli mätt, dåligt val av tallrik och ut kom en av kockarna som hostade och hostade utanför restaurangen när vi satt på uteservering. Låter ni er personal arbeta trots att de är sjuka? Detta var ingen höjdare och det finns bättre restauranger i området.",
+      "date": "4 months ago",
+      "helpful": 10
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VMNmU4LUtyNG9mbzNRRRAB",
+      "author": "AK Ryden",
+      "rating": 5,
+      "text": "Molto carino questo locale, staff gentile e competente, classici italiani molto buoni.",
+      "date": "4 months ago",
+      "helpful": 78
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VPX25pcEdmNXJHYWZnEAE",
+      "author": "sareeraya vorasaph",
+      "rating": 5,
+      "text": "The best Bruschetta ever!\nGood food. nice ambience.  The menu is quite limited though. Highly recommend to make a reservation for nice setting table.",
+      "date": "4 months ago",
+      "helpful": 73
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VKTzl2T3FBeU51MGJREAE",
+      "author": "Eddie Thelandersson",
+      "rating": 4,
+      "text": "The food was good, my pasta dish could use some salt and pepper.\nService was good, our table was missing olive oil which we noticed after we ate our bread. But we got some after asking.\nQuite small space and crowded. They made space for our stroller but I wouldn't recommend bringing one.",
+      "date": "4 months ago",
+      "helpful": 34
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VNLU0xWUxwXzZmYzJRRRAB",
+      "author": "Max",
+      "rating": 5,
+      "text": "Väldigt god tryffelpasta!",
+      "date": "4 months ago",
+      "helpful": 23
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VLWC16ZVR0cjlxVnlRRRAB",
+      "author": "Adam Wolf",
+      "rating": 4,
+      "text": "Very quaint space. Great pork chop but the portions were a little on the small side for the price point",
+      "date": "5 months ago",
+      "helpful": 1
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VPU0p1S0tRb3VIekdREAE",
+      "author": "Gabi",
+      "rating": 1,
+      "text": "Firade min dotters födelsedag här och det var tyvärr ett stort misstag. Otroligt snålt med en enstaka Gambas räka på ”Gambas Risotton” och små små portioner. Värsta var den otrevliga servitören som bemötte missnöjet med kritik och hån mot mitt ursprung.\nEn skam för det italienska köket.",
+      "date": "5 months ago",
+      "helpful": 9
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VMM0doczZJbjdTMTRRRRAB",
+      "author": "Vanessa",
+      "rating": 5,
+      "text": "Väldigt god lunch! Ganska litet och trångt ställe men det har sin charm.",
+      "date": "5 months ago",
+      "helpful": 177
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTUNZOXEtVHJ3RRAB",
+      "author": "Theodore Gyllix",
+      "rating": 5,
+      "text": "Mycket god mat, trevlig personal och riktigt härlig atmosfär. Väldigt mysig restaurang",
+      "date": "5 months ago",
+      "helpful": 24
+    }
+  ],
+  "scrapedAt": "2025-10-29T19:38:19.457Z",
+  "source": "google_maps_scraper"
+}

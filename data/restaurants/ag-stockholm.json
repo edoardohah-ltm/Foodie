@@ -1,0 +1,418 @@
+{
+  "restaurant": {
+    "id": "ChIJc14WR3ydX0YR9ZLvVP-QfrY",
+    "name": "Restaurant AG",
+    "rating": 4.5,
+    "totalReviews": 4184,
+    "address": "Kronobergsgatan 37, 112 33 Stockholm",
+    "category": "Modern European restaurant",
+    "coordinates": {
+      "latitude": 59.335246999999995,
+      "longitude": 18.034824999999998
+    }
+  },
+  "ai": {
+    "summary": "Restaurant AG keeps getting praised for steak, oysters in recent reviews. Expect flavor‑forward dishes, warm, attentive staff, and a relaxed, stylish setting. Room feel: rooftop views · bustling energy · design‑forward interior. Guests point out: a busier, noisier room at times; prices that can feel high; generous portions that help value. A few reviews specifically mention doneness issues on some dishes and price can feel high for what you get. Great when coffee quality matters as much as brunch.",
+    "positiveKeywords": [
+      "standout signature dishes",
+      "great food",
+      "warm, attentive service",
+      "cozy, stylish atmosphere",
+      "generous portions, good value",
+      "excellent coffee & pastries"
+    ],
+    "negativeKeywords": [
+      "some inconsistency in dishes",
+      "can feel pricey",
+      "busy and noisy at times"
+    ],
+    "negativeDetails": [
+      "doneness issues on some dishes",
+      "price can feel high for what you get",
+      "loud room/acoustics"
+    ],
+    "keyLines": [
+      "This review is not from a recent visit — we were in Stockholm during the spring and spent one evening at this restaurant.",
+      "I liked it so much I went twice during my trip.",
+      "They were also accommodate some of our food sensitivities.",
+      "AG is consistently highly rated and easy to understand why - the steak menu is pages long, sourcing steak from different continents and different cuts to suit preferences.",
+      "It's definitely on the expensive side, but the steaks are absolutely amazing, and the service is always top-notch.",
+      "So the steaks were ultimately a little disappointing for the #9 steakhouse in the world (and the exorbitant price you pay.) The artisan fries are also definitely worth the upgrade.",
+      "Amazing service, really professional workers that help you choose and explain the food!",
+      "From the moment we arrived, the service stood out."
+    ],
+    "avgRatingFromReviews": 4.239130434782608
+  },
+  "reviews": [
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pCWlpGSk9ZMDFWZERCNlRVeDRlREpoWlRaR1JWRRAB",
+      "author": "M CH",
+      "rating": 5,
+      "text": "This review is not from a recent visit — we were in Stockholm during the spring and spent one evening at this restaurant. From the outside, it’s quite discreet and easy to overlook, but once you step inside, you immediately understand why it’s included in the list of the “101 Best Steak Restaurants.” And in our opinion, it absolutely deserves its place on that list.\n\nWe had made a reservation in advance, which is something we would strongly recommend to anyone planning a visit, as the restaurant gets busy quickly. The atmosphere inside is warm and inviting, with a stylish yet relaxed vibe that makes you feel comfortable right away.\n\nThe menu is a dream for any meat lover, offering a wide selection of steak and other meat dishes, each sounding better than the last. I would have gladly tried almost everything on the menu if it had been possible in just one evening. We settled on a few selections and were not disappointed — the meat was perfectly cooked, full of flavor, and clearly of high quality.\n\nService throughout the evening was friendly, professional, and attentive without being intrusive. Our server gave good recommendations and ensured we had everything we needed.\n\nThe pricing is reasonable, especially considering the quality of the food and the overall experience. It felt like excellent value for money.\n\nAll in all, it was a fantastic dining experience, and should I return to Stockholm in the future, this place will definitely be on my list again. Highly recommended for anyone who appreciates good steak in a great setting.",
+      "date": "2 months ago",
+      "helpful": 56
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25VMWFHODFOVEJxU0ZaUWFrSnVVRFV6TlVwdmJYYxAB",
+      "author": "Saeed Al Noori",
+      "rating": 5,
+      "text": "Best steakhouse I’ve ever been to! I liked it so much I went twice during my trip. The steaks are out of this world, especially the Porterhouse and the Galicia Ribeye. Perfectly cooked, amazing flavor, and great quality. A must-visit for any steak lover!",
+      "date": "3 weeks ago",
+      "helpful": 59
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21wblZrY3phSHB0TTNoRlYxVkRUekZMZUhsdlkxRRAB",
+      "author": "Melis E",
+      "rating": 5,
+      "text": "TALK ABOUT GOOD STEAK. Oh wow! Everything was amazing. Even the sides were great, don’t fill up on them though. At a table of 6, not one person was disappointed. They were also accommodate some of our food sensitivities.\n\n10/10",
+      "date": "a month ago",
+      "helpful": 166
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xkQ1ZFNXVjalZOWWpCR1dIQTJPR2gxVjBJeWFsRRAB",
+      "author": "dontwaitdate",
+      "rating": 5,
+      "text": "Hidden in what looks like an apartment is one of the best restaurants in Stockholm. AG is consistently highly rated and easy to understand why - the steak menu is pages long, sourcing steak from different continents and different cuts to suit preferences. Service was efficient and professional and loved the choice of sides accompanying the steak. Recommended",
+      "date": "2 weeks ago",
+      "helpful": 226
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2t4U01EbENSMWhqTm5oMlRGRTNWbEYxVVU5MGVYYxAB",
+      "author": "Julie Crisanto",
+      "rating": 5,
+      "text": "For special occasions, my partner and I love to go to AG Restaurang. It's definitely on the expensive side, but the steaks are absolutely amazing, and the service is always top-notch. The quality of the food and the overall experience totally make the price worth it. It's easily my favorite steak restaurant in all of Stockholm and I highly recommend it!",
+      "date": "2 months ago",
+      "helpful": 30
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25KbkxWaFdNbUZOVUU1TFRsOHdYM0p0YVZaNVVWRRAB",
+      "author": "Lester Lo",
+      "rating": 4,
+      "text": "Restaurang AG - wow, it was a pretty great experience. Decorated beautifully and purposefully, with larger capacity than expected. For starters we had the fish trio carpaccio and seared wagyu, both were spectacular and we were super impressed. Carpaccio so fresh and full of flavour, wagyu was melt in the mouth special. Steaks - 300g Ribeye from Finland and 300g Sirloin from Sweden. Flavour on both steaks were fantastic but it weirdly lacked in the tenderness department, my partner and I both found that they were probably a bit chewy for the supposed quality of steak. So the steaks were ultimately a little disappointing for the #9 steakhouse in the world (and the exorbitant price you pay.) The artisan fries are also definitely worth the upgrade. At the end of the day, for the price you pay, you want everything to knocked out the park and I didn't think this was the case.",
+      "date": "3 weeks ago",
+      "helpful": 38
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xRemJWcGFRMlp0ZVZsbllXcGpkblF0VG1sSlpIYxAB",
+      "author": "sushi-kun",
+      "rating": 5,
+      "text": "Amazing service, really professional workers that help you choose and explain the food! From what I could tell, this place is known for its dry aged steaks and they are really really good. Personally, I might prefer non dry-aged steak, but still loved it. It is also on the 9th place on the top steak houses around the world!",
+      "date": "a month ago",
+      "helpful": 33
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VKMl8wdEdwX2ZQcERBEAE",
+      "author": "Mike Forsman",
+      "rating": 5,
+      "text": "One of the best dining experiences I've had in Stockholm.\nAG Steakhouse absolutely delivers when it comes to high-quality meat. I ordered the wagyu steak, and it was genuinely the best steak I’ve ever eaten—perfectly seared, melt-in-your-mouth tender, and bursting with flavor. Every bite was a reminder of why this place has such a strong reputation.\n\nFrom the moment we arrived, the service stood out. The staff were not only friendly and welcoming, but also incredibly knowledgeable about the different cuts and cooking methods. They took the time to answer our questions and made some great recommendations.\n\nThe restaurant has a cool, industrial-chic vibe that creates a memorable atmosphere without feeling too formal. They also have a manned cloakroom where you can leave your coats and personal items, which is a thoughtful touch that adds to the comfort of the experience.\n\nIf you appreciate top-tier meat and exceptional service, AG should be at the top of your list.",
+      "date": "5 months ago",
+      "helpful": 195
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21oWlMzZEZkVU5VVFhrek5tWkJTMVpPTUd0YVZFRRAB",
+      "author": "Johan",
+      "rating": 5,
+      "text": "Fantastiskt mat och service, bästa stället i Stockholm för kött.",
+      "date": "23 hours ago",
+      "helpful": 12
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xOS1pHaGpSM1ExWTJFeVFsOUxVMDVOYnpScE1uYxAB",
+      "author": "Simon Berg",
+      "rating": 5,
+      "text": "Utmärkt ställe!",
+      "date": "a day ago",
+      "helpful": 1
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xWak5IRkxiM2hmU0daTFJuSkhjV2d0WDFSNVRXYxAB",
+      "author": "L Pröjtz",
+      "rating": 4,
+      "text": "Jättegott jättebra osv men konstigt att dom inte har varma tallrikar eller serverar köttet på något varmt eftersom det snabbt blir kallt och det förstör ganska mycket.",
+      "date": "2 days ago",
+      "helpful": 15
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25GaVFUZ3pURGhFWkVjMk9VdE9RMnhWUzJSWVRIYxAB",
+      "author": "Mia Skogsberg",
+      "rating": 5,
+      "text": "Levde upp till mina högt ställda förväntningar.",
+      "date": "4 days ago",
+      "helpful": 74
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSURZMDZMRjR3RRAB",
+      "author": "Johan Kempe",
+      "rating": 4,
+      "text": "Kyparen var autistsk och låtsades inte kunna höra ordet medium-rare upprepat 3ggr.Jag går aldrig hit igen pga asberger personalkypare.\n\nÄtit här flera ggr, det är ok men inget som imponerar.\nHur lyxas de få wagu att vara tråkigt för oss och smaka mer som gris? Köttet var inte fejk, jag har ätit wagu i Japan många gånger så vad pysslar de med i köket?\nLagst till och grillat wagu mm själv till respektive och gäster som eferåt inte kunnat förså hur en restauran kan misslyckas så fatalt medan en vanlig dödlig kan övertäffa då enormt.\n\nLägg ned er restaurant eller avskeda alla och bygg upp på nytt.",
+      "date": "Edited 4 days ago",
+      "helpful": 70
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21kWExUVTRNWEJrTlRNMmRteGFibmQyYURGZldFRRAB",
+      "author": "Aronas",
+      "rating": 2,
+      "text": "Nežinau aš nebuves😀😃😄😀😃😄😀",
+      "date": "5 days ago",
+      "helpful": 24
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tocWNXaGxNRGMwUkVWb1ZrOXRZMmwyU1ZCcUxVRRAB",
+      "author": "Yasin Mumcuoglu",
+      "rating": 2,
+      "text": "Welcome to the world of social media and lazy journalism for content creation.\n\nIt's a really just very average, but you feel compelled to go because everyone is talking about it and it is ranked so highly where ever you read, but as is the mainstay these days, 90% of content writers & Influencers haven't left their sofa. I wish I would even learn not to keep reading rehashed content and break from the sheep!\n\nThe meat is the show, but it's just lacking, it doesn't blow you away in form, actually it was worse then Nusr'et and we all know that's middle quality for real meat lovers.\n\nDisappointed with the sides too, they should always be on point to accompany such meet delights.",
+      "date": "5 days ago",
+      "helpful": 28
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xkeU9ITk5ZbTV2VUZSUFN6UkJWV1ZJWkdzME5VRRAB",
+      "author": "Pontus Hansson Cederberg",
+      "rating": 3,
+      "text": "Överlag en trevlig upplevelse med bra mat och trevlig servis. Dock är prisbilden något hög mot service/kvalite. Upplevelsen får en bitter eftersmak då de debiterar för bubbelvatten trots vin/öl till maten, inte summan men själva grejen.",
+      "date": "a week ago",
+      "helpful": 8
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21jMVYzQlpWbUZEVnpaeGVuRXphWFZaYkc0eFVWRRAB",
+      "author": "Fayan Pourisa",
+      "rating": 5,
+      "text": "Best steak in Stockholm. Kids menu also has amazing quality.",
+      "date": "a week ago",
+      "helpful": 105
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xkYWRXZFVSa3d4WkdSNVJIVTNhVzVNT0UxNVZsRRAB",
+      "author": "Stein Brevemark",
+      "rating": 5,
+      "text": "Osannolikt bra kött!",
+      "date": "a week ago",
+      "helpful": 1
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnTURJcEsyeFdBEAE",
+      "author": "E H",
+      "rating": 4,
+      "text": "Food was kind of mediocre (though they had the best gratinated oysters I've ever had!) - but the rest didn't really live up to the price. Sound levels makes it almost impossible to talk to someone next to you. Service was excellent!",
+      "date": "Edited 2 weeks ago",
+      "helpful": 40
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2s1R1ZsOVNkMVJpTVY4ME1FRXpNM0oyYVVzMmRFRRAB",
+      "author": "Bara Wawi",
+      "rating": 5,
+      "text": "One of the top beef restaurants in Stockholm, recommend getting mix types of meat to try and compare different cuts from different countries",
+      "date": "2 weeks ago",
+      "helpful": 34
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pobmQxOVFSbFZmUm5wS1RFWm5WVFI2U25KWWNXYxAB",
+      "author": "Johansson Alex",
+      "rating": 5,
+      "text": "Brukar alltid försöka planera in ett besök på AG när jag har ett par dagar i Stockholm och så även denna gång. Mycket trevlig och kunnig personal, god dryck och en fantastisk köttmeny. Finns även andra rätter, men till AG går man framförallt för att äta kött är min uppfattning.\n\nNär det är mycket gäster i lokalen så blir det lätt högljutt och inte helt lätt att föra samtal med sitt sällskap - men å andra sidan så är det svårt att prata med munnen full av ljuvligt kött ändå...\n\nRekommenderar verkligen denna restaurang.",
+      "date": "2 weeks ago",
+      "helpful": 123
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25FM2FtZDZTRGxzUmswMVFqWnVkMFpYVWsxQk1rRRAB",
+      "author": "Gia Carneström",
+      "rating": 5,
+      "text": "Kanske i dyraste laget för en tisdag, men totalt sett en härlig upplevelse. Rekommenderar starkt \"husets röda\". Mkt bra. Vi var fem personer och vi åt lite olika rätter och alla var supernöjda. Ibland blev det helt tyst runt bordet, alla bara njöt, någon till och med blundade.\nPersonalen kunniga, hjälpsamma och inte det minsta påslagna.\nLustig och oväntad entré. Det sitter information på porten att här går man in till AG:s. Det känns som att gå in i en källare och inga mer skyltar. Kommer fram till ett trapphus och blir ytterst tveksam, men hör ett sorl och går mot det. Två trappor upp har jag äntligen kommit rätt.",
+      "date": "2 weeks ago",
+      "helpful": 51
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21Gd1JrbDBNMkZVUnpkWVFrRTVPVGhXTVVOVU1IYxAB",
+      "author": "Richard Sandström",
+      "rating": 5,
+      "text": "It’s always good. Giorgio’s in the bar is 10/10 🥳👊🏼\n\nFood was great.\n\nOnly thing I didn’t like was the really long fake nails on our server..",
+      "date": "2 weeks ago",
+      "helpful": 215
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xkQ1ZFNXVjalZOWWpCR1dIQTJPR2gxVjBJeWFsRRAB",
+      "author": "dontwaitdate",
+      "rating": 5,
+      "text": "Hidden in what looks like an apartment is one of the best restaurants in Stockholm. AG is consistently highly rated and easy to understand why - the steak menu is pages long, sourcing steak from different continents and different cuts to suit preferences. Service was efficient and professional and loved the choice of sides accompanying the steak. Recommended",
+      "date": "2 weeks ago",
+      "helpful": 226
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2toblkwODVRWE51UkVsWVFVSlhiazUzYzA5VmMxRRAB",
+      "author": "Xueqi",
+      "rating": 5,
+      "text": "In general very good experience!! The food was amazingly good but the environment is a bit noisy. Can barely have good conversations",
+      "date": "2 weeks ago",
+      "helpful": 44
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xaeE0wSnhVWE13Vm5ScWFIRktiRnBsZVVaVVYwRRAB",
+      "author": "Dat Food",
+      "rating": 5,
+      "text": "Mitt första besök på AG, men långtifrån mitt sista!!  Allt var top notch möjligtvis en ny favorit i stan! Ses snart igen.",
+      "date": "3 weeks ago",
+      "helpful": 53
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xsSWFGWklOMHA1V2xWNVVGVnFUV0YwTTBWVGFVRRAB",
+      "author": "Sam Anlér",
+      "rating": 3,
+      "text": "We booked a table for two and ordered a two person dinner, Japanese Wagyu beef together with red wine for me and beer for my friend. When the food arrived we unfortunately got the wrong one, we got some Swedish beef instead with a Swedish flag on it. We immediately told the staff who delivered the food about it, but that we could be ok with the mistake. Later, the waiter who took the order came and didn’t excuse themselves for the mishap but told us that we had pointed on exactly the food that was delivered (even though we hadn’t pointed at any menu, just talked about what we wanted). That unfortunately set the mood in a bad vibe, we wanted to celebrate and had ordered food for approximately 3 000 SEK and then got that service.\n\nBesides that mishap with the service, the food was great. Maybe not worth its total cost but it was indeed good. But I will probably not come back here.",
+      "date": "3 weeks ago",
+      "helpful": 76
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25VMWFHODFOVEJxU0ZaUWFrSnVVRFV6TlVwdmJYYxAB",
+      "author": "Saeed Al Noori",
+      "rating": 5,
+      "text": "Best steakhouse I’ve ever been to! I liked it so much I went twice during my trip. The steaks are out of this world, especially the Porterhouse and the Galicia Ribeye. Perfectly cooked, amazing flavor, and great quality. A must-visit for any steak lover!",
+      "date": "3 weeks ago",
+      "helpful": 59
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT20xTldreHRiVzA0VVcxaU1rNUNXR2M1WmxoWldtYxAB",
+      "author": "roba rozen",
+      "rating": 1,
+      "text": "Köttet vi fick var kalt och rått trots att vi beställde well done. Brödet var brännt. När vi påpekar det ryckte personalen på axlarna.\nTa 40 kronor för ett glas bubbelvatten ur kranen är skam.\nAllmänt inte värt priserna.",
+      "date": "Edited 3 weeks ago",
+      "helpful": 57
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tSRGIyVmZlVFJmWWw5aWJtaFBURlpXVUhwd04wRRAB",
+      "author": "Maria Yousif",
+      "rating": 1,
+      "text": "Smaklöst Wagyu, man kan äta godare kött annan stans! Servitörerna sökte inte ens ögonkontakt fick vänta 1h på att beställa, 30-40 min på att söka ögonkontakt med någon som kunde ta emot dessert beställning och notan var till slut att gå upp och be om hjälp ändå var de irriterade och otrevliga. Kakan vi fick var dessutom torr. Fick en känsla att de såg ner på oss och sa inget fint heller till oss när vi lämnade bordet.\nAtmosfären va inte heller lovande, hög musik, hög ljud och andra gäster som satt bakom och störde oss vid matbordet.\nJag pröjsar gärna men aldrig mer till AG, andra gången men sista!",
+      "date": "3 weeks ago",
+      "helpful": 5
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21FeWVuazVhRlJ5U0ZwbmNURjFjRzVqZVhkTVJYYxAB",
+      "author": "Rebecca",
+      "rating": 5,
+      "text": "Fantastisk service! Constantina tog hand om vårt bord på ett föredömligt sätt, snabb, kunnig och med ett leende som gjorde hela kvällen.",
+      "date": "3 weeks ago",
+      "helpful": 17
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25sT04zbENNa3RTY2pNeFlXOVdhRVpZVVMxQmFuYxAB",
+      "author": "mikael olsson",
+      "rating": 3,
+      "text": "Var många år sedan jag var där senast men nu var det dags igen för att fira födelsedag. Vi äter på restaurang flera gånger per månad och har rätt bra koll på pris vs kvalité i Stockholm. Blev tyvärr väldigt besviken på de lammracks som lovordades av servitören, absolut sämsta jag ätit någonsin på restaurant och dessutom väldigt överprisat. Övriga i sällskapet var nöjda med sina köttbitar men som sagt, går att få lika bra kött till ett betydligt bättre pris på andra ställen i stan. Man hade dessutom mage att debitera 40 pix per person för bubbelvatten från kran, rena rånet då notan ändå gick på 10lax. Frun försökte argumentera men utan resultat. Nu dröjer det lääänge innan vi testar igen.",
+      "date": "3 weeks ago",
+      "helpful": 1
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pBMExWUlVSRTV5VjI1M01tcDZOVVE0WldOWmEwRRAB",
+      "author": "文奇鄭",
+      "rating": 5,
+      "text": "就是超級無敵非常好吃😂搭配紅酒真的超搭。",
+      "date": "3 weeks ago",
+      "helpful": 16
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT201NU1HWnZja3A2ZG5SbWRIQjViRWhSUzFsUVpuYxAB",
+      "author": "Gökhan Bostancı",
+      "rating": 5,
+      "text": "Mekanın binası eski bir gümüş (AG) fabrikası olduğu için giriş kısmı, sanayi havasıyla harmanlanmış özgün detaylarla dolu; bu da restorana adım attığınız anda farklı bir atmosfer katıyor ve biz bunu sevdik! Çok keyifli ve lezzetli bir deneyimdi. Sipariş verdiğimiz etin lezzeti ve aroması harikaydı, tam istediğimiz seviyede pişmişti. Çalışanlar oldukça ilgili ve profesyoneldi, atmosfer ise sıcak ve samimiydi. Kesinlikle tekrar gitmek isteyeceğim bir yer.",
+      "date": "3 weeks ago",
+      "helpful": 11
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT20xT1JYbGFlRkU1WkhsRE5FeElMWHBDZHpFd1kyYxAB",
+      "author": "Antonios Drakopoulos",
+      "rating": 2,
+      "text": "Besviken med grillmix. Kött blev snabbt kalt, bakat potatis var mycket godare. Helt okej för en besök.",
+      "date": "3 weeks ago",
+      "helpful": 64
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xOVGRrWnNORW80WTJaaGNtdEtVM1EzTFhscldFRRAB",
+      "author": "Reza Nafouti",
+      "rating": 1,
+      "text": "Diare direkt efter , kaos bakterie infekterat …",
+      "date": "3 weeks ago",
+      "helpful": 9
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25KbkxWaFdNbUZOVUU1TFRsOHdYM0p0YVZaNVVWRRAB",
+      "author": "Lester Lo",
+      "rating": 4,
+      "text": "Restaurang AG - wow, it was a pretty great experience. Decorated beautifully and purposefully, with larger capacity than expected. For starters we had the fish trio carpaccio and seared wagyu, both were spectacular and we were super impressed. Carpaccio so fresh and full of flavour, wagyu was melt in the mouth special. Steaks - 300g Ribeye from Finland and 300g Sirloin from Sweden. Flavour on both steaks were fantastic but it weirdly lacked in the tenderness department, my partner and I both found that they were probably a bit chewy for the supposed quality of steak. So the steaks were ultimately a little disappointing for the #9 steakhouse in the world (and the exorbitant price you pay.) The artisan fries are also definitely worth the upgrade. At the end of the day, for the price you pay, you want everything to knocked out the park and I didn't think this was the case.",
+      "date": "3 weeks ago",
+      "helpful": 38
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT201R00zaEVXRlEwYTBaZmVVaGhWMGhJTFd0dmFIYxAB",
+      "author": "Andreas Ek",
+      "rating": 4,
+      "text": "Mycket god mat och härligt ställe🙏",
+      "date": "3 weeks ago",
+      "helpful": 10
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xKSWR5MUVaRzVpTFVzdFlVWlhVVmRQUTFGTk5FRRAB",
+      "author": "Cho Kwan Wong",
+      "rating": 5,
+      "text": "The food is so good. Wide variety of alcohol. These food is enough for 3 people.",
+      "date": "4 weeks ago",
+      "helpful": 6
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tFemRtdEViVk5DZFd3eU1rNVFWelZoU1ZscGFVRRAB",
+      "author": "Foodie",
+      "rating": 5,
+      "text": "One of my best steak experiences! The quality and selection of beef is impeccable!",
+      "date": "4 weeks ago",
+      "helpful": 111
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25VeGIzSmxUR2RMVjFaMGQyWkhXQzF1UldGaGJuYxAB",
+      "author": "Marco van der Wal",
+      "rating": 4,
+      "text": "Coole ervaring en heerlijk vlees",
+      "date": "4 weeks ago",
+      "helpful": 464
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pST1ZqTmZjMFY0VFZjd1MySnFjbEJqTkVRdE5tYxAB",
+      "author": "Hans Aalberts",
+      "rating": 4,
+      "text": "Goede stukken vlees, ruime keuze uit allerlei verschillende kwaliteiten. Beetje verborgen maar verrassend goed",
+      "date": "a month ago",
+      "helpful": 35
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21wblZrY3phSHB0TTNoRlYxVkRUekZMZUhsdlkxRRAB",
+      "author": "Melis E",
+      "rating": 5,
+      "text": "TALK ABOUT GOOD STEAK. Oh wow! Everything was amazing. Even the sides were great, don’t fill up on them though. At a table of 6, not one person was disappointed. They were also accommodate some of our food sensitivities.\n\n10/10",
+      "date": "a month ago",
+      "helpful": 166
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25CdmRFOUdkR0kyVEZFeFRDMVBhMWhaTmtwamJrRRAB",
+      "author": "Omur Can Kayaokay",
+      "rating": 5,
+      "text": "Värde!",
+      "date": "a month ago",
+      "helpful": 158
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2sxSVNEUnFTVEpLUTI1Qk5HMDBOWGQxUkhWQ2NFRRAB",
+      "author": "Stefan Rakoczi",
+      "rating": 5,
+      "text": "This is my 10th visit to AG over the years and not once have I been disappointed, and this visit was as usual above and beyond; food wise, service wise and atmosphere wise. Well worth a very long flight just to come for dinner at AG’s!",
+      "date": "a month ago",
+      "helpful": 17
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pOaWVEaHNTRkEyYTNkVE9ISmZSVWxxVkVoNlZrRRAB",
+      "author": "östen Jonsson",
+      "rating": 5,
+      "text": "För köttälskare. Mat i toppklass. Bra service. Bra vinlista. Mycket speciell entre, mycket anonymt.",
+      "date": "a month ago",
+      "helpful": 265
+    }
+  ],
+  "scrapedAt": "2025-10-29T19:35:43.591Z",
+  "source": "google_maps_scraper"
+}

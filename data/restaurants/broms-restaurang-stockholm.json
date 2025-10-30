@@ -1,0 +1,317 @@
+{
+  "restaurant": {
+    "id": "ChIJs7iZok-dX0YRrLM4u1vrD-c",
+    "name": "Broms - Restaurang & Bar",
+    "rating": 4,
+    "totalReviews": 1106,
+    "address": "Karlavägen 76, Grevgatan 64, 114 59 Stockholm",
+    "category": "Restaurant",
+    "coordinates": {
+      "latitude": 59.3378581,
+      "longitude": 18.0880659
+    }
+  },
+  "ai": {
+    "summary": "Broms - Restaurang & Bar keeps getting praised for meatballs, steak, risotto in recent reviews. Expect flavor‑forward dishes, warm, attentive staff, and a relaxed, stylish setting. Worth noting: prices that can feel high. Some diners note smaller portions than expected and service can feel unfriendly. Gather a few friends and lean into the house favorites.",
+    "positiveKeywords": [
+      "standout signature dishes",
+      "warm, attentive service",
+      "cozy, stylish atmosphere",
+      "great food"
+    ],
+    "negativeKeywords": [
+      "can feel pricey",
+      "some inconsistency in dishes"
+    ],
+    "negativeDetails": [
+      "smaller portions than expected",
+      "service can feel unfriendly",
+      "price can feel high for what you get"
+    ],
+    "avgRatingFromReviews": 4.314285714285714
+  },
+  "reviews": [
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21SSVlsUXlRV010UVVZMldVcFNPRkJTYURCak5WRRAB",
+      "author": "stavros kissonergis",
+      "rating": 4,
+      "text": "Brooms Restaurant offers impeccable service from start to finish. The team is attentive, professional, and truly elevates the overall experience. The menu is rich and creative, showcasing a clear passion for culinary innovation.\n\nI rated it 4 stars for the food because while everything was very well executed and delicious, many of the classic dishes were heavily “revisited,” to the point where the original character of the dish was changed. It’s still very good, just a different interpretation than expected.\n\nOverall, a memorable dining experience and definitely worth a visit.",
+      "date": "2 weeks ago",
+      "helpful": 25
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT213MFFYaFVhVVJFVUhVeWFESjJXSFkwUkY4MlMzYxAB",
+      "author": "Panayiotis Constantinides",
+      "rating": 4,
+      "text": "This is a nice restaurant on Karlavagen at the heart of Östermalm. Great atmosphere and good service. It tends to get busy so better book in advance. We had a tasty appetiser with mushrooms and melted cheese in a toasted bread. Presentation could have been better but taste was fantastic. We also had the steak and tuna taco. Steak was great and had an option of fries or grilled potatoes. The tuna was a small portion and the presentation and taste was pretty average. The restaurant has a good selection of wines and even for wines by the glass the waiter offered a tasting before serving. The only part that through me off was that there was a really strong smell of gas inside the restaurant and in the end we moved outside. We mentioned this to the reservations manager but he kind of brushed it off. It felt that this is a known issue. Not sure how serious it is but it certainly isn’t pleasant.",
+      "date": "2 months ago",
+      "helpful": 11
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VOYU81N3JSaHFYSG1nRRAB",
+      "author": "Jocke Hindersson",
+      "rating": 4,
+      "text": "We had a nice dinner for four. All did work well, service, delivery of food was fast, tasty food, good winelist. What else do you need. The rest is up to your self I guess😎",
+      "date": "4 months ago",
+      "helpful": 87
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VQUDF5S19XamRMazd3RRAB",
+      "author": "Dionne Chen",
+      "rating": 5,
+      "text": "I was quite surprised by how much I enjoyed my food! I was a little off put by the menu as there’s a lot of different cuisines in one place, but they seem to do a good job with a lot of them which is impressive. I got the risotto and it was perfectly cooked, and very tasty. Loved the white asparagus. A little pricy but we sat outside which was beautiful, and the vibe inside was very cool too.",
+      "date": "4 months ago",
+      "helpful": 212
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJLWJrZnVqb3FXRmZREAE",
+      "author": "Amelia Geogy",
+      "rating": 5,
+      "text": "The swedish meatballs were absolutely incredible. Was only here for 3 days and came here for two of them. staff were lovely and very helpful, was pretty busy mid day but that cannot be helped. thank you!😊",
+      "date": "5 months ago",
+      "helpful": 19
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xwRlZrMU9WMjgwYlZkUmJXeFlablZWVDJaMFEzYxAB",
+      "author": "Katrien Devos",
+      "rating": 5,
+      "text": "Great service, great food. We tried the avocado 🥑 toast, the rigatoni pilpil and the tuna taco 🌮. Fresk, lots of flavour, smiles of the serving people!\nIt was a littl chilly outside yet they started the heating lamp and we could use the fleeces and pillows 👌",
+      "date": "3 months ago",
+      "helpful": 54
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnTUNvcGNEWGZ3EAE",
+      "author": "Mihnea Brodeala",
+      "rating": 1,
+      "text": "Food average, service so bad, a lot of free tables but the head waiter decided to place us at a high bar table with another elderly couple. We wanted to sit alone and were placed at another high table but this time at an even worse one with bad chairs. My girlfriend has back problems and we needed chairs that have backrests but only after some arguing did we get one chair thats semi comfortable. While they had a perfectly empty unused table with great chairs for back issues and we were seated right next to the dirty dishes area which was so unpleasant.The head waiter is a smug and arrogant small man and that can be seen even by the first interaction. Meatballs for the people is a much better place. So in conclusion: average food, there are other way better places in sweden, horrible staff and mid atmosphere and its pretty expensive.",
+      "date": "6 months ago",
+      "helpful": 3
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUREdHFxQTZRRRAB",
+      "author": "Liu Malory",
+      "rating": 3,
+      "text": "The food here is “Lagom” in Swedish, nothing special. The presentation of the dishes was more beautiful than the flavors. The beef tartar used minced meat and the whole texture was soft and creamy. The extra sauce on the lettuce made the whole dish overpowering creamy though. The other ingredients in the dish were simply there, somehow the whole combination was very plain, lack of layers of flavors.\nThe beef tartar’s portion was pretty good, you could get full from it. However my friend’s egg Benedict was half the size even though with similar pricing.",
+      "date": "a year ago",
+      "helpful": 295
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xOTWVVTTBjMHMzT1ZWM01ERnpVWE5LZFZGNVEwRRAB",
+      "author": "Per Boström",
+      "rating": 4,
+      "text": "Alltid bra, alltid vänliga, bra service & kvalite. Hit återvänder man !",
+      "date": "a week ago",
+      "helpful": 185
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT201VVVHVXdVV0p4U3pkdFpreHpSalJIYlZoU1NXYxAB",
+      "author": "rosemarie johansson",
+      "rating": 5,
+      "text": "Broms är en pärla på Östermalm.\nMed sin trendiga atmosfär och livliga vibe är detta stället att hänga på, oavsett om du vill njuta av en frukost, brunch eller en middag. Personalen är alltid trevlig trots stressen ibland. Maten är och har alltid varit bra.\n\nBroms är inte bara en restaurang; det är en upplevelse som alltid levererar. Definitivt en klassiker man vill återvända till.",
+      "date": "a week ago",
+      "helpful": 8
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2s1T1gwdGhNR3hSY2sxSmFXWk1VMkZhUVhCWVdHYxAB",
+      "author": "Helen Ahlgren",
+      "rating": 4,
+      "text": "Trevlig personal, snabb och bra service och god mat",
+      "date": "2 weeks ago",
+      "helpful": 123
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21SSVlsUXlRV010UVVZMldVcFNPRkJTYURCak5WRRAB",
+      "author": "stavros kissonergis",
+      "rating": 4,
+      "text": "Brooms Restaurant offers impeccable service from start to finish. The team is attentive, professional, and truly elevates the overall experience. The menu is rich and creative, showcasing a clear passion for culinary innovation.\n\nI rated it 4 stars for the food because while everything was very well executed and delicious, many of the classic dishes were heavily “revisited,” to the point where the original character of the dish was changed. It’s still very good, just a different interpretation than expected.\n\nOverall, a memorable dining experience and definitely worth a visit.",
+      "date": "2 weeks ago",
+      "helpful": 25
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSURLejdtX3FBRRAB",
+      "author": "Berit Ahlin",
+      "rating": 5,
+      "text": "God vällagad lunch. Trevligt bemötande",
+      "date": "Edited 3 weeks ago",
+      "helpful": 161
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21ad1RtTXdURWhwZDNkU2RrYzNRMWRUZG1kRldFRRAB",
+      "author": "H. Holm",
+      "rating": 4,
+      "text": "moderne storby bistro med lækker mad og god vibe. ligger lidt væk fra turist centrum så mange lokale spisende.",
+      "date": "a month ago",
+      "helpful": 116
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21sS2IxbGFSbXBMVEV3NGJXdHFRVWcxWkhST1JYYxAB",
+      "author": "Marcio Silva",
+      "rating": 5,
+      "text": "Great place and kids friendly. Great steak also!",
+      "date": "a month ago",
+      "helpful": 9
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xkcFFrVndPVEU1UkdkRFltMWpWVTlCVW01ak1GRRAB",
+      "author": "Zenith Paz",
+      "rating": 5,
+      "text": "Trevlig servering och man kände sig hemma. Underbar brunch.",
+      "date": "a month ago",
+      "helpful": 243
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xsS05YZ3hWVGxRUTJsSU9WWkVhbTlJU2xndFJuYxAB",
+      "author": "Achilleas Anastasopoulos",
+      "rating": 5,
+      "text": "We had a very pleasant stop here. Food was great, not exceptional, but great. Service was very good, helpful and smiley.",
+      "date": "a month ago",
+      "helpful": 32
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tGTlRqZHJaVFI1ZWtOc2VuaHVlRTVEYUZKaFQwRRAB",
+      "author": "Michael Larsson",
+      "rating": 5,
+      "text": "Allt är verkligen supergott. Ruben toast borde de ha på sin fasta meny, den är otrolig.",
+      "date": "2 months ago",
+      "helpful": 28
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT213MFFYaFVhVVJFVUhVeWFESjJXSFkwUkY4MlMzYxAB",
+      "author": "Panayiotis Constantinides",
+      "rating": 4,
+      "text": "This is a nice restaurant on Karlavagen at the heart of Östermalm. Great atmosphere and good service. It tends to get busy so better book in advance. We had a tasty appetiser with mushrooms and melted cheese in a toasted bread. Presentation could have been better but taste was fantastic. We also had the steak and tuna taco. Steak was great and had an option of fries or grilled potatoes. The tuna was a small portion and the presentation and taste was pretty average. The restaurant has a good selection of wines and even for wines by the glass the waiter offered a tasting before serving. The only part that through me off was that there was a really strong smell of gas inside the restaurant and in the end we moved outside. We mentioned this to the reservations manager but he kind of brushed it off. It felt that this is a known issue. Not sure how serious it is but it certainly isn’t pleasant.",
+      "date": "2 months ago",
+      "helpful": 11
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xwRlZrMU9WMjgwYlZkUmJXeFlablZWVDJaMFEzYxAB",
+      "author": "Katrien Devos",
+      "rating": 5,
+      "text": "Great service, great food. We tried the avocado 🥑 toast, the rigatoni pilpil and the tuna taco 🌮. Fresk, lots of flavour, smiles of the serving people!\nIt was a littl chilly outside yet they started the heating lamp and we could use the fleeces and pillows 👌",
+      "date": "3 months ago",
+      "helpful": 54
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2kxeVEwaGpWV3h5ZDBoSldWcE9ZMnQ1UmpGZmJrRRAB",
+      "author": "Rasmus Berg",
+      "rating": 4,
+      "text": "Väldigt god wallenbergare till lunch. Kostade 170 kr och var värt priset. Bordet bredvid tyckte deras wallenbergare var överstekt men min var perfekt.",
+      "date": "3 months ago",
+      "helpful": 98
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21aTlZreFlUek5aZUU0eWNXczNNVE41UlZaSFNFRRAB",
+      "author": "Sanjay Karanjkar",
+      "rating": 5,
+      "text": "I have been there thrice in the last couple of months. Absolutely a gem .. five stars!",
+      "date": "3 months ago",
+      "helpful": 91
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tzeVpsTjJjelk1TUROM2NqRjNkR2hxWmxsT1gxRRAB",
+      "author": "Mikael Lewerth",
+      "rating": 4,
+      "text": "Bra men inte billigt!",
+      "date": "4 months ago",
+      "helpful": 106
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2paYWMwNU9SemN4ZGpSbVprMUlSbGRqTkc5UExXYxAB",
+      "author": "Schu s.s.",
+      "rating": 4,
+      "text": "The meatballs are so good! The portion is really well sized and keeps you full, even without a starter.\nWe had the Steak Tartar as a starter, which sadly was disappointing. The meat was drowned in a salad dressing and topped with fried onions. You don’t get bread with the steak tartare, which you then have to ask for. The waiter suggested us having fries with it, which was a great idea. But for a restaurant with this calibre, i would expect to be served or at least asked to have some sauce with the fries.\nIt was a really quiet evening indoors with great background music and kind service personnel.",
+      "date": "4 months ago",
+      "helpful": 28
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25KQlMyczJla3d6YW5odlRFc3hUbVJCZGkweVpIYxAB",
+      "author": "Suzanne Martelius-Walter",
+      "rating": 5,
+      "text": "Väldigt gott och trevligt!",
+      "date": "4 months ago",
+      "helpful": 34
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VQUDF5S19XamRMazd3RRAB",
+      "author": "Dionne Chen",
+      "rating": 5,
+      "text": "I was quite surprised by how much I enjoyed my food! I was a little off put by the menu as there’s a lot of different cuisines in one place, but they seem to do a good job with a lot of them which is impressive. I got the risotto and it was perfectly cooked, and very tasty. Loved the white asparagus. A little pricy but we sat outside which was beautiful, and the vibe inside was very cool too.",
+      "date": "4 months ago",
+      "helpful": 212
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJLWJ1TTNpdllHTHZ3RRAB",
+      "author": "Kecskeméti Brigitta",
+      "rating": 5,
+      "text": "Oh my God! The food was fantastic, also the dessert.\nThe service was good.\nThe price was okay, not too high for Sweden.\nThe quality was very good.\nI think it is a good place to eat. 🥹🥹🥹🥹\n\nÚristen! Az ételek valami fantasztikusak a desszerttel együtt. Kiszolgálás teljesen rendben volt, és a svéd magas árakhoz képest is egy arany középút, a minőség meg egyszerűen szuper. Ajánlott itt enni.",
+      "date": "4 months ago",
+      "helpful": 54
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VOYU81N3JSaHFYSG1nRRAB",
+      "author": "Jocke Hindersson",
+      "rating": 4,
+      "text": "We had a nice dinner for four. All did work well, service, delivery of food was fast, tasty food, good winelist. What else do you need. The rest is up to your self I guess😎",
+      "date": "4 months ago",
+      "helpful": 87
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VMbmxvb1BReUt1MFp3EAE",
+      "author": "YAYA DT",
+      "rating": 5,
+      "text": "Très belle expérience dans ce restaurant. Nous avons été surpris de la qualité des plats, service agréable. Je recommande !",
+      "date": "4 months ago",
+      "helpful": 7
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJLWJrZnVqb3FXRmZREAE",
+      "author": "Amelia Geogy",
+      "rating": 5,
+      "text": "The swedish meatballs were absolutely incredible. Was only here for 3 days and came here for two of them. staff were lovely and very helpful, was pretty busy mid day but that cannot be helped. thank you!😊",
+      "date": "5 months ago",
+      "helpful": 19
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTUNZMnRXbml3RRAB",
+      "author": "Michael Nilsson",
+      "rating": 4,
+      "text": "Hög musik och dåligt städat.",
+      "date": "5 months ago",
+      "helpful": 26
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnTUNZd3BDQkxBEAE",
+      "author": "Bertalan Göncz",
+      "rating": 5,
+      "text": "Perfect meatballs",
+      "date": "5 months ago",
+      "helpful": 1
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTURveF9fSnV3RRAB",
+      "author": "Ulf Cavamannen Drakenberg",
+      "rating": 4,
+      "text": "En mysig restaurangen med härlig personal och ett skönt värdskap. God mat, priset i överkant av leverans. 225 kr för kåldolmar då förväntar man sig det lilla extra… Finns att jobba på.. Kommer gärna tillbaka för den trevliga miljön och personalen.",
+      "date": "6 months ago",
+      "helpful": 263
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnTURvbmFhZEdnEAE",
+      "author": "Margaux David",
+      "rating": 5,
+      "text": "Excellent restaurant !\nAccueil très chaleureux et service impeccable.\nJe recommande les meat balls!! 😍",
+      "date": "6 months ago",
+      "helpful": 27
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnTUNvcGNEWGZ3EAE",
+      "author": "Mihnea Brodeala",
+      "rating": 1,
+      "text": "Food average, service so bad, a lot of free tables but the head waiter decided to place us at a high bar table with another elderly couple. We wanted to sit alone and were placed at another high table but this time at an even worse one with bad chairs. My girlfriend has back problems and we needed chairs that have backrests but only after some arguing did we get one chair thats semi comfortable. While they had a perfectly empty unused table with great chairs for back issues and we were seated right next to the dirty dishes area which was so unpleasant.The head waiter is a smug and arrogant small man and that can be seen even by the first interaction. Meatballs for the people is a much better place. So in conclusion: average food, there are other way better places in sweden, horrible staff and mid atmosphere and its pretty expensive.",
+      "date": "6 months ago",
+      "helpful": 3
+    }
+  ],
+  "scrapedAt": "2025-10-29T18:26:31.210Z",
+  "source": "google_maps_scraper"
+}

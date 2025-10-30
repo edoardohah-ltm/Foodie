@@ -1,0 +1,2972 @@
+{
+    "id": 11,
+    "status": "completed",
+    "task_name": "All Task",
+    "scraper_name": "google_maps_scraper",
+    "scraper_type": "task",
+    "is_all_task": true,
+    "is_sync": true,
+    "is_large": false,
+    "parent_task_id": null,
+    "duration": 0,
+    "started_at": "2025-10-26T21:02:15.507Z",
+    "finished_at": "2025-10-26T21:02:15.507Z",
+    "data": {
+        "queries": [
+            "Riche Stockholm"
+        ],
+        "country": null,
+        "business_type": "restaurant",
+        "max_cities": null,
+        "randomize_cities": false,
+        "api_key": "",
+        "enable_reviews_extraction": true,
+        "max_reviews": 20,
+        "reviews_sort": "newest",
+        "reviews_query": "",
+        "lang": "en",
+        "max_results": 1,
+        "coordinates": "",
+        "zoom_level": 14
+    },
+    "metadata": {},
+    "result": [
+        {
+            "place_id": "ChIJx3HBvFudX0YRL69uEV_50vc",
+            "name": "Riche",
+            "description": "Till Riche kommer du för att du vill njuta av livet och du gör det i lekfulla rum där mat, dryck och konst står i centrum.",
+            "is_spending_on_ads": false,
+            "reviews": 2846,
+            "rating": 4.1,
+            "competitors": [
+                {
+                    "name": "Stockholms Gästabud",
+                    "link": "https://www.google.com/maps/search/Stockholms+G%C3%A4stabud/@59.325680000000006,18.073991799999998?authuser=0&hl=en&entry=ttu",
+                    "reviews": 6183,
+                    "rating": 4.7,
+                    "main_category": "Swedish",
+                    "categories": [
+                        "Swedish"
+                    ],
+                    "coordinates": {
+                        "latitude": 59.325680000000006,
+                        "longitude": 18.073991799999998
+                    }
+                },
+                {
+                    "name": "Sturehof",
+                    "link": "https://www.google.com/maps/search/Sturehof/@59.335857499999996,18.073299?authuser=0&hl=en&entry=ttu",
+                    "reviews": 3171,
+                    "rating": 4.3,
+                    "main_category": "Seafood",
+                    "categories": [
+                        "Seafood",
+                        "Restaurant"
+                    ],
+                    "coordinates": {
+                        "latitude": 59.335857499999996,
+                        "longitude": 18.073299
+                    }
+                },
+                {
+                    "name": "Brasserie Astoria",
+                    "link": "https://www.google.com/maps/search/Brasserie+Astoria/@59.33485520000001,18.0773478?authuser=0&hl=en&entry=ttu",
+                    "reviews": 1401,
+                    "rating": 4.4,
+                    "main_category": "Brasserie",
+                    "categories": [
+                        "Brasserie",
+                        "Restaurant"
+                    ],
+                    "coordinates": {
+                        "latitude": 59.33485520000001,
+                        "longitude": 18.0773478
+                    }
+                },
+                {
+                    "name": "Nybrogatan 38 Kvarterskrog & Bar",
+                    "link": "https://www.google.com/maps/search/Nybrogatan+38+Kvarterskrog+%26+Bar/@59.337827399999995,18.080023699999998?authuser=0&hl=en&entry=ttu",
+                    "reviews": 1389,
+                    "rating": 4.3,
+                    "main_category": "Restaurant",
+                    "categories": [
+                        "Restaurant",
+                        "Bar",
+                        "Breakfast",
+                        "Brunch"
+                    ],
+                    "coordinates": {
+                        "latitude": 59.337827399999995,
+                        "longitude": 18.080023699999998
+                    }
+                },
+                {
+                    "name": "Restaurant Ergo",
+                    "link": "https://www.google.com/maps/search/Restaurant+Ergo/@59.333743999999996,18.080996499999998?authuser=0&hl=en&entry=ttu",
+                    "reviews": 40,
+                    "rating": 5,
+                    "main_category": "Fine Dining",
+                    "categories": [
+                        "Fine Dining",
+                        "Restaurant"
+                    ],
+                    "coordinates": {
+                        "latitude": 59.333743999999996,
+                        "longitude": 18.080996499999998
+                    }
+                }
+            ],
+            "website": "https://riche.se/",
+            "phone": "08-545 035 60",
+            "can_claim": false,
+            "owner": {
+                "id": "117207810519031413182",
+                "name": "Riche (Owner)",
+                "link": "https://www.google.com/maps/contrib/117207810519031413182"
+            },
+            "featured_image": "https://lh3.googleusercontent.com/p/AF1QipMPolEOQAiXz9_vw44SKkUjUNQ2sGqQdAdOS5d9=s1024",
+            "main_category": "Swedish restaurant",
+            "categories": [
+                "Swedish restaurant",
+                "Bar",
+                "Restaurant"
+            ],
+            "workday_timing": "11:30 am–2 am",
+            "is_temporarily_closed": false,
+            "is_permanently_closed": false,
+            "closed_on": "Open All Days",
+            "address": "Birger Jarlsgatan 4, 114 34 Stockholm",
+            "review_keywords": [
+                {
+                    "keyword": "bar",
+                    "count": 63
+                },
+                {
+                    "keyword": "swedish meatballs",
+                    "count": 26
+                },
+                {
+                    "keyword": "toast skagen",
+                    "count": 15
+                },
+                {
+                    "keyword": "steak tartare",
+                    "count": 14
+                },
+                {
+                    "keyword": "mash",
+                    "count": 11
+                },
+                {
+                    "keyword": "starter",
+                    "count": 10
+                },
+                {
+                    "keyword": "hip",
+                    "count": 8
+                },
+                {
+                    "keyword": "wine list",
+                    "count": 8
+                },
+                {
+                    "keyword": "bistro",
+                    "count": 7
+                },
+                {
+                    "keyword": "risotto",
+                    "count": 7
+                }
+            ],
+            "link": "https://www.google.com/maps/place/Riche/@59.3334848,18.0757958,17z/data=!3m1!4b1!4m6!3m5!1s0x465f9d5bbcc171c7:0xf7d2f95f116eaf2f!8m2!3d59.3334848!4d18.0757958!16s%2Fg%2F11dylrp3t?authuser=0&hl=en&entry=ttu&g_ep=EgoyMDI1MTAyMi4wIKXMDSoASAFQAw%3D%3D",
+            "status": "Closed ⋅ Opens 11:30 am Mon",
+            "price_range": "$$$",
+            "reviews_per_rating": {
+                "1": 134,
+                "2": 118,
+                "3": 367,
+                "4": 912,
+                "5": 1315
+            },
+            "featured_question": {
+                "question": "What is the price range here?",
+                "answer": "The place is pricy like most if Stockholm meatballs were very good thou ",
+                "question_date": "2018-05-23T17:43:25",
+                "question_ago": "7 years ago",
+                "asked_by": {
+                    "name": null,
+                    "link": null
+                },
+                "answer_date": "2018-05-23T17:47:09",
+                "answer_ago": "7 years ago",
+                "answered_by": {
+                    "name": "Riche (Owner)",
+                    "link": "https://www.google.com/maps/contrib/117207810519031413182"
+                }
+            },
+            "reviews_link": "https://search.google.com/local/reviews?placeid=ChIJx3HBvFudX0YRL69uEV_50vc&q=Riche&authuser=0&hl=en&gl=SE",
+            "coordinates": {
+                "latitude": 59.3334848,
+                "longitude": 18.075795799999998
+            },
+            "plus_code": "83MG+98 Stockholm",
+            "detailed_address": {
+                "ward": null,
+                "street": "Birger Jarlsgatan 4",
+                "city": "Stockholm",
+                "postal_code": "114 34",
+                "state": null,
+                "country_code": "SE"
+            },
+            "time_zone": "Europe/Stockholm",
+            "cid": "17857609659187113775",
+            "data_id": "0x465f9d5bbcc171c7:0xf7d2f95f116eaf2f",
+            "kgmid": "/g/11dylrp3t",
+            "about": [
+                {
+                    "id": "service_options",
+                    "name": "Service options",
+                    "options": [
+                        {
+                            "name": "Outdoor seating",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Dine-in",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Delivery",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Takeaway",
+                            "enabled": true
+                        }
+                    ]
+                },
+                {
+                    "id": "highlights",
+                    "name": "Highlights",
+                    "options": [
+                        {
+                            "name": "Great beer selection",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Great cocktails",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Great coffee",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Great dessert",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Great wine list",
+                            "enabled": true
+                        }
+                    ]
+                },
+                {
+                    "id": "popular_for",
+                    "name": "Popular for",
+                    "options": [
+                        {
+                            "name": "Lunch",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Dinner",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Solo dining",
+                            "enabled": true
+                        }
+                    ]
+                },
+                {
+                    "id": "accessibility",
+                    "name": "Accessibility",
+                    "options": [
+                        {
+                            "name": "Wheelchair-accessible entrance",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Wheelchair-accessible seating",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Wheelchair-accessible toilet",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Wheelchair-accessible car park",
+                            "enabled": true
+                        }
+                    ]
+                },
+                {
+                    "id": "offerings",
+                    "name": "Offerings",
+                    "options": [
+                        {
+                            "name": "Alcohol",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Beer",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Cocktails",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Coffee",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Late-night food",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Spirits",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Vegetarian options",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Wine",
+                            "enabled": true
+                        }
+                    ]
+                },
+                {
+                    "id": "dining_options",
+                    "name": "Dining options",
+                    "options": [
+                        {
+                            "name": "Brunch",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Lunch",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Dinner",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Dessert",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Seating",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Table service",
+                            "enabled": true
+                        }
+                    ]
+                },
+                {
+                    "id": "amenities",
+                    "name": "Amenities",
+                    "options": [
+                        {
+                            "name": "Bar on site",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Toilet",
+                            "enabled": true
+                        }
+                    ]
+                },
+                {
+                    "id": "atmosphere",
+                    "name": "Atmosphere",
+                    "options": [
+                        {
+                            "name": "Cosy",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Trendy",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Upmarket",
+                            "enabled": true
+                        }
+                    ]
+                },
+                {
+                    "id": "crowd",
+                    "name": "Crowd",
+                    "options": [
+                        {
+                            "name": "Family friendly",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Groups",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Tourists",
+                            "enabled": true
+                        }
+                    ]
+                },
+                {
+                    "id": "planning",
+                    "name": "Planning",
+                    "options": [
+                        {
+                            "name": "Brunch reservations recommended",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Lunch reservations recommended",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Reservations required",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Dinner reservations recommended",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Accepts reservations",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Usually a wait",
+                            "enabled": true
+                        }
+                    ]
+                },
+                {
+                    "id": "payments",
+                    "name": "Payments",
+                    "options": [
+                        {
+                            "name": "Credit cards",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Debit cards",
+                            "enabled": true
+                        },
+                        {
+                            "name": "NFC mobile payments",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Credit cards",
+                            "enabled": true
+                        }
+                    ]
+                },
+                {
+                    "id": "children",
+                    "name": "Children",
+                    "options": [
+                        {
+                            "name": "High chairs",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Kids' menu",
+                            "enabled": true
+                        }
+                    ]
+                },
+                {
+                    "id": "parking",
+                    "name": "Parking",
+                    "options": [
+                        {
+                            "name": "Paid street parking",
+                            "enabled": true
+                        },
+                        {
+                            "name": "Parking",
+                            "enabled": true
+                        }
+                    ]
+                }
+            ],
+            "images": [
+                {
+                    "about": "All",
+                    "link": "https://lh3.googleusercontent.com/p/AF1QipMPolEOQAiXz9_vw44SKkUjUNQ2sGqQdAdOS5d9=s1024"
+                },
+                {
+                    "about": "Latest",
+                    "link": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwlPmi92SduMi5Vco5nMUo8tA4zi-YS8wLXW08463NkNDrnljtaIyyQFFfSou4X7bHroE6WxVuepIkEJmDKvci_La_8XvpZ4p2d-SO8mQ69BiAHOFHoxwgubfIGbjQmYffUUtC2vv1ASqQ=s1024"
+                },
+                {
+                    "about": "Videos",
+                    "link": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzbtqu8Ei4ZoraNNWsTSs6_ZkfstpbDj32EKkqfhW0ccm_aDp9y7VLUNwQB9qx-jMTRLyFp-qpmIiRenPAfTwThcgOkCXQqFAaq9Poz1F0VOoex8tYR-0zAO2Igvrf3tzvVPywDE46DCCZL=s1024"
+                },
+                {
+                    "about": "Menu",
+                    "link": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzZrE9GY9nS9sAhcC16nxSW3-MJ4TMZee71yoSNwLlvR4Um5yAAtLJGXMZ43IcFEgekkU4OhgMNe9OFea784mbf-sZQyYwCQ7tcn2uvHRnIF_3uDggf8D50n9Rs4YzUPy8CDTqQBWdXY10=s1024"
+                },
+                {
+                    "about": "Food & drink",
+                    "link": "https://lh3.googleusercontent.com/p/AF1QipNaz7LQ-aDfvymXm0CVVAbOAkw89SSzhEWm6Vs2=s1024"
+                },
+                {
+                    "about": "Vibe",
+                    "link": "https://lh3.googleusercontent.com/p/AF1QipM_ohqOlfN5wujfKOjsPXFpyyKebCfBGKNO7Xhu=s1024"
+                },
+                {
+                    "about": "Oyster",
+                    "link": "https://lh3.googleusercontent.com/p/AF1QipNVgjqlH654E4hoqYNUscHBa2Svi_fcTBtckGMz=s1024"
+                },
+                {
+                    "about": "Steak and eggs",
+                    "link": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzDUE4iOvPakyX4-GmTV5QVEtt1IkHcO91znTYtDlf0-flRwCmOodeepH8e7slG41JNduSZwYNOhLez4tIRXHAgOI9SL6W8e7b0aRDjEo1N2QlXcT91-rHK08PIW9UJsS99PHT22kvMrm7Y=s1024"
+                },
+                {
+                    "about": "Cranberry",
+                    "link": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzFKLr54uPqK87KDOft2XAbeDI1fPUTIl_NHt9V7MJ5ikdRNH05g2H8XtoylytYx0xhj7A_fztY1yxIK5msM74gW5Nay4FY3pVTwbgiCDTdfQLi0W4FoNuqGywJEXgusHBMJv6FWbVUkI6U=s1024"
+                },
+                {
+                    "about": "Beer",
+                    "link": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzxr8TGkw_3FcKqM6hqnXEtJ0qNgZ-feGydQFoswzaUK9TboCKCXjEw9Fus9uFlyCqsG4O2N5XVpaVaWcOWrKj4jZOpCRiiVsGyB_cN2YJea3uXqoE7YxMxZkHsIgXGWdcxA4KHig=s1024"
+                },
+                {
+                    "about": "Eggs Benedict",
+                    "link": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzB6ONLkmuozWM2bozTWSGviCUjo8s5TdGtvIi63PeQcy70AOJqN4GLHZ2xkeNbtPQ3RwNwYfpTAmmJGLt0wn8ZY6mIZSfNsfaRLB1XbNg2VUOu1oJsF0NOqxHzqHH1g93VJYbZ=s1024"
+                },
+                {
+                    "about": "Sea bass",
+                    "link": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSylvzt_uHz1fhUOB_ED_Yf-JyUrZgxJ-7uh7hrzmidoEIX7WLQ4EseiOsxL1xjXfl3B1qCpsYJTPtmHcPSpVikfHrcrmRdaK3bwH6A0MPRsencZtgkA4-Rx8rrcSrMQa4n9HooN0Q=s1024"
+                },
+                {
+                    "about": "Steak",
+                    "link": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwE-bAMNhWu9TinrqU1mR535wf050zMs__hhj6k_uVlz-DhRx7C_ECPI83xw8QNpxYfM9KJBgkZK2gk7lOsmW3EWNbIh8zSF4EWfnONMZfSfGHSWg6Tb-QFXbeYyuWCnZJgtsi7ALVMcuF0=s1024"
+                },
+                {
+                    "about": "By owner",
+                    "link": "https://lh3.googleusercontent.com/p/AF1QipPS_golX8OEI9rEstvlXgS4qplqdY3M5Y8-55v_=s1024"
+                },
+                {
+                    "about": "Street View & 360°",
+                    "link": "https://lh3.googleusercontent.com/p/AF1QipNUuk7N4oKmMRirxYRb15drK3SHk2NCyH8kP82W=s1024"
+                }
+            ],
+            "hours": [
+                {
+                    "day": "Monday",
+                    "times": [
+                        "11:30 am–12 am"
+                    ]
+                },
+                {
+                    "day": "Tuesday",
+                    "times": [
+                        "11:30 am–12 am"
+                    ]
+                },
+                {
+                    "day": "Wednesday",
+                    "times": [
+                        "11:30 am–2 am"
+                    ]
+                },
+                {
+                    "day": "Thursday",
+                    "times": [
+                        "11:30 am–2 am"
+                    ]
+                },
+                {
+                    "day": "Friday",
+                    "times": [
+                        "11:30 am–2 am"
+                    ]
+                },
+                {
+                    "day": "Saturday",
+                    "times": [
+                        "11 am–2 am"
+                    ]
+                },
+                {
+                    "day": "Sunday",
+                    "times": [
+                        "12–10 pm"
+                    ]
+                }
+            ],
+            "most_popular_times": [
+                {
+                    "hour_of_day": 0,
+                    "average_popularity": 63,
+                    "time_label": "12 am"
+                },
+                {
+                    "hour_of_day": 22,
+                    "average_popularity": 53.57142857142857,
+                    "time_label": "10 pm"
+                },
+                {
+                    "hour_of_day": 21,
+                    "average_popularity": 53.142857142857146,
+                    "time_label": "9 pm"
+                }
+            ],
+            "popular_times": {
+                "Monday": [
+                    {
+                        "hour_of_day": 6,
+                        "time_label": "6 am",
+                        "popularity_percentage": 0,
+                        "popularity_description": "Idle"
+                    },
+                    {
+                        "hour_of_day": 7,
+                        "time_label": "7 am",
+                        "popularity_percentage": 0,
+                        "popularity_description": "Idle"
+                    },
+                    {
+                        "hour_of_day": 8,
+                        "time_label": "8 am",
+                        "popularity_percentage": 0,
+                        "popularity_description": "Idle"
+                    },
+                    {
+                        "hour_of_day": 9,
+                        "time_label": "9 am",
+                        "popularity_percentage": 0,
+                        "popularity_description": "Idle"
+                    },
+                    {
+                        "hour_of_day": 10,
+                        "time_label": "10 am",
+                        "popularity_percentage": 0,
+                        "popularity_description": "Idle"
+                    },
+                    {
+                        "hour_of_day": 11,
+                        "time_label": "11 am",
+                        "popularity_percentage": 24,
+                        "popularity_description": "Usually not too busy"
+                    },
+                    {
+                        "hour_of_day": 12,
+                        "time_label": "12 pm",
+                        "popularity_percentage": 34,
+                        "popularity_description": "Usually not too busy"
+                    },
+                    {
+                        "hour_of_day": 13,
+                        "time_label": "1 pm",
+                        "popularity_percentage": 37,
+                        "popularity_description": "Usually not too busy"
+                    },
+                    {
+                        "hour_of_day": 14,
+                        "time_label": "2 pm",
+                        "popularity_percentage": 42,
+                        "popularity_description": "Usually not too busy"
+                    },
+                    {
+                        "hour_of_day": 15,
+                        "time_label": "3 pm",
+                        "popularity_percentage": 39,
+                        "popularity_description": "Usually not too busy"
+                    },
+                    {
+                        "hour_of_day": 16,
+                        "time_label": "4 pm",
+                        "popularity_percentage": 36,
+                        "popularity_description": "Usually not too busy"
+                    },
+                    {
+                        "hour_of_day": 17,
+                        "time_label": "5 pm",
+                        "popularity_percentage": 37,
+                        "popularity_description": "Usually not too busy"
+                    },
+                    {
+                        "hour_of_day": 18,
+                        "time_label": "6 pm",
+                        "popularity_percentage": 40,
+                        "popularity_description": "Usually not too busy"
+                    },
+                    {
+                        "hour_of_day": 19,
+                        "time_label": "7 pm",
+                        "popularity_percentage": 44,
+                        "popularity_description": "Usually not too busy"
+                    },
+                    {
+                        "hour_of_day": 20,
+                        "time_label": "8 pm",
+                        "popularity_percentage": 45,
+                        "popularity_description": "Usually not too busy"
+                    },
+                    {
+                        "hour_of_day": 21,
+                        "time_label": "9 pm",
+                        "popularity_percentage": 41,
+                        "popularity_description": "Usually not too busy"
+                    },
+                    {
+                        "hour_of_day": 22,
+                        "time_label": "10 pm",
+                        "popularity_percentage": 28,
+                        "popularity_description": "Usually not too busy"
+                    },
+                    {
+                        "hour_of_day": 23,
+                        "time_label": "11 pm",
+                        "popularity_percentage": 19,
+                        "popularity_description": "Usually not busy"
+                    }
+                ],
+                "Tuesday": [
+                    {
+                        "hour_of_day": 6,
+                        "time_label": "6 am",
+                        "popularity_percentage": 0,
+                        "popularity_description": "Idle"
+                    },
+                    {
+                        "hour_of_day": 7,
+                        "time_label": "7 am",
+                        "popularity_percentage": 0,
+                        "popularity_description": "Idle"
+                    },
+                    {
+                        "hour_of_day": 8,
+                        "time_label": "8 am",
+                        "popularity_percentage": 0,
+                        "popularity_description": "Idle"
+                    },
+                    {
+                        "hour_of_day": 9,
+                        "time_label": "9 am",
+                        "popularity_percentage": 0,
+                        "popularity_description": "Idle"
+                    },
+                    {
+                        "hour_of_day": 10,
+                        "time_label": "10 am",
+                        "popularity_percentage": 0,
+                        "popularity_description": "Idle"
+                    },
+                    {
+                        "hour_of_day": 11,
+                        "time_label": "11 am",
+                        "popularity_percentage": 19,
+                        "popularity_description": "Usually not busy"
+                    },
+                    {
+                        "hour_of_day": 12,
+                        "time_label": "12 pm",
+                        "popularity_percentage": 29,
+                        "popularity_description": "Usually not too busy"
+                    },
+                    {
+                        "hour_of_day": 13,
+                        "time_label": "1 pm",
+                        "popularity_percentage": 35,
+                        "popularity_description": "Usually not too busy"
+                    },
+                    {
+                        "hour_of_day": 14,
+                        "time_label": "2 pm",
+                        "popularity_percentage": 35,
+                        "popularity_description": "Usually not too busy"
+                    },
+                    {
+                        "hour_of_day": 15,
+                        "time_label": "3 pm",
+                        "popularity_percentage": 32,
+                        "popularity_description": "Usually not too busy"
+                    },
+                    {
+                        "hour_of_day": 16,
+                        "time_label": "4 pm",
+                        "popularity_percentage": 35,
+                        "popularity_description": "Usually not too busy"
+                    },
+                    {
+                        "hour_of_day": 17,
+                        "time_label": "5 pm",
+                        "popularity_percentage": 40,
+                        "popularity_description": "Usually not too busy"
+                    },
+                    {
+                        "hour_of_day": 18,
+                        "time_label": "6 pm",
+                        "popularity_percentage": 49,
+                        "popularity_description": "Usually not too busy"
+                    },
+                    {
+                        "hour_of_day": 19,
+                        "time_label": "7 pm",
+                        "popularity_percentage": 51,
+                        "popularity_description": "Usually a little busy"
+                    },
+                    {
+                        "hour_of_day": 20,
+                        "time_label": "8 pm",
+                        "popularity_percentage": 50,
+                        "popularity_description": "Usually a little busy"
+                    },
+                    {
+                        "hour_of_day": 21,
+                        "time_label": "9 pm",
+                        "popularity_percentage": 46,
+                        "popularity_description": "Usually not too busy"
+                    },
+                    {
+                        "hour_of_day": 22,
+                        "time_label": "10 pm",
+                        "popularity_percentage": 37,
+                        "popularity_description": "Usually not too busy"
+                    },
+                    {
+                        "hour_of_day": 23,
+                        "time_label": "11 pm",
+                        "popularity_percentage": 28,
+                        "popularity_description": "Usually not too busy"
+                    }
+                ],
+                "Wednesday": [
+                    {
+                        "hour_of_day": 6,
+                        "time_label": "6 am",
+                        "popularity_percentage": 0,
+                        "popularity_description": "Idle"
+                    },
+                    {
+                        "hour_of_day": 7,
+                        "time_label": "7 am",
+                        "popularity_percentage": 0,
+                        "popularity_description": "Idle"
+                    },
+                    {
+                        "hour_of_day": 8,
+                        "time_label": "8 am",
+                        "popularity_percentage": 0,
+                        "popularity_description": "Idle"
+                    },
+                    {
+                        "hour_of_day": 9,
+                        "time_label": "9 am",
+                        "popularity_percentage": 0,
+                        "popularity_description": "Idle"
+                    },
+                    {
+                        "hour_of_day": 10,
+                        "time_label": "10 am",
+                        "popularity_percentage": 0,
+                        "popularity_description": "Idle"
+                    },
+                    {
+                        "hour_of_day": 11,
+                        "time_label": "11 am",
+                        "popularity_percentage": 19,
+                        "popularity_description": "Usually not busy"
+                    },
+                    {
+                        "hour_of_day": 12,
+                        "time_label": "12 pm",
+                        "popularity_percentage": 26,
+                        "popularity_description": "Usually not too busy"
+                    },
+                    {
+                        "hour_of_day": 13,
+                        "time_label": "1 pm",
+                        "popularity_percentage": 32,
+                        "popularity_description": "Usually not too busy"
+                    },
+                    {
+                        "hour_of_day": 14,
+                        "time_label": "2 pm",
+                        "popularity_percentage": 37,
+                        "popularity_description": "Usually not too busy"
+                    },
+                    {
+                        "hour_of_day": 15,
+                        "time_label": "3 pm",
+                        "popularity_percentage": 34,
+                        "popularity_description": "Usually not too busy"
+                    },
+                    {
+                        "hour_of_day": 16,
+                        "time_label": "4 pm",
+                        "popularity_percentage": 34,
+                        "popularity_description": "Usually not too busy"
+                    },
+                    {
+                        "hour_of_day": 17,
+                        "time_label": "5 pm",
+                        "popularity_percentage": 38,
+                        "popularity_description": "Usually not too busy"
+                    },
+                    {
+                        "hour_of_day": 18,
+                        "time_label": "6 pm",
+                        "popularity_percentage": 42,
+                        "popularity_description": "Usually not too busy"
+                    },
+                    {
+                        "hour_of_day": 19,
+                        "time_label": "7 pm",
+                        "popularity_percentage": 44,
+                        "popularity_description": "Usually not too busy"
+                    },
+                    {
+                        "hour_of_day": 20,
+                        "time_label": "8 pm",
+                        "popularity_percentage": 47,
+                        "popularity_description": "Usually not too busy"
+                    },
+                    {
+                        "hour_of_day": 21,
+                        "time_label": "9 pm",
+                        "popularity_percentage": 58,
+                        "popularity_description": "Usually a little busy"
+                    },
+                    {
+                        "hour_of_day": 22,
+                        "time_label": "10 pm",
+                        "popularity_percentage": 62,
+                        "popularity_description": "Usually a little busy"
+                    },
+                    {
+                        "hour_of_day": 23,
+                        "time_label": "11 pm",
+                        "popularity_percentage": 57,
+                        "popularity_description": "Usually a little busy"
+                    },
+                    {
+                        "hour_of_day": 0,
+                        "time_label": "12 am",
+                        "popularity_percentage": 40,
+                        "popularity_description": "Usually not too busy"
+                    },
+                    {
+                        "hour_of_day": 1,
+                        "time_label": "1 am",
+                        "popularity_percentage": 25,
+                        "popularity_description": "Usually not too busy"
+                    }
+                ],
+                "Thursday": [
+                    {
+                        "hour_of_day": 6,
+                        "time_label": "6 am",
+                        "popularity_percentage": 0,
+                        "popularity_description": "Idle"
+                    },
+                    {
+                        "hour_of_day": 7,
+                        "time_label": "7 am",
+                        "popularity_percentage": 0,
+                        "popularity_description": "Idle"
+                    },
+                    {
+                        "hour_of_day": 8,
+                        "time_label": "8 am",
+                        "popularity_percentage": 0,
+                        "popularity_description": "Idle"
+                    },
+                    {
+                        "hour_of_day": 9,
+                        "time_label": "9 am",
+                        "popularity_percentage": 0,
+                        "popularity_description": "Idle"
+                    },
+                    {
+                        "hour_of_day": 10,
+                        "time_label": "10 am",
+                        "popularity_percentage": 0,
+                        "popularity_description": "Idle"
+                    },
+                    {
+                        "hour_of_day": 11,
+                        "time_label": "11 am",
+                        "popularity_percentage": 25,
+                        "popularity_description": "Usually not too busy"
+                    },
+                    {
+                        "hour_of_day": 12,
+                        "time_label": "12 pm",
+                        "popularity_percentage": 36,
+                        "popularity_description": "Usually not too busy"
+                    },
+                    {
+                        "hour_of_day": 13,
+                        "time_label": "1 pm",
+                        "popularity_percentage": 38,
+                        "popularity_description": "Usually not too busy"
+                    },
+                    {
+                        "hour_of_day": 14,
+                        "time_label": "2 pm",
+                        "popularity_percentage": 35,
+                        "popularity_description": "Usually not too busy"
+                    },
+                    {
+                        "hour_of_day": 15,
+                        "time_label": "3 pm",
+                        "popularity_percentage": 32,
+                        "popularity_description": "Usually not too busy"
+                    },
+                    {
+                        "hour_of_day": 16,
+                        "time_label": "4 pm",
+                        "popularity_percentage": 31,
+                        "popularity_description": "Usually not too busy"
+                    },
+                    {
+                        "hour_of_day": 17,
+                        "time_label": "5 pm",
+                        "popularity_percentage": 38,
+                        "popularity_description": "Usually not too busy"
+                    },
+                    {
+                        "hour_of_day": 18,
+                        "time_label": "6 pm",
+                        "popularity_percentage": 40,
+                        "popularity_description": "Usually not too busy"
+                    },
+                    {
+                        "hour_of_day": 19,
+                        "time_label": "7 pm",
+                        "popularity_percentage": 45,
+                        "popularity_description": "Usually not too busy"
+                    },
+                    {
+                        "hour_of_day": 20,
+                        "time_label": "8 pm",
+                        "popularity_percentage": 52,
+                        "popularity_description": "Usually a little busy"
+                    },
+                    {
+                        "hour_of_day": 21,
+                        "time_label": "9 pm",
+                        "popularity_percentage": 62,
+                        "popularity_description": "Usually a little busy"
+                    },
+                    {
+                        "hour_of_day": 22,
+                        "time_label": "10 pm",
+                        "popularity_percentage": 71,
+                        "popularity_description": "Usually a little busy"
+                    },
+                    {
+                        "hour_of_day": 23,
+                        "time_label": "11 pm",
+                        "popularity_percentage": 73,
+                        "popularity_description": "Usually a little busy"
+                    },
+                    {
+                        "hour_of_day": 0,
+                        "time_label": "12 am",
+                        "popularity_percentage": 59,
+                        "popularity_description": "Usually a little busy"
+                    },
+                    {
+                        "hour_of_day": 1,
+                        "time_label": "1 am",
+                        "popularity_percentage": 40,
+                        "popularity_description": "Usually not too busy"
+                    }
+                ],
+                "Friday": [
+                    {
+                        "hour_of_day": 6,
+                        "time_label": "6 am",
+                        "popularity_percentage": 0,
+                        "popularity_description": "Idle"
+                    },
+                    {
+                        "hour_of_day": 7,
+                        "time_label": "7 am",
+                        "popularity_percentage": 0,
+                        "popularity_description": "Idle"
+                    },
+                    {
+                        "hour_of_day": 8,
+                        "time_label": "8 am",
+                        "popularity_percentage": 0,
+                        "popularity_description": "Idle"
+                    },
+                    {
+                        "hour_of_day": 9,
+                        "time_label": "9 am",
+                        "popularity_percentage": 0,
+                        "popularity_description": "Idle"
+                    },
+                    {
+                        "hour_of_day": 10,
+                        "time_label": "10 am",
+                        "popularity_percentage": 0,
+                        "popularity_description": "Idle"
+                    },
+                    {
+                        "hour_of_day": 11,
+                        "time_label": "11 am",
+                        "popularity_percentage": 19,
+                        "popularity_description": "Usually not busy"
+                    },
+                    {
+                        "hour_of_day": 12,
+                        "time_label": "12 pm",
+                        "popularity_percentage": 28,
+                        "popularity_description": "Usually not too busy"
+                    },
+                    {
+                        "hour_of_day": 13,
+                        "time_label": "1 pm",
+                        "popularity_percentage": 34,
+                        "popularity_description": "Usually not too busy"
+                    },
+                    {
+                        "hour_of_day": 14,
+                        "time_label": "2 pm",
+                        "popularity_percentage": 34,
+                        "popularity_description": "Usually not too busy"
+                    },
+                    {
+                        "hour_of_day": 15,
+                        "time_label": "3 pm",
+                        "popularity_percentage": 29,
+                        "popularity_description": "Usually not too busy"
+                    },
+                    {
+                        "hour_of_day": 16,
+                        "time_label": "4 pm",
+                        "popularity_percentage": 29,
+                        "popularity_description": "Usually not too busy"
+                    },
+                    {
+                        "hour_of_day": 17,
+                        "time_label": "5 pm",
+                        "popularity_percentage": 37,
+                        "popularity_description": "Usually not too busy"
+                    },
+                    {
+                        "hour_of_day": 18,
+                        "time_label": "6 pm",
+                        "popularity_percentage": 47,
+                        "popularity_description": "Usually not too busy"
+                    },
+                    {
+                        "hour_of_day": 19,
+                        "time_label": "7 pm",
+                        "popularity_percentage": 57,
+                        "popularity_description": "Usually a little busy"
+                    },
+                    {
+                        "hour_of_day": 20,
+                        "time_label": "8 pm",
+                        "popularity_percentage": 65,
+                        "popularity_description": "Usually a little busy"
+                    },
+                    {
+                        "hour_of_day": 21,
+                        "time_label": "9 pm",
+                        "popularity_percentage": 76,
+                        "popularity_description": "Usually a little busy"
+                    },
+                    {
+                        "hour_of_day": 22,
+                        "time_label": "10 pm",
+                        "popularity_percentage": 85,
+                        "popularity_description": "Usually as busy as it gets"
+                    },
+                    {
+                        "hour_of_day": 23,
+                        "time_label": "11 pm",
+                        "popularity_percentage": 91,
+                        "popularity_description": "Usually as busy as it gets"
+                    },
+                    {
+                        "hour_of_day": 0,
+                        "time_label": "12 am",
+                        "popularity_percentage": 72,
+                        "popularity_description": "Usually a little busy"
+                    },
+                    {
+                        "hour_of_day": 1,
+                        "time_label": "1 am",
+                        "popularity_percentage": 47,
+                        "popularity_description": "Usually not too busy"
+                    }
+                ],
+                "Saturday": [
+                    {
+                        "hour_of_day": 6,
+                        "time_label": "6 am",
+                        "popularity_percentage": 0,
+                        "popularity_description": "Idle"
+                    },
+                    {
+                        "hour_of_day": 7,
+                        "time_label": "7 am",
+                        "popularity_percentage": 0,
+                        "popularity_description": "Idle"
+                    },
+                    {
+                        "hour_of_day": 8,
+                        "time_label": "8 am",
+                        "popularity_percentage": 0,
+                        "popularity_description": "Idle"
+                    },
+                    {
+                        "hour_of_day": 9,
+                        "time_label": "9 am",
+                        "popularity_percentage": 0,
+                        "popularity_description": "Idle"
+                    },
+                    {
+                        "hour_of_day": 10,
+                        "time_label": "10 am",
+                        "popularity_percentage": 0,
+                        "popularity_description": "Idle"
+                    },
+                    {
+                        "hour_of_day": 11,
+                        "time_label": "11 am",
+                        "popularity_percentage": 18,
+                        "popularity_description": "Usually not busy"
+                    },
+                    {
+                        "hour_of_day": 12,
+                        "time_label": "12 pm",
+                        "popularity_percentage": 31,
+                        "popularity_description": "Usually not too busy"
+                    },
+                    {
+                        "hour_of_day": 13,
+                        "time_label": "1 pm",
+                        "popularity_percentage": 36,
+                        "popularity_description": "Usually not too busy"
+                    },
+                    {
+                        "hour_of_day": 14,
+                        "time_label": "2 pm",
+                        "popularity_percentage": 35,
+                        "popularity_description": "Usually not too busy"
+                    },
+                    {
+                        "hour_of_day": 15,
+                        "time_label": "3 pm",
+                        "popularity_percentage": 29,
+                        "popularity_description": "Usually not too busy"
+                    },
+                    {
+                        "hour_of_day": 16,
+                        "time_label": "4 pm",
+                        "popularity_percentage": 31,
+                        "popularity_description": "Usually not too busy"
+                    },
+                    {
+                        "hour_of_day": 17,
+                        "time_label": "5 pm",
+                        "popularity_percentage": 36,
+                        "popularity_description": "Usually not too busy"
+                    },
+                    {
+                        "hour_of_day": 18,
+                        "time_label": "6 pm",
+                        "popularity_percentage": 46,
+                        "popularity_description": "Usually not too busy"
+                    },
+                    {
+                        "hour_of_day": 19,
+                        "time_label": "7 pm",
+                        "popularity_percentage": 53,
+                        "popularity_description": "Usually a little busy"
+                    },
+                    {
+                        "hour_of_day": 20,
+                        "time_label": "8 pm",
+                        "popularity_percentage": 63,
+                        "popularity_description": "Usually a little busy"
+                    },
+                    {
+                        "hour_of_day": 21,
+                        "time_label": "9 pm",
+                        "popularity_percentage": 76,
+                        "popularity_description": "Usually a little busy"
+                    },
+                    {
+                        "hour_of_day": 22,
+                        "time_label": "10 pm",
+                        "popularity_percentage": 92,
+                        "popularity_description": "Usually as busy as it gets"
+                    },
+                    {
+                        "hour_of_day": 23,
+                        "time_label": "11 pm",
+                        "popularity_percentage": 100,
+                        "popularity_description": "Usually as busy as it gets"
+                    },
+                    {
+                        "hour_of_day": 0,
+                        "time_label": "12 am",
+                        "popularity_percentage": 81,
+                        "popularity_description": "Usually as busy as it gets"
+                    },
+                    {
+                        "hour_of_day": 1,
+                        "time_label": "1 am",
+                        "popularity_percentage": 58,
+                        "popularity_description": "Usually a little busy"
+                    }
+                ],
+                "Sunday": [
+                    {
+                        "hour_of_day": 6,
+                        "time_label": "6 am",
+                        "popularity_percentage": 0,
+                        "popularity_description": "Idle"
+                    },
+                    {
+                        "hour_of_day": 7,
+                        "time_label": "7 am",
+                        "popularity_percentage": 0,
+                        "popularity_description": "Idle"
+                    },
+                    {
+                        "hour_of_day": 8,
+                        "time_label": "8 am",
+                        "popularity_percentage": 0,
+                        "popularity_description": "Idle"
+                    },
+                    {
+                        "hour_of_day": 9,
+                        "time_label": "9 am",
+                        "popularity_percentage": 0,
+                        "popularity_description": "Idle"
+                    },
+                    {
+                        "hour_of_day": 10,
+                        "time_label": "10 am",
+                        "popularity_percentage": 0,
+                        "popularity_description": "Idle"
+                    },
+                    {
+                        "hour_of_day": 11,
+                        "time_label": "11 am",
+                        "popularity_percentage": 0,
+                        "popularity_description": "Idle"
+                    },
+                    {
+                        "hour_of_day": 12,
+                        "time_label": "12 pm",
+                        "popularity_percentage": 19,
+                        "popularity_description": "Usually not busy"
+                    },
+                    {
+                        "hour_of_day": 13,
+                        "time_label": "1 pm",
+                        "popularity_percentage": 24,
+                        "popularity_description": "Usually not too busy"
+                    },
+                    {
+                        "hour_of_day": 14,
+                        "time_label": "2 pm",
+                        "popularity_percentage": 22,
+                        "popularity_description": "Usually not too busy"
+                    },
+                    {
+                        "hour_of_day": 15,
+                        "time_label": "3 pm",
+                        "popularity_percentage": 22,
+                        "popularity_description": "Usually not too busy"
+                    },
+                    {
+                        "hour_of_day": 16,
+                        "time_label": "4 pm",
+                        "popularity_percentage": 21,
+                        "popularity_description": "Usually not too busy"
+                    },
+                    {
+                        "hour_of_day": 17,
+                        "time_label": "5 pm",
+                        "popularity_percentage": 22,
+                        "popularity_description": "Usually not too busy"
+                    },
+                    {
+                        "hour_of_day": 18,
+                        "time_label": "6 pm",
+                        "popularity_percentage": 22,
+                        "popularity_description": "Usually not too busy"
+                    },
+                    {
+                        "hour_of_day": 19,
+                        "time_label": "7 pm",
+                        "popularity_percentage": 22,
+                        "popularity_description": "Usually not too busy"
+                    },
+                    {
+                        "hour_of_day": 20,
+                        "time_label": "8 pm",
+                        "popularity_percentage": 18,
+                        "popularity_description": "Usually not busy"
+                    },
+                    {
+                        "hour_of_day": 21,
+                        "time_label": "9 pm",
+                        "popularity_percentage": 13,
+                        "popularity_description": "Usually not busy"
+                    },
+                    {
+                        "hour_of_day": 22,
+                        "time_label": "10 pm",
+                        "popularity_percentage": 0,
+                        "popularity_description": "Idle"
+                    },
+                    {
+                        "hour_of_day": 23,
+                        "time_label": "11 pm",
+                        "popularity_percentage": 0,
+                        "popularity_description": "Idle"
+                    }
+                ]
+            },
+            "menu": null,
+            "reservations": [],
+            "order_online_links": [],
+            "featured_reviews": [
+                {
+                    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pkRFRVbExTVXR1TlZwVGExSnhUWFZpTlc4NUxXYxAB",
+                    "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pkRFRVbExTVXR1TlZwVGExSnhUWFZpTlc4NUxXYxAB!2m1!1s0x0:0xf7d2f95f116eaf2f!3m1!1s2@1:CAIQACodChtycF9oOjdDTUlLSUtuNVpTa1JxTXViNW85LWc%7C0cbuQnSEDqH%7C?hl=en-GB",
+                    "name": "Ivy Lin",
+                    "reviewer_id": "105561055506239991922",
+                    "reviewer_profile": "https://www.google.com/maps/contrib/105561055506239991922?hl=en-GB",
+                    "rating": 5,
+                    "review_text": "Nice atmosphere, good Swedish restaurant. Every dish we ordered is good. The steak, chicken, fish( artic char), and the meat balls. Even salad and potatoes are quite delicious. Highly recommended. And make a reservation if you can as it seems to be popular and busy during peak times.",
+                    "published_at": "2 months ago",
+                    "published_at_date": "2025-08-15T21:30:27",
+                    "response_from_owner_text": "Thank you for your nice review! We're so glad that you had a nice dining experience with us. We look forward to welcome you again in the future!",
+                    "response_from_owner_ago": "2 months ago",
+                    "response_from_owner_date": "2025-08-18T08:13:59",
+                    "total_number_of_reviews_by_reviewer": 774,
+                    "total_number_of_photos_by_reviewer": 2839,
+                    "is_local_guide": true,
+                    "review_translated_text": null,
+                    "response_from_owner_translated_text": null,
+                    "experience_details": [
+                        {
+                            "name": "Meal type",
+                            "value": "Dinner"
+                        },
+                        {
+                            "name": "Price per person",
+                            "value": "kr 400–500"
+                        },
+                        {
+                            "name": "Food",
+                            "value": 5
+                        },
+                        {
+                            "name": "Service",
+                            "value": 4
+                        },
+                        {
+                            "name": "Atmosphere",
+                            "value": 5
+                        },
+                        {
+                            "name": "Reservation",
+                            "value": "Reservations recommended"
+                        },
+                        {
+                            "name": "Wait time",
+                            "value": "No wait"
+                        }
+                    ],
+                    "review_photos": [
+                        {
+                            "id": "CIABIhCmKZfq8KtVQgEYrmvHQEQv",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38tNXfPPCFh0TQt4b4wvze9scUrbBD5hPyZ-JCaVKT5WyF-riYSz2BNNq7MneWkVpU91ZqmtWuhkncqyp1unhvR-mVmltFWig6v-7sV_wyJYGkw-dISYbD5Glbv83SOlf8a3v8Rdky-qQaGe=s1024",
+                            "caption": null,
+                            "width": 3024,
+                            "height": 4032
+                        },
+                        {
+                            "id": "CIABIhCQP2ICFAtj0BmC5dXf5isY",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38tGZBmLiHruVqPE5_ML9etcXUHKQiSHQMoWVJTRnCaqIwSundfQaOakEXRVZ6pQRDYGoFll5CNQ2Wk1UFUxCRn6J5DokevKNMe-gBEgYv1LmwSY4LHg8J_roBwr1CGWlpfnzZ6-MCEsu5A=s1024",
+                            "caption": null,
+                            "width": 1080,
+                            "height": 1920
+                        },
+                        {
+                            "id": "CIABIhDEpshq7Jl9NC1-68pUcLID",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38s-U_l-vc4-SyX3sPxpJDKlSoNYDfBs487d6i3dvs_DExY1kZNw80yDsgA8czSsK8OewUMdY5aD_o0WrSVsfknHGJOCg9XTk7TmcbyZyLsZVGcrJF0sI60JjGLeM9h_NcDl08AQrpDIgpEU=s1024",
+                            "caption": null,
+                            "width": 5712,
+                            "height": 4284
+                        },
+                        {
+                            "id": "CIABIhD-is94jWmj0xT8zoylqo-7",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38spE9TF5lq9XGQ0U_l0Yg5HDrybU24yrlvSKI3NtVuoWepEwUMIo36DXlOLv3tqCE1yWwUFm-OTuG5p28rVLUx6V4yLjCJUN9XEeqJ9nAMIQqdUvbXa5oilTAnouNEhdl-taUKqL4fK_0hf=s1024",
+                            "caption": "Meat balls",
+                            "width": 3024,
+                            "height": 4032
+                        },
+                        {
+                            "id": "CIABIhBTo7EhsRwU-jI_0vx6OH5c",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38sGsjFhrXfN-1xFB8-VIcw4VuJtmcWmMJ0RlVmPXH8vYLe6YsOBoCJDqDXGvwJgevZSwZl85tWuO3-UVbIAriRy9z6yLR6QJ5d1VXb8oL99IHSO5ZqZPaTG__mIloleYHYxBgjP2XTxJLBu=s1024",
+                            "caption": "Baked artic char",
+                            "width": 3024,
+                            "height": 4032
+                        },
+                        {
+                            "id": "CIABIhBYBVxU5KSY1mvWL6_kMP_4",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38va3wsRaau4d9JFLolJJin1z0QpVKXnuMN3GlN8GCN1BrcJ-Zbz1cyLXLvhGQiSsYN9v3caFTVjqjLEKRUsu-3u-Y9zYddRrzmmngf3UH1chGeuNola__WMeBwJZwCzfvOI5r1qdL63JGz-=s1024",
+                            "caption": "Chicken",
+                            "width": 3024,
+                            "height": 4032
+                        },
+                        {
+                            "id": "CIABIhAire_gy9Q4ykA7gZpaotwa",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38t2AMWtqv40VMUmsrfABsI65UWTfpF57_cezb16ca49OIe7253VzVui4O0H71m0cWJJEkb87m6t7WH53Q6qcMIWy8MUOzm95uO1jt_peMUcv8Pgc_3k660MqaXc1i2JUpGXJxWyYShHlNwE=s1024",
+                            "caption": null,
+                            "width": 3024,
+                            "height": 4032
+                        },
+                        {
+                            "id": "CIABIhAZ29FUGrvCRnKquEwj1y4F",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38tr_0gWQqt8KNLToZgS2lcb7tFYP9dWgzixlsUeSpppzvUeGa-pdqsPPpOUZ-RRNaxYBfyzJsbooGb4RG12l2DLzziHU6QMcI593avsFTSD30z33_tvE8x8UdukJ3S-boomb7s_TvCkOFU_=s1024",
+                            "caption": null,
+                            "width": 4032,
+                            "height": 3024
+                        },
+                        {
+                            "id": "CIABIhDWwXKTOHYA8fZc-Mv9sK4U",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38uHCChJh5ntf4bco0dXzmPUgpJExM1Cdk7B7-Avy8BPkPcxwbDof-rwkpvf5QmDLgOxRaSgfFMgWp82vk9VgytRCNhXgewAcUObMyGDoE7xEUuRvKn_wsO9_xsgNY_bRNs5W2PrvVMVIuk=s1024",
+                            "caption": null,
+                            "width": 3024,
+                            "height": 4032
+                        },
+                        {
+                            "id": "CIABIhAIZPyo61sUFZ4BchAGh8VD",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38uVDSF7e1fxMXA6mrqhpFhwd8M54j0R5eaFJrr44i_14mGzUuQ5Y1iXY79GQhRc4NsDICWPXz0qf-YsSygVBG37zMiCwvhpH2PHZ0k4nKJbmmZwvN91KqjPMeUX8QOF1_7ohaUjT_UN4VM=s1024",
+                            "caption": "Menu",
+                            "width": 4284,
+                            "height": 5712
+                        },
+                        {
+                            "id": "CIABIhA4CCB6yLE04zQ6FDmfzvS5",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38tkHa8gCVDXFIdVbe_VFbVz7H0ciDnZNF88ujxY1MxgYA5NJgf3alfXvZlPSgKUuOiDG0U4TweGzsbJZ5pVi1GpTklJAYCOdF_8p-7SILYEQ1-OQj2mR8vW1Wgz8soRLQIOW7GugfpUsuY6=s1024",
+                            "caption": null,
+                            "width": 3024,
+                            "height": 4032
+                        },
+                        {
+                            "id": "CIABIhCEMh5nrg4PaZg-aqU6iu1e",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38sdx-z1CxEjbVZd3lA5xhZWL9NOyrOOWevTCfMWfc_j6TzpW_uzmsmjDE3_9zwW2dv3EEQAMKmmsEHxDTtAjQvizXbon6LJO3zdoz-QJ6iSjMomf1zpP5smR51S1apOI3SfXLzReykKDdRR=s1024",
+                            "caption": null,
+                            "width": 3024,
+                            "height": 4032
+                        },
+                        {
+                            "id": "CIABIhDvy-QUhaC4eO13p9h7X_H3",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38vij-cUcWsbhyPPcWeEr6NqndJUsBN8A4f4RwKz87h3Ylaqv9RCeK5apYwfjZPuybwXGyIjI8bPQACMKGvgiVv9PjcEzGdaTSq-5_HpaSZeVD-GSw-jrrKCrQVqAnIY1RMUnCiSahDSPLbI=s1024",
+                            "caption": null,
+                            "width": 4284,
+                            "height": 5712
+                        }
+                    ]
+                },
+                {
+                    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT20wemIzQk9Xa2xWVDE5Q1h6ZDVja1JQTFVWU2JuYxAB",
+                    "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT20wemIzQk9Xa2xWVDE5Q1h6ZDVja1JQTFVWU2JuYxAB!2m1!1s0x0:0xf7d2f95f116eaf2f!3m1!1s2@1:CAIQACodChtycF9oOm0zb3BOWklVT19CXzd5ckRPLUVSbnc%7C0cemzNRQ4xE%7C?hl=en-GB",
+                    "name": "Saahil Panikar",
+                    "reviewer_id": "101818018033625862550",
+                    "reviewer_profile": "https://www.google.com/maps/contrib/101818018033625862550?hl=en-GB",
+                    "rating": 5,
+                    "review_text": "They were super busy and were still able to accommodate us! They didn't make us feel rushed and still gave us an awesome experience. I loved the food and the French fries were cooked perfectly. Definitely give it a chance! You won't regret it",
+                    "published_at": "2 months ago",
+                    "published_at_date": "2025-08-24T15:29:28",
+                    "response_from_owner_text": null,
+                    "response_from_owner_ago": null,
+                    "response_from_owner_date": null,
+                    "total_number_of_reviews_by_reviewer": 377,
+                    "total_number_of_photos_by_reviewer": 3228,
+                    "is_local_guide": true,
+                    "review_translated_text": null,
+                    "response_from_owner_translated_text": null,
+                    "experience_details": [
+                        {
+                            "name": "Food",
+                            "value": 5
+                        },
+                        {
+                            "name": "Service",
+                            "value": 5
+                        },
+                        {
+                            "name": "Atmosphere",
+                            "value": 5
+                        }
+                    ],
+                    "review_photos": [
+                        {
+                            "id": "CIABIhAIGYQ-GDYD5uTq-0xB7KB9",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38vesQQkq1ptetboraC3AteeBIRmK2pq_AZxNfULaSCabKnI3uSX4_FyxAvsQgpZw5980GxNE_qkbafteIXmu96nlSODHefGANtGvlD5eJBf4WlG1R5Bism7U7l77isPTIxIetGl7lLRzCs=s1024",
+                            "caption": null,
+                            "width": 3072,
+                            "height": 4080
+                        },
+                        {
+                            "id": "CIABIhCgKV9Bze4PgsZqTrGT2Jps",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38uazAH_3atNmTemF8ojeXNq6oSgKcnQSeuaIeVUV70UwIobDLhWgflNw61S1EhNPZzon2IwjdtkC30JAufHq-Txk0x1Yri6N5IyK3jRV-9s5auEj3ko0E8YtQ7G_RHhY9IdPfP0bd9A3obr=s1024",
+                            "caption": null,
+                            "width": 1080,
+                            "height": 1920
+                        },
+                        {
+                            "id": "CIABIhDWBVSI8bahrl_6KCLiHMJc",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38tQfDPh2aWNhc1T90VMKZa7mD0Ty1DpIu6nO4iuL07H9hBMVq6I5SuHD_j_bYJTaJGLBGNGf6Vp98ZIJl5_aVOtNkQAbaRALeoj2feKjoAeFlvcTQTlP96KwbQiZDUTypnYZjsK2pB1lk14=s1024",
+                            "caption": null,
+                            "width": 1080,
+                            "height": 1920
+                        },
+                        {
+                            "id": "CIABIhCDuyurSjEDEDWB8LM07aDz",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38u4F3AL0FblvNCMZekejHbJ9D20fGu5QCSgolGpVKkKnGn02yAxLfB9HodqFp103hKwFAr6vw0p4hYMA9adXN8VXOJteeimnw8Ay-o0lA804it12BSsHHwY8wJv5LHnWSO97jjMH8bu-Xw=s1024",
+                            "caption": null,
+                            "width": 3072,
+                            "height": 4080
+                        },
+                        {
+                            "id": "CIABIhBjuUqmwLOYuUOAK7o-Isfz",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38vXfsFRSADBthYWNBQGE7W329M6RUvS0lWY8sHopQYePc3qhp42LWGdvnRiRPo-uxWJx9dVG5IiAS_iA3QSulacj-odW_Nz5gn04GiupqKQtWyUU9LWaj3Vx6FtmqMnCuW9xLqPFKllIOPp=s1024",
+                            "caption": null,
+                            "width": 1080,
+                            "height": 1920
+                        },
+                        {
+                            "id": "CIABIhAMvLouQIjI555XIeUGXEJk",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38u05eXGibt1lixT983fHn9onc-dAjQINF7A6PU6ja02_dFgEDuQNlwDo54WfofPm5Dq8RnTVMHzBA3YsojyObGyeRfqsSrJMgQQxdwqeOmWeqhjQyOjdxd0rDXUHmdLpTgKSpPSQfrw_8X7=s1024",
+                            "caption": null,
+                            "width": 3072,
+                            "height": 4080
+                        },
+                        {
+                            "id": "CIABIhAp82CDANbeLh9LcT1IbEZ8",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38seOgoxw_AzfGmO52AM8QO3t72i17ezsEtv_qf0NXmuQ-PteFc5J6y92CaGvHCBd1CRSiWqXTGV7QsvCUGs795rEHp6fbrmbbfYV6QGoIavG6yY-AdCgym2yXFLdpkErSd-Ml6gfI0als1K=s1024",
+                            "caption": null,
+                            "width": 1080,
+                            "height": 1920
+                        },
+                        {
+                            "id": "CIABIhCV_I5bu2UWJVm0pjzROMXG",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38urM8kk9fAYM8v2vSHwHLD3w_ssnuxaRJE17KxiH8s5rREwWOcdb5fDRf9RxbSn2o3lY9CiFeMooEORfT4sc6H3nqlPhsEhOVCVGpUo_a1227zK5DVOtmZ2xupwbLO_1xRO25zM74e76AhU=s1024",
+                            "caption": null,
+                            "width": 3072,
+                            "height": 4080
+                        },
+                        {
+                            "id": "CIABIhD_-56C1IDtVl-VYOi8NR3b",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38sjDvt9CQs2fwtANS2-LPWA2m47-ftCW0xoSZ4r3uBVUB6JJQxKEeuImIBvXVpjSFSrG5TZSiKqxa28INzqKrGd56eI_ihVNaZ2sh1ieeKbGL_No9Sd-wvBTV4gU268HOZ2JqGTIUVZ64F8=s1024",
+                            "caption": null,
+                            "width": 3072,
+                            "height": 4080
+                        },
+                        {
+                            "id": "CIABIhAJdYJwM3ezwxcodeldYhpe",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38vtATpr8Hi5wFgglDcrOHSC13n3KH7FUuCZ6mwrYXVTzPcY46nZGRNZZogzgL-xhgf-52Iw3MhzT3G95wSpqiNoikYr_FWhPBXVclE4fLWVXeCqWWxYxc_qIg4PrOy2ioyT7DWwas-ZBvqU=s1024",
+                            "caption": null,
+                            "width": 1080,
+                            "height": 1920
+                        },
+                        {
+                            "id": "CIABIhDec_AdgAQ8zpJ9AhEUs90O",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38uinkzG9dm98t1gArtkDVSkC7CF8PwjbabPDPlsm10pN2yET83YLYmkehxF-aHlakMBz_cr0eXnqeMAqfNWLeKudDRZB-16hEQaToF6WuRKZ2314qAFT6rJ6wHaNkFKOEmOKf2DrXjkGEy0=s1024",
+                            "caption": null,
+                            "width": 3072,
+                            "height": 4080
+                        },
+                        {
+                            "id": "CIABIhBQAaa3x3mXicOtLUtOrxu2",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38unnkPwIFlBCte_GuyAI_-uvtRe7xenQb0JmMjBrREtPoxGxjHQU1nSJbkckmDU-uqLtTrP8FSjJnEn8BCaPsGF1mCOAXMBs4rmuwvOysnlsQC65ttL3GT65WZKd6vkhcmmXpUUbAQr1HMM=s1024",
+                            "caption": null,
+                            "width": 3072,
+                            "height": 4080
+                        }
+                    ]
+                },
+                {
+                    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tZd2MxTmlVRVp0VG1aU01WTmliSEoyZDIwdFoyYxAB",
+                    "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tZd2MxTmlVRVp0VG1aU01WTmliSEoyZDIwdFoyYxAB!2m1!1s0x0:0xf7d2f95f116eaf2f!3m1!1s2@1:CAIQACodChtycF9oOkYwc1NiUEZtTmZSMVNibHJ2d20tZ2c%7C0cf9Pwkt5YW%7C?hl=en-GB",
+                    "name": "Erin Rifkin",
+                    "reviewer_id": "109205378901122567124",
+                    "reviewer_profile": "https://www.google.com/maps/contrib/109205378901122567124?hl=en-GB",
+                    "rating": 5,
+                    "review_text": "We loved everything we ordered. Burrata starter and then tuna, shrimp salad, meatballs, and risotto for dinner. The fries were also perfectly cooked.",
+                    "published_at": "2 months ago",
+                    "published_at_date": "2025-08-25T18:09:00",
+                    "response_from_owner_text": "Thank you Erin! We look forward to welcome you again!",
+                    "response_from_owner_ago": "2 months ago",
+                    "response_from_owner_date": "2025-08-26T08:34:52",
+                    "total_number_of_reviews_by_reviewer": 139,
+                    "total_number_of_photos_by_reviewer": 101,
+                    "is_local_guide": true,
+                    "review_translated_text": null,
+                    "response_from_owner_translated_text": null,
+                    "experience_details": [
+                        {
+                            "name": "Meal type",
+                            "value": "Dinner"
+                        },
+                        {
+                            "name": "Food",
+                            "value": 5
+                        },
+                        {
+                            "name": "Service",
+                            "value": 4
+                        },
+                        {
+                            "name": "Atmosphere",
+                            "value": 5
+                        },
+                        {
+                            "name": "Reservation",
+                            "value": "Reservations recommended"
+                        }
+                    ],
+                    "review_photos": [
+                        {
+                            "id": "CIABIhDXwoUsX7AjZW0ecvj94p1u",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38s-I3J1P1ClDjY5FGTPPweTaTMzlnuNpugwf6l3TZyA4iIwRmYl1GpOL-mZNHCRiXkcgvzf93vMYYF6w03O8TjsmVTjXIf4lROok28Z7nTLp_Vliqe8PTpOmNmMrnvhDjhulEjrvu1fIVI=s1024",
+                            "caption": null,
+                            "width": 4032,
+                            "height": 3024
+                        },
+                        {
+                            "id": "CIABIhCFZ_qnsjm0JKsSDtWvdVn0",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38tzeezfY9LviNUaIiY-hao27v5pG_bm9SwXxOfLT3ppPzLZIDgQiNtFHzmgCuD6EfmWit4dNRHOu4bVQvEAo8KTvfXCk1lXlCmRT0gdoUa_vEP8F7EiXShNF-53JazfUQHYpI4imOKNpV4=s1024",
+                            "caption": null,
+                            "width": 4032,
+                            "height": 3024
+                        },
+                        {
+                            "id": "CIABIhDbUeeBhV36F4cSlG6elr1i",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38sZkaePHZabzvat8tcYZM-D_mx2jxm-wRpyfnMMufElHZK_c7vhiZObZTGvfyKaPDXHT6hHWAOkwr3wsK-Qa6jC8b1XtXO6v3VF7dPmL-6-TY-sIzRhzW6A5BXcEK4ppLsAgw3TleehKlo4=s1024",
+                            "caption": null,
+                            "width": 5712,
+                            "height": 4284
+                        },
+                        {
+                            "id": "CIABIhDQQ_gamNwVv8-iZvR95dA2",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38tjwLN3CsDzoPzXy-dCiayKbrm6DGn33MBJ1PYKZo1d6VwKfOe4dpmGrsF4aOWQgWbO_KPTP_RQAsala6cDVR528ATTsewu5wKOF3vDBJmy4EUtCnmE75ppOgu0KLmR79mXpKgsrMI4_VDD=s1024",
+                            "caption": null,
+                            "width": 4032,
+                            "height": 3024
+                        },
+                        {
+                            "id": "CIABIhCaoHwR6Bw70jq4lJh2kA9h",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38uzJIRGeXInqOvdIGC_zY-HUJjF4vGuNsZYrjOnYLk8Cl881VAJGb7T3fVlXxyGj_OCvoh7CFdrCroC592pgPRXjnj0HXcaPIXrtAOV2fXtnFZwzy8BSUEcIl4JYzCcFnBggHDYFz09drgU=s1024",
+                            "caption": null,
+                            "width": 4032,
+                            "height": 3024
+                        }
+                    ]
+                },
+                {
+                    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tOTFRuUTVNWGt3VlZoWFdVZFBjRUZLZVhKTGRtYxAB",
+                    "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tOTFRuUTVNWGt3VlZoWFdVZFBjRUZLZVhKTGRtYxAB!2m1!1s0x0:0xf7d2f95f116eaf2f!3m1!1s2@1:CAIQACodChtycF9oOkNLTnQ5MXkwVVhXWUdPcEFKeXJLdmc%7C0csfVmHOfU8%7C?hl=en-GB",
+                    "name": "martijn goossens",
+                    "reviewer_id": "114051272398708500754",
+                    "reviewer_profile": "https://www.google.com/maps/contrib/114051272398708500754?hl=en-GB",
+                    "rating": 5,
+                    "review_text": "Lovely ambiance and great food. I came for the lobster but was advised to try the char and it did not disappoint. A lovely wine that was suggested too paired very well with the fish and fennel. I couldn't leave without a dessert and coffee and had such a great time. Highly recommend.",
+                    "published_at": "3 weeks ago",
+                    "published_at_date": "2025-10-05T18:25:54",
+                    "response_from_owner_text": "Thank you so much for your kind words Martijn! We're thrilled you enjoyed the ambiance, the char, and the wine pairing. Hope to welcome you back soon!",
+                    "response_from_owner_ago": "2 weeks ago",
+                    "response_from_owner_date": "2025-10-06T06:20:35",
+                    "total_number_of_reviews_by_reviewer": 2,
+                    "total_number_of_photos_by_reviewer": 3,
+                    "is_local_guide": true,
+                    "review_translated_text": null,
+                    "response_from_owner_translated_text": null,
+                    "experience_details": [
+                        {
+                            "name": "Meal type",
+                            "value": "Dinner"
+                        },
+                        {
+                            "name": "Price per person",
+                            "value": "kr 1,000+"
+                        },
+                        {
+                            "name": "Food",
+                            "value": 5
+                        },
+                        {
+                            "name": "Service",
+                            "value": 5
+                        },
+                        {
+                            "name": "Atmosphere",
+                            "value": 5
+                        },
+                        {
+                            "name": "Reservation",
+                            "value": "Reservations recommended"
+                        },
+                        {
+                            "name": "Group size",
+                            "value": "1 person, 2 people, 3-4 people, 5-8 people"
+                        }
+                    ],
+                    "review_photos": [
+                        {
+                            "id": "CIABIhAo3Jp8sXRuSd5IrEN7LBOx",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38swqtweu6KLbSC4uujUQEhJjYGZGtZUU7DAOwioXNaUQj0f2sYSguXeTOuywZ0UpOjRlejAnXjN-2i-pAHCld-ui2sbMQn4dl1SYUE5wTxyeDQL5ud8M9Aa2u2Ixb1IJ8WXsy6rGkeQBM_y=s1024",
+                            "caption": null,
+                            "width": 4000,
+                            "height": 2252
+                        },
+                        {
+                            "id": "CIABIhBBmNopTfiQiy_T6NREL4E9",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38u_n2iKGUtPQjuILYVm4t4kX3o7dPYRfrabqcnw34dwHGjZ8pnpiZs4poTULIDqCM4mUUFiLiVlWtIDY1JO6ZCHTohhkI7yaRUAEonz9ptsTvPmLqT4w-iJN7wHhU08_Mex5n7c50x29SWd=s1024",
+                            "caption": null,
+                            "width": 2252,
+                            "height": 4000
+                        }
+                    ]
+                },
+                {
+                    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25GdGIxOXJWREJFUzJ4TWJsWlVRell6VGpneWQwRRAB",
+                    "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25GdGIxOXJWREJFUzJ4TWJsWlVRell6VGpneWQwRRAB!2m1!1s0x0:0xf7d2f95f116eaf2f!3m1!1s2@1:CAIQACodChtycF9oOnFtb19rVDBES2xMblZUQzYzTjgyd0E%7C0cLMwZWm-xd%7C?hl=en-GB",
+                    "name": "Emir Cetinel",
+                    "reviewer_id": "107515784006053437454",
+                    "reviewer_profile": "https://www.google.com/maps/contrib/107515784006053437454?hl=en-GB",
+                    "rating": 5,
+                    "review_text": "Tried a couple of cocktails which were well done. Oysters were fresh and the sauce was on point. The chicken was super tender and delicious. I thought the meatballs were a bit too chewy and tough; could’ve been better. The atmosphere is cool and the service was pretty good.",
+                    "published_at": "4 months ago",
+                    "published_at_date": "2025-06-23T16:21:56",
+                    "response_from_owner_text": "Thank you for your feedback Emir! We're glad you enjoyed the cocktails, oysters, and chicken. We appreciate your comments on the meatballs and will take it into consideration. Hope to see you again soon!",
+                    "response_from_owner_ago": "4 months ago",
+                    "response_from_owner_date": "2025-06-24T08:42:27",
+                    "total_number_of_reviews_by_reviewer": 141,
+                    "total_number_of_photos_by_reviewer": 239,
+                    "is_local_guide": true,
+                    "review_translated_text": null,
+                    "response_from_owner_translated_text": null,
+                    "experience_details": [
+                        {
+                            "name": "Price per person",
+                            "value": "kr 400–500"
+                        },
+                        {
+                            "name": "Food",
+                            "value": 4
+                        },
+                        {
+                            "name": "Service",
+                            "value": 5
+                        },
+                        {
+                            "name": "Atmosphere",
+                            "value": 5
+                        },
+                        {
+                            "name": "Group size",
+                            "value": "2 people, 3-4 people"
+                        },
+                        {
+                            "name": "Seating type",
+                            "value": "Indoor dining area, Outdoor patio / terrace"
+                        }
+                    ],
+                    "review_photos": [
+                        {
+                            "id": "CIABIhCbrrqhCrhxfBMUeSEBf0tY",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38sPDm35ZfKasc-J3gqAFo60pyOOu1NmHoWEqDrIF3YxtKfQt0nPn4ejGCy-cn5sZaMMtGx9ocfa6cSpSnUSzTASW6HDg5VJxW9g5sc_3F1z0nXe7qBIb-vamnZPw8OtP2uGjrbn9XywR29G=s1024",
+                            "caption": null,
+                            "width": 3213,
+                            "height": 5712
+                        },
+                        {
+                            "id": "CIABIhA7EBsmjzWcDkyZDEUnMElA",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38ujbXerkXdfqmcuzK3rpUlIfgDG0ySZndX9cWLfkalzQH5qxOAiH3_Suk_GOfP23cpqCs3rt96FlwvpoMu2wXD6VmEjaWLK4SAfQLJz5f3AGBkh-mno9edfR9srWz-C7dXkidgD3UCEuKyc=s1024",
+                            "caption": null,
+                            "width": 3213,
+                            "height": 5712
+                        },
+                        {
+                            "id": "CIABIhAqAkrHIx8QA8jTzyhBG09T",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38uaX3uwPIvHhyB6bQ8S_YN0fwLi_GG9VmusOLwXgvlpYb8OtfLzNHUFCGWaCcHqy7N7MfWR3K3rhJUuFfQcxljYSO66PS6cqwiSdjs_1Hn57lsgB35E-M9EMlhUnCxdwt9Q6baiEooThFM=s1024",
+                            "caption": null,
+                            "width": 3213,
+                            "height": 5712
+                        },
+                        {
+                            "id": "CIABIhCHdvsg-zo6L2LmFc1XBs2W",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38ucySUSekrNX5lfCkOQc9UibBQf7buF_2KsLGuJYIEZTdwNgpOwJXLcD3gDd9kVmCKtVeDpapeyqn_9Fg0KSL5tv4rM4VPK-7Z3ThlHPbZQvynu4cGSEJvFHQ-a53JmBJXTcHOaKWerijyi=s1024",
+                            "caption": null,
+                            "width": 3213,
+                            "height": 5712
+                        }
+                    ]
+                },
+                {
+                    "review_id": "ChdDSUhNMG9nS0VPZkZpdVRrZ3N2OXNRRRAB",
+                    "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VPZkZpdVRrZ3N2OXNRRRAB!2m1!1s0x0:0xf7d2f95f116eaf2f!3m1!1s2@1:CIHM0ogKEOfFiuTkgsv9sQE%7CCgwI5Lu4wQYQsK6iyQI%7C?hl=en-GB",
+                    "name": "San",
+                    "reviewer_id": "117676785791421204973",
+                    "reviewer_profile": "https://www.google.com/maps/contrib/117676785791421204973?hl=en-GB",
+                    "rating": 3,
+                    "review_text": "Stopped by here for a quick lunch. The beef tartar was delicious, the fish was also good so was the sauce that came with it. I opted for the cookie dessert which turned out to be good too. I recommend you add the strawberry sauce to it. If you want some Swedish dishes when in central Stockholm worth stopping by here, I found the food good but not kind blowing...service also depended on which waiter you were dealing with hence my rating.",
+                    "published_at": "5 months ago",
+                    "published_at_date": "2025-05-21T18:39:32",
+                    "response_from_owner_text": "Thank you for your feedback! We're glad you enjoyed the beef tartar and dessert. We appreciate your comments on the service and will work on making it more consistent. Hope to welcome you back soon!",
+                    "response_from_owner_ago": "5 months ago",
+                    "response_from_owner_date": "2025-05-26T07:04:58",
+                    "total_number_of_reviews_by_reviewer": 333,
+                    "total_number_of_photos_by_reviewer": 791,
+                    "is_local_guide": true,
+                    "review_translated_text": null,
+                    "response_from_owner_translated_text": null,
+                    "experience_details": [
+                        {
+                            "name": "Food",
+                            "value": 4
+                        },
+                        {
+                            "name": "Service",
+                            "value": 2
+                        },
+                        {
+                            "name": "Atmosphere",
+                            "value": 3
+                        }
+                    ],
+                    "review_photos": [
+                        {
+                            "id": "CIHM0ogKEOvWjpPz9s7NMQ",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38tS1XpIlnQ1OpgNHtJRFQeSUw4ra82QLGdEYIShp8KjL4a0KUOTAtggwa8Z7f-ZZOjYNJSQEovwyKETr_spiPFxpvVPoayLDpDp6ZJIk59dyOFEk2fMrDdhCZD4LsSQLMc-rysG=s1024",
+                            "caption": null,
+                            "width": 1868,
+                            "height": 4000
+                        },
+                        {
+                            "id": "CIHM0ogKENrq_pXQhs-zWg",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38vsHdR7UipF2CcAchQWw6MAW2KcfnzMsURzp0Li099-ZhyIRrRLIFYOdd5VeoHVJ0lY7kZ9vtQE4QQ2P1YgBCl_E0V7Q6LCu6VBc4Q_jSmkY4f-E62qn_Db_nrn3pKDfCMqeIzS=s1024",
+                            "caption": null,
+                            "width": 1868,
+                            "height": 4000
+                        },
+                        {
+                            "id": "CIHM0ogKEIvVwIj49LK9Lw",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38sSD-fG_FcbznM-UOhsoJDc6LfgJ80CRvrBd_LBr-KcQAila1r-17-iCCfFQVEtIycMfhXM261J9kHZJhHKCAOq08NUnFq9IZUjVYPxhlgGSbW0982Ldq2M9C7h_AIc1VzJJlfZ=s1024",
+                            "caption": null,
+                            "width": 1868,
+                            "height": 4000
+                        },
+                        {
+                            "id": "CIHM0ogKEMrKz667mPmRqQE",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38tCLyp4IHnahKTAwlM0Ev-DjBfUXSrSkD86xL1mfNJoVsM8WS42F3ySDsD8gmLIWp0_7EEScIkNirLKwjLk-Dfwos8hDMzxpy3fHq4HpvPWpUJot2c9MOTn9gT20gh7eiy4wcPqvQ=s1024",
+                            "caption": null,
+                            "width": 1868,
+                            "height": 4000
+                        },
+                        {
+                            "id": "CIHM0ogKEOPV-NjZlbf7-AE",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38uOYneikwr0yXAjRovfIYVAUa7dfOUe_aMPK1FedfCeAQofWpL2-xgnRoXpPBry4-79HdvJZZRxXZZw4LaOLUbC3_uBHY4ET-ySqK-Djnn3l2-ukEPgYRiy5eQBY-irOf0saojj1A=s1024",
+                            "caption": null,
+                            "width": 1868,
+                            "height": 4000
+                        }
+                    ]
+                },
+                {
+                    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2paWmJGOW5ZbEZoZGs4eldHZHJVVmw2Tm04NE9IYxAB",
+                    "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2paWmJGOW5ZbEZoZGs4eldHZHJVVmw2Tm04NE9IYxAB!2m1!1s0x0:0xf7d2f95f116eaf2f!3m1!1s2@1:CAIQACodChtycF9oOjZZbF9nYlFhdk8zWGdrUVl6Nm84OHc%7C0cdYrft11BM%7C?hl=en-GB",
+                    "name": "stavros kissonergis",
+                    "reviewer_id": "105788131036112837959",
+                    "reviewer_profile": "https://www.google.com/maps/contrib/105788131036112837959?hl=en-GB",
+                    "rating": 5,
+                    "review_text": "Riche is the go-to place in Stockholm for great food and drinks.\nI suggest sitting at the bar or at a table nearby to really enjoy the unique combination of good food, great drinks, and an amazing atmosphere. The service was excellent, and the food was outstanding.\n\nDefinitely recommend for a night out with friends.",
+                    "published_at": "2 months ago",
+                    "published_at_date": "2025-08-20T21:28:11",
+                    "response_from_owner_text": "Thank you so much for your nice review Stavros! We're so glad to hear that you enjoyed our food, service and atmosphere. We look forward to welcome you back!",
+                    "response_from_owner_ago": "2 months ago",
+                    "response_from_owner_date": "2025-08-21T07:39:35",
+                    "total_number_of_reviews_by_reviewer": 23,
+                    "total_number_of_photos_by_reviewer": 49,
+                    "is_local_guide": true,
+                    "review_translated_text": null,
+                    "response_from_owner_translated_text": null,
+                    "experience_details": [
+                        {
+                            "name": "Meal type",
+                            "value": "Dinner"
+                        },
+                        {
+                            "name": "Price per person",
+                            "value": "kr 1,000+"
+                        },
+                        {
+                            "name": "Food",
+                            "value": 5
+                        },
+                        {
+                            "name": "Service",
+                            "value": 4
+                        },
+                        {
+                            "name": "Atmosphere",
+                            "value": 5
+                        },
+                        {
+                            "name": "Noise level",
+                            "value": "Loud, but you can still talk"
+                        },
+                        {
+                            "name": "Group size",
+                            "value": "2 people"
+                        }
+                    ],
+                    "review_photos": [
+                        {
+                            "id": "CIABIhD2qCBs7R0hyS1wcHZ_Ojf3",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38tWWSwv0lB1KFe6ry6FoDq8wucLNLvfwq8q-TGKYHulupjNGoOHavuVMtVAT8S10GmQT_T_5N6vJ5I6duKSmz-fZR0T6pAuHOq7-423LBrZJU-Uql1w-ek9JM2Hd9JsjcInEUI-_kRCh7wJ=s1024",
+                            "caption": null,
+                            "width": 4284,
+                            "height": 5712
+                        },
+                        {
+                            "id": "CIABIhC7YqNVyX3tHepGAm0wOlFm",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38v9TFaRxMyykyPK-yKuaqTiI1M7OYrfXmO2H9iUDjtEDCHqraP2ZpPPKVjp8YwSuR-O9dlsQojIhveJje0stQb6YZqS2bIU_17ih_NWpjD0gsKEKc2e6F7dnYpfhHXSRHrB-3pSoYFR57bq=s1024",
+                            "caption": null,
+                            "width": 4284,
+                            "height": 5712
+                        }
+                    ]
+                },
+                {
+                    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21KSWRGSnZkWEZ2ZDJOS2FFeDZXVU5DUlRsSloxRRAB",
+                    "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21KSWRGSnZkWEZ2ZDJOS2FFeDZXVU5DUlRsSloxRRAB!2m1!1s0x0:0xf7d2f95f116eaf2f!3m1!1s2@1:CAIQACodChtycF9oOmJIdFJvdXFvd2NKaEx6WUNCRTlJZ1E%7C0ce-uqFgOhI%7C?hl=en-GB",
+                    "name": "SJ Hosin",
+                    "reviewer_id": "106742420528692871501",
+                    "reviewer_profile": "https://www.google.com/maps/contrib/106742420528692871501?hl=en-GB",
+                    "rating": 5,
+                    "review_text": "The vacuum cleaner was delicious (dammsugure). The service was great and everyone was friendly and kind. They also had live music which was nice as well.",
+                    "published_at": "2 months ago",
+                    "published_at_date": "2025-08-22T06:31:18",
+                    "response_from_owner_text": "Thank you for sharing! We are so glad that you liked our food, service and the live music. Welcome back!",
+                    "response_from_owner_ago": "2 months ago",
+                    "response_from_owner_date": "2025-08-22T07:37:05",
+                    "total_number_of_reviews_by_reviewer": 71,
+                    "total_number_of_photos_by_reviewer": 196,
+                    "is_local_guide": true,
+                    "review_translated_text": null,
+                    "response_from_owner_translated_text": null,
+                    "experience_details": [
+                        {
+                            "name": "Meal type",
+                            "value": "Dinner"
+                        },
+                        {
+                            "name": "Food",
+                            "value": 5
+                        },
+                        {
+                            "name": "Service",
+                            "value": 5
+                        },
+                        {
+                            "name": "Atmosphere",
+                            "value": 5
+                        },
+                        {
+                            "name": "Reservation",
+                            "value": "Varies by time/day"
+                        },
+                        {
+                            "name": "Seating type",
+                            "value": "Indoor dining area, Bar area"
+                        }
+                    ],
+                    "review_photos": [
+                        {
+                            "id": "CIABIhDQiaIsBr6qDQz0lBcuMLE6",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38vYh3Q-WlwmSc_ctpDh3G8CiY_3MxfBx2CqDELqhlmUp76ofcpJEiLcbH2gWh3MuftdKeT3IG_M5BkCI-oCMLv58BfVV0_t9_6LnjqN6CCNiRUk-TNKp7FrbWCFdsHimFqJrl_voOym1ypu=s1024",
+                            "caption": null,
+                            "width": 3000,
+                            "height": 4000
+                        },
+                        {
+                            "id": "CIABIhAWL82_3iuv3XdNp9Av2rxK",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38vV0CbOJvJ9TqEgUDbqzbnRcZ0_qtFPNDoERsL-fZSBxM3mUnse8wAgd7oNy4ddML0QfzioJo68uGo5LlyW-trucIe5ykSwC5AzTKXNrSywkf4z2MH2DfrwKwPf2gDG7FW1hfB7YIwFIxY=s1024",
+                            "caption": null,
+                            "width": 3000,
+                            "height": 4000
+                        },
+                        {
+                            "id": "CIABIhASLyepSRaAT_Cq4TLas53m",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38vsTDJo4rvMV38_R5HyysPqhriXCn8wjEz6aZ0FprWnApO2cB-FvUeHVKlCYeM8lifEUDYRbOOr33-SM5w2c05bimryDpcXI57e2p8eoJD2QuQbGLIqpxEiA3-rYyOC7NJdCXzoNSp14KpV=s1024",
+                            "caption": null,
+                            "width": 3000,
+                            "height": 4000
+                        },
+                        {
+                            "id": "CIABIhBPc7qgrrzalQGa_L0O41n_",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38tn5_U_xy9tBPBtulQfH6Yb7cPWTmfNZmVwzA2D64Vxn56kEj_mYdNmZmee2qPnBI4VPA_2E-mqBOfOTYgYFF1pZrJ-m6SseqJ_Y2TbiDz7D502V5boL7BtPmLE9xst0TlRFIpF1eY7Ejw9=s1024",
+                            "caption": null,
+                            "width": 3000,
+                            "height": 4000
+                        }
+                    ]
+                }
+            ],
+            "detailed_reviews": [
+                {
+                    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tNM05VdHhNazVXZGxvMVpEWktTVXRtTFdOMVRIYxAB",
+                    "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tNM05VdHhNazVXZGxvMVpEWktTVXRtTFdOMVRIYxAB!2m1!1s0x0:0xf7d2f95f116eaf2f!3m1!1s2@1:CAIQACodChtycF9oOkM3NUtxMk5Wdlo1ZDZKSUtmLWN1THc%7C0czBoRZL9wf%7C?hl=en",
+                    "name": "Elisabeth",
+                    "reviewer_id": "100369681361783633503",
+                    "reviewer_profile": "https://www.google.com/maps/contrib/100369681361783633503?hl=en",
+                    "rating": 3,
+                    "review_text": null,
+                    "published_at": "a day ago",
+                    "published_at_date": "2025-10-25T13:14:04",
+                    "response_from_owner_text": null,
+                    "response_from_owner_ago": null,
+                    "response_from_owner_date": null,
+                    "total_number_of_reviews_by_reviewer": 12,
+                    "total_number_of_photos_by_reviewer": 2,
+                    "is_local_guide": true,
+                    "review_translated_text": null,
+                    "response_from_owner_translated_text": null,
+                    "experience_details": [],
+                    "review_photos": []
+                },
+                {
+                    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xobmNrMXphMHgxWDB4M09UWjBSMFZxVWpOdVFYYxAB",
+                    "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xobmNrMXphMHgxWDB4M09UWjBSMFZxVWpOdVFYYxAB!2m1!1s0x0:0xf7d2f95f116eaf2f!3m1!1s2@1:CAIQACodChtycF9oOlhnck1za0x1X0x3OTZ0R0VqUjNuQXc%7C0cyXG4gAP2E%7C?hl=en",
+                    "name": "Erik Forsell",
+                    "reviewer_id": "100207727854282338800",
+                    "reviewer_profile": "https://www.google.com/maps/contrib/100207727854282338800?hl=en",
+                    "rating": 5,
+                    "review_text": null,
+                    "published_at": "3 days ago",
+                    "published_at_date": "2025-10-23T12:49:09",
+                    "response_from_owner_text": null,
+                    "response_from_owner_ago": null,
+                    "response_from_owner_date": null,
+                    "total_number_of_reviews_by_reviewer": 115,
+                    "total_number_of_photos_by_reviewer": 1993,
+                    "is_local_guide": true,
+                    "review_translated_text": null,
+                    "response_from_owner_translated_text": null,
+                    "experience_details": [
+                        {
+                            "name": "Food",
+                            "value": 5
+                        },
+                        {
+                            "name": "Service",
+                            "value": 5
+                        },
+                        {
+                            "name": "Atmosphere",
+                            "value": 5
+                        }
+                    ],
+                    "review_photos": []
+                },
+                {
+                    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2kwNGMxcG9OVXQ2WWtkcE5XbDBVMHA1UW1wUmJXYxAB",
+                    "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2kwNGMxcG9OVXQ2WWtkcE5XbDBVMHA1UW1wUmJXYxAB!2m1!1s0x0:0xf7d2f95f116eaf2f!3m1!1s2@1:CAIQACodChtycF9oOi04c1poNUt6YkdpNWl0U0p5QmpRbWc%7C0cyL15RZB4w%7C?hl=en",
+                    "name": "Therese Nilsson",
+                    "reviewer_id": "112203723869638879224",
+                    "reviewer_profile": "https://www.google.com/maps/contrib/112203723869638879224?hl=en",
+                    "rating": 1,
+                    "review_text": "Riktigt dåliga drinkar och otrevlig personal",
+                    "published_at": "3 days ago",
+                    "published_at_date": "2025-10-22T22:53:58",
+                    "response_from_owner_text": "Hej Therese, tack för din feedback. Vi är ledsna att höra att drinkarna inte föll dig i smaken och att du upplevde att du inte fick bra service i baren. För att kunna följa upp detta ordentligt får du gärna mejla oss mer information på info@riche.se.",
+                    "response_from_owner_ago": "3 days ago",
+                    "response_from_owner_date": "2025-10-23T07:13:18",
+                    "total_number_of_reviews_by_reviewer": 19,
+                    "total_number_of_photos_by_reviewer": 28,
+                    "is_local_guide": true,
+                    "review_translated_text": "Really bad drinks and rude staff",
+                    "response_from_owner_translated_text": "Hi Therese, thank you for your feedback. We are sorry to hear that you did not like the drinks and that you felt that you did not receive good service at the bar. In order to follow up on this properly, please email us more information at info@riche.se.",
+                    "experience_details": [
+                        {
+                            "name": "Food",
+                            "value": 1
+                        },
+                        {
+                            "name": "Service",
+                            "value": 1
+                        },
+                        {
+                            "name": "Atmosphere",
+                            "value": 1
+                        }
+                    ],
+                    "review_photos": []
+                },
+                {
+                    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25Cb2FsRkxaMFEwV25WMVFrRkxXVUpvV1Y5cFlXYxAB",
+                    "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25Cb2FsRkxaMFEwV25WMVFrRkxXVUpvV1Y5cFlXYxAB!2m1!1s0x0:0xf7d2f95f116eaf2f!3m1!1s2@1:CAIQACodChtycF9oOnBoalFLZ0Q0WnV1QkFLWUJoWV9pYWc%7C0cxrDeqT3CT%7C?hl=en",
+                    "name": "Christian Andersson",
+                    "reviewer_id": "104334432459659818962",
+                    "reviewer_profile": "https://www.google.com/maps/contrib/104334432459659818962?hl=en",
+                    "rating": 3,
+                    "review_text": "Skakig upplevelse",
+                    "published_at": "5 days ago",
+                    "published_at_date": "2025-10-21T11:51:06",
+                    "response_from_owner_text": "Tack Christian!",
+                    "response_from_owner_ago": "4 days ago",
+                    "response_from_owner_date": "2025-10-22T09:26:22",
+                    "total_number_of_reviews_by_reviewer": 42,
+                    "total_number_of_photos_by_reviewer": 9,
+                    "is_local_guide": true,
+                    "review_translated_text": "Shaky experience",
+                    "response_from_owner_translated_text": "Thank you Christian!",
+                    "experience_details": [
+                        {
+                            "name": "Meal type",
+                            "value": "Dinner"
+                        },
+                        {
+                            "name": "Price per person",
+                            "value": "kr 1,000+"
+                        },
+                        {
+                            "name": "Food",
+                            "value": 3
+                        },
+                        {
+                            "name": "Service",
+                            "value": 2
+                        },
+                        {
+                            "name": "Atmosphere",
+                            "value": 4
+                        },
+                        {
+                            "name": "Reservation",
+                            "value": "Reservation required"
+                        },
+                        {
+                            "name": "Group size",
+                            "value": "2 people, Not sure"
+                        }
+                    ],
+                    "review_photos": []
+                },
+                {
+                    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25ZeVNqa3dZM2h2YTFoaVJucHlWSFJZTW5WVE0yYxAB",
+                    "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25ZeVNqa3dZM2h2YTFoaVJucHlWSFJZTW5WVE0yYxAB!2m1!1s0x0:0xf7d2f95f116eaf2f!3m1!1s2@1:CAIQACodChtycF9oOnYySjkwY3hva1hiRnpyVHRYMnVTM2c%7C0cvYUgmlnuB%7C?hl=en",
+                    "name": "Jon Sparkman",
+                    "reviewer_id": "117659937797868582648",
+                    "reviewer_profile": "https://www.google.com/maps/contrib/117659937797868582648?hl=en",
+                    "rating": 5,
+                    "review_text": "Great bar located close to the retail shops and good selection of beer. This is for the bar portion on the right side",
+                    "published_at": "a week ago",
+                    "published_at_date": "2025-10-14T11:45:48",
+                    "response_from_owner_text": "Thank you for the review Jon!",
+                    "response_from_owner_ago": "a week ago",
+                    "response_from_owner_date": "2025-10-15T07:26:20",
+                    "total_number_of_reviews_by_reviewer": 225,
+                    "total_number_of_photos_by_reviewer": 113,
+                    "is_local_guide": true,
+                    "review_translated_text": null,
+                    "response_from_owner_translated_text": null,
+                    "experience_details": [
+                        {
+                            "name": "Price per person",
+                            "value": "kr 200–300"
+                        },
+                        {
+                            "name": "Service",
+                            "value": 5
+                        },
+                        {
+                            "name": "Atmosphere",
+                            "value": 5
+                        },
+                        {
+                            "name": "Seating type",
+                            "value": "Bar area, Booth seating"
+                        }
+                    ],
+                    "review_photos": []
+                },
+                {
+                    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xCclNHOVJjM0ZGTkRWdk5WSXdlRTB4VFVSR1NuYxAB",
+                    "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xCclNHOVJjM0ZGTkRWdk5WSXdlRTB4VFVSR1NuYxAB!2m1!1s0x0:0xf7d2f95f116eaf2f!3m1!1s2@1:CAIQACodChtycF9oOlBrSG9Rc3FFNDVvNVIweE0xTURGSnc%7C0cvXzOmU_Tp%7C?hl=en",
+                    "name": "yves trepp",
+                    "reviewer_id": "100154410410525412339",
+                    "reviewer_profile": "https://www.google.com/maps/contrib/100154410410525412339?hl=en",
+                    "rating": 5,
+                    "review_text": "Très bon restaurant au centre ville , très bonnes boulettes et service impeccable bravo",
+                    "published_at": "a week ago",
+                    "published_at_date": "2025-10-14T11:11:21",
+                    "response_from_owner_text": "Thank you Yves! We look froward to welcome you again.",
+                    "response_from_owner_ago": "a week ago",
+                    "response_from_owner_date": "2025-10-15T07:27:00",
+                    "total_number_of_reviews_by_reviewer": 279,
+                    "total_number_of_photos_by_reviewer": 1228,
+                    "is_local_guide": true,
+                    "review_translated_text": "Very good restaurant in the city center, very good meatballs and impeccable service, well done",
+                    "response_from_owner_translated_text": null,
+                    "experience_details": [
+                        {
+                            "name": "Food",
+                            "value": 5
+                        },
+                        {
+                            "name": "Service",
+                            "value": 5
+                        },
+                        {
+                            "name": "Atmosphere",
+                            "value": 5
+                        }
+                    ],
+                    "review_photos": [
+                        {
+                            "id": "CIABIhBUwDrPOydeUcKl-jeljJHq",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38swnC_gXzuJJMw2b6N132u8_6q9Jtt4zjRA7C-ps0qe1i2ub4xsklzmhwgCZVIGv3D0C8PItDUB_ZmVFcg_0isjyGyEgXgr1Hv7t6As822TH7jlSx4kDTqb8QtKWLC9RaKztWKn_X8ejDvq=s1024",
+                            "caption": null,
+                            "width": 3024,
+                            "height": 4032
+                        },
+                        {
+                            "id": "CIABIhDoCtQqgre0sfxoUFpesgfv",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38uTzPW39UvksJYSArV6wt1nMaeHdUpMuxOF2V3C7Tc3jhVd1_Jk743K3aByZEyuMz6GzocKqm_gIDynCgW-JnLu8utzFQ6yJt6dLz4FX6eGGVa1zp6WTDGNvA3aQ3wAA414t3LnISnKfao8=s1024",
+                            "caption": null,
+                            "width": 3024,
+                            "height": 4032
+                        },
+                        {
+                            "id": "CIABIhB6BAkYAbg2kIf3XYuG3uSr",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38tjfkssijFljCTZZ7Phg2r9CjksVWFGx0s51-aKylNI6HTuH-1uDTBpCrkFEX9-LaCUZV4Y_GYcxcp6VDNOR9m1ZVC01A99gdKMJEXkRm1mWPDCP2Pk2fKgpk9ckywat2LTPkjJt_SsftSs=s1024",
+                            "caption": null,
+                            "width": 3024,
+                            "height": 4032
+                        },
+                        {
+                            "id": "CIABIhDdtY6uHoeB-aumsFrpqukQ",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38vsI4ssPfvqZNHT6nTIlXk_dxqicF6UJlNEcgcHs1mIbSVyvPZ7ePqluZaKWkem7cQqsATmvDzcqAdhj4aODmNZNZNi5kbi9-KqSulMY_XwJ0cakRwh8xMy-Rt5ovsVFhVBIBdKI3zIjdM=s1024",
+                            "caption": null,
+                            "width": 4284,
+                            "height": 5712
+                        },
+                        {
+                            "id": "CIABIhBS2eIwm2k-YKnD4nOrg-6O",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38s8ZeN5s8BwUISrJbYImxmtaJ190-WQKkR28os2aEQOhtJvUswu3Ltwgz0-_bmKquvUaggyROejIR68Qq38KX-hyZ1CsGQxGlKiMIzgv-kPivlb70_ChzF-ecdegXFNuZTnTR3DYv1-KS0=s1024",
+                            "caption": null,
+                            "width": 4284,
+                            "height": 5712
+                        }
+                    ]
+                },
+                {
+                    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2poalVEQkdlWFpFVjBoVVgwMVFRVTUxVFdGYU9WRRAB",
+                    "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2poalVEQkdlWFpFVjBoVVgwMVFRVTUxVFdGYU9WRRAB!2m1!1s0x0:0xf7d2f95f116eaf2f!3m1!1s2@1:CAIQACodChtycF9oOjhjUDBGeXZEV0hUX01QQU51TWFaOVE%7C0ctL0WL_gul%7C?hl=en",
+                    "name": "paul pap",
+                    "reviewer_id": "114143623332082855871",
+                    "reviewer_profile": "https://www.google.com/maps/contrib/114143623332082855871?hl=en",
+                    "rating": 4,
+                    "review_text": null,
+                    "published_at": "2 weeks ago",
+                    "published_at_date": "2025-10-07T18:48:01",
+                    "response_from_owner_text": null,
+                    "response_from_owner_ago": null,
+                    "response_from_owner_date": null,
+                    "total_number_of_reviews_by_reviewer": 2,
+                    "total_number_of_photos_by_reviewer": 0,
+                    "is_local_guide": true,
+                    "review_translated_text": null,
+                    "response_from_owner_translated_text": null,
+                    "experience_details": [
+                        {
+                            "name": "Meal type",
+                            "value": "Dinner"
+                        },
+                        {
+                            "name": "Food",
+                            "value": 2
+                        },
+                        {
+                            "name": "Service",
+                            "value": 4
+                        },
+                        {
+                            "name": "Atmosphere",
+                            "value": 5
+                        }
+                    ],
+                    "review_photos": []
+                },
+                {
+                    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s0dFJuVXpjSFZNV1Y5MWMzZGFlazFqY1ZGak0wRRAB",
+                    "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2s0dFJuVXpjSFZNV1Y5MWMzZGFlazFqY1ZGak0wRRAB!2m1!1s0x0:0xf7d2f95f116eaf2f!3m1!1s2@1:CAIQACodChtycF9oOk4tRnUzcHVMWV91c3daek1jcVFjM0E%7C0ct1TmRx8mK%7C?hl=en",
+                    "name": "Bram Janssens",
+                    "reviewer_id": "117905601330071226710",
+                    "reviewer_profile": "https://www.google.com/maps/contrib/117905601330071226710?hl=en",
+                    "rating": 5,
+                    "review_text": null,
+                    "published_at": "2 weeks ago",
+                    "published_at_date": "2025-10-06T20:33:54",
+                    "response_from_owner_text": null,
+                    "response_from_owner_ago": null,
+                    "response_from_owner_date": null,
+                    "total_number_of_reviews_by_reviewer": 1,
+                    "total_number_of_photos_by_reviewer": 1,
+                    "is_local_guide": false,
+                    "review_translated_text": null,
+                    "response_from_owner_translated_text": null,
+                    "experience_details": [],
+                    "review_photos": []
+                },
+                {
+                    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tOTFRuUTVNWGt3VlZoWFdVZFBjRUZLZVhKTGRtYxAB",
+                    "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tOTFRuUTVNWGt3VlZoWFdVZFBjRUZLZVhKTGRtYxAB!2m1!1s0x0:0xf7d2f95f116eaf2f!3m1!1s2@1:CAIQACodChtycF9oOkNLTnQ5MXkwVVhXWUdPcEFKeXJLdmc%7C0csfVmHOfU8%7C?hl=en",
+                    "name": "martijn goossens",
+                    "reviewer_id": "114051272398708500754",
+                    "reviewer_profile": "https://www.google.com/maps/contrib/114051272398708500754?hl=en",
+                    "rating": 5,
+                    "review_text": "Lovely ambiance and great food. I came for the lobster but was advised to try the char and it did not disappoint. A lovely wine that was suggested too paired very well with the fish and fennel. I couldn't leave without a dessert and coffee and had such a great time. Highly recommend.",
+                    "published_at": "3 weeks ago",
+                    "published_at_date": "2025-10-05T18:25:54",
+                    "response_from_owner_text": "Thank you so much for your kind words Martijn! We're thrilled you enjoyed the ambiance, the char, and the wine pairing. Hope to welcome you back soon!",
+                    "response_from_owner_ago": "2 weeks ago",
+                    "response_from_owner_date": "2025-10-06T06:20:35",
+                    "total_number_of_reviews_by_reviewer": 2,
+                    "total_number_of_photos_by_reviewer": 3,
+                    "is_local_guide": true,
+                    "review_translated_text": null,
+                    "response_from_owner_translated_text": null,
+                    "experience_details": [
+                        {
+                            "name": "Meal type",
+                            "value": "Dinner"
+                        },
+                        {
+                            "name": "Price per person",
+                            "value": "kr 1,000+"
+                        },
+                        {
+                            "name": "Food",
+                            "value": 5
+                        },
+                        {
+                            "name": "Service",
+                            "value": 5
+                        },
+                        {
+                            "name": "Atmosphere",
+                            "value": 5
+                        },
+                        {
+                            "name": "Reservation",
+                            "value": "Reservations recommended"
+                        },
+                        {
+                            "name": "Group size",
+                            "value": "1 person, 2 people, 3-4 people, 5-8 people"
+                        }
+                    ],
+                    "review_photos": [
+                        {
+                            "id": "CIABIhAo3Jp8sXRuSd5IrEN7LBOx",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38swqtweu6KLbSC4uujUQEhJjYGZGtZUU7DAOwioXNaUQj0f2sYSguXeTOuywZ0UpOjRlejAnXjN-2i-pAHCld-ui2sbMQn4dl1SYUE5wTxyeDQL5ud8M9Aa2u2Ixb1IJ8WXsy6rGkeQBM_y=s1024",
+                            "caption": null,
+                            "width": 4000,
+                            "height": 2252
+                        },
+                        {
+                            "id": "CIABIhBBmNopTfiQiy_T6NREL4E9",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38u_n2iKGUtPQjuILYVm4t4kX3o7dPYRfrabqcnw34dwHGjZ8pnpiZs4poTULIDqCM4mUUFiLiVlWtIDY1JO6ZCHTohhkI7yaRUAEonz9ptsTvPmLqT4w-iJN7wHhU08_Mex5n7c50x29SWd=s1024",
+                            "caption": null,
+                            "width": 2252,
+                            "height": 4000
+                        }
+                    ]
+                },
+                {
+                    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT214aFVURkxTRzFYT0hnd05WTm1aMk5GTlZsMk4zYxAB",
+                    "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT214aFVURkxTRzFYT0hnd05WTm1aMk5GTlZsMk4zYxAB!2m1!1s0x0:0xf7d2f95f116eaf2f!3m1!1s2@1:CAIQACodChtycF9oOmxhUTFLSG1XOHgwNVNmZ2NFNVl2N3c%7C0csAsznO6Bo%7C?hl=en",
+                    "name": "kaj henriksson",
+                    "reviewer_id": "118150038853821808758",
+                    "reviewer_profile": "https://www.google.com/maps/contrib/118150038853821808758?hl=en",
+                    "rating": 5,
+                    "review_text": null,
+                    "published_at": "3 weeks ago",
+                    "published_at_date": "2025-10-04T06:27:11",
+                    "response_from_owner_text": null,
+                    "response_from_owner_ago": null,
+                    "response_from_owner_date": null,
+                    "total_number_of_reviews_by_reviewer": 57,
+                    "total_number_of_photos_by_reviewer": 1,
+                    "is_local_guide": true,
+                    "review_translated_text": null,
+                    "response_from_owner_translated_text": null,
+                    "experience_details": [
+                        {
+                            "name": "Service",
+                            "value": 5
+                        },
+                        {
+                            "name": "Atmosphere",
+                            "value": 5
+                        }
+                    ],
+                    "review_photos": []
+                },
+                {
+                    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21oZlVqVjVPRTl4V0RSbVZsTTBjVmwxUVcxMmRuYxAB",
+                    "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21oZlVqVjVPRTl4V0RSbVZsTTBjVmwxUVcxMmRuYxAB!2m1!1s0x0:0xf7d2f95f116eaf2f!3m1!1s2@1:CAIQACodChtycF9oOmhfUjV5OE9xWDRmVlM0cVl1QW12dnc%7C0cs-W_PlqQv%7C?hl=en",
+                    "name": "Eric Zheng",
+                    "reviewer_id": "104320392768285796373",
+                    "reviewer_profile": "https://www.google.com/maps/contrib/104320392768285796373?hl=en",
+                    "rating": 5,
+                    "review_text": "Just went in for beers, great hangout location after a long shop.",
+                    "published_at": "3 weeks ago",
+                    "published_at_date": "2025-10-03T17:31:17",
+                    "response_from_owner_text": null,
+                    "response_from_owner_ago": null,
+                    "response_from_owner_date": null,
+                    "total_number_of_reviews_by_reviewer": 49,
+                    "total_number_of_photos_by_reviewer": 17,
+                    "is_local_guide": true,
+                    "review_translated_text": null,
+                    "response_from_owner_translated_text": null,
+                    "experience_details": [
+                        {
+                            "name": "Meal type",
+                            "value": "Other"
+                        },
+                        {
+                            "name": "Price per person",
+                            "value": "kr 1–100"
+                        },
+                        {
+                            "name": "Service",
+                            "value": 5
+                        },
+                        {
+                            "name": "Atmosphere",
+                            "value": 5
+                        },
+                        {
+                            "name": "Reservation",
+                            "value": "Reservations not required"
+                        },
+                        {
+                            "name": "Seating type",
+                            "value": "Bar area"
+                        }
+                    ],
+                    "review_photos": []
+                },
+                {
+                    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25nMFlqVjJkbnBmTTIxSU4zaDVZV3RGV0hNNVRuYxAB",
+                    "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25nMFlqVjJkbnBmTTIxSU4zaDVZV3RGV0hNNVRuYxAB!2m1!1s0x0:0xf7d2f95f116eaf2f!3m1!1s2@1:CAIQACodChtycF9oOng0YjV2dnpfM21IN3h5YWtFWHM5Tnc%7C0crLGKbuXFM%7C?hl=en",
+                    "name": "Ana Dalbone",
+                    "reviewer_id": "104669155546176620312",
+                    "reviewer_profile": "https://www.google.com/maps/contrib/104669155546176620312?hl=en",
+                    "rating": 5,
+                    "review_text": null,
+                    "published_at": "3 weeks ago",
+                    "published_at_date": "2025-10-01T17:26:45",
+                    "response_from_owner_text": null,
+                    "response_from_owner_ago": null,
+                    "response_from_owner_date": null,
+                    "total_number_of_reviews_by_reviewer": 12,
+                    "total_number_of_photos_by_reviewer": 7,
+                    "is_local_guide": true,
+                    "review_translated_text": null,
+                    "response_from_owner_translated_text": null,
+                    "experience_details": [
+                        {
+                            "name": "Meal type",
+                            "value": "Dinner"
+                        },
+                        {
+                            "name": "Food",
+                            "value": 5
+                        },
+                        {
+                            "name": "Service",
+                            "value": 5
+                        },
+                        {
+                            "name": "Atmosphere",
+                            "value": 5
+                        }
+                    ],
+                    "review_photos": []
+                },
+                {
+                    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2twME0yd3diekUwU2paek5tNU9WVEU1VkdNelRYYxAB",
+                    "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2twME0yd3diekUwU2paek5tNU9WVEU1VkdNelRYYxAB!2m1!1s0x0:0xf7d2f95f116eaf2f!3m1!1s2@1:CAIQACodChtycF9oOkp0M2wwbzE0SjZzNm5OVTE5VGMzTXc%7C0cqydPV1Hqu%7C?hl=en",
+                    "name": "Lucy trigg",
+                    "reviewer_id": "117210679653954710515",
+                    "reviewer_profile": "https://www.google.com/maps/contrib/117210679653954710515?hl=en",
+                    "rating": 5,
+                    "review_text": "Great food and wine. Super lovely and fast service. Very fun and comfortable dining area. Had an amazing evening. Thank you all!!",
+                    "published_at": "3 weeks ago",
+                    "published_at_date": "2025-09-30T14:34:02",
+                    "response_from_owner_text": "Thank you for your wonderful review Lucy! We're so happy to hear that you had a nice dining experience with us. We look forward to welcome you again in the future!",
+                    "response_from_owner_ago": "3 weeks ago",
+                    "response_from_owner_date": "2025-10-01T07:17:22",
+                    "total_number_of_reviews_by_reviewer": 9,
+                    "total_number_of_photos_by_reviewer": 2,
+                    "is_local_guide": false,
+                    "review_translated_text": null,
+                    "response_from_owner_translated_text": null,
+                    "experience_details": [
+                        {
+                            "name": "Meal type",
+                            "value": "Dinner"
+                        },
+                        {
+                            "name": "Price per person",
+                            "value": "kr 1,000+"
+                        },
+                        {
+                            "name": "Food",
+                            "value": 5
+                        },
+                        {
+                            "name": "Service",
+                            "value": 5
+                        },
+                        {
+                            "name": "Atmosphere",
+                            "value": 5
+                        },
+                        {
+                            "name": "Reservation",
+                            "value": "Reservations recommended"
+                        },
+                        {
+                            "name": "Special events",
+                            "value": "No special event"
+                        }
+                    ],
+                    "review_photos": [
+                        {
+                            "id": "CIABIhB3zkaL4eTtgelwDSDIETl6",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38uljbDffz0J8OVjfNWRuwmK1r-r_KdYvj7FynD_1aANb5Is0lL4PwNndZrtMdv0Nup1bBpgVHTepHGQF1_PMCvN3tr__3l6EZi5Q0bIMmS2tSw9OZP_UDUwoI-HXNftxUtTab5WMVEyQTs=s1024",
+                            "caption": null,
+                            "width": 4284,
+                            "height": 5712
+                        },
+                        {
+                            "id": "CIABIhAWUByg_jzDWaVIwU6PgmhT",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38uDp2BQo0GCKoaydNM1n0iH-zIhpJG2_ZskNAgxa_zWuzPK8LIuFGZUD7pg5Ib-mwns_p37iWblTgNCbj63Ou1cgSehjkIIlhdA-g42VuysUV2eIW6lrmKCSBRH1xC5l35piruQPSP5J5N7=s1024",
+                            "caption": null,
+                            "width": 627,
+                            "height": 836
+                        }
+                    ]
+                },
+                {
+                    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xZNVNpMVNXVkJRTVU1cWRuZG9TM0EyV0VGVmFsRRAB",
+                    "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xZNVNpMVNXVkJRTVU1cWRuZG9TM0EyV0VGVmFsRRAB!2m1!1s0x0:0xf7d2f95f116eaf2f!3m1!1s2@1:CAIQACodChtycF9oOlY5Si1SWVBQMU5qdndoS3A2WEFValE%7C0cqteqa-OkP%7C?hl=en",
+                    "name": "vafa kakili",
+                    "reviewer_id": "115408514773531657610",
+                    "reviewer_profile": "https://www.google.com/maps/contrib/115408514773531657610?hl=en",
+                    "rating": 4,
+                    "review_text": null,
+                    "published_at": "3 weeks ago",
+                    "published_at_date": "2025-09-30T08:54:14",
+                    "response_from_owner_text": null,
+                    "response_from_owner_ago": null,
+                    "response_from_owner_date": null,
+                    "total_number_of_reviews_by_reviewer": 8,
+                    "total_number_of_photos_by_reviewer": 9,
+                    "is_local_guide": true,
+                    "review_translated_text": null,
+                    "response_from_owner_translated_text": null,
+                    "experience_details": [
+                        {
+                            "name": "Food",
+                            "value": 3
+                        },
+                        {
+                            "name": "Service",
+                            "value": 4
+                        },
+                        {
+                            "name": "Atmosphere",
+                            "value": 3
+                        }
+                    ],
+                    "review_photos": []
+                },
+                {
+                    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tsaVlqUlRVR3hhUVRoNlVHSlpZekoyUm1Zd2NWRRAB",
+                    "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tsaVlqUlRVR3hhUVRoNlVHSlpZekoyUm1Zd2NWRRAB!2m1!1s0x0:0xf7d2f95f116eaf2f!3m1!1s2@1:CAIQACodChtycF9oOkliYjRTUGxaQTh6UGJZYzJ2RmYwcVE%7C0cqMCHlfJZJ%7C?hl=en",
+                    "name": "Sara Khatib",
+                    "reviewer_id": "100165892613440513611",
+                    "reviewer_profile": "https://www.google.com/maps/contrib/100165892613440513611?hl=en",
+                    "rating": 5,
+                    "review_text": "Deliciouse food and amazing service. All ladies were really nice to us and accommodated every request, will be coming back again!",
+                    "published_at": "4 weeks ago",
+                    "published_at_date": "2025-09-28T17:41:38",
+                    "response_from_owner_text": "Thank you so much for your kind words! We're thrilled you enjoyed the food and service. We look forward to welcoming you back soon!",
+                    "response_from_owner_ago": "3 weeks ago",
+                    "response_from_owner_date": "2025-09-29T07:10:43",
+                    "total_number_of_reviews_by_reviewer": 1,
+                    "total_number_of_photos_by_reviewer": 0,
+                    "is_local_guide": false,
+                    "review_translated_text": null,
+                    "response_from_owner_translated_text": null,
+                    "experience_details": [
+                        {
+                            "name": "Price per person",
+                            "value": "kr 700–800"
+                        }
+                    ],
+                    "review_photos": []
+                },
+                {
+                    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xwbWF6bEdZV1phZG01RmRIRjJXSGw1ZVhwRk0yYxAB",
+                    "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xwbWF6bEdZV1phZG01RmRIRjJXSGw1ZVhwRk0yYxAB!2m1!1s0x0:0xf7d2f95f116eaf2f!3m1!1s2@1:CAIQACodChtycF9oOlpmazlGYWZadm5FdHF2WHl5eXpFM2c%7C0cpcHg1RoTE%7C?hl=en",
+                    "name": "Jim Close",
+                    "reviewer_id": "104480937794223838794",
+                    "reviewer_profile": "https://www.google.com/maps/contrib/104480937794223838794?hl=en",
+                    "rating": 5,
+                    "review_text": "Wonderful bistro populated by the trendy crowd with delicious traditional Swedish favourites.",
+                    "published_at": "a month ago",
+                    "published_at_date": "2025-09-26T12:17:40",
+                    "response_from_owner_text": "Thanks for the review Jim! We look forward to welcome you back again!",
+                    "response_from_owner_ago": "3 weeks ago",
+                    "response_from_owner_date": "2025-09-29T07:18:40",
+                    "total_number_of_reviews_by_reviewer": 24,
+                    "total_number_of_photos_by_reviewer": 18,
+                    "is_local_guide": true,
+                    "review_translated_text": null,
+                    "response_from_owner_translated_text": null,
+                    "experience_details": [
+                        {
+                            "name": "Meal type",
+                            "value": "Lunch"
+                        },
+                        {
+                            "name": "Price per person",
+                            "value": "kr 700–800"
+                        },
+                        {
+                            "name": "Food",
+                            "value": 5
+                        },
+                        {
+                            "name": "Service",
+                            "value": 4
+                        },
+                        {
+                            "name": "Atmosphere",
+                            "value": 5
+                        },
+                        {
+                            "name": "Reservation",
+                            "value": "Reservation required"
+                        },
+                        {
+                            "name": "Group size",
+                            "value": "Suitable for all group sizes"
+                        }
+                    ],
+                    "review_photos": [
+                        {
+                            "id": "CIABIhAH_sIVuAhJT-BbhR6npZwV",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38tsb6_Sr9wFrqzMqkZxbsIv7FpzQ0IHurdlcHba1q3-MYdnDC41Dj82xHaqvuYc1v0lWuO6sb2jsUE2TENRP1Zodc16i_UukgHqtORCi7cnbOepLHd0I79c6fS87GayB0TLmjWDIJPC5bEc=s1024",
+                            "caption": null,
+                            "width": 3000,
+                            "height": 4000
+                        }
+                    ]
+                },
+                {
+                    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xOWVNtWkxOelZpVkRkTWVXOHllSEY1YTNWbGJXYxAB",
+                    "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xOWVNtWkxOelZpVkRkTWVXOHllSEY1YTNWbGJXYxAB!2m1!1s0x0:0xf7d2f95f116eaf2f!3m1!1s2@1:CAIQACodChtycF9oOlNYSmZLNzViVDdMeW8yeHF5a3VlbWc%7C0cpPjvBSri5%7C?hl=en",
+                    "name": "Saa Mer",
+                    "reviewer_id": "116136631189515430145",
+                    "reviewer_profile": "https://www.google.com/maps/contrib/116136631189515430145?hl=en",
+                    "rating": 2,
+                    "review_text": "Härligt ställe så men...\nMaten, röding, var det så bra? Tycker faktiskt inte det. Totalt utklassad av en röding jag åt på Gotland i somras t.ex. Jag trodde det skulle vara bättre iaf. Lever på namnet, egentligen är det inte så hemskt bra.",
+                    "published_at": "a month ago",
+                    "published_at_date": "2025-09-25T20:54:19",
+                    "response_from_owner_text": "Tack för din feedback! Tråkigt att rödingen inte levde upp till förväntningarna, vi tar till oss dina synpunkter och jobbar på att bli bättre. Hoppas du vill ge oss en ny chans framöver!",
+                    "response_from_owner_ago": "a month ago",
+                    "response_from_owner_date": "2025-09-26T07:02:06",
+                    "total_number_of_reviews_by_reviewer": 27,
+                    "total_number_of_photos_by_reviewer": 0,
+                    "is_local_guide": true,
+                    "review_translated_text": "Lovely place but...\nThe food, char, was it that good? I actually don't think so. Totally outclassed by a char I ate on Gotland this summer for example. I thought it would be better anyway. Lives up to the name, actually it's not that bad.",
+                    "response_from_owner_translated_text": "Thank you for your feedback! It's a shame that the char didn't live up to expectations, we're taking your feedback into account and working to improve. Hope you'll give us another chance in the future!",
+                    "experience_details": [],
+                    "review_photos": []
+                },
+                {
+                    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xKS1ZTMVJkMjVVUkcxS0xWZGZabk0yWmtsc1NrRRAB",
+                    "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xKS1ZTMVJkMjVVUkcxS0xWZGZabk0yWmtsc1NrRRAB!2m1!1s0x0:0xf7d2f95f116eaf2f!3m1!1s2@1:CAIQACodChtycF9oOlJKVS1Rd25URG1KLVdfZnM2ZklsSkE%7C0cp1crJmjBH%7C?hl=en",
+                    "name": "Kulesza and Pik",
+                    "reviewer_id": "112924584368110682380",
+                    "reviewer_profile": "https://www.google.com/maps/contrib/112924584368110682380?hl=en",
+                    "rating": 5,
+                    "review_text": null,
+                    "published_at": "a month ago",
+                    "published_at_date": "2025-09-24T17:28:23",
+                    "response_from_owner_text": null,
+                    "response_from_owner_ago": null,
+                    "response_from_owner_date": null,
+                    "total_number_of_reviews_by_reviewer": 7,
+                    "total_number_of_photos_by_reviewer": 7,
+                    "is_local_guide": false,
+                    "review_translated_text": null,
+                    "response_from_owner_translated_text": null,
+                    "experience_details": [],
+                    "review_photos": []
+                },
+                {
+                    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pWMGJuaFdObXRTTTI5S1ozbDVXVzA0UWxkdVduYxAB",
+                    "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pWMGJuaFdObXRTTTI5S1ozbDVXVzA0UWxkdVduYxAB!2m1!1s0x0:0xf7d2f95f116eaf2f!3m1!1s2@1:CAIQACodChtycF9oOjV0bnhWNmtSM29KZ3l5WW04QlduWnc%7C0cnI9XYVycz%7C?hl=en",
+                    "name": "Tom Blue",
+                    "reviewer_id": "102374576533387559149",
+                    "reviewer_profile": "https://www.google.com/maps/contrib/102374576533387559149?hl=en",
+                    "rating": 4,
+                    "review_text": "Pas de meilleur endroit pour déguster les boulettes de viande accompagné d’une superbe purée !\nLe service est au top, et la brasserie est très belle.\nJe vous la conseille 😆",
+                    "published_at": "a month ago",
+                    "published_at_date": "2025-09-19T10:38:26",
+                    "response_from_owner_text": null,
+                    "response_from_owner_ago": null,
+                    "response_from_owner_date": null,
+                    "total_number_of_reviews_by_reviewer": 17,
+                    "total_number_of_photos_by_reviewer": 18,
+                    "is_local_guide": true,
+                    "review_translated_text": "There's no better place to enjoy meatballs with delicious mashed potatoes!\nThe service is excellent, and the brasserie is beautiful.\nI highly recommend it 😆",
+                    "response_from_owner_translated_text": null,
+                    "experience_details": [
+                        {
+                            "name": "Meal type",
+                            "value": "Lunch"
+                        },
+                        {
+                            "name": "Price per person",
+                            "value": "kr 200–300"
+                        },
+                        {
+                            "name": "Food",
+                            "value": 5
+                        },
+                        {
+                            "name": "Service",
+                            "value": 5
+                        },
+                        {
+                            "name": "Atmosphere",
+                            "value": 4
+                        },
+                        {
+                            "name": "Reservation",
+                            "value": "Reservations not required"
+                        }
+                    ],
+                    "review_photos": [
+                        {
+                            "id": "CIABIhCKp5NvP-4Fqt7fJMqDz-GN",
+                            "url": "https://lh3.googleusercontent.com/geougc-cs/AMBA38u9hJUBdjTOCfdSxKnb0IcHcP5DT2EXulOBPXaM37uYuCO0PaDgth0-7CyM9oZSrY4G-UmwEpQgR1IdwqQOGra9LRxXGvmZ9pzde2jC6DvbyJjJoWt7JDpbNc0buTcSNrZ2Xhz0Kd9Njv3y=s1024",
+                            "caption": null,
+                            "width": 4284,
+                            "height": 5712
+                        }
+                    ]
+                },
+                {
+                    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25aU2IzTjVXRlYyV1ZKelpEVnJaak0zY0RZeWRIYxAB",
+                    "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25aU2IzTjVXRlYyV1ZKelpEVnJaak0zY0RZeWRIYxAB!2m1!1s0x0:0xf7d2f95f116eaf2f!3m1!1s2@1:CAIQACodChtycF9oOnZSb3N5WFV2WVJzZDVrZjM3cDYydHc%7C0cn0mwlKCTJ%7C?hl=en",
+                    "name": "M R",
+                    "reviewer_id": "105130228703618491840",
+                    "reviewer_profile": "https://www.google.com/maps/contrib/105130228703618491840?hl=en",
+                    "rating": 1,
+                    "review_text": "When someone says you are charging for things that were not served, don't argue with the customer.",
+                    "published_at": "a month ago",
+                    "published_at_date": "2025-09-18T14:51:43",
+                    "response_from_owner_text": "Thank you for your feedback. We’re sorry for the misunderstanding and appreciate you bringing this to our attention. We’ll make sure to review the situation and improve our communication moving forward.",
+                    "response_from_owner_ago": "a month ago",
+                    "response_from_owner_date": "2025-09-19T07:19:31",
+                    "total_number_of_reviews_by_reviewer": 18,
+                    "total_number_of_photos_by_reviewer": 2,
+                    "is_local_guide": true,
+                    "review_translated_text": null,
+                    "response_from_owner_translated_text": null,
+                    "experience_details": [
+                        {
+                            "name": "Meal type",
+                            "value": "Lunch"
+                        },
+                        {
+                            "name": "Price per person",
+                            "value": "kr 400–500"
+                        },
+                        {
+                            "name": "Food",
+                            "value": 5
+                        },
+                        {
+                            "name": "Service",
+                            "value": 1
+                        },
+                        {
+                            "name": "Atmosphere",
+                            "value": 4
+                        },
+                        {
+                            "name": "Reservation",
+                            "value": "Varies by time / day"
+                        },
+                        {
+                            "name": "Seating type",
+                            "value": "Outdoor patio / terrace"
+                        }
+                    ],
+                    "review_photos": []
+                }
+            ],
+            "query": "riche stockholm"
+        }
+    ],
+    "result_count": 1,
+    "created_at": "2025-10-26T21:02:15.502Z",
+    "updated_at": "2025-10-26T21:02:15.542Z"
+}

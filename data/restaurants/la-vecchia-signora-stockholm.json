@@ -1,0 +1,360 @@
+{
+  "restaurant": {
+    "id": "ChIJOc-pWvh3X0YROvb-j3tA_2A",
+    "name": "La Vecchia Signora",
+    "rating": 4.4,
+    "totalReviews": 492,
+    "address": "Åsögatan 163, 116 32 Stockholm",
+    "category": "Italian restaurant",
+    "coordinates": {
+      "latitude": 59.3144479,
+      "longitude": 18.084834999999998
+    }
+  },
+  "ai": {
+    "summary": "La Vecchia Signora keeps getting praised for steak in recent reviews. Expect flavor‑forward dishes, warm, attentive staff, and a relaxed, stylish setting. Room feel: loud acoustics. If there’s a rub: a busier, noisier room at times; prices that can feel high. Occasional feedback calls out loud room/acoustics and price can feel high for what you get. Gather a few friends and lean into the house favorites.",
+    "positiveKeywords": [
+      "warm, attentive service",
+      "great food",
+      "cozy, stylish atmosphere",
+      "good vegan/veggie options"
+    ],
+    "negativeKeywords": [
+      "can feel pricey",
+      "busy and noisy at times",
+      "some inconsistency in dishes"
+    ],
+    "negativeDetails": [
+      "loud room/acoustics",
+      "price can feel high for what you get",
+      "doneness issues on some dishes"
+    ],
+    "keyLines": [
+      "They have a full focus on the Piedmonte cuisine with a well composed menu of delicious courses, no matter if it is Antipasto, Primi, Secondi or Dolce.",
+      "Gorgeous meat, vegetables and ingredients.",
+      "The staff was courteous and kind but very slow.",
+      "But I had to return back to Stockholm to find some real comfort food as my friend Angelica calls it.",
+      "The best Italian food I had outside Italy.",
+      "Besides excellent food, they also have a very extensive wine list, with the emphasis on wines from Piemonte.",
+      "Our waitress gave us a rare glimpse into how service *should* be.",
+      "A great selection of wines, probably the most expensive in söder, but if you keep to single glasses it was all right."
+    ],
+    "avgRatingFromReviews": 4.384615384615385
+  },
+  "reviews": [
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUR1c2I3cG5BRRAB",
+      "author": "Thomas Bayard",
+      "rating": 5,
+      "text": "The wonderful La Vecchia Signora is one off Stockholms best italian restaurants and definitely one of my absolute favorites. They have a full focus on the Piedmonte cuisine with a well composed menu of delicious courses, no matter if it is Antipasto, Primi, Secondi or Dolce. Their wine list is magnificent with many grand wines from smaller, maybe not that well-known vineyards. The service is always on top, carried out by a smiling, knowledgeable and very friendly staff. I can warmly recommend a visit, or even a detour to check out this great place!",
+      "date": "Edited a year ago",
+      "helpful": 44
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUR1OHFmd3ZRRRAB",
+      "author": "Pyrognats",
+      "rating": 4,
+      "text": "Gorgeous meat, vegetables and ingredients. Great service. Wish that restaurant had better ventilation as it felt like we were in a sauna.\n\nExcellent cortado!\n\nRestaurant was able to accomodate a group of up to 12 people.",
+      "date": "3 years ago",
+      "helpful": 1325
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUNndmNmLW5nRRAB",
+      "author": "Niklas Pivic",
+      "rating": 3,
+      "text": "One main existed for a vegetarian, the ravioli. It smelled of truffles but tasted of none. The staff was courteous and kind but very slow. An hour passed between starter and main. The room near the bar seemed far less prone to bounce off noise, but the big room where I sat was very noisy, my head basically rang at the end of the meal. Still overall good food but nothing special to talk about. Nice lighting and almost no decor.",
+      "date": "7 years ago",
+      "helpful": 458
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSURhNklhcXlRRRAB",
+      "author": "Senay Berhe",
+      "rating": 5,
+      "text": "I spent two weeks traveling from Milano to Palermo this summer and I had a lot of pasta on the way. But I had to return back to Stockholm to find some real comfort food as my friend Angelica calls it. I don’t know much about comfort, but what I do know is that this Ragu filled my stomach and I wanted to lick the plate clean afterwards which the staff approved, but I’ll save that to next time.",
+      "date": "4 years ago",
+      "helpful": 35
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSURjMXJic1ZREAE",
+      "author": "Richard Sällqvist",
+      "rating": 5,
+      "text": "The best Italian food I had outside Italy. Amazing food and service. A lot of inspiration from northern Italy and Piemonte. We had the set menu and we left happy and super full",
+      "date": "5 years ago",
+      "helpful": 134
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUNXc3RhVEJREAE",
+      "author": "Ivo Schaefer",
+      "rating": 5,
+      "text": "Excellent food and wines!\nNot often have I enjoyed a meal as much as I did at La Vecchia Signora.\n\nBesides excellent food, they also have a very extensive wine list, with the emphasis on wines from Piemonte.\n\nService was extremely kind and very knowlegable about the food they serve. They gave me the right tips of what to eat.\n\nI can advise the Vitello Tonato and the beef cheeks in red wine reduction. Heavenly.\n\nOnly downside is that the restaurant is a bit noisy when all tables are occupied.\n\nA must visit when you’re in Stockholm",
+      "date": "3 years ago",
+      "helpful": 7
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUMwMEt1eC1nRRAB",
+      "author": "Shifali Mudumba",
+      "rating": 5,
+      "text": "Outstanding neighbourhood Italian. Fresh an delicate hand made pasta, focaccia that is baked to perfection in house and wonderfully cosy ambience. Our waitress gave us a rare glimpse into how service *should* be.",
+      "date": "6 years ago",
+      "helpful": 255
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUM4LUlHSzdnRRAB",
+      "author": "Bartolomeus Capetillo",
+      "rating": 5,
+      "text": "This was really amazing! Wonderful får me, an Italian, to actually enjoy an Italian restaurant outside of Italy. And REALLY enjoy it! The portions are good and large enough, even so that if you take a primo&secondo you can divide a plate on two people. The shrimps as starter was superb! The agnolotti were really the center of attention...\n\nA great selection of wines, probably the most expensive in söder, but if you keep to single glasses it was all right.\n\nOver all a wonderful experience, will definitely come back here!",
+      "date": "5 years ago",
+      "helpful": 45
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VLZkpfSTdTdzZ5ZmhBRRAB",
+      "author": "Aadel Kersh",
+      "rating": 5,
+      "text": "Otroligt god och vällagad mat alla gånger!",
+      "date": "5 months ago",
+      "helpful": 8
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTURJanNDM3B3RRAB",
+      "author": "Pernilla Eriksson",
+      "rating": 5,
+      "text": "Otroligt trevlig restauranger med fantastisk mat. Rekommenderar varmt att beställa Il menu som består av en mängd olika rätter. Hundar är välkomna och det \"bor\" en liten sötnosmadam på restaurangen. Hit måste vi absolut gå igen.",
+      "date": "6 months ago",
+      "helpful": 5
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnTUN3Xy1yd1FREAE",
+      "author": "Stina Zetterberg",
+      "rating": 4,
+      "text": "Blandad men positiv upplevelse. Mycket spännande meny!\nTyvärr hade de flesta i vårt sällskap inte möjlighet att testa vinet, vilket kanske är halva saken. Trevlig personal!",
+      "date": "7 months ago",
+      "helpful": 15
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTURROWFQZ3JBRRAB",
+      "author": "Tommy Enqvist",
+      "rating": 4,
+      "text": "Underbar service och bra mat även om den inte nådde riktigt hela vägen i förhållande till den pekunjära insatsen. Men vi kommer komma tillbaka.",
+      "date": "7 months ago",
+      "helpful": 59
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnTUNRMlBlWVZ3EAE",
+      "author": "Payman H",
+      "rating": 5,
+      "text": "Fantastisk mat och service. Bästa Italienaren i Stockholm. Allt som serveras håller hög klass. Till och med det nybakade brödet som man får till maten. Bra vinlista och kunnig personal. Ny favorit!",
+      "date": "7 months ago",
+      "helpful": 84
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTUNBc2JPbDFBRRAB",
+      "author": "Antanas Brusokas",
+      "rating": 5,
+      "text": "Outstanding value for money",
+      "date": "8 months ago",
+      "helpful": 2
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSURfMlpfbEdnEAE",
+      "author": "Åke Beckman",
+      "rating": 5,
+      "text": "Underbart god mat och trevlig personal! Mysigt!",
+      "date": "9 months ago",
+      "helpful": 80
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSURfNmNHUnZnRRAB",
+      "author": "Andreas Falk",
+      "rating": 5,
+      "text": "En av de bättre Italienarna i Stockholm.",
+      "date": "9 months ago",
+      "helpful": 25
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSURmdjhyRFJREAE",
+      "author": "Hans Schumacher",
+      "rating": 3,
+      "text": "En italiensk restaurang med enbart 3 pastarätter då kan man tycka att de ska vara toppklass. Raviolin som jag tog var jättegod men entrecoteragun som frugan tog var under all kritik, vattnigt och smaklös. Tråkigt. Det var väldigt, väldigt små portioner. Överhörde grannbordet säga till servitrisen i ironisk ton ”oj, va mycket mat!…jag skojar bara!” och skrattade bort det när han såg portionerna som serverades. Pricey vin!",
+      "date": "9 months ago",
+      "helpful": 10
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUNQeHFIZk9nEAE",
+      "author": "Viki",
+      "rating": 5,
+      "text": "Very interesting flavours! I would recommend getting the full menu of the day (antipasti, primo, secondo e dolce) since you will get the full experience with a resonable price!",
+      "date": "11 months ago",
+      "helpful": 40
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUNQak5LRVBREAE",
+      "author": "cecilia",
+      "rating": 2,
+      "text": "Trist upplevelse när vi skulle fira. Hopplöst sur och ovänlig betjäning gjorde att kvällen blev helt misslyckad",
+      "date": "11 months ago",
+      "helpful": 1
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUMzMDdyQld3EAE",
+      "author": "Axel Lilja",
+      "rating": 1,
+      "text": "Dyrt, dålig service och gick därifrån hungrig.",
+      "date": "11 months ago",
+      "helpful": 3
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSURYMkxtQXRnRRAB",
+      "author": "Paz Paz",
+      "rating": 4,
+      "text": "Mycket god mat av gedigen italiensk modell",
+      "date": "a year ago",
+      "helpful": 254
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSURIZzVUQ1VBEAE",
+      "author": "Bea Strid",
+      "rating": 5,
+      "text": "Vi hade en fantastik kväll med god mat, utmärkta viner och underbar service. Vi åt deras fasta fyra-rätters för kvällen. Jag hade ett önskemål om att få byta ut kvällens pastarätt mot Agnelottin, vilket gick att fixa utan några problem. Det enda negativa vi upplevde var en lite tråkig bismak på lammnacken, men det vägdes upp av den fantastiska personalen i kombination med all annan god mat och dryck. Bra ljudnivå i lokalen också, vi kunde prata ostört hela kvällen utan problem. Vi kommer definitivt tillbaka, en ny favoritrestaurang bland Stockholms alla val!",
+      "date": "a year ago",
+      "helpful": 5
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUR1c2I3cG5BRRAB",
+      "author": "Thomas Bayard",
+      "rating": 5,
+      "text": "The wonderful La Vecchia Signora is one off Stockholms best italian restaurants and definitely one of my absolute favorites. They have a full focus on the Piedmonte cuisine with a well composed menu of delicious courses, no matter if it is Antipasto, Primi, Secondi or Dolce. Their wine list is magnificent with many grand wines from smaller, maybe not that well-known vineyards. The service is always on top, carried out by a smiling, knowledgeable and very friendly staff. I can warmly recommend a visit, or even a detour to check out this great place!",
+      "date": "Edited a year ago",
+      "helpful": 44
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUQ3OFlHQnZnRRAB",
+      "author": "Renno Siirmets",
+      "rating": 5,
+      "text": "En välkomponerad och prisvärd meny. Trevlig och autentisk upplevelse!",
+      "date": "a year ago",
+      "helpful": 246
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSURiX05ubjRnRRAB",
+      "author": "Alexandra Laurell",
+      "rating": 5,
+      "text": "En fantastisk matupplevelse och underbar personal!",
+      "date": "a year ago",
+      "helpful": 47
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUNoc01lTm9RRRAB",
+      "author": "Jonas Gidlund",
+      "rating": 5,
+      "text": "Riktigt bra mat! Klassikern Agnoletti måste man bara ha ätit.",
+      "date": "Edited a year ago",
+      "helpful": 161
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUN6M01Ia3pBRRAB",
+      "author": "Mikael Windefalk",
+      "rating": 5,
+      "text": "Blev helt såld på den underbart goda maten, perfekt service och ett vinutbud som slår det mesta. Vågade prova olika rätter vid våra två besök hitintills. Ligger på en lugn gata. Även fast jag bor i Upplands-Väsby  vill jag bli stammis där. Flyttar nog tillbaka till söder, typ Åsgatan 165 inom kort.",
+      "date": "a year ago",
+      "helpful": 19
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUNUbGZXSXZBRRAB",
+      "author": "Inge Nilsson",
+      "rating": 5,
+      "text": "Väldigt god mat serverades.  Mycket nöjd med upplevelsen. Priset är väl högt i jämförelse med det smakade bra.",
+      "date": "a year ago",
+      "helpful": 101
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUQ5MlpMQm5RRRAB",
+      "author": "Thomas Nilsson",
+      "rating": 1,
+      "text": "Inte värt en enda stjärna men måste för att kunna skriva.\nVärdelöst bemötande, kommer dit med en pälsdjursallergiker men ingen förståelse alls från ägarna som inte heller förstår varför det är bra om man upplyser eventuella matgäster om att man både tillåter hundar samt har sin egna hund i lokalerna konstant.\nDet är en stor andel av befolkningen som har allergier som inte kan komma och spendera pengar när man inte upplyser om sådana saker på tex sin hemsida..",
+      "date": "a year ago",
+      "helpful": 3
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUQ5eXI3YzVRRRAB",
+      "author": "William Eye",
+      "rating": 5,
+      "text": "Nearly perfect meal. Service was attentive and food was terrific. The wine list is beautiful and reasonably priced. I will return. Highly recommend.",
+      "date": "a year ago",
+      "helpful": 3
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUM5Mlp1b3dBRRAB",
+      "author": "Ulf Cavamannen Drakenberg",
+      "rating": 5,
+      "text": "En underbar kväll med god mat och bra service. En liten oas på söder. Härliga viner.\nHit kommer vi säkert tillbaka🫶",
+      "date": "a year ago",
+      "helpful": 263
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSURkeVpqWHpRRRAB",
+      "author": "Linda Weidner",
+      "rating": 5,
+      "text": "Bästa!",
+      "date": "a year ago",
+      "helpful": 1
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUNkdHFta0lBEAE",
+      "author": "David Englund",
+      "rating": 5,
+      "text": "Mysig lokal, bra mat samt bra service på alla plan, alltifrån god kunskap om viner till mysigt av varmt omhändertagande av hela familjen hela vägen ned till våran tvååring som var med.\nJag kommer definitivt gå hit igen.",
+      "date": "a year ago",
+      "helpful": 45
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSURWemE2OC1RRRAB",
+      "author": "Joakim Lovén",
+      "rating": 5,
+      "text": "Mycket trevlig restaurang. Väldigt god mat och trevlig personal. Kan varmt rekommendera att komma hit!",
+      "date": "a year ago",
+      "helpful": 119
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUNsdzdQZWdBRRAB",
+      "author": "Katja",
+      "rating": 1,
+      "text": "Usel service. Jag och min kompis åt middag på det här stället den25/11. Vårt bord betjänades av en servitris som hade uppenbarligen attitydproblem. Vi kände oss pressade att beställa mer mat, hon var bokstavligen ”på oss” hela tiden medans vi åt och pratade och hade trevligt pratstund, frågade oss varje 10 minuter om vi ska beställa mer, alltså avbröt oss. Otroligt otrevligt och uppstressade!! Maten i sig var so so för det här priset.",
+      "date": "a year ago",
+      "helpful": 2
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUNaMmR5MDd3RRAB",
+      "author": "rob love",
+      "rating": 5,
+      "text": "Best ragu i've ever had, incredible\nService is great, lovely people, and a fantastic Piemonte Wine List to die for.\nFairly priced.",
+      "date": "Edited a year ago",
+      "helpful": 47
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUNGalk2WTBnRRAB",
+      "author": "Azoul",
+      "rating": 5,
+      "text": "Väldigt bra italiensk restaurang.",
+      "date": "a year ago",
+      "helpful": 275
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUNGOFlQMDd3RRAB",
+      "author": "PO Smedberg",
+      "rating": 4,
+      "text": "Supernice personal, riktigt cool atmosfär med avslappnad style. Maten var god men inte super. Men ganska dyr.\nTrevligt ställe, vi hängde i baren.",
+      "date": "2 years ago",
+      "helpful": 66
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUM1MFlUbS1nRRAB",
+      "author": "Ida Karlsson",
+      "rating": 5,
+      "text": "Väldigt god mat och mycket bra service!",
+      "date": "2 years ago",
+      "helpful": 59
+    }
+  ],
+  "scrapedAt": "2025-10-29T19:39:16.833Z",
+  "source": "google_maps_scraper"
+}

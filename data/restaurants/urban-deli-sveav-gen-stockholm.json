@@ -1,0 +1,313 @@
+{
+  "restaurant": {
+    "id": "ChIJpa88l2edX0YRxisPy5_9--8",
+    "name": "Hotel With Urban Deli",
+    "rating": 4.5,
+    "totalReviews": 1053,
+    "address": "Sveavägen 44, 111 34 Stockholm",
+    "category": "Hotel",
+    "coordinates": {
+      "latitude": 59.3369084,
+      "longitude": 18.0625982
+    }
+  },
+  "ai": {
+    "summary": "Hotel With Urban Deli pulls in guests for serious coffee and fresh bakes alongside satisfying plates. Expect flavor‑forward dishes, warm, attentive staff, and a relaxed, stylish setting. Room feel: cozy, intimate room · expect a queue at peak · design‑forward interior. Minor drawbacks: queues or slower pacing at peak hours; prices that can feel high. Some diners note price can feel high for what you get and doneness issues on some dishes. Ideal for caffeine die‑hards who still want a proper meal.",
+    "positiveKeywords": [
+      "warm, attentive service",
+      "cozy, stylish atmosphere",
+      "great food",
+      "excellent coffee & pastries",
+      "good vegan/veggie options"
+    ],
+    "negativeKeywords": [
+      "some inconsistency in dishes",
+      "can feel pricey",
+      "queues / slower service at peak"
+    ],
+    "negativeDetails": [
+      "price can feel high for what you get",
+      "doneness issues on some dishes",
+      "food arrived cold"
+    ],
+    "keyLines": [
+      "I´d recommend it to single or couples as the rooms are quite small but cozy.",
+      "Now it’s just one sandwich, a smoothie, juice, yogurt or chia pudding, and coffee.",
+      "The hotel room was very functional and clean, the only thing that disappointed us was breakfast.",
+      "Good attached restaurant and grocery store.",
+      "Stayed 1 night and would prefer next time as well.",
+      "I stayed here for one night and it was perfect for what I needed.",
+      "Breakfast was great, crispy bacon, scrambled eggs, fresh bread, bagels, croissants.",
+      "The underground atmosphere was really nice."
+    ],
+    "avgRatingFromReviews": 3.7142857142857144
+  },
+  "reviews": [
+    {
+      "id": "ChdDSUhNMG9nS0VMRHBqLTd4cXFyUjV3RRAB",
+      "author": "99jule99",
+      "rating": 0,
+      "text": "The stay at the Hotel was pretty nice. I´d recommend it to single or couples as the rooms are quite small but cozy. Stockholm Central and its sights are reachable by feet if wanted but there is also an underground station right next to the hotel. The staff was very friendly and helpful. We surely will come back again.",
+      "date": "2 weeks ago",
+      "helpful": 0
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25veVJHWlpWbFU1VmtoU1NrTmZRVEpDY1VkbWFIYxAB",
+      "author": "Agota Varga",
+      "rating": 2,
+      "text": "The room was an okay size, though without a window — which I knew when booking. The bathroom was tiny, and the shower door didn’t close properly, so water spilled all over the tiles. The shower cream (same as the shampoo) was very watery for the first two days before they refilled it with a better version.\n\nBreakfast was a big letdown compared to last year’s proper buffet. Now it’s just one sandwich, a smoothie, juice, yogurt or chia pudding, and coffee. There was a boiled egg, but no butter, cheese, or bread to go with it.\n\nStaff were friendly, and you can borrow a steam iron, which is convenient. Still, overall, this stay was not worth the money. There are definitely better options in Stockholm, even when factoring in location and other essentials,",
+      "date": "a week ago",
+      "helpful": 2
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VPTDlxNmY1aTgyaHFnRRAB",
+      "author": "fbinet481281",
+      "rating": 0,
+      "text": "The hotel room was very functional and clean, the only thing that disappointed us was breakfast. The offer was pretty limited; chia pudding yogurt and sandwiches, No chances for the ones who are willing to have \"sweet\" breakfast (except some cookies). Sweet bakery products had to be bought and paid extra alto they were displayed in the breakfast window. The third day we were told that we were allowed to take only one sandwich per person. I have never experienced something like that in an hotel with a breakfast buffet.",
+      "date": "3 weeks ago",
+      "helpful": 0
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VNMjNpSm5sNDdfMjNBRRAB",
+      "author": "pnigro328886",
+      "rating": 0,
+      "text": "I had a fun stay.  Good attached restaurant and grocery store.  The vibe is welcoming and positive.  Even the rooms are below ground level, they didn't feel claustrophobic.  Rooms had good lighting and lots of outlets, though needed more functional shelves.",
+      "date": "a month ago",
+      "helpful": 0
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJTE1tcmVhbjktU1NREAE",
+      "author": "Guide26660016421",
+      "rating": 0,
+      "text": "Stayed 1 night and would prefer next time as well. Good location. Very systematic and guest friendly hotel. Helpful staff. Easy check in check out. Room has no window but provides a clean and comfortable stay. Being connected with market and restaurant is a bonus. Loved the decoration and hearing nice corridor music while leaving room in the morning",
+      "date": "2 months ago",
+      "helpful": 0
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJZktnYzN2LXV5NFl3EAE",
+      "author": "ebbisglass",
+      "rating": 0,
+      "text": "I stayed here for one night and it was perfect for what I needed. The fact that there aren’t any windows might be a problem for someone who wants to stay in their room a lot but if your main priority is to be out and about I don’t see the lack of windows as a negative at all. It’s quiet and completely dark thanks to the location.||||Nice to have both a restaurant, cafe and grocery shop right above you without even having to step outside (even if it’s a bit pricy). With how central it is, you have most things you’d need just a few blocks away anyway and you can get snacks or food for a lower price.||||It’s clean, the bed and pillows were comfy.||||The only negative I have to say about this place is that the bathroom has a somewhat see through wall. It’s frosted glass, but you can still see the outline of everything - so if you’re staying here with someone, you should know that they will see the outline of you when you’re using the toilet and I can’t imagine the bathroom is very soundproof either because of that same reason. So that’s why I’m giving the room a 4/5.||||With that said: I’ve stayed here and I’ve loved it as a solo traveler, but I’d never book this hotel if I’m traveling with someone 😅",
+      "date": "4 weeks ago",
+      "helpful": 0
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2taYWMxWTNaV3RzU1Rnd1Nqa3piVXAxZDJWalJrRRAB",
+      "author": "Sharon Ong",
+      "rating": 5,
+      "text": "Stayed there for 6 nights. Close to subway and shopping street. Lots of Asian restaurants nearby. Breakfast was great, crispy bacon, scrambled eggs, fresh bread, bagels, croissants. Sometimes bottles of smoothies that are sold in the deli are available too. Lovely rest area with table tennis. Pleasant and helpful staff.\nStayed with my sister and we took turns leaving the room when the other wanted to use the toilet because the bathroom was sectioned off with frosted glass and you could see through it. Not great for siblings and friends.",
+      "date": "2 months ago",
+      "helpful": 6
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21GWmJUTTFRbnA2VDFBME5XeFNjR3RHTjBOa2EwRRAB",
+      "author": "Jack",
+      "rating": 5,
+      "text": "I had a great experience at the hotel. The underground atmosphere was really nice. The staff were super friendly and helpful. The breakfast buffet was amazing with lots of options to choose from. It was in a great spot being next to the metro. The beds were surprisingly comfortable. I would happily stay again.",
+      "date": "3 months ago",
+      "helpful": 2
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VQbVlvLVg0LXNxbzBnRRAB",
+      "author": "Stoffe108",
+      "rating": 0,
+      "text": "Hotellet på Sveavägen ligger centralt. Verkligen ett kanonläge. Vi har bott här ett antal gånger då vi trivts väldigt bra. Väldigt fina rum har vi tyckt. Har även ätit på restaurangen några gånger. Det har varit väldigt bra mat. Det som drar ner betyget är frukosten. Frukostbuffén har försvunnit och blivit ersatt med ett i mina ögon mycket dåligt alternativ. En väldigt begränsad frukost som serveras i hotellets reception. Sen att det inte verkar ha tagits hänsyn till allergier så fanns det ingen möjlighet för min hustru att få i sig en riktig frukost. Hotellet är ju inte direkt billigt så kan tycka det är väldigt dåligt att ta bort frukostbuffén. Vi har trivts här men tyvärr så blir det nog inga fler besök.",
+      "date": "a week ago",
+      "helpful": 0
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VKei1fT1NjNHQ3b3N3RRAB",
+      "author": "Dream39872962423",
+      "rating": 0,
+      "text": "Du hör tunnelbanan, beroende på vilket rum du bokar. Fråga!||Frukosten var en färdig macka och ett glas yoghurt. Inte riktigt vad man förväntat sig av en kedja med delikatesser... Så glöm hotellfrukost!||I övrigt är det rent och fräscht, takbar, butik, restaurang- allt i toppskick. Samt perfekt läge. Vi hade inget fönster och det var inget vi saknade.",
+      "date": "a week ago",
+      "helpful": 0
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21SamQxSklReTFYU2xoVmR6RXpOazR6U0ZSTWFWRRAB",
+      "author": "Cecilia Käck",
+      "rating": 4,
+      "text": "Plus: Tillgänglighet, åvstånd till sevärdheter mm. Avslappnad design och inredning. Rent och fräscht. Rummet vi hade denna gång var ett rymligare (ett familjerum) med dubbelsäng och stor bäddsoffa. Tidigare har vi haft dubbelrum som var litet.\nMinus: De har ändrat plats för frukosten. Tidigare var den i hotellets restaurang. Nu serveras den istället i hotellets reception, med ett väldigt litet utbud bestående av: 2 olika färdiga smörgåsar (ost/skinka och en vegansk) hårdkokta ägg, juice, skål med yougurt och blåbär. Te & kaffe.",
+      "date": "a week ago",
+      "helpful": 6
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VQbk1ndmJQNkpEU21BRRAB",
+      "author": "anina524745",
+      "rating": 0,
+      "text": "Har skrivit förut i feedbacken att jag saknar en papperskorg I rummet och inte bara på toaletten! Tråkigt att jag känner att servicen har blivit sämre för varje gång jag bott hos er! Första gången tänkte jag att, här vill jag bo varje gång jag ska till Stockholm,  men denna gången var det, sista gången på det här hotellet!",
+      "date": "a week ago",
+      "helpful": 0
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25veVJHWlpWbFU1VmtoU1NrTmZRVEpDY1VkbWFIYxAB",
+      "author": "Agota Varga",
+      "rating": 2,
+      "text": "The room was an okay size, though without a window — which I knew when booking. The bathroom was tiny, and the shower door didn’t close properly, so water spilled all over the tiles. The shower cream (same as the shampoo) was very watery for the first two days before they refilled it with a better version.\n\nBreakfast was a big letdown compared to last year’s proper buffet. Now it’s just one sandwich, a smoothie, juice, yogurt or chia pudding, and coffee. There was a boiled egg, but no butter, cheese, or bread to go with it.\n\nStaff were friendly, and you can borrow a steam iron, which is convenient. Still, overall, this stay was not worth the money. There are definitely better options in Stockholm, even when factoring in location and other essentials,",
+      "date": "a week ago",
+      "helpful": 2
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tSb1pFMW9TVGxTVlVsc1FXaHFMWEF6YVZKVGNVRRAB",
+      "author": "MiauEmilijaaaMiau",
+      "rating": 4,
+      "text": "Viešbutis mažas, bet patogus. Pusryčiai labai menki, o vakarienė mokama",
+      "date": "2 weeks ago",
+      "helpful": 11
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VMRHBqLTd4cXFyUjV3RRAB",
+      "author": "99jule99",
+      "rating": 0,
+      "text": "The stay at the Hotel was pretty nice. I´d recommend it to single or couples as the rooms are quite small but cozy. Stockholm Central and its sights are reachable by feet if wanted but there is also an underground station right next to the hotel. The staff was very friendly and helpful. We surely will come back again.",
+      "date": "2 weeks ago",
+      "helpful": 0
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VLSzF1Yjc1bllLOEx3EAE",
+      "author": "weronicaO",
+      "rating": 0,
+      "text": "Rummet var helt okej men sjukt litet och frostat glas mot toaletten känns lite så där...nu var jag där med min dotter och ingen romantisk resa men det är inget jag rekommenderar om man inte sover ensam.|Sängarna var sköna, priset okej men kolla på tv gick inte. Men för en övernattning funkade det|Frukosten....tja...vi ville lyxa och tog av kanelbullar, som hade fått mina plomber att trilla ur om jag inte hade doppat den. Utbudet av bröd var lika med noll och i övrigt var det magert. Nu tycker jag i vanliga fall att hotellfrukost är överskattat och onödigt hypad men detta var inte bra. Utanför satt gäster på uteserveringen som tillhörde ett närliggande hotell och jag blev avis på deras frukost.",
+      "date": "2 weeks ago",
+      "helpful": 0
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VPTDlxNmY1aTgyaHFnRRAB",
+      "author": "fbinet481281",
+      "rating": 0,
+      "text": "The hotel room was very functional and clean, the only thing that disappointed us was breakfast. The offer was pretty limited; chia pudding yogurt and sandwiches, No chances for the ones who are willing to have \"sweet\" breakfast (except some cookies). Sweet bakery products had to be bought and paid extra alto they were displayed in the breakfast window. The third day we were told that we were allowed to take only one sandwich per person. I have never experienced something like that in an hotel with a breakfast buffet.",
+      "date": "3 weeks ago",
+      "helpful": 0
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VLYl80NGlULXMydkFnEAE",
+      "author": "jossanbergman",
+      "rating": 0,
+      "text": "Frukosten är obefintlig i jämförelse med 8 år sen, eller som senast i våras. Nog att den skalar ned med inflationen. Idag får du en färdig smörgås, fil med müsli, ett glas juice, en liten kaka. Ett glas smoothie och en kopp kaffe. Det är allt. Vill du, som jag, unna dig en hotellfrukost - BO INTE HÄR. Aldrig mer.",
+      "date": "3 weeks ago",
+      "helpful": 0
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2poMmJqWldObEJHVFhOTE9WZGpZMkl4VUhwdFJWRRAB",
+      "author": "Ozgur Bay",
+      "rating": 4,
+      "text": "Odalar yeraltı olduğu için pencere yok. Kahvaltısı minik bir sandviç ve yoğurt, smoothy, kahve. Oda sıcaklığı 18-22 arasına ayarlanmış. Sıcak mevsimli yerden gidiyorsaniz usuyebilirsiniz. İsmini bilmediğimiz esmer bir çalışan vardı. Yardımsever bir çalışan olması güzel. Odamızı değiştirdi ve ekstra battaniye verdi. Konumu merkezi gamla Stan bölgesine 10-15 dk yürüme mesafesinde. Etrafında market, cafe vs var.",
+      "date": "3 weeks ago",
+      "helpful": 173
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJZktnYzN2LXV5NFl3EAE",
+      "author": "ebbisglass",
+      "rating": 0,
+      "text": "I stayed here for one night and it was perfect for what I needed. The fact that there aren’t any windows might be a problem for someone who wants to stay in their room a lot but if your main priority is to be out and about I don’t see the lack of windows as a negative at all. It’s quiet and completely dark thanks to the location.||||Nice to have both a restaurant, cafe and grocery shop right above you without even having to step outside (even if it’s a bit pricy). With how central it is, you have most things you’d need just a few blocks away anyway and you can get snacks or food for a lower price.||||It’s clean, the bed and pillows were comfy.||||The only negative I have to say about this place is that the bathroom has a somewhat see through wall. It’s frosted glass, but you can still see the outline of everything - so if you’re staying here with someone, you should know that they will see the outline of you when you’re using the toilet and I can’t imagine the bathroom is very soundproof either because of that same reason. So that’s why I’m giving the room a 4/5.||||With that said: I’ve stayed here and I’ve loved it as a solo traveler, but I’d never book this hotel if I’m traveling with someone 😅",
+      "date": "4 weeks ago",
+      "helpful": 0
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VQcTVnTW1iMlpyVTNRRRAB",
+      "author": "59np6ftc5c",
+      "rating": 0,
+      "text": "Mitt i smeten! Bra rum, restaurang och härlig atmosfär. Ett självklart val. Kommer snart tillbaka igen.",
+      "date": "4 weeks ago",
+      "helpful": 0
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xkelRsOXlSMEZUUTJaMFdXbHFiRUpzZDFKd01rRRAB",
+      "author": "Jake Smallridge",
+      "rating": 2,
+      "text": "Rooms are nice. Have been staying here for years and they have recently downgraded the breakfast from a hot buffet to a cold, sad sandwich and yoghurt pot. Will not be staying here any more.",
+      "date": "a month ago",
+      "helpful": 2
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT20xaFJVWjZXVjl0ZFhWamQwOXhZWFo0YlU5bU5GRRAB",
+      "author": "Juan carlos Romero Diaz",
+      "rating": 5,
+      "text": "Excelente hotel para hospedar en el centro de Estocolmo",
+      "date": "a month ago",
+      "helpful": 4
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VOV0Q5c0xNaXVyeVh3EAE",
+      "author": "abened212786",
+      "rating": 0,
+      "text": "Riguardo il soggiorno di due giorni (appena trascorsi) presso questa struttura, segnalo le seguenti importanti problematiche riscontrate da me e dalla mia fidanzata:||- la pulizia della camera non è soddisfacente e nello specifico: abbiamo trovato dei capelli non nostri sul comodino; la grata dell’impianto di aereazione (che non funziona adeguatamente) è piena di polvere; il copripiumone (direttamente a contatto con la pelle) aveva una macchia evidente a forma di cerotto, con tra l’altro tracce di sangue; ||- il bagno cieco (e questo lo sapevamo al momento della prenotazione) non dispone nemmeno di un sistema di aspirazione per eliminare gli odori e fare circolare l’aria; questo rende il soggiorno ancora più claustrofobico, considerando che tutte le camere sono situate in un piano interrato (sotto il livello della strada)||Tali problematiche sono davvero incresciose, a maggior ragione in un hotel che risulta essere un 4 stelle sulla piattaforma di Booking.||Queste condizioni rendono il soggiorno davvero poco confortevole e non giustificano minimamente il prezzo pagato.",
+      "date": "a month ago",
+      "helpful": 0
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21GeGJGZHdZMGRQUjFvM09HMW1lRWRXVG5OVVprRRAB",
+      "author": "Özgür Gezer",
+      "rating": 3,
+      "text": "Otelin en iyi yanı konumu.. çalışanlar genel olarak ilgili ve kibar diyebilirim ama yer altında odalar. Adeta bir sığınak gibi. Pencere yok. Biraz rutubet de var haliyle. Çok da dar. Yatak ancak sığmış. 5 gece konakladık ve 2 kez temizlik istedik. İlki fena değildi fakat ikincisinde kirli havlu ve kirli bardaklar bırakılmıştı. Kahvaltı k ti diyemem, küçük bir sandviç ve granola fix. Meyve suyu ve kahve bir de.. her gün aynı şeyi yemek biraz sıkıcı tabi. Sonuç olarak tekrar bir Stockholm seyahati planlasam tercih etmem. 8.6 puanı hal etmiyor bence. O puanı alan bir çok otelde kaldım ve aynı segment değildi, onlara  haksızlık olur.",
+      "date": "a month ago",
+      "helpful": 115
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VNMjNpSm5sNDdfMjNBRRAB",
+      "author": "pnigro328886",
+      "rating": 0,
+      "text": "I had a fun stay.  Good attached restaurant and grocery store.  The vibe is welcoming and positive.  Even the rooms are below ground level, they didn't feel claustrophobic.  Rooms had good lighting and lots of outlets, though needed more functional shelves.",
+      "date": "a month ago",
+      "helpful": 0
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25ZemFqazFXVXhWTXpnNFlWWjJiM0pITkVNeGIyYxAB",
+      "author": "Gabriel Svensson",
+      "rating": 5,
+      "text": "Amazing place,Rooms are In the middle of some upgrades, But i would still recommend this place for work trips. Nice bar, grocery and reception. All you need for a work trip",
+      "date": "a month ago",
+      "helpful": 3
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21WR2IxbDFPVWsxVEUwNUxVaEdibE5DUzBKSWVWRRAB",
+      "author": "Christian Breuste",
+      "rating": 3,
+      "text": "Zimmer ohne Fenster. Jedoch gut belüftet und sehr geräumig. Selten so gut und dunkel in einer Großstadt geschlafen. Man ist von dort in ca. 15 Minuten ganz entspannt am Wasser und im Zentrum der Stadt. Nur das Frühstück ist ein Witz! Man darf sich 1 (eins!) Brötchen nehmen, dazu Saft und einen Yoghurt und das war’s. Wenn man sich vor einem erlebnisreichen Tag stärken will ist dieses Frühstück leider eine Fehlentscheidung. Ich wollte mir ein zweites nehmen und wurde sehr arrogant drauf hingewiesen das es nicht geht. Echt schade.",
+      "date": "a month ago",
+      "helpful": 11
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VKajV1NnlEcl9yRWJ3EAE",
+      "author": "gorun339662",
+      "rating": 0,
+      "text": "We stayed at this hotel in Sweden for 5 nights. Overall, the place was clean and the staff were friendly and welcoming, which we appreciated. However, there were some disappointing aspects of our stay.||||The elevator was out of service during our entire stay and was still not fixed after five days, which was quite inconvenient. Another major letdown was breakfast. We expected to have it at the rooftop bar, but instead, it was served in the lobby where only a sandwich or a yogurt was offered. Since we walk around 30,000 steps a day, one sandwich was definitely not enough. To make things worse, the notice stated that we could only take one sandwich.||||Considering that other hotels offer more varied buffet breakfasts at lower prices, this was quite a disappointment.",
+      "date": "a month ago",
+      "helpful": 0
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VKdld5NGVxdV91T1pREAE",
+      "author": "mlovgr799567",
+      "rating": 0,
+      "text": "Super fint hotell, med perfekt läge, kul med saluhall och bistro nära. Har bott flertal gånger och längtat tillbaka, haft en super god frukost. Allt var kanon till frukosten, besvikelse över att de ändrat från en god buffé till spartanskt utbud med en macka, yoghurt/chia, juice/ smoothie och varmdryck, sen stå och köa som i en skolmatsal.",
+      "date": "a month ago",
+      "helpful": 0
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT20xb1VUWjFXRFF0YzBwcGVEbFJiM0kzT1ZWblNrRRAB",
+      "author": "Liamdro Ortega",
+      "rating": 3,
+      "text": "Bien situado y con mucha vida. Por lo negativo, se escuchaba en la habitación la música de las plantas superiores. Hubo un día que se escuchó toda la noche. En 4 días que estuvimos no arreglaron el ascensor. El personal en general es un poco antipático.",
+      "date": "a month ago",
+      "helpful": 258
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2t4d00xbGtiemhMZWxKQlJraE5kbUpmVG5CcFgyYxAB",
+      "author": "Anis Ben",
+      "rating": 5,
+      "text": "Ayant séjour fin août\nL hôtel est idéalement situé\nPropre et insonorisé car les chambres sont en sous sol.\nPetit déjeuner parfait\nL hôtel a un restaurant et une petite épicerie qui est pratique.\nPersonnel agréable\nJe recommande ++",
+      "date": "a month ago",
+      "helpful": 3
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VQREd6NUM0N0pXTXJBRRAB",
+      "author": "sdiane105725",
+      "rating": 0,
+      "text": "la chambre est très propre, bien insonorisé, mais de taille très petite. Cela ne m'a pas trop dérangé étant donné que j'étais pas très souvent dedans. le petit déjeuner était bon, pratique aussi qu'il y a un supermarché à côté avec de la nourriture saine. très bien situé",
+      "date": "a month ago",
+      "helpful": 0
+    }
+  ],
+  "scrapedAt": "2025-10-29T19:27:04.814Z",
+  "source": "google_maps_scraper"
+}

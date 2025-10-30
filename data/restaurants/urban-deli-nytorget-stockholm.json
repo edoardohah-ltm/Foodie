@@ -1,0 +1,425 @@
+{
+  "restaurant": {
+    "id": "ChIJj4wHf_d3X0YRkkrBDCzTfNk",
+    "name": "Urban Deli Nytorget",
+    "rating": 4.1,
+    "totalReviews": 1768,
+    "address": "Nytorget 4, 116 40 Stockholm",
+    "category": "Restaurant",
+    "coordinates": {
+      "latitude": 59.3125,
+      "longitude": 18.0825
+    }
+  },
+  "ai": {
+    "summary": "Urban Deli Nytorget keeps getting praised for oysters, steak, fish dishes in recent reviews. Expect flavor‑forward dishes, warm, attentive staff, and a relaxed, stylish setting. Room feel: bustling energy · rooftop views · cozy, intimate room. Guests point out: queues or slower pacing at peak hours; a busier, noisier room at times; prices that can feel high. A few reviews specifically mention price can feel high for what you get and doneness issues on some dishes. Best for sharing: order a couple of signatures and pass plates.",
+    "positiveKeywords": [
+      "great food",
+      "warm, attentive service",
+      "cozy, stylish atmosphere",
+      "standout signature dishes"
+    ],
+    "negativeKeywords": [
+      "can feel pricey",
+      "queues / slower service at peak",
+      "some inconsistency in dishes",
+      "busy and noisy at times"
+    ],
+    "negativeDetails": [
+      "price can feel high for what you get",
+      "doneness issues on some dishes",
+      "sauces can feel heavy"
+    ],
+    "keyLines": [
+      "Both the atmosphere and the food were good.",
+      "Vibe in the terrace was also great, mostly locals here.",
+      "The ambiance is cozy, service impeccable, and the food?",
+      "The food and the drinks were also great.",
+      "After a couple of minutes an older female waitress came over quite aggressively saying we can’t just take a table we need to join the “very long que” to be seated.",
+      "Very nice atmosphere and lovely neighbourhood but brunch/breakfast could have been better.",
+      "Pricey even by Stockholm standards, and nothing to justify it.",
+      "Staff is great, the bar and restaurant vibe is also good but the food is only okay."
+    ],
+    "avgRatingFromReviews": 3.617021276595745
+  },
+  "reviews": [
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tkMlNVaGlXRnBoUjBnMExVNVlaVEZ5ZWpCa1IzYxAB",
+      "author": "Maike Deal",
+      "rating": 4,
+      "text": "Both the atmosphere and the food were good. I had a fish platter, which was excellent. My alcohol free cocktail was a little disappointing though (quite pricey for a huge glass of ice cubes and mint basically).\n\nThe staff was exceptionally friendly, attentive, and accommodating. Despite the restaurant being quite busy during lunchtime, getting a table was no problem.\n\nI can definitely recommend coming here to eat!",
+      "date": "3 months ago",
+      "helpful": 8
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xjeE9WcG9WM1JsU1hvMWIxWllVMFYwUWpWNk1tYxAB",
+      "author": "Nikita Van Kerkhoven",
+      "rating": 5,
+      "text": "Hip and popular place to grab a bite. We had a tasty green pasta and steak tartare as well as some oysters. Service was very friendly. Vibe in the terrace was also great, mostly locals here.",
+      "date": "a month ago",
+      "helpful": 87
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2toWkxXVXdURFphTm1GQlRWTXRZbmxETlRCcU4wRRAB",
+      "author": "Max Persson",
+      "rating": 5,
+      "text": "Dined at Urban Deli Nytorget and it was fantastic! The ambiance is cozy, service impeccable, and the food? Simply delicious. Fresh ingredients, creative dishes, and a great wine selection. A must-visit spot in Stockholm! Highly recommend",
+      "date": "4 months ago",
+      "helpful": 163
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VQdmUxS1c2NTdDQTFBRRAB",
+      "author": "PR. PA.",
+      "rating": 5,
+      "text": "Waitor Nick was an amazing server.\nWe had our friend's birthday here and he was extra polite with us, professional and really understanding for the mess we made with the confetti.\nThe food and the drinks were also great.\nWe really recommend this place !",
+      "date": "4 months ago",
+      "helpful": 142
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2s1SFZXeHJOR3hyVWpBMVN6ZExVVTlEUlZKS1VIYxAB",
+      "author": "Leanne McClean",
+      "rating": 1,
+      "text": "I’ve been here many times but today I had a very poor experience. I was with a friend and my 6 month old baby who needed to breastfeed.\n\nThere were over 50% of the tables free, so we immediately took a table and I started to feed him. After a couple of minutes an older female waitress came over quite aggressively saying we can’t just take a table we need to join the “very long que” to be seated. There was one person in the que. My friend waited in this que to be told by another friendly waitress to wait at the table and she’ll chat with us. When this other waitress saw her back at the table she said “I told you to wait in the que, also prams are not allowed”. We then left.\n\nGenerally we felt very unwelcome and not like customers but instead a nuisance, especially as a mother needing to breastfeed. This waitress acted like they were overbooked when in fact there were free tables everywhere.\n\nInstead we went a couple of doors down to Alba vinbar. Amazing service, welcoming to prams, and lovely wines. A total shift in energy!",
+      "date": "5 days ago",
+      "helpful": 21
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25WVFdUWkZWa2swUWtKQ1RVRjJNVEZOVUhCTk5rRRAB",
+      "author": "Terhi Tapiainen",
+      "rating": 3,
+      "text": "Very nice atmosphere and lovely neighbourhood but brunch/breakfast could have been better. Many interesting young people were having brunch or early lunch here. I enjoyded seeing ”SoFo” and experience the vibe of Södermalm.",
+      "date": "a month ago",
+      "helpful": 29
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21SemNYQlVURkpyT0VOMFpVbHFja1pYVG0xQmNWRRAB",
+      "author": "Bernard B",
+      "rating": 2,
+      "text": "We can’t recommend this place at all. Pricey even by Stockholm standards, and nothing to justify it. The prawn cocktail was four limp shrimps hanging out a glass full of some unidentified spicy sauce, didn’t go well together at all. The burger and fries did not do anything to please the eye, or the palate for that matter. A lone pickled cucumber couldn’t atone for a lack of effort and quality. We left early and took drinks elsewhere. The service wasn’t great, too.",
+      "date": "a month ago",
+      "helpful": 93
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSURqeWRMaGVBEAE",
+      "author": "mintavfall",
+      "rating": 3,
+      "text": "Staff is great, the bar and restaurant vibe is also good but the food is only okay. We were a larger group and ordered several things and most of them left us wanting. The beef tartar and mussels were both under seasoned and not very exciting and the pastrami sandwich was pretty dry.",
+      "date": "a year ago",
+      "helpful": 56
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tSSVp6TXlUbkY0TVVGak1ESllNbUpNVHpoU05GRRAB",
+      "author": "Gustaf Rydholm",
+      "rating": 1,
+      "text": "Urusel service.",
+      "date": "6 hours ago",
+      "helpful": 2
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21ORmVITXhXVVJMYmkwM1ZERnNVVTAyTTBWZlJXYxAB",
+      "author": "Anja Näslund",
+      "rating": 4,
+      "text": "Lugn och trevlig miljö för en lunch där du verkligen vill ha möjlighet att samtala utan att höja rösten.",
+      "date": "a day ago",
+      "helpful": 15
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2s1SFZXeHJOR3hyVWpBMVN6ZExVVTlEUlZKS1VIYxAB",
+      "author": "Leanne McClean",
+      "rating": 1,
+      "text": "I’ve been here many times but today I had a very poor experience. I was with a friend and my 6 month old baby who needed to breastfeed.\n\nThere were over 50% of the tables free, so we immediately took a table and I started to feed him. After a couple of minutes an older female waitress came over quite aggressively saying we can’t just take a table we need to join the “very long que” to be seated. There was one person in the que. My friend waited in this que to be told by another friendly waitress to wait at the table and she’ll chat with us. When this other waitress saw her back at the table she said “I told you to wait in the que, also prams are not allowed”. We then left.\n\nGenerally we felt very unwelcome and not like customers but instead a nuisance, especially as a mother needing to breastfeed. This waitress acted like they were overbooked when in fact there were free tables everywhere.\n\nInstead we went a couple of doors down to Alba vinbar. Amazing service, welcoming to prams, and lovely wines. A total shift in energy!",
+      "date": "5 days ago",
+      "helpful": 21
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VNcWVpSkNzeF9hRDFnRRAB",
+      "author": "Fernanda Werneck",
+      "rating": 5,
+      "text": "what an amazing experience! the food was perfect from starter to dessert ✴️ 10/10",
+      "date": "Edited 5 days ago",
+      "helpful": 2
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pkNVl6ZFRhalJHYkVrd2RYbG5NR2xXVDBaV1IzYxAB",
+      "author": "Patrik Rapp",
+      "rating": 4,
+      "text": "Atmosfär som en vanlig lunchrestaurang med mycket personer i omlopp.\nVäldigt god lunch och mycket trevlig personal!\nWallenbergaren var för kompakt men hela rätten jättegod. De var snälla och anpassade så att jag fick gurka istället för ärtor. Mot slutet av lunchen missades vi och väntade 20 min på att få betala. Uppskattade då att vi fick lite rabatt.\nBåde matupplevelsen och personalens trevliga bemötande gör det defensivt värt ett återbesök.",
+      "date": "2 weeks ago",
+      "helpful": 11
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pSM01FcHFTSEF4WlhnM1F5MDVjMFUyU0ZsWlJHYxAB",
+      "author": "Baudelaire03",
+      "rating": 3,
+      "text": "Min mobil tror att jag har varit här men det är säkert bra.",
+      "date": "2 weeks ago",
+      "helpful": 575
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pWRFpWVmphSGRuTlVobU9HWjBURzlQWTBGRVlsRRAB",
+      "author": "Abikash Sharma",
+      "rating": 5,
+      "text": "Good location, ambience and portions",
+      "date": "a month ago",
+      "helpful": 92
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xjeE9WcG9WM1JsU1hvMWIxWllVMFYwUWpWNk1tYxAB",
+      "author": "Nikita Van Kerkhoven",
+      "rating": 5,
+      "text": "Hip and popular place to grab a bite. We had a tasty green pasta and steak tartare as well as some oysters. Service was very friendly. Vibe in the terrace was also great, mostly locals here.",
+      "date": "a month ago",
+      "helpful": 87
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21SemNYQlVURkpyT0VOMFpVbHFja1pYVG0xQmNWRRAB",
+      "author": "Bernard B",
+      "rating": 2,
+      "text": "We can’t recommend this place at all. Pricey even by Stockholm standards, and nothing to justify it. The prawn cocktail was four limp shrimps hanging out a glass full of some unidentified spicy sauce, didn’t go well together at all. The burger and fries did not do anything to please the eye, or the palate for that matter. A lone pickled cucumber couldn’t atone for a lack of effort and quality. We left early and took drinks elsewhere. The service wasn’t great, too.",
+      "date": "a month ago",
+      "helpful": 93
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xaMGR6bEVZVXQzWkVVeVowWXRSVWg0V0ZkU1FYYxAB",
+      "author": "Alberto",
+      "rating": 4,
+      "text": "Siamo stati a cena in questo locale l’ultima sera passata a Stoccolma. Ci era stato consigliato ed abbiamo prenotato, l’atmosfera è più quella di un pub che di un ristorante, ma i piatti sono molto buoni ed il servizio è efficiente (anche se le cameriere non son state molto educate, forse per l’ora tarda alla quale abbiamo cenato).",
+      "date": "a month ago",
+      "helpful": 53
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25WVFdUWkZWa2swUWtKQ1RVRjJNVEZOVUhCTk5rRRAB",
+      "author": "Terhi Tapiainen",
+      "rating": 3,
+      "text": "Very nice atmosphere and lovely neighbourhood but brunch/breakfast could have been better. Many interesting young people were having brunch or early lunch here. I enjoyded seeing ”SoFo” and experience the vibe of Södermalm.",
+      "date": "a month ago",
+      "helpful": 29
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25rd1pWYzNTWEZRUjBsa1NWbFRlR3hFUVRoRGMxRRAB",
+      "author": "Anne Sandstedt",
+      "rating": 5,
+      "text": "Me encanta este sitio. Se puede sentar y trabajar con el ordenador sin problema.",
+      "date": "2 months ago",
+      "helpful": 234
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25SWk4zUlVObkZqTmsxVmVIVkdMVUZFZUhKVVRYYxAB",
+      "author": "Juliette Savinel",
+      "rating": 1,
+      "text": "Unfresh pastries...",
+      "date": "2 months ago",
+      "helpful": 11
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pkUk9HcFNUa1k1U1V4QmIwaGFRV1JqYkMxTGQwRRAB",
+      "author": "Benjamin Mommsen",
+      "rating": 5,
+      "text": "🌟 Ein absolut toller Laden 🛍️ und ein wundervolles Café ☕🍰 mit außergewöhnlichen Spezialitäten 🍵🥐 und herzlich-freundlichem Personal 🤗💛.\nHier fühlt man sich sofort willkommen und kann wunderbar entspannen 🪑📚.\nPerfekt geeignet, um in der City 🏙️ mal die Seele baumeln zu lassen 🌿✨.\n\n🚻 Die sanitären Anlagen könnten zwar ein bisschen sauberer sein 🧽🚿,\naber das Gesamtpaket überzeugt auf ganzer Linie 💯🙌 – deshalb volle 5 von 5 Sternen ⭐⭐⭐⭐⭐.",
+      "date": "2 months ago",
+      "helpful": 513
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xSdlpVMWtTMWRxTWxrNWVUSTBTbFIyWVZJNFkwRRAB",
+      "author": "Bogdan Popa",
+      "rating": 2,
+      "text": "Waiter seemed much more reactive with Swedish people than with us tourists, we waited for 30min for our order to be taken (others were already served by the time we ordered) and then another half hour for our dishes to be brought, which was average at best. Best to avoid.",
+      "date": "2 months ago",
+      "helpful": 11
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25GSk1uaGtjM2xEVldaak1IQlVUWEJYYmtSd05GRRAB",
+      "author": "Hampus Arvidsson",
+      "rating": 5,
+      "text": "Mycket bra!",
+      "date": "2 months ago",
+      "helpful": 62
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pWeFFsWlJXbWhVWVcwM1lXOUZPVGx1VUdKaFJuYxAB",
+      "author": "Erika Nehlin",
+      "rating": 2,
+      "text": "55kr för en pommes, 45 för en bea...🤔",
+      "date": "2 months ago",
+      "helpful": 9
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2preU5HZzBYMnQyVFhKcVExSnRaVlZwYTFoUVJYYxAB",
+      "author": "Sanel Mujic",
+      "rating": 5,
+      "text": "Urban Deli Nytorget är verkligen en pärla på Södermalm. Jag älskar kombinationen av restaurang, deli och butik – det finns något för alla smaker. Atmosfären är avslappnad men samtidigt livlig, perfekt för både en kaffe i solen eller en god middag med vänner. Maten är fräsch, modern och full av smak, och personalen är alltid trevlig och hjälpsam. Ett ställe man gärna återvänder till – varje gång känns lite som en minisemester mitt i stan.",
+      "date": "2 months ago",
+      "helpful": 132
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21KbE1ucE5ORGxuY0RnNFVYVjBSWFZTVkRKeGFrRRAB",
+      "author": "Per Hofmeijer",
+      "rating": 4,
+      "text": "Satt på uteplats och drog i mig en väldigt bra kycklingwrap.",
+      "date": "2 months ago",
+      "helpful": 187
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pnMmRXdzBhMGxvT0RKbGRrc3phVnBzWmxSYVpGRRAB",
+      "author": "Dominique Ashe",
+      "rating": 4,
+      "text": "I expected more take away meal options but the selection is overall high quality which I appreciate!",
+      "date": "3 months ago",
+      "helpful": 116
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tkMlNVaGlXRnBoUjBnMExVNVlaVEZ5ZWpCa1IzYxAB",
+      "author": "Maike Deal",
+      "rating": 4,
+      "text": "Both the atmosphere and the food were good. I had a fish platter, which was excellent. My alcohol free cocktail was a little disappointing though (quite pricey for a huge glass of ice cubes and mint basically).\n\nThe staff was exceptionally friendly, attentive, and accommodating. Despite the restaurant being quite busy during lunchtime, getting a table was no problem.\n\nI can definitely recommend coming here to eat!",
+      "date": "3 months ago",
+      "helpful": 8
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tOTVVGQm1SamR0YlZkdE1XRnBRVnA0UjNKU1RIYxAB",
+      "author": "senada mesanovic",
+      "rating": 4,
+      "text": "Bra koncept, det finns något för alla o inte jättedyrt",
+      "date": "4 months ago",
+      "helpful": 24
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2toWkxXVXdURFphTm1GQlRWTXRZbmxETlRCcU4wRRAB",
+      "author": "Max Persson",
+      "rating": 5,
+      "text": "Dined at Urban Deli Nytorget and it was fantastic! The ambiance is cozy, service impeccable, and the food? Simply delicious. Fresh ingredients, creative dishes, and a great wine selection. A must-visit spot in Stockholm! Highly recommend",
+      "date": "4 months ago",
+      "helpful": 163
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tSWFVEWmtjR014TlVwS05IbzNRVUZhWkVaUU4zYxAB",
+      "author": "Mikael Nyström",
+      "rating": 2,
+      "text": "Maten var inte toppklass.\nPersonalen dryg och inte direkt alert.\nOtroligt lång tid att få sin mat samt att delar av det beställda glömdes bort, detta trots att det påpekades flera gånger.\nPositivt är läget vilken var mkt bra.\nSå byt personal alt ge dem en kurs i hyffs mot betalande gäster.",
+      "date": "4 months ago",
+      "helpful": 3
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VQdmUxS1c2NTdDQTFBRRAB",
+      "author": "PR. PA.",
+      "rating": 5,
+      "text": "Waitor Nick was an amazing server.\nWe had our friend's birthday here and he was extra polite with us, professional and really understanding for the mess we made with the confetti.\nThe food and the drinks were also great.\nWe really recommend this place !",
+      "date": "4 months ago",
+      "helpful": 142
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VPaWd4TmVaLXRpSE9BEAE",
+      "author": "Caroline",
+      "rating": 5,
+      "text": "Så härligt när allting bara blir så bra som man önskar. Vi tog in olika rätter som vi delade på och allt var underbart gott. UDs eget röda husvin är toppenbra - och dessutom fick vi perfekt service från personalen.",
+      "date": "5 months ago",
+      "helpful": 55
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTUNZLXFpNmp3RRAB",
+      "author": "Hidić Anel",
+      "rating": 5,
+      "text": "Friendly staff, tasty breakfast. It probably helps that it was early in the morning and not crowded so we could enjoy our meal.",
+      "date": "5 months ago",
+      "helpful": 39
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTUNZZ3QzNHdRRRAB",
+      "author": "Per Forsgren",
+      "rating": 5,
+      "text": "Buragare liksom",
+      "date": "5 months ago",
+      "helpful": 8
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTUNZdExUWXZ3RRAB",
+      "author": "Ulf Svensson",
+      "rating": 4,
+      "text": "Trevligt ställe med bra mat i storstadsmiljö.",
+      "date": "5 months ago",
+      "helpful": 210
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnTUNvX0xLRVB3EAE",
+      "author": "Anton Ego",
+      "rating": 5,
+      "text": "Gotta love UD",
+      "date": "6 months ago",
+      "helpful": 78
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTURJd2NXNzFBRRAB",
+      "author": "Dešimtas Raktas",
+      "rating": 2,
+      "text": "Ordered beer and oysters, by the time oysters arrived (40min later) 1st beer was already done. Oysters were tiny (barely any meat) and disappointing.",
+      "date": "6 months ago",
+      "helpful": 55
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTUNJb2RUa19nRRAB",
+      "author": "Jesus",
+      "rating": 1,
+      "text": "Hej, var in och skulle köpa 4 wraps, det fanns 2 sorter och då jag undrade om det fanns fler sorter, så sa en personal med kraftiga ögonbryn, och med spydig röst, att då skulle dom finnas där det förstår du väl! Om jag så ska köpa en grej för 5 kr så vill jag bli bemött på ett trevligare sätt om fortsatt köpande. Köpte våran lunchmat ett stenkast därifrån i stället. Lycka till.",
+      "date": "6 months ago",
+      "helpful": 2
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUQwdnB6SlZnEAE",
+      "author": "Staffan",
+      "rating": 4,
+      "text": "UD förändras med små steg, verkar alltid komma ut med fötterna rätt. Upplägget med restaurang och deli är tilltalande Lätt att göra några utvalda inköp, knappast matbutiken att veckohandla i.Dock prisvärd och smakrik lunch denna vardag. Trevlig personal på skiftet. Ligger mitt på Nytorgets epicentrum.",
+      "date": "Edited 7 months ago",
+      "helpful": 882
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTUR3a3ZQaGdBRRAB",
+      "author": "emma",
+      "rating": 5,
+      "text": "Wonderful staff & food! Highly recommend to anyone visiting söder🙌",
+      "date": "7 months ago",
+      "helpful": 5
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnTUR3Z1BpbFFnEAE",
+      "author": "Birgitta",
+      "rating": 3,
+      "text": "Åt Entrecote med sallad  385kr. Köttet var ok men ytterst lite sås - så önskade och fick mer. Salladen var iskalla salladsblad med lite tomater. Passade inte till den varma maten. Borde varit varm sallad och någon typ av potatis - särskilt för det priset.\nUpplever inte att menyn ändrats de senaste 5 åren. Den borde ses över och förnyas.\nJättetrevlig personal.",
+      "date": "7 months ago",
+      "helpful": 103
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTUN3ODYyeXB3RRAB",
+      "author": "Mia",
+      "rating": 5,
+      "text": "En jättefin upplevelse.\nVi blev väl omhändertagna och maten var fantastisk!",
+      "date": "7 months ago",
+      "helpful": 10
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTUNRNkllZ2dBRRAB",
+      "author": "Guilherme Brun",
+      "rating": 1,
+      "text": "Terrible experience . I paid more than 22 eur for a platter of Swedish smoked fish charcuterie that was absolutely disgusting and badly served. The plate came with three  pieces of fish and a little pot with mussels that came from a cheap can less than a finger size .  The portion was served with  two miserable slices of brand. I’ve asked for more bread that took so long to come to the table that by the time the bread came I had already finished my meal. Staff didn’t care when I mentioned the bread was late.",
+      "date": "7 months ago",
+      "helpful": 17
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTURnbjlQWnRnRRAB",
+      "author": "Sylvia",
+      "rating": 5,
+      "text": "Goda ostron. Bra service. Stimmigt.",
+      "date": "8 months ago",
+      "helpful": 400
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTUNnbHVMUThRRRAB",
+      "author": "Alexandra Söder",
+      "rating": 2,
+      "text": "Vi beställde bord och skulle äta ostron (i november 2024) men blev då informerade om att man bara fick ta tio ostron/person. Och när vi sa att vi bara tänkte äta ostron och dricka champagne så försvann personalen och fick aldrig någonsin beställa mer champagne. Gästerna bredvid oss upplevde samma sak så vi och de lämnade restaurangen efter en långtids väntan och ingen service. På vägen ut passerar vi personalen (som vi försökte beställa champagne från) och surfar på sin mobil och tittar inte ens upp för att säga hej då. Trist attityd. Verkligen synd för restaurangen är väldigt fin annars.\nKanske hade otur med dagens personal så vi kommer ev att ge stället en chans till.",
+      "date": "8 months ago",
+      "helpful": 142
+    }
+  ],
+  "scrapedAt": "2025-10-29T19:37:39.817Z",
+  "source": "google_maps_scraper"
+}

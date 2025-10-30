@@ -1,0 +1,309 @@
+{
+  "restaurant": {
+    "id": "ChIJlYoGL_h3X0YRAve_A6_3NBc",
+    "name": "Kaferang Nytorget",
+    "rating": 4.3,
+    "totalReviews": 578,
+    "address": "Skånegatan 81, 116 35 Stockholm",
+    "category": "Coffee shop",
+    "coordinates": {
+      "latitude": 59.3129704,
+      "longitude": 18.0835077
+    }
+  },
+  "ai": {
+    "summary": "Kaferang Nytorget keeps getting praised for açaí bowls in recent reviews. Expect flavor‑forward dishes, warm, attentive staff, and a relaxed, stylish setting. Worth noting: queues or slower pacing at peak hours; a busier, noisier room at times. A few reviews specifically mention service pacing issues. Great when coffee quality matters as much as brunch.",
+    "positiveKeywords": [
+      "great food",
+      "excellent coffee & pastries",
+      "cozy, stylish atmosphere",
+      "warm, attentive service",
+      "standout signature dishes"
+    ],
+    "negativeKeywords": [
+      "queues / slower service at peak",
+      "busy and noisy at times",
+      "some inconsistency in dishes"
+    ],
+    "negativeDetails": [
+      "service pacing issues"
+    ],
+    "avgRatingFromReviews": 4.117647058823529
+  },
+  "reviews": [
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25Wa1NFMDBMV3h6UzJoMWIyMTJUVXMxYkZWcVVIYxAB",
+      "author": "Michael Realview",
+      "rating": 3,
+      "text": "Ordered two matchas — tasty. Only downside: they weren’t brought to the table. Lots of tiny birds around, which was cute. There’s only one toilet shared by men and women.",
+      "date": "2 months ago",
+      "helpful": 2
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnTUNnMXNXTUJREAE",
+      "author": "Sofia B.",
+      "rating": 5,
+      "text": "The cafe that we regularly visit. I love their healthy bowls, salads, grilled sandwiches and lentil soup. They serve their latte in huge, elegant glasses. Friendly staff, delicious food! I strongly recommend!\n\nUppdate: Last week the lentil soup we ate was extremely spicy. We asked for extra cream in order to not to complaint. However, we later got sick.\n\nWe have been eating this soup for years, it has never been so.\n\nI was directed to the manager who  sorted the issue out & even encouraged us to inform them in case something is wrong.\n\nI am glad that our constructive feedback will be of help, as this place tries to keep the high standard they have had for many years.\n\nYet, please be careful about the lentil soup :)",
+      "date": "Edited 2 weeks ago",
+      "helpful": 128
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUMtd2FpR093EAE",
+      "author": "Vinay Kumar",
+      "rating": 5,
+      "text": "Good ambience.. Though you have to walk a distance from Skanstull station.. If not you can take the bus 66 to alight about 150-200 metres from this Cafe. Tasty treats await you. The coffee mugs were themselves special large and had a unique touch to them.. Small seating area can seat about 30 to 40 at anytime.. Has washrooms as well.",
+      "date": "2 years ago",
+      "helpful": 484
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnTURvak1MckpREAE",
+      "author": "Joanna Ro",
+      "rating": 3,
+      "text": "Nice and busy cafe. We came for breakfast which was good. Service was a bit confused, but young.",
+      "date": "6 months ago",
+      "helpful": 190
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUNUd2JyNE1REAE",
+      "author": "Enrique DC-",
+      "rating": 5,
+      "text": "Great food! We stopped by when they had just opened. The place has a great atmosphere inside with their decorations and stuff. The food was delicious!! I got the lox for breakfast and I loved all the veggies that came with it. Their coffee was great too. The food took some time but it didn’t disappoint at all!",
+      "date": "a year ago",
+      "helpful": 217
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2t4V1dHbGhMVEJqUjNFMmQwbHZlV05UYjBrMk5XYxAB",
+      "author": "Allan Robison",
+      "rating": 5,
+      "text": "Only tried their food and it was very good.",
+      "date": "2 months ago",
+      "helpful": 617
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2podFpUTlNVWEJCYmtodVFWSmlSRUZQTFMxU05sRRAB",
+      "author": "Vanessa Akesson",
+      "rating": 1,
+      "text": "Nothing stands out about this place.\nCame here because of the great reviews.\nIt’s about 15 minutes till noon\nPerhaps one would say brunch or lunch would be the busiest time\nThis place was not packed\nAnd I’ve been waiting to order for 17 minutes\nThe slowest service ever, server was nice out of the 2 that are here working.\nI definitely think it’s weird the make everyone in line wait to order until the person before them drinks are done. Inefficient and my first impression would be NOT IMPRESSED.",
+      "date": "3 months ago",
+      "helpful": 2
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUNwNUk2ZjNnRRAB",
+      "author": "Travelingswede",
+      "rating": 4,
+      "text": "I have been here several times and the food, drinks and baked goods never dissapoint me, it is always delicious!! I think after the renovations the coffee brand/roast might have changed? It is super good now anyways which made me very happy :)\n\nService is usually also very good, sometimes it could be a bit better, like if you are serving food to people outside it could be nice to bring them a fork and knife since otherwise they have to go back in for it themselves and risk birds getting to their food - but these are just small details!\n\nI will for sure be coming back again <3",
+      "date": "2 years ago",
+      "helpful": 41
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnTUNnMXNXTUJREAE",
+      "author": "Sofia B.",
+      "rating": 5,
+      "text": "The cafe that we regularly visit. I love their healthy bowls, salads, grilled sandwiches and lentil soup. They serve their latte in huge, elegant glasses. Friendly staff, delicious food! I strongly recommend!\n\nUppdate: Last week the lentil soup we ate was extremely spicy. We asked for extra cream in order to not to complaint. However, we later got sick.\n\nWe have been eating this soup for years, it has never been so.\n\nI was directed to the manager who  sorted the issue out & even encouraged us to inform them in case something is wrong.\n\nI am glad that our constructive feedback will be of help, as this place tries to keep the high standard they have had for many years.\n\nYet, please be careful about the lentil soup :)",
+      "date": "Edited 2 weeks ago",
+      "helpful": 128
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25VME1WTlVOMmRQVkU5RWIyOHljRUZoUWw5d05sRRAB",
+      "author": "Stéphane",
+      "rating": 5,
+      "text": "Boire un coup en terrasse au soleil. Le café est bon. La barmaid est serviable et très gentille : \" le vert bouton s'il wu plééé...\" 😁",
+      "date": "3 weeks ago",
+      "helpful": 54
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25KNGRtY3dZVVJKVUhOclpXSndPR0ozYWpkdFFsRRAB",
+      "author": "Anneli Gidlöf",
+      "rating": 5,
+      "text": "Jättemysigt god mat och trevlig personal. Ett stort plus att man kunde anpassa mat efter allergier.",
+      "date": "a month ago",
+      "helpful": 15
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25OMFR6aDBZM0kwWlhkTVF6aFZiemw2VG1oZk4zYxAB",
+      "author": "Mónica Boada Gmail",
+      "rating": 5,
+      "text": "Me encantó la ensalada de halloumi! El plato es enorme y cuesta acabársela pero está deliciosa. Las vistas desde la terraza no pueden ser mejores.",
+      "date": "a month ago",
+      "helpful": 60
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pObE1XNHdOekYzTTFsa1JrTTVjazVFV1VOZmRVRRAB",
+      "author": "rubbadub22",
+      "rating": 5,
+      "text": "Bra helgfrukost, den unga personalen var snabba, påkopplade och orienterade. Kul att se. Mackorna var grymma. Helt okey priser.",
+      "date": "a month ago",
+      "helpful": 12
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25KcWVsaGpkMU5ET0VOMGREQmtZVVJ6ZFVzMGNYYxAB",
+      "author": "Rickard Johansen",
+      "rating": 4,
+      "text": "Ett fint kafé med god mat. Det finns flottiga men väldigt goda mackor, acai-bowl, pannkakor, alla typer av bakelser och såklart kaffe i olika former. Ligger på ett mysigt torg som är lite lugnare än götgatans tjo och tjim. Det vill säga en trevlig omgivning och atmosfär. Lite billigare än man kan tro också.",
+      "date": "a month ago",
+      "helpful": 105
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xkVlJtUnhNbWgyYTFWMVppMTBYMWhGWDJWdlNXYxAB",
+      "author": "Enno Nilson",
+      "rating": 4,
+      "text": "Moderate Preise, gute Portionen, nette Atmosphäre mit Studierenden, Touristen und Spielplatzbesuchern. Wir sind während unseres einwöchigen Stockholmbesuches einmal zufällig zum Lunch hier gelandet und haben das Kaferang ein zweites Mal bewusst aufgesucht.\n\nUnsere leider nur teilweise in brauchbares Deutsch übersetzte Karte fügen wir bei.",
+      "date": "a month ago",
+      "helpful": 233
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25Wa1NFMDBMV3h6UzJoMWIyMTJUVXMxYkZWcVVIYxAB",
+      "author": "Michael Realview",
+      "rating": 3,
+      "text": "Ordered two matchas — tasty. Only downside: they weren’t brought to the table. Lots of tiny birds around, which was cute. There’s only one toilet shared by men and women.",
+      "date": "2 months ago",
+      "helpful": 2
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2t4V1dHbGhMVEJqUjNFMmQwbHZlV05UYjBrMk5XYxAB",
+      "author": "Allan Robison",
+      "rating": 5,
+      "text": "Only tried their food and it was very good.",
+      "date": "2 months ago",
+      "helpful": 617
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21KcmNUTTBiMGx2ZUd4bE9YWndRM3BIVm1KcVRtYxAB",
+      "author": "Anna",
+      "rating": 5,
+      "text": "Finns inget att klaga på! God linssoppa, bra service och trevlig miljö!",
+      "date": "2 months ago",
+      "helpful": 29
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2s1U1VWVndYMDh6TXpZMGNXbzNlRzlFUlZBNVIxRRAB",
+      "author": "Vanessa",
+      "rating": 1,
+      "text": "Slow service\n1 out of the 2 workers were friendly\nNothing stood out to me about this place\n\nBland like a bowl of oatmeal.\nNot busy at all for a place that made me stand 17 min to order\n\nThey make everyone’s drinks before taking peoples orders\nSo if the person in front of you ordered 6 lattes\nYou’re waiting for this 6 lattes to be finished\n\nThey also spilled a lot while making the drinks???\nI mean it happens but seems unprofessional\nPlus making it right where the counter is here people pay? I don’t know, I won’t be back.",
+      "date": "3 months ago",
+      "helpful": 34
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2podFpUTlNVWEJCYmtodVFWSmlSRUZQTFMxU05sRRAB",
+      "author": "Vanessa Akesson",
+      "rating": 1,
+      "text": "Nothing stands out about this place.\nCame here because of the great reviews.\nIt’s about 15 minutes till noon\nPerhaps one would say brunch or lunch would be the busiest time\nThis place was not packed\nAnd I’ve been waiting to order for 17 minutes\nThe slowest service ever, server was nice out of the 2 that are here working.\nI definitely think it’s weird the make everyone in line wait to order until the person before them drinks are done. Inefficient and my first impression would be NOT IMPRESSED.",
+      "date": "3 months ago",
+      "helpful": 2
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25ONk1VRkRUelJNYWtwUFpEWjVhekF4WWxVMFZIYxAB",
+      "author": "John Paterson",
+      "rating": 5,
+      "text": "Great coffee and a really nice croissant. The music playing is well selected. I’ll be back.",
+      "date": "3 months ago",
+      "helpful": 192
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tJemN6TllNRzFOWDI5aE5XTkhaamwwUlU4elpWRRAB",
+      "author": "Mila",
+      "rating": 5,
+      "text": "Jätte goda Tuna melt sandwiches och cannoli.",
+      "date": "3 months ago",
+      "helpful": 21
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21zNE5XdGpWa0Z4YTNJemJ6ZHJSRVp0TlVoRGIxRRAB",
+      "author": "Johan Jansson",
+      "rating": 4,
+      "text": "Åt en god räksmörgås. Med pepparrot. 99 kronor var bra pris.",
+      "date": "3 months ago",
+      "helpful": 565
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tSNldFcDJOV1ZQT1ZkWlFYcERkVk5OVkdrdGMyYxAB",
+      "author": "Denise B. Klinkner",
+      "rating": 5,
+      "text": "Outdoor seating available, busy!",
+      "date": "3 months ago",
+      "helpful": 95
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2taUFNGQkRXV0p6VWxoVFdqUTNMVlJRT1ZkMldVRRAB",
+      "author": "Carro Stenström",
+      "rating": 5,
+      "text": "Åt en helt okej acai bowl (lite smaklösa ingredienser men det kan vara svårt att hitta smakrik frukt i Sverige vissa tider på året), en jättegod matcha samt någon sorts kokos brownie, minns inte riktigt vad de kallade den. God var den i alla fall.",
+      "date": "3 months ago",
+      "helpful": 4
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25ORGNuQktjRVJaY1VWWmRVeFlTVEpWUTBSWWVXYxAB",
+      "author": "Jörgen Pettersson",
+      "rating": 5,
+      "text": "Slumpmässigt utvald kafe som blev väldigt positivt. Kaffe med nöt kaka blev en nostalgisk fika upplevelse . Trevligt bemötande av personal. Väl värt ett besök.",
+      "date": "4 months ago",
+      "helpful": 61
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJMmNqdkhsZ2NqLWJnEAE",
+      "author": "Eric Persson",
+      "rating": 4,
+      "text": "Cozy!",
+      "date": "4 months ago",
+      "helpful": 127
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VQN0lfTy05NWFfYXdBRRAB",
+      "author": "Anna Klitsch",
+      "rating": 4,
+      "text": "Sehr schönes Café, leckerer Kaffee.\nNur die Verständigung auf englisch war etwas holprig.",
+      "date": "5 months ago",
+      "helpful": 17
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTUNZdHJPZDNBRRAB",
+      "author": "Adam",
+      "rating": 2,
+      "text": "Trevlig personal! Men islatten var den minsta jag någonsin sett, och de tar 5:- extra för växtbaserad mjölk. Hit återvänder jag nog inte igen ☺️",
+      "date": "5 months ago",
+      "helpful": 60
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnTUNZdE1YeFBnEAE",
+      "author": "agnieszka rybicka",
+      "rating": 5,
+      "text": "Świetne espresso, bardzo miła atmosfera. W toalecie instalacja hand made, urocza.",
+      "date": "5 months ago",
+      "helpful": 62
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTURvMmNYQXVBRRAB",
+      "author": "Blaise Robinson",
+      "rating": 5,
+      "text": "Amazing sandwiches",
+      "date": "6 months ago",
+      "helpful": 37
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnTURvak1MckpREAE",
+      "author": "Joanna Ro",
+      "rating": 3,
+      "text": "Nice and busy cafe. We came for breakfast which was good. Service was a bit confused, but young.",
+      "date": "6 months ago",
+      "helpful": 190
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnTUN3bXEzMVJ3EAE",
+      "author": "Yulia Turanska",
+      "rating": 5,
+      "text": "Easy to order from the table.  Cozy place.",
+      "date": "7 months ago",
+      "helpful": 12
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTUNRakpTbGtRRRAB",
+      "author": "clara",
+      "rating": 4,
+      "text": "Bra ställe för god brunch eller frukost med färska råvaror. Dock väääldigt populärt och mycket folk på helgen vilket gör att miljön inte blir lika trevlig. Inte ett ställe om man vill ha lugn och ro utan ganska högljutt och trångt. Men säkert inte lika farligt på vardagen. Ps. Jag är hsp lol",
+      "date": "7 months ago",
+      "helpful": 2
+    }
+  ],
+  "scrapedAt": "2025-10-29T18:27:44.066Z",
+  "source": "google_maps_scraper"
+}

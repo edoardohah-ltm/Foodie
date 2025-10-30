@@ -1,0 +1,239 @@
+{
+  "restaurant": {
+    "id": "ChIJKx9K3Fd3X0YRFmgPrgX_DFo",
+    "name": "La Piccola Nonna Pizza",
+    "rating": 4.8,
+    "totalReviews": 661,
+    "address": "Blekingegatan 36, 118 56 Stockholm",
+    "category": "Pizza restaurant",
+    "coordinates": {
+      "latitude": 59.310358099999995,
+      "longitude": 18.074418599999998
+    }
+  },
+  "ai": {
+    "summary": "La Piccola Nonna Pizza earns repeat shout‑outs for signature plates regulars recommend. Expect flavor‑forward dishes, warm, attentive staff, and a relaxed, stylish setting. Room feel: rooftop views · cozy, intimate room · bustling energy. Guests point out: queues or slower pacing at peak hours; a busier, noisier room at times. A few reviews specifically mention doneness issues on some dishes. Best for sharing: order a couple of signatures and pass plates.",
+    "positiveKeywords": [
+      "good vegan/veggie options",
+      "great food",
+      "warm, attentive service",
+      "cozy, stylish atmosphere",
+      "standout signature dishes"
+    ],
+    "negativeKeywords": [
+      "some inconsistency in dishes",
+      "queues / slower service at peak",
+      "busy and noisy at times"
+    ],
+    "negativeDetails": [
+      "doneness issues on some dishes"
+    ],
+    "keyLines": [
+      "Super cute little place, and deliscious vegan pizzas!",
+      "Very good pizza with super fluffy dough and a great selection of vegan and vegetarian toppings.",
+      "Nice little restaurant with friendly staff.",
+      "As other reviews suggested, from 5.30pm onwards it was completely full and the wait time was close to 1h.",
+      "We waited for the pizza for around 30 mins.",
+      "The place has a cozy and creative atmosphere, and the staff are really friendly.",
+      "This is hands down the best vegetarian/vegan pizza place I’ve ever had.",
+      "Little cozy restaurant, with delicious Napoletan pizza and girl power."
+    ],
+    "avgRatingFromReviews": 4.875
+  },
+  "reviews": [
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT214dWNrSkxiMHhyTFZwTk1reHFhMHBUVFhsek1IYxAB",
+      "author": "Lempi .L",
+      "rating": 5,
+      "text": "Super cute little place, and deliscious vegan pizzas! We had the ”blue cheese” white pizza and vegan margharita, both so good! The pizzamakers were friendly and cool, def recommend! It was pretty hot inside becouse of the pizza oven. Otherwise super nice",
+      "date": "a week ago",
+      "helpful": 6
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25SbExXMXFjV1JxYjNOVWJVTjRZMW93UVVaeFozYxAB",
+      "author": "Therese Belivet",
+      "rating": 5,
+      "text": "Very good pizza with super fluffy dough and a great selection of vegan and vegetarian toppings. Make sure that you don't come by too late, as they sold out over an hour before closing when we visited!\nThe Italian lemonades were amazing, but they also offer some cocktails and soft drinks. Not a lot of seating, but esp with the outdoor tables in good weather it was easy to find a spot.\n\nThe only downside was that the taste of the blue cheese on the \"Blue\" didn't really come through.",
+      "date": "3 months ago",
+      "helpful": 34
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2t0V1JsSlhNa295WVZGc1ltMHdURXRrV0haMU9FRRAB",
+      "author": "Ellen Nilsson",
+      "rating": 5,
+      "text": "Simply the best pizza I've had, if I want pizza this is where I'll go. Me and my niece shared two vegan pizzas and they were both so delicious! Nice little restaurant with friendly staff. We'll be back.",
+      "date": "3 weeks ago",
+      "helpful": 14
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25SMllWQkxMWFprY1dGS2F6aGFObU40WW5Fd2JYYxAB",
+      "author": "Bruno Rocha",
+      "rating": 5,
+      "text": "Amazing pizza. As other reviews suggested, from 5.30pm onwards it was completely full and the wait time was close to 1h. I arrived maybe 10 minutes before and it took 20 minutes to get my pizza.",
+      "date": "a month ago",
+      "helpful": 29
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pjNWNFNXVVRWRhVmtaNlVtNDFSMjF6Y2psTFZYYxAB",
+      "author": "Anna",
+      "rating": 3,
+      "text": "3.5*\nAs huge pizza lovers, we decided to try this place due to honourable mention on top50 pizza ranking, and were unfortunately disappointed.\nWe arrived on Friday around 17:30 and there was one last free table, so come early if you want to visit. From 18:00, people started queuing outside and inside which was uncomfortable as the place was packed.\nWe waited for the pizza for around 30 mins. There is available water and they have good selection of drinks incl. Italian lemonades.\nThe pizza itself was below average and varied in quality. We had two margeritas - mine was very dry, both the dough and the sugo on top. My partner’s pizza was better, around 2/3 of the pizza were very good - dough was soft, full of flavour, the middle runny and with strong taste of the toppings. It had potential of 4 stars review if the quality was consistent.\nThe tables and area in general was not super clean as the staff was not able to keep up with the number of guests.\nThere is one toilet if you go through the kitchen.",
+      "date": "2 months ago",
+      "helpful": 282
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUR0aVpqcHJBRRAB",
+      "author": "Hiranmayi pechetti",
+      "rating": 5,
+      "text": "This vegan pizza spot in Stockholm is my absolute favorite! They create the most unique and delicious vegan pizzas. The Patate Pizza is my favorite. it's so tasty! The place has a cozy and creative atmosphere, and the staff are really friendly. vegan tiramisu is extremely delicious. Plus, prices are really fair. I can't express enough how much I love this vegan pizza place!",
+      "date": "Edited 4 months ago",
+      "helpful": 68
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VMMnNtNHotdVpLYTdRRRAB",
+      "author": "Rahul Singhvi",
+      "rating": 5,
+      "text": "This is hands down the best vegetarian/vegan pizza place I’ve ever had. The crust was perfectly crispy and the toppings was fresh and flavorful. The variety of vegan pizza options are impressive and I would highly recommend Napolitanish and Nduja. Five stars all the way.",
+      "date": "5 months ago",
+      "helpful": 35
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnTURBcnRuTEFnEAE",
+      "author": "Ana S",
+      "rating": 5,
+      "text": "For sure among the best pizzas in town. Little cozy restaurant, with delicious Napoletan pizza and girl power. Vegan options too.\nFast service, so even if there's no available table when you enter, waiting time would be probably about 10-15min.",
+      "date": "8 months ago",
+      "helpful": 704
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tad1JGTlVXV1k1YldOTUxWRmpRV2MyVDJnM2JXYxAB",
+      "author": "Angelo Wolf",
+      "rating": 5,
+      "text": "Detta var den godaste pizzan jag ätit i mitt liv,så härligt ställe,smakerna var så bra ihopsatta och pizzan försvann snabbt ner i magen. Jag är vegan sen länge och det var så kul att äta en så vällagad vegansk pizza,hittar nya favoritstället!",
+      "date": "5 days ago",
+      "helpful": 6
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT214dWNrSkxiMHhyTFZwTk1reHFhMHBUVFhsek1IYxAB",
+      "author": "Lempi .L",
+      "rating": 5,
+      "text": "Super cute little place, and deliscious vegan pizzas! We had the ”blue cheese” white pizza and vegan margharita, both so good! The pizzamakers were friendly and cool, def recommend! It was pretty hot inside becouse of the pizza oven. Otherwise super nice",
+      "date": "a week ago",
+      "helpful": 6
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2t0V1JsSlhNa295WVZGc1ltMHdURXRrV0haMU9FRRAB",
+      "author": "Ellen Nilsson",
+      "rating": 5,
+      "text": "Simply the best pizza I've had, if I want pizza this is where I'll go. Me and my niece shared two vegan pizzas and they were both so delicious! Nice little restaurant with friendly staff. We'll be back.",
+      "date": "3 weeks ago",
+      "helpful": 14
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21scVFtSnFiVEZMWVdST2R6SllNRUZqVlUxVFMzYxAB",
+      "author": "Amir Ahmed",
+      "rating": 4,
+      "text": "Nice vegetarian pizzas and very friendly staff",
+      "date": "3 weeks ago",
+      "helpful": 9
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xWV1duaDRPV3R4VERaWFprSktiRE5qVlhkUFpHYxAB",
+      "author": "Annie Larsson",
+      "rating": 5,
+      "text": "Fantastiskt god vegansk pizza! Pizzan kom dessutom snabbt och personalen var otroligt trevliga. 😄",
+      "date": "a month ago",
+      "helpful": 4
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2t3MFVYZHlOMlpZY1dkdmMwODBZeTA1V21Wb2NXYxAB",
+      "author": "knivspark",
+      "rating": 5,
+      "text": "One of the best Pizzas I have had in Stockholm! The prices are very fair and I will definitely be back for more. There are not that many seats available and the place is popular so keep that in mind and consider going here at an hour where there is less people to ensure there is a table for you. I personally highly recommend the 'Al Funghi' (Mushroom Pizza) with garlic, parsley and peccorino. Bonus points for the playful interior and decor featuring some Masters Of The Universe action figures and other fun stuff.",
+      "date": "Edited a month ago",
+      "helpful": 20
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT20xTVNGaGljV0YyT0dkT1UydExTVmRrU3kxT1JYYxAB",
+      "author": "Tomáš Březina",
+      "rating": 5,
+      "text": "Truly an amazing pizza, great choice if vegetarian and vegan pizzas, Overall a lovely place in a nice, vibrant part if Stockholm!",
+      "date": "a month ago",
+      "helpful": 6
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT210NE9XOUdka0pMWlcxdmVUUmFZa2hKYmpjd1NFRRAB",
+      "author": "Raaz Matazz",
+      "rating": 5,
+      "text": "Bästa veganpizza jag någonsinn ätit i hela världen och då är jag inte ens vegan.\nBästa pizzan jag ätit i Stockholm.\nSkönt litet ställe som ofta är fullt primetider, men som har en härlig amerikansk/berlinsk vibe.\n\n7 pizzasapadar av 5",
+      "date": "a month ago",
+      "helpful": 106
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25SMllWQkxMWFprY1dGS2F6aGFObU40WW5Fd2JYYxAB",
+      "author": "Bruno Rocha",
+      "rating": 5,
+      "text": "Amazing pizza. As other reviews suggested, from 5.30pm onwards it was completely full and the wait time was close to 1h. I arrived maybe 10 minutes before and it took 20 minutes to get my pizza.",
+      "date": "a month ago",
+      "helpful": 29
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pRNWMxb3djWGhST1hWTlRXMXVlRFJKUXpOaVZWRRAB",
+      "author": "Isabelle Ojanne",
+      "rating": 5,
+      "text": "Min favorit pizza i hela stan, klaga inte på att degen tar slut det är då bara en bra indikation på hur god maten är!",
+      "date": "a month ago",
+      "helpful": 11
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xWSlNYbGZUa2xXVEcxYVJYUkxNWGh0VFRjeWRFRRAB",
+      "author": "Sæunn Þorsteinsdóttir",
+      "rating": 5,
+      "text": "Very bland, tasteless pizza. The crust thick and soft.",
+      "date": "a month ago",
+      "helpful": 2
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT201eE5WZHVhREZyUjJoR1NXeHdPVlZ2VjNVMlZsRRAB",
+      "author": "L.",
+      "rating": 5,
+      "text": "leckere Pizza, auch vegan!! nettes Personal und kostenloses Wasser :)",
+      "date": "2 months ago",
+      "helpful": 52
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xKQldUaG1hMmxxTkRKRVVVMVVkakZQYzJKT04yYxAB",
+      "author": "steven parker",
+      "rating": 5,
+      "text": "Wanted a real pizza with vegan options and wasn't disappointed 💛\nFluffy base and generous toppings with really good vegan alternative cheese\nDraft beer too 🍻",
+      "date": "2 months ago",
+      "helpful": 11
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tkVlEyUmtaakUxUlVsM1VtRnhlRjgxUkUxV1MwRRAB",
+      "author": "Shay Tall",
+      "rating": 5,
+      "text": "Neapolitańska pizza w Sztokholmie? To możliwe 😁\nJest wyśmienita, świetnie skomponowana i wypieczona w punkt. Składniki włoskie i dobrej jakości - od sosu pomidorowego, po ser, oliwę i dodatki, a cena zachęcająca bo wszystkie placki (o dziwo!) w jednej cenie. Sam lokal malutki - kilka stolików, można też zjeść na zewnątrz. Obsługa bez zarzutu, Trzeba zaplanować wizytę, bo ciasto szybko się kończy i wieczorem pizzy już się nie zje.",
+      "date": "2 months ago",
+      "helpful": 28
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21KdU1rY3hWR1ZGV2tWQ09YaGZlVTVKVVVOc2VGRRAB",
+      "author": "Eli B",
+      "rating": 5,
+      "text": "Fantastisk pizza. Degen var så god. 😋 Pizzan var inte fet utan väldigt fräsch istället. En av de bästa pizzor jag har haft. Rekommenderas definitivt.",
+      "date": "2 months ago",
+      "helpful": 31
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21oQ1dYZHRSMll0UVdNNGJreFRURXBFVWpGaFRGRRAB",
+      "author": "Kinga M",
+      "rating": 5,
+      "text": "The pizza is good, but there is no possibility to pay by cash, no toilettes and also forks and knifes are on the table and you have to take it yourself. The service itself was fast and good.",
+      "date": "2 months ago",
+      "helpful": 45
+    }
+  ],
+  "scrapedAt": "2025-10-30T07:50:12.416Z",
+  "source": "google_maps_scraper"
+}

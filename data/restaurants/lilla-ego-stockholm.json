@@ -1,0 +1,316 @@
+{
+  "restaurant": {
+    "id": "ChIJ3x_sRnCdX0YRp4dr2VnNLpU",
+    "name": "Lilla Ego",
+    "rating": 4.7,
+    "totalReviews": 1147,
+    "address": "Västmannagatan 69, 113 26 Stockholm",
+    "category": "Swedish restaurant",
+    "coordinates": {
+      "latitude": 59.3436209,
+      "longitude": 18.0454792
+    }
+  },
+  "ai": {
+    "summary": "Lilla Ego keeps getting praised for steak in recent reviews. Expect flavor‑forward dishes, warm, attentive staff, and a relaxed, stylish setting. Room feel: design‑forward interior. Heads‑up: generous portions that help value. Occasional feedback calls out some dishes too salty and service can feel unfriendly. Gather a few friends and lean into the house favorites.",
+    "positiveKeywords": [
+      "great food",
+      "warm, attentive service",
+      "cozy, stylish atmosphere",
+      "standout signature dishes",
+      "generous portions, good value"
+    ],
+    "negativeKeywords": [],
+    "negativeDetails": [
+      "some dishes too salty",
+      "service can feel unfriendly"
+    ],
+    "keyLines": [
+      "This was the best meal we had in Stockholm and we did not have reservations and arrived at about 6 for 4 of us.",
+      "It was my second time here and noticed the menu has changed with seasonal dishes.",
+      "We also paired this with 2 glasses of white wine.",
+      "We came at 19 without a reservation and had to wait 15-20min before we got a table.",
+      "But no need to - the service and food delivery was prompt and we were hungry.",
+      "Every dish was delicious, including the desserts—especially the apple one.",
+      "Absolutely incredible food, and lovely staff!",
+      "I walked in alone without a reservation and said I was happy to wait a few hours; they found a bar spot for me in about five minutes."
+    ],
+    "avgRatingFromReviews": 4.970588235294118
+  },
+  "reviews": [
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2psbFJqRkVabXB2VDNOVVpXdDFhbFJQYjB4MVNsRRAB",
+      "author": "V M",
+      "rating": 5,
+      "text": "This was the best meal we had in Stockholm and we did not have reservations and arrived at about 6 for 4 of us.  We did have to wait about 50 minutes and they do not have waiting area for you to sit so be aware of that but you can stand outside or inside corridor and have drinks while waiting\n\nIt was absolutely worth it as everything single dish whether the bread and butter, the starters to mains and dessert was absolutely fantastic",
+      "date": "a month ago",
+      "helpful": 76
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tWQlp6UnNjVFJ0ZFV0SWNVMVFjSFZvZVVaRmQxRRAB",
+      "author": "Kana",
+      "rating": 5,
+      "text": "Hidden local gem in Stockholm! It was my second time here and noticed the menu has changed with seasonal dishes. All the dishes were great, attention to detail. I highly recommend to book in advance.",
+      "date": "6 days ago",
+      "helpful": 26
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xGRWRFWkNUakoxVTAxMUxWSkdSamg1WWpoUGFrRRAB",
+      "author": "Hann Lam Woo",
+      "rating": 5,
+      "text": "Great restaurant and a bang for the buck if you’re looking for a fancy restaurant to celebrate a special occasion!\n\nGot to know about this place from a friend, and it did not disappoint. We got 2 starters (the tuna tartare and fermented herring), the slow cooked pork belly and the crème brûlée for dessert. We also paired this with 2 glasses of white wine.\n\nIt’s hard for me to explain why each dish was done well, but I can say that there were definitely no regrets and would order them again! The combination of flavors is exciting and delicious. The staff was very hospitable and always made sure we were well taken care of.\n\nThere is quite some wait if you did not make a reservation previously, but I’d still recommend giving it a shot.",
+      "date": "a month ago",
+      "helpful": 92
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VMU3dzSl9YNmZYMHBnRRAB",
+      "author": "Min Zhou",
+      "rating": 5,
+      "text": "We came at 19 without a reservation and had to wait 15-20min before we got a table. The food was simply fantastic. The server was friendly and me and my wife enjoyed the dinner a lot. If you couldnt get reservation, try your luck, it is worth the wait!",
+      "date": "4 months ago",
+      "helpful": 21
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xkVlZXNU5VVE5MVGxka05GY3hjbmxVY2s1M1NXYxAB",
+      "author": "Janina Kowalski",
+      "rating": 5,
+      "text": "WORTH THE HYPE. This place was absolutely delicious and inventful! Casual, not stuffy and stylish spot. Had a 9.30 pm reservation and were sat outside. The server was friendly and fantastic. Heads up - Server did tell us that if we planned to eat past 11 we'd have to move inside as its in a quiet residential area. But no need to - the service and food delivery was prompt and we were hungry. My partner had a delicious pork belly main with pickled zucchini. I had the few bites he'd share, and it was mind-blowingly good. I had serious fomo. However, my dish was a steak with a brocolli disc puree on it was standout as well. In addition we had the scallop avocado ice cream appetizer - super tasty. Great service, great food. Don't miss out! I will think about this meal for years to come.",
+      "date": "a month ago",
+      "helpful": 20
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnTURnX2FYS0ZBEAE",
+      "author": "Kiko Castro",
+      "rating": 5,
+      "text": "Absolutely fantastic. Every dish was delicious, including the desserts—especially the apple one. The service was excellent, and our waiter was super friendly and had a great sense of humor.\n\nAs expected for this type of restaurant, portions are small, but it's all about savoring the richness of each dish. If you're looking for a filling meal, this might not be the place, but if you enjoy a refined culinary experience, it's perfect.\n\nReservations are probably needed in advance, but it’s totally worth it. The quality is outstanding for the price.\n\nThe only downside to the ambiance was the limited space—people kept bumping into my chair. Also, the music felt a bit off for the vibe, but nothing major.\n\nIf I’m back in town, I’ll definitely return!",
+      "date": "8 months ago",
+      "helpful": 211
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xJMGNtdzNlRFU1V0dOeFYwNUJTekZ6TTB4c01tYxAB",
+      "author": "Sixtine Marion",
+      "rating": 5,
+      "text": "Absolutely incredible food, and lovely staff! 🥰 The best meal we had in Stockholm, and great value for money. We’ll be back! ✨",
+      "date": "4 months ago",
+      "helpful": 18
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25OV1VuZE9jVVpCUW5nNVdsQlhUa1ZJWW5wSGJWRRAB",
+      "author": "Dane Bernardo",
+      "rating": 5,
+      "text": "Absolutely perfect experience. I walked in alone without a reservation and said I was happy to wait a few hours; they found a bar spot for me in about five minutes. Got to watch them prepare all the wonderful dishes and everything I ate was some of the best food I’ve ever had. And it’s cheap. I hope to come back here some day.",
+      "date": "2 weeks ago",
+      "helpful": 25
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tNMGJWQlNiVzU1VkZOVk0xVmpRVzl4VjFGTmNuYxAB",
+      "author": "Jonas Hagetoft",
+      "rating": 5,
+      "text": "Sjukt bra mat! Spännande rätter som är nästan perfekt utförda. Åt bl a tartar på rått fläsk, samt tonfisk med wasabimajonäs. Synd att det är svårt att få bord. Måste boka 30 dagar innan, men det finns drop-in för platserna i baren.",
+      "date": "a day ago",
+      "helpful": 5
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25oQlIxOXpPRFU0ZDJwd1lrRnBRbGRoYVdGTE1YYxAB",
+      "author": "A H",
+      "rating": 5,
+      "text": "Honestly, this is the best meal I've had in recent memory. Every dish was mind blowing, had so much flavour and creativity behind it, I was surprised and delighted by everything. No dish was one dimensional, every bite unveiled new textures and flavours melding together. It was truly incredible. I'd fly back to Stockholm for this.",
+      "date": "a day ago",
+      "helpful": 1
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tWQlp6UnNjVFJ0ZFV0SWNVMVFjSFZvZVVaRmQxRRAB",
+      "author": "Kana",
+      "rating": 5,
+      "text": "Hidden local gem in Stockholm! It was my second time here and noticed the menu has changed with seasonal dishes. All the dishes were great, attention to detail. I highly recommend to book in advance.",
+      "date": "6 days ago",
+      "helpful": 26
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2w5eWMzTjFXREZTY1dSWVkyRlhaVEV6Ulc1alIxRRAB",
+      "author": "Johan Valkeapää",
+      "rating": 4,
+      "text": "While the food on many ways was the best I've ever had I found the contrasting flavours from the pickled cantaloupe and black radish overpowering the rest of the dish(es).\nThe waiter was wonderful and the desserts were the best I've ever had.",
+      "date": "a week ago",
+      "helpful": 343
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT20xbmFqRnVaMVZoT1ZCTldURkZOa1I1YlZkbWVsRRAB",
+      "author": "Alva Lindgren",
+      "rating": 5,
+      "text": "Kreativ meny och härlig stämning – väntetid men klart värt ett besök.",
+      "date": "a week ago",
+      "helpful": 6
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25OV1VuZE9jVVpCUW5nNVdsQlhUa1ZJWW5wSGJWRRAB",
+      "author": "Dane Bernardo",
+      "rating": 5,
+      "text": "Absolutely perfect experience. I walked in alone without a reservation and said I was happy to wait a few hours; they found a bar spot for me in about five minutes. Got to watch them prepare all the wonderful dishes and everything I ate was some of the best food I’ve ever had. And it’s cheap. I hope to come back here some day.",
+      "date": "2 weeks ago",
+      "helpful": 25
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2sxTlpscGtaVmN5Ylc5WGNHRjFaWFJDV2toalJVRRAB",
+      "author": "Ahmed H",
+      "rating": 5,
+      "text": "easy one of the best service and food places in stockholm",
+      "date": "2 weeks ago",
+      "helpful": 38
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tkbE1FeDNRVEoxV0RGRGVYSktOazlIWWpoQlMxRRAB",
+      "author": "Alex ton",
+      "rating": 5,
+      "text": "Very good service and tasty food.",
+      "date": "2 weeks ago",
+      "helpful": 7
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pkc1RWcFpORWh5TjBVeGFIUkNaVFUwVkdWamNuYxAB",
+      "author": "Ryker",
+      "rating": 5,
+      "text": "Lilla Ego good",
+      "date": "3 weeks ago",
+      "helpful": 10
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25kek5GQkpPVlpQV1VGb1NXaEJOM1phTld0RlQwRRAB",
+      "author": "Tomas",
+      "rating": 5,
+      "text": "The standout in Stockholms food scene!",
+      "date": "3 weeks ago",
+      "helpful": 25
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xGRWRFWkNUakoxVTAxMUxWSkdSamg1WWpoUGFrRRAB",
+      "author": "Hann Lam Woo",
+      "rating": 5,
+      "text": "Great restaurant and a bang for the buck if you’re looking for a fancy restaurant to celebrate a special occasion!\n\nGot to know about this place from a friend, and it did not disappoint. We got 2 starters (the tuna tartare and fermented herring), the slow cooked pork belly and the crème brûlée for dessert. We also paired this with 2 glasses of white wine.\n\nIt’s hard for me to explain why each dish was done well, but I can say that there were definitely no regrets and would order them again! The combination of flavors is exciting and delicious. The staff was very hospitable and always made sure we were well taken care of.\n\nThere is quite some wait if you did not make a reservation previously, but I’d still recommend giving it a shot.",
+      "date": "a month ago",
+      "helpful": 92
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pGWlRqWkZiMVJLT1RKa1NXOVFSVXRFT0hWQlFtYxAB",
+      "author": "FreakOutCreations",
+      "rating": 5,
+      "text": "I'm flabbergasted! The food was absolutely amazing! The service splended and even if my budget not always allow this kind of dining, Worth every penny! One of the most amazing meals I ever had! AMAZING!",
+      "date": "a month ago",
+      "helpful": 5
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25jMFpVRjRlR3BQWjJKdlRFOXFPVlIyTlhKSGNGRRAB",
+      "author": "Richard Olsson",
+      "rating": 5,
+      "text": "När endast det bästa är Gott nog!! Underbart när en gudomlig matupplevelse kan kosta så mycket mindre än skjortan... Och detta i vår kära huvudstad. Jippiieee!",
+      "date": "a month ago",
+      "helpful": 7
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xaVlJWbFFkREpTVWxwcmIxUXdhMkZWVldoTldXYxAB",
+      "author": "Per Sandberg",
+      "rating": 5,
+      "text": "Varmt mottagande. Hemtrevlig miljö. Underbar mat. Otroligt prisvärt!",
+      "date": "a month ago",
+      "helpful": 11
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xkVlZXNU5VVE5MVGxka05GY3hjbmxVY2s1M1NXYxAB",
+      "author": "Janina Kowalski",
+      "rating": 5,
+      "text": "WORTH THE HYPE. This place was absolutely delicious and inventful! Casual, not stuffy and stylish spot. Had a 9.30 pm reservation and were sat outside. The server was friendly and fantastic. Heads up - Server did tell us that if we planned to eat past 11 we'd have to move inside as its in a quiet residential area. But no need to - the service and food delivery was prompt and we were hungry. My partner had a delicious pork belly main with pickled zucchini. I had the few bites he'd share, and it was mind-blowingly good. I had serious fomo. However, my dish was a steak with a brocolli disc puree on it was standout as well. In addition we had the scallop avocado ice cream appetizer - super tasty. Great service, great food. Don't miss out! I will think about this meal for years to come.",
+      "date": "a month ago",
+      "helpful": 20
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xNMGMxRlJNbmRvUjNoQk1XMXFTRmg1ZWtac09IYxAB",
+      "author": "Alison Elenbaas",
+      "rating": 5,
+      "text": "AMAZING. Came to Stockholm almost completely for this restaurant and it did not disappoint.",
+      "date": "a month ago",
+      "helpful": 14
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2psbFJqRkVabXB2VDNOVVpXdDFhbFJQYjB4MVNsRRAB",
+      "author": "V M",
+      "rating": 5,
+      "text": "This was the best meal we had in Stockholm and we did not have reservations and arrived at about 6 for 4 of us.  We did have to wait about 50 minutes and they do not have waiting area for you to sit so be aware of that but you can stand outside or inside corridor and have drinks while waiting\n\nIt was absolutely worth it as everything single dish whether the bread and butter, the starters to mains and dessert was absolutely fantastic",
+      "date": "a month ago",
+      "helpful": 76
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xWMlpqWmlPRkpmY0hFekxYVnZXbU5FZG5SdmIwRRAB",
+      "author": "Magnus Sälgö",
+      "rating": 5,
+      "text": "Lyckades få plats och det var en trevlig kväll med mycket god mat….",
+      "date": "2 months ago",
+      "helpful": 465
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUROOC1DeTlRRRAB",
+      "author": "Otto Dyberg",
+      "rating": 5,
+      "text": "Lilla Ego doesn't just serve food; they master the art of flavor balancing of sweetness, saltiness, bitterness and acidity.\nEach bite is a delightful, making it a must-visit for anyone who appreciates the fine art of cooking.\nA resounding 5/5 for a dining experience that sings to your taste buds!",
+      "date": "Edited 2 months ago",
+      "helpful": 46
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25KSGFFNTZObGxtYXpSZmNGaE9XSFYwZERoZmRYYxAB",
+      "author": "Blanca Gómez de Agüero",
+      "rating": 5,
+      "text": "Riquísimo, el mejor bib gourmand de los 3 que fuimos en Estocolmo 😋 Pedimos el herring, el pork belly y el catfish. El postre de macadamia estaba espectacular. Hay sitios cerca monos para tomar algo.",
+      "date": "2 months ago",
+      "helpful": 33
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xSUWRGb3hVR1ZzZUZaMVJrTlFVbTFHVUdkTFVWRRAB",
+      "author": "Tomas Sandling",
+      "rating": 5,
+      "text": "Jungfru Maria. Löjligt smaksäkert.",
+      "date": "2 months ago",
+      "helpful": 3
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21aUU5WaDNjMnd5VVdsRU9GcEZhekJzV0U5T1lVRRAB",
+      "author": "Sofia Liljeblad",
+      "rating": 5,
+      "text": "Väldigt god mat! Otroligt många tillbehör och bra komponerade rätter. Enda saken att anmärka på är att öl serverades i vinglas.",
+      "date": "2 months ago",
+      "helpful": 37
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25GcGJISkZNRTFIVUc5Vk4xTlpUVzFNUjNoaExWRRAB",
+      "author": "Johanna",
+      "rating": 5,
+      "text": "Det finns inget att klaga på. Servicen är fantastisk, atmosfären likaså och maten är helt otroligt god.",
+      "date": "3 months ago",
+      "helpful": 86
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2t4TVgyOWxkbGhQTmxKRWRuZHhZakZrTTJsaldGRRAB",
+      "author": "Costis Bastias",
+      "rating": 5,
+      "text": "Exceptional food, service, attitude. It is also very reasonably priced, but this is not why you should go- the food and service was amazing.",
+      "date": "3 months ago",
+      "helpful": 27
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21KM1UwRjZURFpPUjJsWmNHVnVlbGhFVjFSeE0xRRAB",
+      "author": "Shawon Bepary",
+      "rating": 5,
+      "text": "একটি Bib Gourmand পুরস্কৃত বিস্ট্রো, Lilla Ego-র পরিবেশ ঘরোয়া ও অকপট—দেয়াল, উন্মুক্ত বার, এবং আলোচনা-জ্বলন্ত আবহাওয়া তামাম মিলে প্রাণবন্ত প্রাণবন্ত আকর্ষণ তৈরি করে খাদ্যে আধুনিক ও সুইডিশ ঐতিহ্য মিশ্রণে সৃষ্ট নান্দনিকতা মুখে দীর্ঘস্থায়ী স্বাদ ফেলেসার্ভিস বন্ধুত্বপূর্ণ, দ্রুত এবং অত্যন্ত মনোযোগী । তবে টেবিলের জন্য আগেই বুকিং করা জরুরি—কখনো বার কাউন্টারে বসার সুযোগও থাকে ।\n\n🌟 স্বল্পমূল্যে উচ্চমানের খাবার খুঁজে যারা চান—তাদের জন্য Lilla Ego আদর্শ। যদি হাঁপিয়ে ওঠার মতো ভিড় ও বুকিংয়ের ঝামেলা না লাগে, আমি বলব—মিস না!",
+      "date": "3 months ago",
+      "helpful": 1
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xWcFZXY3hUakpSZEVaM1pXbDRSVE5JTWpWbFJGRRAB",
+      "author": "Herizo Ratongalalaina",
+      "rating": 5,
+      "text": "the food was very good the place is so calm and beautiful",
+      "date": "3 months ago",
+      "helpful": 4
+    }
+  ],
+  "scrapedAt": "2025-10-29T19:24:32.032Z",
+  "source": "google_maps_scraper"
+}

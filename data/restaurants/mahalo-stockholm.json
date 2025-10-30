@@ -1,0 +1,297 @@
+{
+  "restaurant": {
+    "id": "ChIJqSZschedX0YRRi7UyctTKNc",
+    "name": "Mahalo Odengatan",
+    "rating": 4.3,
+    "totalReviews": 729,
+    "address": "Odengatan 26, 113 51 Stockholm",
+    "category": "Cafe",
+    "coordinates": {
+      "latitude": 59.3455167,
+      "longitude": 18.060990999999998
+    }
+  },
+  "ai": {
+    "summary": "Mahalo Odengatan keeps getting praised for fish dishes, açaí bowls in recent reviews. Expect flavor‑forward dishes, warm, attentive staff, and a relaxed, stylish setting. Worth noting: queues or slower pacing at peak hours; a busier, noisier room at times; prices that can feel high; generous portions that help value. A few reviews specifically mention doneness issues on some dishes and long waits at peak times. Great when coffee quality matters as much as brunch.",
+    "positiveKeywords": [
+      "good vegan/veggie options",
+      "great food",
+      "warm, attentive service",
+      "cozy, stylish atmosphere",
+      "excellent coffee & pastries",
+      "generous portions, good value"
+    ],
+    "negativeKeywords": [
+      "some inconsistency in dishes",
+      "can feel pricey",
+      "queues / slower service at peak",
+      "busy and noisy at times"
+    ],
+    "negativeDetails": [
+      "doneness issues on some dishes",
+      "long waits at peak times",
+      "price can feel high for what you get"
+    ],
+    "avgRatingFromReviews": 4.0625
+  },
+  "reviews": [
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tkd2RGRkVRMFF6WW5GWk56VkdOMGRsZEV4M09IYxAB",
+      "author": "Amir Mehrpanah",
+      "rating": 4,
+      "text": "It was a very hot day in Stockholm, I enjoyed the frozen smoothie. The desert was delicious but the muesli toppings were dry and really hard to eat. I'd also suggest putting better hints on how much sugar each bowl contains.\nIn general a nice place for a pit stop!",
+      "date": "3 months ago",
+      "helpful": 266
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VQckN5Tk9tN3Z2SmhBRRAB",
+      "author": "Dario J",
+      "rating": 5,
+      "text": "Really good café with a wide variety of healthy, energy packed food.\nThe café is spacious, with cozy decor and a warm, welcoming atmosphere, and the option of outdoor seating, which is great on a nice day.\n\nTheir smoothies are excellent fresh, flavorful, and perfect for a boost of energy.\n\nA nice touch is that they offer free tampons, which shows attention to guests needs.\n\nThe only downside is that it’s a bit pricey, but overall, I really like this place. It’s a great option if you want to stay energized throughout the day without feeling too bloated.",
+      "date": "5 months ago",
+      "helpful": 233
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VPLVFnSV9RbU92eDhBRRAB",
+      "author": "Lucie Richardson",
+      "rating": 5,
+      "text": "Very tasty vegan food, generous portions and very fair prices. Lots of options for savoury food, we had a hard time deciding - so great to find a place like this. Will be back again soon!",
+      "date": "5 months ago",
+      "helpful": 61
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2psT2REUk5NVFJzTVRFelUyMVNhVFZJUTFSalFWRRAB",
+      "author": "Erica Forest",
+      "rating": 5,
+      "text": "Gotta say I met the nicest young man working there when I visited Mahalo yesterday, so incredibly charming and helpful. I got recommended an amazing smoothie bowl called pink haze with the topping “Venice” that had fresh Swedish strawberries in it. Best place I visited so far during my 5 days in Stockholm!!",
+      "date": "3 months ago",
+      "helpful": 1
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pOWGNtaHZVQzA1Wkc5dmFrOVNRbEJrU0dWWFZXYxAB",
+      "author": "m",
+      "rating": 4,
+      "text": "best baked oats of my life although matcha leaves something to be desired . spacious",
+      "date": "a month ago",
+      "helpful": 20
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21SWWEyNVhVMmxSVkVOelVWWm1TSGRJWkVWRWQzYxAB",
+      "author": "KV",
+      "rating": 3,
+      "text": "Unfortunately the acai bowl tasted overwhelmingly icey, with minuscule taste of the actual acai which was very disappointing. On a more positive note, I did like the granola and almond butter.",
+      "date": "3 months ago",
+      "helpful": 106
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUQ3enVXWWJ3EAE",
+      "author": "Ammar Madi",
+      "rating": 3,
+      "text": "The food was good, service wasn’t the best\nNot sure why the order taker and her colleague had to leave the queue and come to check on me if I got a coffee that I didn’t pay for!! Al thought it was paid but I was waiting for the food to arrive to pour my coffee. We also received a wrong order.\nReally disappointing!\nIn the end the cashier has done her best to satisfy us but I guess it was already late.",
+      "date": "a year ago",
+      "helpful": 46
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSURKN3B2UFBREAE",
+      "author": "Devy Kartika Ratnasari",
+      "rating": 5,
+      "text": "I was looking for work-friendly restaurant and found one! Mahalo Odengatan has WiFi, electrical outlets, and toilet. The place is also cozy. I was comfortable to stay working the whole afternoon today.\n\nI am not a vegan but the Burger Queen tastes really good! It's better than I expected it to be. The staff is warm and friendly both when they took my order or delivered it to my table. I truly had a good experience at Mahalo Odengatan.",
+      "date": "2 years ago",
+      "helpful": 30
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT205RWVqQnBjRkJPZFZsRmIyNWlZMmxXTkhBM01WRRAB",
+      "author": "Carl T",
+      "rating": 3,
+      "text": "Blivit sämre med tiden",
+      "date": "2 weeks ago",
+      "helpful": 5
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xSSFREVmtVV2hsUVUxNExXUnJjRjk1VjFkVFZVRRAB",
+      "author": "Norbert Frank",
+      "rating": 5,
+      "text": "das essen war exzellent; alles vegan!\nund deswegen fanden wir es. und darum fanden wir es gut.\nessen allerdings lustlos hingestellt… („was ist mit ihr bloß los?“)… zudem: personal in leerlaufzeiten sehr mit sich beschäftigt, unruhig .. … .\nkaffee sehr gut und sehr stark; wer es mag ;)\nambiente: global austauschbar [#insta_inspiriert]",
+      "date": "3 weeks ago",
+      "helpful": 26
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25OMFptWlJaVXhaZERFNVRsaFpXa1pCV1U1NlIxRRAB",
+      "author": "David Pirzadeh",
+      "rating": 5,
+      "text": "Otroligt bra service utav de två som jobbade imorse.",
+      "date": "a month ago",
+      "helpful": 2
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUNkNFAyQ3lBRRAB",
+      "author": "Konrad Hjalmar Wroblewski",
+      "rating": 5,
+      "text": "Trevligt med god vegansk mat, skulle dock vara guldvärt om menyn skiftade lite enligt säsongen, då det har varit samma få rätter att välja bland i flera års tid… 😭❤️",
+      "date": "Edited a month ago",
+      "helpful": 242
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pOWGNtaHZVQzA1Wkc5dmFrOVNRbEJrU0dWWFZXYxAB",
+      "author": "m",
+      "rating": 4,
+      "text": "best baked oats of my life although matcha leaves something to be desired . spacious",
+      "date": "a month ago",
+      "helpful": 20
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tGaFJFbHhUVjlNYTFoT09UTlVZWGRtUm1KdmFuYxAB",
+      "author": "Evelina Rou",
+      "rating": 1,
+      "text": "Otrevlig personal och väldigt drygt bemötande, kommer inte komma tillbaks.",
+      "date": "a month ago",
+      "helpful": 40
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25kMFpEUXlaRTV0VjJwd1JUWXpPR3hRVnpJMFExRRAB",
+      "author": "xxauravibe",
+      "rating": 1,
+      "text": "Found a hair in the salad 🤢",
+      "date": "a month ago",
+      "helpful": 5
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21RNGNtcHNTbVpmYzNSUVVsVjNkVE5vVlhWRFRVRRAB",
+      "author": "Andreas O",
+      "rating": 1,
+      "text": "Undvik detta stället. Idag 8e September visade personalen tydligt diskriminerande beteende när min sambo blev avvisad på grund av “begränsning på max två barnvagnar” – trots att det redan stod FYRA inne, alla med blonda mammor. Hon, med mörkt hår, fick inte sitta inne. Oacceptabelt och rasistiskt bemötande! Skäms på er! Kommer anmäla er till Diskrimineringsombudsmannen och Konsumentverket.",
+      "date": "a month ago",
+      "helpful": 10
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21oeVZubG9jRkJTU1U5amFGWk9WWEI2ZG14ME5tYxAB",
+      "author": "Yommy Oduwusi Davids",
+      "rating": 5,
+      "text": "Decent corner piece Cafe.",
+      "date": "2 months ago",
+      "helpful": 7
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25sclVXOVFXakpVY2twbk16UmpWbmt4Y1ROSVNYYxAB",
+      "author": "Alice Darner",
+      "rating": 3,
+      "text": "The food was pretty meh, but I mean alright if you like cabbage a lot I guess. Great restaurant otherwise!",
+      "date": "2 months ago",
+      "helpful": 8
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSURKOWFIVzRRRRAB",
+      "author": "Paulina Levenhagen",
+      "rating": 5,
+      "text": "One of the best Açai-Bowls I‘ve ever had🫶🏻",
+      "date": "Edited 2 months ago",
+      "helpful": 12
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUNhdUk2UXd3RRAB",
+      "author": "Cajsa B",
+      "rating": 4,
+      "text": "Supergod mat och allt är veganskt! Bra priser och trevlig personal!\n\nUppdatering: Jag har varit här ett par gånger nog och tycker ofta det är bra men det har varit några gånger nu när borden och besticken varit skitiga och när jag säger till så möts jag av lite nonchalans.",
+      "date": "Edited 2 months ago",
+      "helpful": 261
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2w5Q1VrOWxXWFF0U1hwdVEwcGZSelkwWTNOTFFuYxAB",
+      "author": "Ebba Lundqvist",
+      "rating": 3,
+      "text": "Otroligt smaklös och tråkig sallad, där de snålade med kycklingen.",
+      "date": "2 months ago",
+      "helpful": 13
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xOSll6bFZTa3RKU1ZCM1kzQkJURTVoYTJGRFRIYxAB",
+      "author": "Emil Pettersson",
+      "rating": 2,
+      "text": "Personalen väldigt kaxig, kunderna städar borden själv, ett enda kaos, en del av maten helt ok. Personalen städar alltså inte borden själv på mera än en halv timma även då platsen är fullt med folk som behöver sittplats",
+      "date": "3 months ago",
+      "helpful": 5
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2s5bE5VSnlXbDgzT0V0UVNtRjBVRUk0WjNoQlEwRRAB",
+      "author": "Anja Hansen",
+      "rating": 5,
+      "text": "Super lækker vegansk mad. Der kan være lidt forskel på hvor mæt du bliver - scramled tofu og avocado sandwich mætter mindre end fx yuzo tempeh salat. Så vælg efter hvor sulten du er - vi syntes alt var lækkert!",
+      "date": "3 months ago",
+      "helpful": 40
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT205clRtUkVUbTFUUzB0bWJVdElRMHMxVms5UFNGRRAB",
+      "author": "Kevin Onno",
+      "rating": 5,
+      "text": "Bästa vegan stället!",
+      "date": "3 months ago",
+      "helpful": 1
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xkSGJYRTFhWFF5Ukc5UVQyMHRlRk51UVZSMFNFRRAB",
+      "author": "Jörgen Wahlsten",
+      "rating": 5,
+      "text": "Great vegetarian dishes in a lovely atmosphere. Would highly recommend!",
+      "date": "3 months ago",
+      "helpful": 16
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25WSlpGbFBPVms1TjBKblpVOHRZbWhaVWpCaWQzYxAB",
+      "author": "julia",
+      "rating": 5,
+      "text": "Trevlig personal och god mat, deras tofu scramble är to die for 😍🔥",
+      "date": "3 months ago",
+      "helpful": 2
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xaU05EbHNZbmRwZEVSQ1VqZEpSbXhrWnpWNGNIYxAB",
+      "author": "Kalle Lundin",
+      "rating": 5,
+      "text": "Jäkligt bra! God mat och schysst personal. Blev serverade av Josef som levererade toppenservice👌",
+      "date": "3 months ago",
+      "helpful": 3
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2psT2REUk5NVFJzTVRFelUyMVNhVFZJUTFSalFWRRAB",
+      "author": "Erica Forest",
+      "rating": 5,
+      "text": "Gotta say I met the nicest young man working there when I visited Mahalo yesterday, so incredibly charming and helpful. I got recommended an amazing smoothie bowl called pink haze with the topping “Venice” that had fresh Swedish strawberries in it. Best place I visited so far during my 5 days in Stockholm!!",
+      "date": "3 months ago",
+      "helpful": 1
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2twelVXdEJVM2xDU3pSell6WlNTRE56ZW5sd2RGRRAB",
+      "author": "Elvira Porath",
+      "rating": 5,
+      "text": "ALLTID lika nöjd där!!!!",
+      "date": "3 months ago",
+      "helpful": 1
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tkd2RGRkVRMFF6WW5GWk56VkdOMGRsZEV4M09IYxAB",
+      "author": "Amir Mehrpanah",
+      "rating": 4,
+      "text": "It was a very hot day in Stockholm, I enjoyed the frozen smoothie. The desert was delicious but the muesli toppings were dry and really hard to eat. I'd also suggest putting better hints on how much sugar each bowl contains.\nIn general a nice place for a pit stop!",
+      "date": "3 months ago",
+      "helpful": 266
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25Vd2VtTmplRkZMVUdGZmJGUTJaRzFxTjNsS1dsRRAB",
+      "author": "Markku Heino",
+      "rating": 5,
+      "text": "Excellent food. Beyond expectations everytime",
+      "date": "3 months ago",
+      "helpful": 137
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tsNlFtRnJhRkF5VjA1R0xVOW1UVkp6YzFWeFNuYxAB",
+      "author": "Marie Brats",
+      "rating": 5,
+      "text": "Måste varmt rekommendera detta mysiga kafé! Mysig inredning och unik, maten var to die for😍 och personalen var 10/10, kommer tillbaka inom kort!",
+      "date": "3 months ago",
+      "helpful": 1
+    }
+  ],
+  "scrapedAt": "2025-10-29T18:27:53.740Z",
+  "source": "google_maps_scraper"
+}

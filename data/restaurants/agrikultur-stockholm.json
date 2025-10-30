@@ -1,0 +1,290 @@
+{
+  "restaurant": {
+    "id": "ChIJpbO8Lvh3X0YR-qDlv20g5f4",
+    "name": "Bar Agrikultur",
+    "rating": 4.5,
+    "totalReviews": 505,
+    "address": "Skånegatan 79, 116 35 Stockholm",
+    "category": "Restaurant",
+    "coordinates": {
+      "latitude": 59.3128878,
+      "longitude": 18.0833109
+    }
+  },
+  "ai": {
+    "summary": "Bar Agrikultur keeps getting praised for oysters, fish dishes, meatballs in recent reviews. Expect flavor‑forward dishes, warm, attentive staff, and a relaxed, stylish setting. Room feel: bustling energy · rooftop views · cozy, intimate room. Minor drawbacks: queues or slower pacing at peak hours; prices that can feel high; generous portions that help value. Some diners note doneness issues on some dishes and price can feel high for what you get. Gather a few friends and lean into the house favorites.",
+    "positiveKeywords": [
+      "great food",
+      "warm, attentive service",
+      "cozy, stylish atmosphere",
+      "standout signature dishes",
+      "generous portions, good value",
+      "good vegan/veggie options"
+    ],
+    "negativeKeywords": [
+      "some inconsistency in dishes",
+      "can feel pricey",
+      "queues / slower service at peak"
+    ],
+    "negativeDetails": [
+      "doneness issues on some dishes",
+      "price can feel high for what you get",
+      "sauces can feel heavy"
+    ],
+    "keyLines": [
+      "Buzzing restaurant with a straight forward menu that showcases delicious small dishes (recommend 3-4 per person) and wine/cocktails.",
+      "Food was amazing, super tasty and well presented.",
+      "The food is tasty but the portions are laughably small, the waiters cheekily say these plates are for sharing but they're the size of teacups.",
+      "Small and cozy place with incredible food.",
+      "Stumbled upon this charming little bar offering gorgeous tapas style dishes, friendly service and cosy yet stylish interior.",
+      "Their location is in a vibrant neighborhood, convenient to multiple transit services.",
+      "All the dishes we shared were little pieces of art with exceptional taste.",
+      "Candlelit, the food and drinks were amazing, beautifully paired and the service and food beauty 👌🏽 highly recommend this in the thousands of restaurants there are to choose from in this neighbourhood in Stockholm!"
+    ],
+    "avgRatingFromReviews": 4.566666666666666
+  },
+  "reviews": [
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25CQ1YwUklSVU5WVVUxNlpHSTFTMkYyTjJablFuYxAB",
+      "author": "J P",
+      "rating": 5,
+      "text": "Buzzing restaurant with a straight forward menu that showcases delicious small dishes (recommend 3-4 per person) and wine/cocktails. Seating is limited with tables close together. However, it's busy for a reason (went on a Sunday evening!)  - highly recommend!",
+      "date": "3 months ago",
+      "helpful": 85
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pOUFVFczRZV1o1T0RWRWNHNWFVVzh0UVU1QlVIYxAB",
+      "author": "Monika Graj",
+      "rating": 5,
+      "text": "Food was amazing, super tasty and well presented. The staff were friendly and helpful. Recommend!",
+      "date": "a month ago",
+      "helpful": 157
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21Wc2N6WTBkRWxVZFcxV1VGaGxhMVZKYUhreFVYYxAB",
+      "author": "Stephan Bechtoldt",
+      "rating": 3,
+      "text": "This place came recommended from the Michelin bib gourmand guide, but unfortunately absolutely did not live up to the hype.\n\nThe food is tasty but the portions are laughably small, the waiters cheekily say these plates are for sharing but they're the size of teacups.\n\nWhat made it worse was that the prices are extremely high for the ingredients you get on the plate, such as a single Persian cucumber some dollops of butter and squirts of Honey for 18 US dollars.\nFour oyster mushrooms on stick with gravy for 18 USD, or three sadly dry boar meatballs on cream for 25 USD.\n\nWe really wanted to like this place, but even though we had a reservation made days in advance, when we got there we had to wait forward felt like 30 to 40 minutes before being seated on a wild plenty of walk-ins got seated before us. The impression was if you spoke swedish you got better treatment.\n\nTo be honest the meal was off to a good start once we got seated with everything tasting good, but the portion size versus price ratio started becoming real dish after dish, and then when the final course came with a 20 to 30 minute wait, and arrived with undercooked potatoes, at a price of 28 USD, we decided to leave this type of review.",
+      "date": "2 months ago",
+      "helpful": 128
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tJeFFscFlablJPTWxGUFNTMTVOSEk0TVVWRlIwRRAB",
+      "author": "Iris Dijkstra",
+      "rating": 5,
+      "text": "Small and cozy place with incredible food. The concept is small dishes to share instead of just one meal on one plate. The ingredients are mostly locally sourced and seasonal. Combine this with creative chefs and attentive and knowledgeable waiting staff, and you get a perfect dinner for a nice evening out. To have a filling dinner, about 6 dishes are needed, which makes this not the cheapest place in Stockholm, but definitely worth the price.",
+      "date": "4 days ago",
+      "helpful": 26
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2taTlFubEpWamR0YjFocFVqZDRORlkwWTFnd1IwRRAB",
+      "author": "Dhara H",
+      "rating": 5,
+      "text": "Stumbled upon this charming little bar offering gorgeous tapas style dishes, friendly service and cosy yet stylish interior.",
+      "date": "a month ago",
+      "helpful": 107
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tGVlYySm9aVGRVWDBOMVdIWkhUemQyV21oalUyYxAB",
+      "author": "Steve Nussbaum",
+      "rating": 5,
+      "text": "Peggy and I enjoyed a fantastic meal and pleasant times at this intimate, and romantic, restaurant. We enjoyed sourdough bread with rilette, turbot on the bone, string beans with tuna, salt-brine cucumbers with honey, and oyster mushroom skewer. We shared Almond cake with Meadow sweet ice cream and blueberry sauce for dessert. Service was perfect for us. Their location is in a vibrant neighborhood, convenient to multiple transit services. We'd go back.\n\nBONUS good value\nTIP That's a sardine in that portrait. I thought it was an anchovy.",
+      "date": "a week ago",
+      "helpful": 72
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tWTGFIbFZTa05WVVhsT1EzQmpXVWw0WTFKNFJGRRAB",
+      "author": "Nikita Van Kerkhoven",
+      "rating": 5,
+      "text": "We went here in August 2025 and I can only recommend it! All the dishes we shared were little pieces of art with exceptional taste. Staff was able to recommend wines matching the dishes we ordered which elevated the experience.\n\nWe managed to get a table without reservation but would not recommend trying this yourselves considering spaces are limited and the place is popular.\n\nTheir bread was of very high quality as well so even the most simple things on the menu got the attention they deserve.",
+      "date": "a month ago",
+      "helpful": 87
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25CTFh6WkdVM2xLTFhWSFVqZzFVVzF0UW1RMFluYxAB",
+      "author": "Naheema Walji",
+      "rating": 5,
+      "text": "This restaurant lived up to all its hype from the Michelin guide and then some. It truly is a mini restaurant and we basically took it over with our group of 10. Candlelit, the food and drinks were amazing, beautifully paired and the service and food beauty 👌🏽 highly recommend this in the thousands of restaurants there are to choose from in this neighbourhood in Stockholm! The steak was cooked to perfection and the vegetarian corn dish was an explosion of deliciousness in the mouth! Pre booking was super easy and highly accommodating!",
+      "date": "a month ago",
+      "helpful": 12
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tJeFFscFlablJPTWxGUFNTMTVOSEk0TVVWRlIwRRAB",
+      "author": "Iris Dijkstra",
+      "rating": 5,
+      "text": "Small and cozy place with incredible food. The concept is small dishes to share instead of just one meal on one plate. The ingredients are mostly locally sourced and seasonal. Combine this with creative chefs and attentive and knowledgeable waiting staff, and you get a perfect dinner for a nice evening out. To have a filling dinner, about 6 dishes are needed, which makes this not the cheapest place in Stockholm, but definitely worth the price.",
+      "date": "4 days ago",
+      "helpful": 26
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tGVlYySm9aVGRVWDBOMVdIWkhUemQyV21oalUyYxAB",
+      "author": "Steve Nussbaum",
+      "rating": 5,
+      "text": "Peggy and I enjoyed a fantastic meal and pleasant times at this intimate, and romantic, restaurant. We enjoyed sourdough bread with rilette, turbot on the bone, string beans with tuna, salt-brine cucumbers with honey, and oyster mushroom skewer. We shared Almond cake with Meadow sweet ice cream and blueberry sauce for dessert. Service was perfect for us. Their location is in a vibrant neighborhood, convenient to multiple transit services. We'd go back.\n\nBONUS good value\nTIP That's a sardine in that portrait. I thought it was an anchovy.",
+      "date": "a week ago",
+      "helpful": 72
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT20xQlJsUlRSamhwT0hneVR6bHdjVUpvT0RoQlltYxAB",
+      "author": "jessica Nygren",
+      "rating": 5,
+      "text": "Underbart goda smårätter på mysigaste restaurangen med härlig uteplats på Södermalm. Spännande och oväntade rätter. Super trevlig och kunnig personal. Goda viner som passar fint till maten.",
+      "date": "a month ago",
+      "helpful": 11
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25CTFh6WkdVM2xLTFhWSFVqZzFVVzF0UW1RMFluYxAB",
+      "author": "Naheema Walji",
+      "rating": 5,
+      "text": "This restaurant lived up to all its hype from the Michelin guide and then some. It truly is a mini restaurant and we basically took it over with our group of 10. Candlelit, the food and drinks were amazing, beautifully paired and the service and food beauty 👌🏽 highly recommend this in the thousands of restaurants there are to choose from in this neighbourhood in Stockholm! The steak was cooked to perfection and the vegetarian corn dish was an explosion of deliciousness in the mouth! Pre booking was super easy and highly accommodating!",
+      "date": "a month ago",
+      "helpful": 12
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2taTlFubEpWamR0YjFocFVqZDRORlkwWTFnd1IwRRAB",
+      "author": "Dhara H",
+      "rating": 5,
+      "text": "Stumbled upon this charming little bar offering gorgeous tapas style dishes, friendly service and cosy yet stylish interior.",
+      "date": "a month ago",
+      "helpful": 107
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pOUFVFczRZV1o1T0RWRWNHNWFVVzh0UVU1QlVIYxAB",
+      "author": "Monika Graj",
+      "rating": 5,
+      "text": "Food was amazing, super tasty and well presented. The staff were friendly and helpful. Recommend!",
+      "date": "a month ago",
+      "helpful": 157
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tWTGFIbFZTa05WVVhsT1EzQmpXVWw0WTFKNFJGRRAB",
+      "author": "Nikita Van Kerkhoven",
+      "rating": 5,
+      "text": "We went here in August 2025 and I can only recommend it! All the dishes we shared were little pieces of art with exceptional taste. Staff was able to recommend wines matching the dishes we ordered which elevated the experience.\n\nWe managed to get a table without reservation but would not recommend trying this yourselves considering spaces are limited and the place is popular.\n\nTheir bread was of very high quality as well so even the most simple things on the menu got the attention they deserve.",
+      "date": "a month ago",
+      "helpful": 87
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xadlIyNUhWM1JoZEZKc1pteHlObUl5VW14SmRWRRAB",
+      "author": "Farina G.",
+      "rating": 5,
+      "text": "A truly special restaurant, with a great atmosphere, excellent service, very good wine, and above all a culinary journey! The food was outstanding! Thank you for the wonderful evening!",
+      "date": "a month ago",
+      "helpful": 7
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21RNFRsWk1WMDlZVVZjeFowaHVlRWRPU0UxaFkzYxAB",
+      "author": "Janina Kowalski",
+      "rating": 3,
+      "text": "Went here due to the hype (and don't understand it). Had a reservation, yet waited about 30 minutes to sit. It felt like a lot of random walk-ins got seated before us, maybe because they were locals. Regardless of that, still was excited for a tasty meal. The dishes and service were fine. Many small, expensive dishes - which isn't a turnoff if they are tasty. But some were slightly underwhelming like the small persian salty cucumber sliced up with butter and honey. Near the end of our meal, it was apparent the server forgot our last dish and it came out undercooked - fun.  I wasn't overwhelmed by the food here, there were better dishes in Stockholm. Even the waiters at other fine establishments rolled their eyes when we mentioned eating here. This place for us was all hype, little bite.",
+      "date": "a month ago",
+      "helpful": 20
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21Wc2N6WTBkRWxVZFcxV1VGaGxhMVZKYUhreFVYYxAB",
+      "author": "Stephan Bechtoldt",
+      "rating": 3,
+      "text": "This place came recommended from the Michelin bib gourmand guide, but unfortunately absolutely did not live up to the hype.\n\nThe food is tasty but the portions are laughably small, the waiters cheekily say these plates are for sharing but they're the size of teacups.\n\nWhat made it worse was that the prices are extremely high for the ingredients you get on the plate, such as a single Persian cucumber some dollops of butter and squirts of Honey for 18 US dollars.\nFour oyster mushrooms on stick with gravy for 18 USD, or three sadly dry boar meatballs on cream for 25 USD.\n\nWe really wanted to like this place, but even though we had a reservation made days in advance, when we got there we had to wait forward felt like 30 to 40 minutes before being seated on a wild plenty of walk-ins got seated before us. The impression was if you spoke swedish you got better treatment.\n\nTo be honest the meal was off to a good start once we got seated with everything tasting good, but the portion size versus price ratio started becoming real dish after dish, and then when the final course came with a 20 to 30 minute wait, and arrived with undercooked potatoes, at a price of 28 USD, we decided to leave this type of review.",
+      "date": "2 months ago",
+      "helpful": 128
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21aZk5rZFNkR2N3WkdGZldYWTVkMUphUXpWVVlYYxAB",
+      "author": "Emma Sinclair",
+      "rating": 5,
+      "text": "Bar Agrikultur was by far the best meal I had on my trip to Europe. Everything was absolutely amazing!!!",
+      "date": "Edited 2 months ago",
+      "helpful": 6
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25neU1qbExkSG90ZGxGbFMyb3lhSGxvTW1oYWVHYxAB",
+      "author": "Amanda Starstream",
+      "rating": 2,
+      "text": "I remember the food here being good, but the service this time was unbelievably poor. The manager was rude, dismissive, and refused reasonable seating requests. We left without eating. Completely unprofessional — I will not return.",
+      "date": "2 months ago",
+      "helpful": 1
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25BelVEQmhiR05QYW1Sa1h6RnpNWEZtVWs1NlNHYxAB",
+      "author": "Frida Setterberg",
+      "rating": 5,
+      "text": "Jättegod mat, varje gång. Trevlig snackis personal, bra service! Spontanade och fick bord på uteserveringen på typ 5 min.",
+      "date": "2 months ago",
+      "helpful": 3
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21ObllpMDBUbFJvUVd0bGMyOW1SR2RDUTNGVlVXYxAB",
+      "author": "Nausica Aldeghi",
+      "rating": 3,
+      "text": "The food is really good but this whole “small plates to share at a main price” has to stop. It gets insanely expensive and you eat two bites each. You even have to pay 90 kr for bread. Also, we had a tiny table outside so close to other tables that we could barely move.",
+      "date": "2 months ago",
+      "helpful": 32
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xWck1uZHVhMFoxVjFOdE5XMUVXVE53WXpKbFNGRRAB",
+      "author": "Luke Sonnet",
+      "rating": 4,
+      "text": "Great service, nice place, good dishes and menu.\n\nBut it was too salty. Both mushroom dishes and the split peas just had way too much salt. I like salty food. This was too much for what we're otherwise tasty dishes.\n\nThe salad and wines banged.",
+      "date": "2 months ago",
+      "helpful": 30
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xWUGEzUkRRa1JVWWxVdGJYbGlSbEJ2TmpSUmVWRRAB",
+      "author": "David Ekberg",
+      "rating": 5,
+      "text": "Underbart och trevligt, alltid en favorit",
+      "date": "2 months ago",
+      "helpful": 36
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUN4cDVDd2dnRRAB",
+      "author": "Gastroholic A",
+      "rating": 4,
+      "text": "Listen to their recommendations and then enjoy the ride!",
+      "date": "Edited 2 months ago",
+      "helpful": 129
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tOelEwaFdObTA0WHkxamQxOVhZM2RaVFdVeFZtYxAB",
+      "author": "Tor Fåhraeus",
+      "rating": 5,
+      "text": "Fantastisk mat! favoriterna var paprikan, råbiffen och tomattarten. Perfekt service som hela tiden låg rätt med tajming och mycket trevligt bemötande samtidigt som det inte va tillkonstlat eller överdrivet.\n\nSmakerna är unika men samtidigt inte för svåra. 5/5 är givet.",
+      "date": "3 months ago",
+      "helpful": 40
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tKeVRXOTJSRUZsY210WGJVVm1RMDV5VmxkVVpXYxAB",
+      "author": "Mårten Bokedal",
+      "rating": 5,
+      "text": "This place is amazing for food lovers. But. Be aware. If you are like the German couple next to us, ordering two small dishes to share, wanting re-fill on bread for free. Then don’t go here.\n\nGo here for the excellent staff, the amazing food. Enjoy!",
+      "date": "3 months ago",
+      "helpful": 3
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pkaU5GSlJkMmw2TURGRVFqWklORWxWYVVoQ1pIYxAB",
+      "author": "堀部太一",
+      "rating": 5,
+      "text": "今回のストックホルム滞在の中で最も美味しく楽しめたのがこちらのお店でした。\n\n注文したのはこちら。日本では馴染みのない料理の数々でしたが、どれも素晴らしく美味しかったです。\n\nCHEESE BALLS & GARLIC HONEY 95:\nALMOND POTATO, HAY CREAM, VENDACE ROE & ÄTTIKA 235:\nYELLOW SPLIT PEAS, GÄRDA, PARSLEY & ALEPPO 175:\nWILD BOAR SKEWER, YOGHURT, PUMPKIN SEED & XIPISTER 155:\nQUEEN BAY SCALLOP, HARISSA & ALMOND 185:\nCHEESE, BROWNED BUTTER, WILD FIG & HAZELNUT 125:\n\nまたスタッフの方もとてもフレンドリーかつ丁寧なので、心地よく食事の時間を過ごす事ができました。テラス席が人気なので、ゆったり過ごすには店内もおすすめです。\n\n今回はスケジュールの都合であまり飲む事ができなかったのですが、アルコールメニューも豊富なので食事中心でも飲む事中心でも楽しめると思います。",
+      "date": "3 months ago",
+      "helpful": 124
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pKTFJraDFZMlZzYVRWcU5uTk1aekZYVkRoalYyYxAB",
+      "author": "Doriana Ribaudo",
+      "rating": 5,
+      "text": "Ottimo cibo in una deliziosa atmosfera. Bravissima Maria. A presto, in Italia !",
+      "date": "3 months ago",
+      "helpful": 49
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21VelpIZGZTR0ZKY0RaQ1gyZHdTVmc0VkUxTVVVRRAB",
+      "author": "Julia S.",
+      "rating": 5,
+      "text": "Профитроли с сыром были великолепны, сфоткать не успели))) Попробовали ещё лисички и митболы на шампуре. У митболов достаточно сильный яркий вкус. Лисички нежные и вкусные.\n\nДесерты: баскский чизкейк нежнейший и сыр с маленьким инжиром.\n\nВсё было идеально. Особенно размер порций, можно попробовать много разного.",
+      "date": "3 months ago",
+      "helpful": 13
+    }
+  ],
+  "scrapedAt": "2025-10-29T19:25:58.290Z",
+  "source": "google_maps_scraper"
+}

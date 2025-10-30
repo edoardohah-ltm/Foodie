@@ -1,0 +1,335 @@
+{
+  "restaurant": {
+    "id": "ChIJU-LN1naj7EMRMm3o35Kquek",
+    "name": "Kaffeverket",
+    "rating": 4.2,
+    "totalReviews": 644,
+    "address": "Sankt Eriksgatan 88, 113 62 Stockholm",
+    "category": "Cafe",
+    "coordinates": {
+      "latitude": 59.3413708,
+      "longitude": 18.038158799999998
+    }
+  },
+  "ai": {
+    "summary": "Kaffeverket keeps getting praised for fish dishes in recent reviews. Expect flavor‑forward dishes, warm, attentive staff, and a relaxed, stylish setting. Guests point out: prices that can feel high. A few reviews specifically mention service can feel unfriendly and doneness issues on some dishes. Ideal for caffeine die‑hards who still want a proper meal.",
+    "positiveKeywords": [
+      "excellent coffee & pastries",
+      "cozy, stylish atmosphere",
+      "great food",
+      "warm, attentive service",
+      "good vegan/veggie options",
+      "standout signature dishes"
+    ],
+    "negativeKeywords": [
+      "some inconsistency in dishes",
+      "can feel pricey"
+    ],
+    "negativeDetails": [
+      "service can feel unfriendly",
+      "doneness issues on some dishes",
+      "food arrived cold"
+    ],
+    "avgRatingFromReviews": 4.162162162162162
+  },
+  "reviews": [
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUNKN3F5amhBRRAB",
+      "author": "C S",
+      "rating": 5,
+      "text": "Beautiful! 🥰\nI loved the inside seating area. It is very spacious! The pastries looked really fresh and delicious 😋 the staff was super nice and they have a great selection of drinks.\nCake was super good and the iced latte too!\nDefinitely a recommendation! ❤️🤝🏼",
+      "date": "2 years ago",
+      "helpful": 432
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUN1Nl9lZkl3EAE",
+      "author": "Nuchnalin Leerasantana",
+      "rating": 4,
+      "text": "Nice house blend bean and yummy cake :)\n\nI found this café on google and decide to give it a try. The atmosphere is nice especially hanging outside. A cup of coffee is pretty well-made and good blend of coffee. The cold-press juice is highly recommend. Lemon cake is refreshing as well. The service is very nice. Price is slightly expensive but acceptable.",
+      "date": "Edited 3 years ago",
+      "helpful": 893
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSURPc1lUbl93RRAB",
+      "author": "Michael Greenberg",
+      "rating": 5,
+      "text": "Great coffee with pastries on offer, with lots of places to sit. Strong WiFi, water on tap, multiple bathrooms, located just a couple blocks from the metro station. Definitely recommend this cafe!",
+      "date": "3 years ago",
+      "helpful": 293
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUNtZzhHSURnEAE",
+      "author": "Pyrognats",
+      "rating": 3,
+      "text": "The place fills up fast late morning. Overall, nice place to hang out for a drink and to meet friends but would skip the food.\n\nWe visited for breakfast and found a welcoming café close to St Eriksplan's metro.\n\nWe found crossiant, cakes, hardboiled eggs with Kalles kaviar and Scandinavian styled sandwiches laid out on the counter and looking delicious.\n\nThe staff was friendly and helped warmed up our orders of crossiant, banana cake on request. We also ordered cortado and cappuccino. The food and drinks were brought to our table.\n\nFood wise, we found both crossiant and cake nice to look at. Taste wise was artificially sweet and unencouraging. After taking some bites, the palate refuses to continue.\n\nThe espresso for our drinks were brewed dark and aromatic. Milk was frothy and warm. It provided a satisfactory caffeine kick for the morning.",
+      "date": "3 years ago",
+      "helpful": 1325
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUNobDh1Y2ZnEAE",
+      "author": "Christian Sailor",
+      "rating": 5,
+      "text": "What a great experience! I went here yesterday and was greeted by the most friendly barista EVER!!  I did not catch her name but she was from Poland and made excellent food recommendations.   Please thank her for me.  See you next time!",
+      "date": "2 years ago",
+      "helpful": 186
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUNRNUlMZ3N3RRAB",
+      "author": "Alden Conant",
+      "rating": 5,
+      "text": "This place had me at the mismatched floral dishes, but I come back for the cozy atmosphere (great in any season), the pastries, and the reliably good food / coffee. It's also dog friendly.",
+      "date": "Edited 7 years ago",
+      "helpful": 140
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSURRMHRfS3J3RRAB",
+      "author": "Kyle Neiswender",
+      "rating": 5,
+      "text": "Quick service, friendly staff, delicious food. Asian salmon bowl was fresh and fun for this warm day. Very happy to sit outside under their awning.\n\nHighly suggested!",
+      "date": "7 years ago",
+      "helpful": 89
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUM2eU0yWXZ3RRAB",
+      "author": "Sebastian Deka",
+      "rating": 5,
+      "text": "The best coffee place in Stockholm. The best coffee, the best vibe and decor, great food and pastry. Super nice staff as it's only a standard in Sweden.",
+      "date": "4 years ago",
+      "helpful": 14
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUNwd3ViNVJBEAE",
+      "author": "J. P.",
+      "rating": 4,
+      "text": "Ein besonderes Erlebnis in Bezug auf das Essen. Sehr lecker und die Preise sind wirklich angebracht. Durch das Ambiente ist im Café eine angenehme Grundstimmung.",
+      "date": "2 years ago",
+      "helpful": 31
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSURKd2Jlb2hnRRAB",
+      "author": "Devy Kartika Ratnasari",
+      "rating": 5,
+      "text": "I like the atmosphere. This is actually a good place to study or work. They have WiFi and toilet, but lack of electrical outlets. Though the place is spacious, I could only find an electrical outlet in the room next to the counter. You better bring full-charged laptop if you plan to study or work with your laptop.\n\nI got myself the coconut brownie and green tea. The coconut brownie is really good!!! It is chocolatey, more cakey than fudgy, and pairs well with shredded coconut over the top of the brownies. Highly recommended!!!",
+      "date": "2 years ago",
+      "helpful": 30
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSURKZ3NQLWFnEAE",
+      "author": "Jonah Olsson",
+      "rating": 3,
+      "text": "Kaffet (espresso, latte osv) är tyvärr bedrövligt sedan början av året och verkar inte kunna ställas in korrekt av personalen. Smakar sump och beskt.\n\nKakor och mat är desto bättre och kan rekommenderas.",
+      "date": "2 years ago",
+      "helpful": 217
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUNKNTRDZEl3EAE",
+      "author": "Malin Olsson",
+      "rating": 5,
+      "text": "Bästa personalen, maten, viben i stan! Älskar att plugga/ jobba ifrån kaffeverket",
+      "date": "2 years ago",
+      "helpful": 8
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUNKZzlmX2VnEAE",
+      "author": "Chatarina Reinholdsson",
+      "rating": 3,
+      "text": "Vi var där och tog en lunch efter många bra recensioner,\nvalde 2 avokadomackor blev så besvikna !\nEn svag 3a på dom .\nBrödet för hårt stekt , avokadoröran var iskall med stora bitar i , smakade inget mer än chili, ingen sälta/ syra.\nÄr bröden stekta el grillade i nån slags olja el smör kändes inte så vart fall.\nHade behövt piffas upp med balsamico el dylikt...\nSorry blir inget fler besök.\n(Ingen glädje hos de serverande heller tyvärr)",
+      "date": "2 years ago",
+      "helpful": 3
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUNKN3F5amhBRRAB",
+      "author": "C S",
+      "rating": 5,
+      "text": "Beautiful! 🥰\nI loved the inside seating area. It is very spacious! The pastries looked really fresh and delicious 😋 the staff was super nice and they have a great selection of drinks.\nCake was super good and the iced latte too!\nDefinitely a recommendation! ❤️🤝🏼",
+      "date": "2 years ago",
+      "helpful": 432
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUNKbG9yLUZ3EAE",
+      "author": "Teo Zimmer",
+      "rating": 5,
+      "text": "Great specialty coffee from Morgon Roasters (espresso roast was a tiny bit too dark roasted for me to like it as espresso or americano, but great in cappuccino!), the vegan chocolate cake and bun were awesome as well!",
+      "date": "2 years ago",
+      "helpful": 25
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUR4eVBxTXJRRRAB",
+      "author": "johan granberg",
+      "rating": 5,
+      "text": "Trevligt och gott",
+      "date": "2 years ago",
+      "helpful": 285
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUN4aHRpTjhRRRAB",
+      "author": "Emelie",
+      "rating": 2,
+      "text": "The place it self is cosy and nice but the staff (at least when I visited on the morning of the 16 of May) was the worse. First she let me wait like 10min to order then she was kind of rude. I asked what was on the sandwiches and it turned out she didn't mention important ingredients that was in them. When I came back (since it was fish on the egg sandwich) she once again was not that nice.",
+      "date": "2 years ago",
+      "helpful": 9
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUN4eU5YZmZBEAE",
+      "author": "Paula Orellana",
+      "rating": 4,
+      "text": "Nice food and atmosphere.\nOnly 2 plugs available to connect and work. Wifi was not working properly.",
+      "date": "2 years ago",
+      "helpful": 57
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSURScmZmRUhBEAE",
+      "author": "Yana Ilmovska",
+      "rating": 5,
+      "text": "Очень вкусный завтрак,неплохая порция, кофе неплохой, выпечка топовая",
+      "date": "2 years ago",
+      "helpful": 864
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSURScnRLWFlBEAE",
+      "author": "Erik Eriksson",
+      "rating": 5,
+      "text": "Jättebra",
+      "date": "2 years ago",
+      "helpful": 276
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSURSanJTSWdBRRAB",
+      "author": "Hussein “HKa”",
+      "rating": 4,
+      "text": "There is nothing more pleasing then seing Lovisa pouring coffee with a smile in the morning. This is a finanstic chill coffee and a good place for work and long conversations.",
+      "date": "2 years ago",
+      "helpful": 226
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSURSMnB2cFNnEAE",
+      "author": "Selim Şentürk",
+      "rating": 5,
+      "text": "The cafe is great. I tried Chai Latte with a Swedish dessert. Staff is positive and helpful. Great place to study/work.",
+      "date": "2 years ago",
+      "helpful": 15
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSURSeW9QN1lREAE",
+      "author": "Layla Melo",
+      "rating": 5,
+      "text": "Capuccino was tasty, with the right amount of milk. Interior design is aesthetically pleasing and staff was cordial!",
+      "date": "2 years ago",
+      "helpful": 15
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUNSdzY3a3R3RRAB",
+      "author": "Filippa Granåsen",
+      "rating": 4,
+      "text": "Gott kaffe check!!! Mysig lokal med goda bullar och trevliga baristor",
+      "date": "2 years ago",
+      "helpful": 282
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUNSeHUyZ0lBEAE",
+      "author": "Ana G.",
+      "rating": 2,
+      "text": "We went there on a Sunday morning. Even though they didn't have 2 of the options we wanted to order the coffee was good and good quality. However the service was pretty bad, the girl was specially rude, serving us the coffee in the table with bad manners and giving not very nice answer to all the costumers in general.",
+      "date": "2 years ago",
+      "helpful": 53
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUNSOUxqS3l3RRAB",
+      "author": "Priyanjali Dev Burman",
+      "rating": 3,
+      "text": "An alright place that has the typical ambience a cafe in Vasastan would offer. Feels quite modern and cosy. The menu is quite simple mostly consisting of things that are easily found at most brunch spots. The service however is not great. The staff appeared a bit rude and they were missing drinks on the menu other than coffee. Worth visiting for quick bite but hopefully the service improves.",
+      "date": "2 years ago",
+      "helpful": 12
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUNSeVBMQVFBEAE",
+      "author": "Oleksandra Zemliakova",
+      "rating": 5,
+      "text": "Wonderful place for fika or Saturday brunch.",
+      "date": "2 years ago",
+      "helpful": 191
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSURocGRTQkt3EAE",
+      "author": "Mikael Lidberg",
+      "rating": 1,
+      "text": "Ett café som serverar ljummet kaffe.",
+      "date": "2 years ago",
+      "helpful": 3
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSURoZ2NDTzZnRRAB",
+      "author": "Paula",
+      "rating": 4,
+      "text": "Nice, rather small place with different vegan options.",
+      "date": "2 years ago",
+      "helpful": 135
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSURoc3NYNXd3RRAB",
+      "author": "Sophie Bloomfield",
+      "rating": 5,
+      "text": "Such a charming little cafe with the friendliest staff and super tasty cakes",
+      "date": "2 years ago",
+      "helpful": 73
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSURoMk42QVlBEAE",
+      "author": "Mila Lovic",
+      "rating": 5,
+      "text": "COOL AND CUTE",
+      "date": "2 years ago",
+      "helpful": 288
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUNobDh1Y2ZnEAE",
+      "author": "Christian Sailor",
+      "rating": 5,
+      "text": "What a great experience! I went here yesterday and was greeted by the most friendly barista EVER!!  I did not catch her name but she was from Poland and made excellent food recommendations.   Please thank her for me.  See you next time!",
+      "date": "2 years ago",
+      "helpful": 186
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUNoMVpqU19RRRAB",
+      "author": "John Nafa",
+      "rating": 1,
+      "text": "Chai latte som smakar diskmedel..",
+      "date": "2 years ago",
+      "helpful": 56
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUNobGZLTFBBEAE",
+      "author": "Ron Tong",
+      "rating": 2,
+      "text": "No tablets allowed even for reading a book. Got kicked out for trying to read, when the cafe wasn’t even busy! Arbitrary rules that make no sense. Go down the road for a real coffee shop",
+      "date": "2 years ago",
+      "helpful": 81
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSURCMy1lcTd3RRAB",
+      "author": "Magnus Pihl",
+      "rating": 5,
+      "text": "Mysigt, lugnt café med skön dämpad belysning. God kokoskaka och cappuccino (90kr tillsammans). Väldigt goda läskedrycker (köpte någon med ingefära som var väldigt frisk i smaken).",
+      "date": "2 years ago",
+      "helpful": 210
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUNCMWQzTGJnEAE",
+      "author": "Faraz",
+      "rating": 5,
+      "text": "Amazing coffee and vibe.",
+      "date": "2 years ago",
+      "helpful": 1517
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUNCaFlyTXFBRRAB",
+      "author": "Espen Overgaard",
+      "rating": 5,
+      "text": "Tasty lunch, good coffee, cool place",
+      "date": "2 years ago",
+      "helpful": 20
+    }
+  ],
+  "scrapedAt": "2025-10-29T18:28:23.537Z",
+  "source": "google_maps_scraper"
+}

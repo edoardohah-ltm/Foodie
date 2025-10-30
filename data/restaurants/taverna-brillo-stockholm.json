@@ -1,0 +1,446 @@
+{
+  "restaurant": {
+    "id": "ChIJS7W_U6WdX0YRPQpOwDTSM7Y",
+    "name": "Brillo Pizza Fältöversten",
+    "rating": 3.9,
+    "totalReviews": 338,
+    "address": "Erik Dahlbergsallén 16, 115 20 Stockholm",
+    "category": "Pizza restaurant",
+    "coordinates": {
+      "latitude": 59.3397787,
+      "longitude": 18.0902824
+    }
+  },
+  "ai": {
+    "summary": "Brillo Pizza Fältöversten earns repeat shout‑outs for signature plates regulars recommend. Expect flavor‑forward dishes, warm, attentive staff, and a relaxed, stylish setting. Heads‑up: a busier, noisier room at times. Occasional feedback calls out tight seating when busy. Best for sharing: order a couple of signatures and pass plates.",
+    "positiveKeywords": [
+      "warm, attentive service",
+      "great food",
+      "cozy, stylish atmosphere",
+      "good vegan/veggie options",
+      "standout signature dishes"
+    ],
+    "negativeKeywords": [
+      "busy and noisy at times",
+      "some inconsistency in dishes"
+    ],
+    "negativeDetails": [
+      "tight seating when busy"
+    ],
+    "keyLines": [
+      "I was surprised there wasn’t much cheese, pepperoni and pineapple.",
+      "The staff were incredibly friendly and welcoming, which made the whole experience even better.",
+      "Great pizza - fresh ingredients, perfect crust, and friendly staff!",
+      "Only thing I couldn’t find were crushed red peppers to zip it up a bit more.",
+      "They helped to choose pizza for children and pizza for adults.",
+      "2 x hawaii pizza and 2 x Norrlands beers later, we are satisfied diners😍 great efficient and polite service If we were coming back to Stockholm, we would come back there for sure.",
+      "I tried that weird \"Vegan Kebab Pizza\", which turned out to be nice.",
+      "Wonderful food, great service and a great place to come if you are gluten intolerant!"
+    ],
+    "avgRatingFromReviews": 3.1
+  },
+  "reviews": [
+    {
+      "id": "ChdDSUhNMG9nS0VMbkE0WTd3dC0yQzBRRRAB",
+      "author": "Febrae Lim",
+      "rating": 2,
+      "text": "I was surprised there wasn’t much cheese, pepperoni and pineapple. And the dough is chewy, almost like a bubble gum. It is my first time ordering here, so idk if it is always like this or just now. But I definitely wouldn’t risk ordering next time :)",
+      "date": "4 months ago",
+      "helpful": 11
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pZMGFXbFZVMmRwWmpsdFpXNHlUa2xyZUVOa1prRRAB",
+      "author": "Syva Roksolana",
+      "rating": 5,
+      "text": "I recently visited this restaurant with my friends, and I can honestly say I had the best pizza of my life here! The staff were incredibly friendly and welcoming, which made the whole experience even better. I ordered the kebab pizza and it was absolutely amazing — perfectly cooked, full of flavor, and loaded with delicious toppings. The atmosphere was warm and inviting, and everything from service to taste was spot-on. Highly recommended — I’ll definitely be coming back!",
+      "date": "2 months ago",
+      "helpful": 3
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xOT1IzTktjMVozVGt4eFJFbHZaMGxrVFZjMGVGRRAB",
+      "author": "Benjamin Yair",
+      "rating": 5,
+      "text": "Great pizza - fresh ingredients, perfect crust, and friendly staff!",
+      "date": "a month ago",
+      "helpful": 2
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUNuNkw3R0FnEAE",
+      "author": "Slang 4201",
+      "rating": 4,
+      "text": "Decent pizza at a good price. $13.50 USD for a filling pepperoni. Only thing I couldn’t find were crushed red peppers to zip it up a bit more. Probably there, but I didn’t find it, nor did I look too hard.",
+      "date": "a year ago",
+      "helpful": 335
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUQ1bkppdE9nEAE",
+      "author": "Jekaterina K",
+      "rating": 5,
+      "text": "The most delicious pizza. Friendly waiter and nice service. They helped to choose pizza for children and pizza for adults. We ordered 2 pizzas and took more with us on the ferry",
+      "date": "2 years ago",
+      "helpful": 15
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSURybThUWVlREAE",
+      "author": "Dawn Inett",
+      "rating": 5,
+      "text": "Wondering around Stockholm, we ambled in for lunch. 2 x hawaii pizza and 2 x Norrlands beers later, we are satisfied diners😍 great efficient and polite service\nIf we were coming back to Stockholm, we would come back there for sure.",
+      "date": "a year ago",
+      "helpful": 122
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUQ2M003N1pnEAE",
+      "author": "Måsen",
+      "rating": 4,
+      "text": "Good and clean place for a quick bite. Friendly staff. I tried that weird \"Vegan Kebab Pizza\", which turned out to be nice.",
+      "date": "4 years ago",
+      "helpful": 270
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21WUmNFRjBWbGx2TTJoeFgyNUJSa0poYlRCRFFuYxAB",
+      "author": "Jessika Lind",
+      "rating": 5,
+      "text": "Wonderful food, great service and a great place to come if you are gluten intolerant!",
+      "date": "2 months ago",
+      "helpful": 1
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT20wMVREQlVaMWRLWkVWNFpscHlRVVJPUkVGTmFIYxAB",
+      "author": "Mi V",
+      "rating": 5,
+      "text": "Personalen är så trevligta och vällkomna, maten är good, snabbt servering bra tjänst.\nEn extra stor tack till Mohamed som va vid kassan ☺️",
+      "date": "2 weeks ago",
+      "helpful": 28
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xGVlEwWnFaMWR4ZFVWeU9HZFdjRTFoT1hoME4wRRAB",
+      "author": "Fanny J",
+      "rating": 3,
+      "text": "Helt okej pizza, seg botten och lite smaklös men tycker ändå den är godkänd i förhållande till pris. Upplever dock att pizzorna med creme fraiche-bas generellt är bättre än de med tomatsås som upplevs rätt torra och tråkiga.",
+      "date": "a month ago",
+      "helpful": 108
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xOT1IzTktjMVozVGt4eFJFbHZaMGxrVFZjMGVGRRAB",
+      "author": "Benjamin Yair",
+      "rating": 5,
+      "text": "Great pizza - fresh ingredients, perfect crust, and friendly staff!",
+      "date": "a month ago",
+      "helpful": 2
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21SMVVGWmpPRjlEZDIxdlVuWkhTR3A2TURkMWFXYxAB",
+      "author": "Zenith Paz",
+      "rating": 3,
+      "text": "Trots ansträngningen att leverera en högkvalitativ pizza, uppnåddes inte önskat resultat. Degens konsistens upplevdes som för tjock, medan servicen var bra",
+      "date": "2 months ago",
+      "helpful": 243
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT205MmFHNVJhWEpUYTJaeWJGTndWM2hyTlc4dGMwRRAB",
+      "author": "Daniel Bylund",
+      "rating": 5,
+      "text": "Sällan man hittar godare pizza i Sverige! Lifehack, doppa i bea sås.",
+      "date": "2 months ago",
+      "helpful": 111
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21WUmNFRjBWbGx2TTJoeFgyNUJSa0poYlRCRFFuYxAB",
+      "author": "Jessika Lind",
+      "rating": 5,
+      "text": "Wonderful food, great service and a great place to come if you are gluten intolerant!",
+      "date": "2 months ago",
+      "helpful": 1
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT201VFEzaFVaWFZTV2xNMlVITnJSMnhYYTFKMk9HYxAB",
+      "author": "Plaganyi Vilma",
+      "rating": 5,
+      "text": "Vi besökte med en stor grupp och alla hittade en fantastisk pizza som de älskade! De har ett fantastiskt utbud, inklusive veganska och glutenfria alternativ, så det finns verkligen något för alla. Kvaliteten var förstklassig, smakerna var otroliga och personalen fick oss att känna oss så välkomna. Det här stället är ett måste för alla pizzälskare!",
+      "date": "2 months ago",
+      "helpful": 9
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pZMGFXbFZVMmRwWmpsdFpXNHlUa2xyZUVOa1prRRAB",
+      "author": "Syva Roksolana",
+      "rating": 5,
+      "text": "I recently visited this restaurant with my friends, and I can honestly say I had the best pizza of my life here! The staff were incredibly friendly and welcoming, which made the whole experience even better. I ordered the kebab pizza and it was absolutely amazing — perfectly cooked, full of flavor, and loaded with delicious toppings. The atmosphere was warm and inviting, and everything from service to taste was spot-on. Highly recommended — I’ll definitely be coming back!",
+      "date": "2 months ago",
+      "helpful": 3
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21wd1RWOVNTamQ2ZDJkVWRFUlBVa1JUZDB4Q2NHYxAB",
+      "author": "Marie Bergström",
+      "rating": 1,
+      "text": "Sämsta pizzan jag smakat!",
+      "date": "2 months ago",
+      "helpful": 3
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21GSUxVWmhTRUpzU2toVVFUTlBRV3RZVTJaWFdrRRAB",
+      "author": "Christoffer Johansson Åman",
+      "rating": 1,
+      "text": "Tja, åt nyss på denna resturang med min vän. Beställde en visuvio för 140kr. Den serverades med två långa och stora skinkbitar, såg äckligt och oätbart ut! Ena skinkan hade mörka/blåa utslag, smakade inte bra heller!! Min vän tyckte exakt likadant.\n\nSpara era pengar och är inte här, gick minus i ekonomin och slösade tid.\n#SparaEraPengar",
+      "date": "2 months ago",
+      "helpful": 1
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2toV1puQnpVRTA0YjNvd1FuVXRibWxsWlRCc1dYYxAB",
+      "author": "Goro Aarseth",
+      "rating": 5,
+      "text": "Kjempegod service og hyggelig sted 😊 Supergod  kebabpizza, margarita og spicy pepperoni var også veldig gode, og hvitløksdressingen var deilig.",
+      "date": "3 months ago",
+      "helpful": 1
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VMbkE0WTd3dC0yQzBRRRAB",
+      "author": "Febrae Lim",
+      "rating": 2,
+      "text": "I was surprised there wasn’t much cheese, pepperoni and pineapple. And the dough is chewy, almost like a bubble gum. It is my first time ordering here, so idk if it is always like this or just now. But I definitely wouldn’t risk ordering next time :)",
+      "date": "4 months ago",
+      "helpful": 11
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTURvcU12TTlnRRAB",
+      "author": "Lina",
+      "rating": 2,
+      "text": "such boring pizza, like a try piece of bread with some sprinkles of cheese on top\n\ntried using their chili oil and it tasted rancid\n\ntruly disappointing",
+      "date": "6 months ago",
+      "helpful": 4
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnTUNRcWE3WmFnEAE",
+      "author": "Dejan Inic",
+      "rating": 1,
+      "text": "Beställde två pizzor och det första var att den som var i kassan knappt kunde höras och var så långsam. Men ok alla kan ha en dålig dag.\n\nPizzlrna kom och det var väldigt annorlunda från alla andra pizzor i Sverige. Degen hade nog stått i minst 8 timmar innan man gräddadd den. Och degen var hård. Men smaken var inte alls så man tänkt sig. Det var svårt att säga att det var gott.\n\nAtmosfären var som på vilken annan pizzeria som helst. Fast utan folk.\n\nTack men nej tack. Man blev mätt men inget mer.",
+      "date": "7 months ago",
+      "helpful": 169
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTURna2RxUHJRRRAB",
+      "author": "Ulf Thorman",
+      "rating": 1,
+      "text": "Testade detta ställe igen senast var flera månader sen, då var jag missnöjd men ville testa en gång till.\nVilket misstag vidrig pizza med noll smak! får fryst pizza från Garant att upplevas som en Guide Michelin upplevelse!\nPizzasalladen var dock mycket god.",
+      "date": "8 months ago",
+      "helpful": 6
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnTUNnNktMNk5REAE",
+      "author": "Jérôme Soller",
+      "rating": 5,
+      "text": "Bonnes pizzas, accueil agréable. Pratique pour un déjeuner.",
+      "date": "8 months ago",
+      "helpful": 60
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSURmZ3JPRExnEAE",
+      "author": "B.S A",
+      "rating": 1,
+      "text": "Dålig pizza som var bränd och deget var katastrof aldrig mer här ifrån",
+      "date": "9 months ago",
+      "helpful": 21
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUR2MWVIVm5nRRAB",
+      "author": "YARA M&C",
+      "rating": 2,
+      "text": "Unfortunately the pizza is very poor in taste and quality",
+      "date": "10 months ago",
+      "helpful": 6
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUN2ai1qbTJBRRAB",
+      "author": "pradena77",
+      "rating": 3,
+      "text": "Helt okej pizza.",
+      "date": "10 months ago",
+      "helpful": 40
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUN2NktUVl9RRRAB",
+      "author": "Ewa Lundgren",
+      "rating": 1,
+      "text": "Sämsta pizza jag fått någonsin!",
+      "date": "10 months ago",
+      "helpful": 1
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUMzdlp6eUV3EAE",
+      "author": "Axel gabrielsson",
+      "rating": 1,
+      "text": "Dålig pizza med seg botten och små torra kanter, gå och sponsra din lokala turkpizza istället för på detta coola inne ställe.",
+      "date": "11 months ago",
+      "helpful": 5
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSURYNUtLZmJBEAE",
+      "author": "Rami",
+      "rating": 1,
+      "text": "Bland det värsta kebabsalkadeen jag har ätit brända bitar",
+      "date": "a year ago",
+      "helpful": 2
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUNuNkw3R0FnEAE",
+      "author": "Slang 4201",
+      "rating": 4,
+      "text": "Decent pizza at a good price. $13.50 USD for a filling pepperoni. Only thing I couldn’t find were crushed red peppers to zip it up a bit more. Probably there, but I didn’t find it, nor did I look too hard.",
+      "date": "a year ago",
+      "helpful": 335
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSURic2FqbVZREAE",
+      "author": "Josef Tremmel",
+      "rating": 4,
+      "text": "Food was good but Not great. For this price totally fine.",
+      "date": "a year ago",
+      "helpful": 6
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUNiaC1iUHZ3RRAB",
+      "author": "Fina Barn",
+      "rating": 5,
+      "text": "Maggan var otrolig, tunn crust och mycket smak. Det fanns kuddar vid bänkarna, maten kom snabbt. Deras toa var också ganska bra.",
+      "date": "a year ago",
+      "helpful": 11
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUNidmM3WnZ3RRAB",
+      "author": "Johannes",
+      "rating": 3,
+      "text": "Helt OK pizza för priset men",
+      "date": "a year ago",
+      "helpful": 55
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUNiOGJ1czl3RRAB",
+      "author": "Axel",
+      "rating": 1,
+      "text": "Degig och tråkig",
+      "date": "a year ago",
+      "helpful": 3
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUNicXFUOFVBEAE",
+      "author": "Niklas Ericson",
+      "rating": 3,
+      "text": "Pizzan va helt okej men va lite degig (mycket tuggmostånd) och kebabsåsen va inte riktigt i min smak. Litet utbud på pizzor. Vinet va lite i dyraste laget, litet glas.",
+      "date": "a year ago",
+      "helpful": 102
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUNiZ3NIa1pnEAE",
+      "author": "Lotta",
+      "rating": 2,
+      "text": "Helt dödbakt pizza med för mycket och sur tomatsås, men snålt med topping.",
+      "date": "a year ago",
+      "helpful": 11
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSURybThUWVlREAE",
+      "author": "Dawn Inett",
+      "rating": 5,
+      "text": "Wondering around Stockholm, we ambled in for lunch. 2 x hawaii pizza and 2 x Norrlands beers later, we are satisfied diners😍 great efficient and polite service\nIf we were coming back to Stockholm, we would come back there for sure.",
+      "date": "a year ago",
+      "helpful": 122
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUNybjgzSk5REAE",
+      "author": "Martin Hansson",
+      "rating": 5,
+      "text": "Beställde take away för 70 personer. Kocken och gänget på Brillo var helt fantastiska. Allt sköttes med militärisk diciplin.\nFör att inte tala om pizzorna. Det var supersuccé. Till och med dom annars så gnälliga vegetarianerna var superglada!\nÄven om detta är lite mer premium så vart det marginellt dyrare än på en vanlig Pizzeria. Stark rekommendation!  Martin",
+      "date": "a year ago",
+      "helpful": 1
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSURqa2NhTl93RRAB",
+      "author": "Anders E. Skånberg",
+      "rating": 5,
+      "text": "Pizzan är god och vällagad. Och jag gillar hur trevligt stället är.\nJag personligen kanske önskar några fler varianter. Men det finns helt klart minst en för alla smaker. Personalen är supertrevlig och förtjänar en rekommendation.",
+      "date": "a year ago",
+      "helpful": 52
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSURqc3M3YVpREAE",
+      "author": "Ulf Grubbström",
+      "rating": 1,
+      "text": "Aldrig väntat så länge på pizza förut. När de väl blev färdiga, var hälften kalla. Undvik.",
+      "date": "a year ago",
+      "helpful": 55
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUNqa2FhOWRnEAE",
+      "author": "Igor Pantzare",
+      "rating": 1,
+      "text": "Pizzan var kall och degen var inte god för 5öre, och betala 30kr extra för att få lite extra mozzarella är inte värt det, fick typ 4 extra mozzarella bitar på pizzan. Pizzan var flottig. Aldrig mer att jag äter Brillo pizza.",
+      "date": "a year ago",
+      "helpful": 25
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUNqZ3AzbHRRRRAB",
+      "author": "L E",
+      "rating": 2,
+      "text": "En vanlig pizza. Inget wow i varken mat, tjänst eller atmosfär. Sätter en tvåa då priset inte matchade. Sammanfattningsvis- dyrt och mediokert.",
+      "date": "a year ago",
+      "helpful": 102
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUREOE91cDR3RRAB",
+      "author": "AS BG",
+      "rating": 2,
+      "text": "2,5 av 5",
+      "date": "a year ago",
+      "helpful": 135
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUNEeHQ3Mnh3RRAB",
+      "author": "_ EST _",
+      "rating": 1,
+      "text": "Brillo har lyckats riktigt bra med den grafiska profilen, men vad gäller mat och service har de långt kvar.\n\nTill och med när pizzan är helt färsk ur ugnen är den stenhård. Du får du tugga.. knapra... och gnaga dig igenom den. Den är så otroligt hård och seg att du får värk i käkarna när du har tagit dig igenom en hel pizza!\n\nPizzans grund, tomatsåsen, är helt smaklös. Peperonikorven på pizzan är så övergräddad att den bokstavligen splittrades som krossat glas när jag bet i den. Skinkan smakar burkskinka.\n\nPersonalen använder inte handskar eller tvättar händer mellan att de knappar på kassaapparaten och lagar mat.\n\nSummerat så var detta en smakmässig besvikelse och en produkt som långt ifrån motsvarar prisbilden.",
+      "date": "a year ago",
+      "helpful": 15
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUNEOFBXcVR3EAE",
+      "author": "Janis Zeimanis",
+      "rating": 4,
+      "text": "If you are looking for a light and quick meal, the place is ideal. Seems that it never gets too crowded during the day, so dining in a peaceful atmosphere is guaranteed.",
+      "date": "a year ago",
+      "helpful": 102
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUQ5M09MbzBRRRAB",
+      "author": "Evelina Eriksson",
+      "rating": 3,
+      "text": "God pizza, tråkig stel lokal, inte ett ställe man känner för att hänga på.",
+      "date": "a year ago",
+      "helpful": 33
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUROcnJic2hnRRAB",
+      "author": "Alexander Bergenholtz",
+      "rating": 4,
+      "text": "Good pizza 🍕",
+      "date": "a year ago",
+      "helpful": 24
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUROMnBXR1RREAE",
+      "author": "Inger Högberg",
+      "rating": 1,
+      "text": "\"Pizzadegen\" var inte klar. Alldeles rå botten. Ingen ost och mycket lite färs på tacopizzan. Värdelöst.",
+      "date": "a year ago",
+      "helpful": 5
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSURWNW95Z3RBRRAB",
+      "author": "Oskar Klang",
+      "rating": 1,
+      "text": "Det kunde ha varit 5 gånger så mycket sallad i den lilla lådan. Pizzan var mycket kall och bara lite pålägg, luktade inte bra och vi åt inte",
+      "date": "a year ago",
+      "helpful": 3
+    }
+  ],
+  "scrapedAt": "2025-10-29T19:34:36.889Z",
+  "source": "google_maps_scraper"
+}

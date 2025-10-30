@@ -1,0 +1,448 @@
+{
+  "restaurant": {
+    "id": "ChIJ54wc2FydX0YRbV4HnqHvQdI",
+    "name": "INDIA’S",
+    "rating": 4,
+    "totalReviews": 1252,
+    "address": "Birger Jarlsgatan 29, 111 45 Stockholm",
+    "category": "Modern Indian restaurant",
+    "coordinates": {
+      "latitude": 59.337584199999995,
+      "longitude": 18.069626
+    }
+  },
+  "ai": {
+    "summary": "INDIA’S keeps getting praised for steak, fish dishes in recent reviews. Expect flavor‑forward dishes, warm, attentive staff, and a relaxed, stylish setting. Room feel: loud acoustics · bustling energy · classic, historic feel. Minor drawbacks: a busier, noisier room at times. Some diners note loud room/acoustics and service can feel unfriendly. Best for sharing: order a couple of signatures and pass plates.",
+    "positiveKeywords": [
+      "great food",
+      "cozy, stylish atmosphere",
+      "warm, attentive service",
+      "standout signature dishes",
+      "good vegan/veggie options"
+    ],
+    "negativeKeywords": [
+      "busy and noisy at times",
+      "some inconsistency in dishes"
+    ],
+    "negativeDetails": [
+      "loud room/acoustics",
+      "service can feel unfriendly",
+      "sauces can feel heavy"
+    ],
+    "keyLines": [
+      "We had briani and chicken butter masala with Naans.",
+      "And since it’s a fusion, menu is very interesting.",
+      "It offers a fusion of traditional Indian cooking techniques with modern, innovative influences, bringing warmth, vibrant colors, and rich aromas of incense and spices into every dish.",
+      "The service was impeccable, resulting in a highly enjoyable evening.",
+      "Happily accommodated vegan with omnivores doing the tasting menu.",
+      "Fusion restaurant, inspired by Indian dishes, but customised with European ingredients, resulting in a very interesting menu.",
+      "Was a delightful experience with good service and ambience.",
+      "We went there for the New Year Menu (1200+ SEK)."
+    ],
+    "avgRatingFromReviews": 3.86
+  },
+  "reviews": [
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25GR1pXTkNOMUJPVUZkclNTMVpiV05JUlhsTGVYYxAB",
+      "author": "Sevil Atari",
+      "rating": 4,
+      "text": "Ate there yesterday! The food is good. We had briani and chicken butter masala with Naans. And some pre dishes. All delicious. The service is good. Once they forgot our drinks and we had an extra chicken to pay by mistake which we noticed and they took away. It is a little bit dark in the restaurant and also can we be loud. Overall good and I go back again.",
+      "date": "a month ago",
+      "helpful": 11
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VPcjc5dXVLLVlqXzVBRRAB",
+      "author": "Richa Thaper",
+      "rating": 4,
+      "text": "It’s a modern Indian restaurant. Loved the interiors and setting- very upscale. I love that unlike all Indian restaurants this is extra in terms of ambience and overall setting. And since it’s a fusion, menu is very interesting. For eg, there were lobster panipuri, asparagus samosa, tuna bhel etc. There is a limited menu, but it felt so nice with this fusion. Pani puri pipe felt a little less. We ordered butter chicken in the main course but it was too extra sweet, so beware of that if you have Indian palette. Or ask for extra hot. Prantha was very nice n crisp.\nI give 4 stars for overall setting and ambience and the upscale vibe. Haven’t gotten that feeling from any other Indian restaurant in Stockholm. And food wise interesting menu but it doesn’t have to be sweet otherwise all good.",
+      "date": "5 months ago",
+      "helpful": 463
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VKU1k4dEhieHAtUWt3RRAB",
+      "author": "Abhishek H N",
+      "rating": 5,
+      "text": "INDIA’S is a modern Indian restaurant located in central Stockholm at Birger Jarlsgatan 29. Created by chef Jonas Svensson, the restaurant pays tribute to Elite Hotels founder Bicky Chakraborty. It offers a fusion of traditional Indian cooking techniques with modern, innovative influences, bringing warmth, vibrant colors, and rich aromas of incense and spices into every dish.",
+      "date": "5 months ago",
+      "helpful": 105
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTURJcUp6bTdnRRAB",
+      "author": "Foodi Food",
+      "rating": 4,
+      "text": "This establishment offers a contemporary departure from conventional Indian restaurants.  The location is excellent, and the restaurant's design is sophisticated.\n\nThe cocktails were exceptional (5/5).\nWe began with samosas (5/5) and an avocado appetizer (3/5).\nFor the main course, we selected lamb leg (3/5) and seekh kebab (4/5), accompanied by a lassi (5/5).\n\nDessert consisted of soufflé (5/5) and crème brûlée (5/5)😋😋.\nThe service was impeccable, resulting in a highly enjoyable evening. 👍👍",
+      "date": "6 months ago",
+      "helpful": 248
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tWVFVWWklVV050TjI1V2NGQmpNbXhNVFdOMk1WRRAB",
+      "author": "Jeremiah Lee",
+      "rating": 5,
+      "text": "Delicious and filling tasting menu. They will make it actually spicy if you ask. Happily accommodated vegan with omnivores doing the tasting menu. Excellent bartender recommendations with Indian whisky.",
+      "date": "a month ago",
+      "helpful": 21
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUQzeGZDYTRRRRAB",
+      "author": "Anitha N",
+      "rating": 5,
+      "text": "Fusion restaurant, inspired by Indian dishes, but customised with European ingredients, resulting in a very interesting menu. Loved the starters. The pani puri fusion with caviar was epic, and even the raitha with the prawn samosa was yum. main course was ok. Lamb with tamarind combo was something new, maybe tamarind could be toned down a bit, to make it perfect. Great ambience and excellent service, bit high priced.",
+      "date": "11 months ago",
+      "helpful": 251
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21RME1teEhkakJ6UmpCZmFHSnVkR2hYVm1kTWJGRRAB",
+      "author": "krish bharadwaj",
+      "rating": 5,
+      "text": "Was a delightful experience with good service and ambience. Pumpkin makhani and paneer pav were amazing, we will visit again:)",
+      "date": "3 months ago",
+      "helpful": 14
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUQxeXR2cGpRRRAB",
+      "author": "Natchanon Ongjui",
+      "rating": 1,
+      "text": "We went there for the New Year Menu (1200+ SEK). For the price, we expected something special for that price but everything, I repeat, everything was lackluster. From the entrees that looked store-bought (no creativity whatsoever), to the steak that is average at its best (a small piece that came with fries and salad). The dessert was simple, too simple for that price I’d say, and we really wanted to like it but it’s just what you’d find in any supermarkets, with zero decorative presentation. I’ll let the pictures tell the story. Not only were we not satisfied by the quality of the food, we left still feeling hungry…\n\nOn the plus note, the ambiance was nice and the staff were very accommodating and friendly.",
+      "date": "a year ago",
+      "helpful": 5
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25CWmFGaFdXbFJZYUhSU1kwZzJObk5FWm1GNWNuYxAB",
+      "author": "Travel Lover",
+      "rating": 5,
+      "text": "Great food, great service, beautiful decoration ( maybe a bit dark) and great location.",
+      "date": "2 weeks ago",
+      "helpful": 67
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25GR1pXTkNOMUJPVUZkclNTMVpiV05JUlhsTGVYYxAB",
+      "author": "Sevil Atari",
+      "rating": 4,
+      "text": "Ate there yesterday! The food is good. We had briani and chicken butter masala with Naans. And some pre dishes. All delicious. The service is good. Once they forgot our drinks and we had an extra chicken to pay by mistake which we noticed and they took away. It is a little bit dark in the restaurant and also can we be loud. Overall good and I go back again.",
+      "date": "a month ago",
+      "helpful": 11
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25sV2RqVm1WVU5oTlVneVdWaG1iMHRpTW5WU01rRRAB",
+      "author": "Amed Serani",
+      "rating": 1,
+      "text": "Min lokala indiska lunch restaurang är 10X bättre. Maten total smaklös.",
+      "date": "a month ago",
+      "helpful": 17
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tWVFVWWklVV050TjI1V2NGQmpNbXhNVFdOMk1WRRAB",
+      "author": "Jeremiah Lee",
+      "rating": 5,
+      "text": "Delicious and filling tasting menu. They will make it actually spicy if you ask. Happily accommodated vegan with omnivores doing the tasting menu. Excellent bartender recommendations with Indian whisky.",
+      "date": "a month ago",
+      "helpful": 21
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT214eVZXZzFaRTFVTkV3dFFqUklSRXhIZHpsZlRsRRAB",
+      "author": "Martin Fossum",
+      "rating": 5,
+      "text": "Stort tack till er underbara människor på India’s och er assistans då min pappa kollapsade vid bordet ikväll!\n\nNi visade på stark handlingskraft och empati och hjälpte mig i en stressig situation tills ambulansen kom.\n\nGuldstjärna till er ⭐️ och jag kommer garanterat tillbaka för att prova er meny igen under lugnare omständigheter.\n\nPappa mår bra och är i trygga händer!\n\nHälsningar från Martin",
+      "date": "a month ago",
+      "helpful": 66
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25aRlkyaHFUSE4zTFRKbk1WbDZVakppTFVWcFVtYxAB",
+      "author": "Martin K",
+      "rating": 5,
+      "text": "Helnöjd!",
+      "date": "2 months ago",
+      "helpful": 20
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21SNk9FaElRM2hOTkdaNGFIZDFXbUZYTkZFMllVRRAB",
+      "author": "Paul Jausch",
+      "rating": 5,
+      "text": "The food was great and the service top. The service was very nice and the food was perfect for the price. Five out of five points. Highly recommended",
+      "date": "2 months ago",
+      "helpful": 1
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2w4eU1YZFFWRkF3Y1hsSVgxbE9TVXBLUkdwR1QzYxAB",
+      "author": "Dieter Mückenhausen",
+      "rating": 4,
+      "text": "Gemütlich, sehr nette Bedienung und leckeres Essen",
+      "date": "2 months ago",
+      "helpful": 5
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21WU1F6Um5VSFV3TWtOM1lrRk1kMTk0Y25SbmJuYxAB",
+      "author": "Armin Z A",
+      "rating": 2,
+      "text": "Hade rätt höga förväntningar men dessa uppfylldes tyvärr inte, hjortkebaben var några uppvärmda köttbitar, biryanin var faktiskt helt ok, lokalen är inte alls mysig… Servicen var dock på topp 👍🏼",
+      "date": "2 months ago",
+      "helpful": 129
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21RME1teEhkakJ6UmpCZmFHSnVkR2hYVm1kTWJGRRAB",
+      "author": "krish bharadwaj",
+      "rating": 5,
+      "text": "Was a delightful experience with good service and ambience. Pumpkin makhani and paneer pav were amazing, we will visit again:)",
+      "date": "3 months ago",
+      "helpful": 14
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xKNmRrZzNaME5aV0RsTWRsbHBSRVZYYmpCbGRYYxAB",
+      "author": "Les Schwab",
+      "rating": 5,
+      "text": "This new Indian fusion restaurant had exquisite cuisine - flavors I’d never experienced in an Indian restaurant, all quite delicious. The staff were exceptionally hospitable and friendly.",
+      "date": "3 months ago",
+      "helpful": 3
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2sxb1pFVnZTVzA1ZUVoeFRWZzFWRzV6Um1WWUxVRRAB",
+      "author": "Selma Dl",
+      "rating": 5,
+      "text": "Spicy margarita slushie, absolutely perfect!🍋‍🟩",
+      "date": "3 months ago",
+      "helpful": 24
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tGQldUTnVabmwxTXpCWlR6TTJUMlpYVFRSQmFYYxAB",
+      "author": "Maitreyee Mukhopadhyay",
+      "rating": 3,
+      "text": "The food is good but it doesn't have that oomph. Its lacking the depth and creativity. It feels like the first draft of ideas. The quantity is not alot compared to the price.",
+      "date": "3 months ago",
+      "helpful": 12
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21kZlNFeEZaakpGTTBGbFZHMTBOa3B6TFhFMGNrRRAB",
+      "author": "Mira Lundh",
+      "rating": 2,
+      "text": "Vi hade höga förväntningar på denna restaurang med hänsyn till adressen och lokalen. Dock blev vi besvikna på hur lite kärlek som finns i matlagningen. Vi får mkt bättre mat och indiska smaker på exempelvis, masala masala på Odengatan.\nDet här var vårt första besök här och tyvärr så blev vi riktigt besvikna på maten. Servicen var dock top noch och serveringspersonal levererade mycket fin service . Lokalen och läget likaså.\nDet märks tydligt om man har passion för mat och smaker men tyvärr lyckades inte India's leverera den biten.",
+      "date": "4 months ago",
+      "helpful": 2
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2t0amJWbG9iM2xOV0RRd04wOXdSMkpsYVVObExYYxAB",
+      "author": "M &M",
+      "rating": 1,
+      "text": "Maten var riktigt dålig – försökte kompensera smaken med massor av salt.",
+      "date": "4 months ago",
+      "helpful": 3
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VLN1hzOURxbElYa3VBRRAB",
+      "author": "Amer M. Alshekh",
+      "rating": 2,
+      "text": "Jätte bra service men så långt ifrån indisk mat som det bara går. En västerländsk tolkning som smakar katastrof mer som hemma försök på indisk.\n\nÄtit indiskt i flera år och detta hade gjort traditionella indiska kockar ilskna.\n\nButterchicken: svensk tomatsås som man gör hemma toppad med skivad grillad kyckling.\n\nBiryani: en överkokt massa med ris, grönsaker och lamm med all fett överhäng kvar. Som allt kokat ihop och smakar bara fet gröt.\n\nAbsolut inte indiskt.\n\nJätte bra service dock.",
+      "date": "4 months ago",
+      "helpful": 4
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VMU193YXJzejgtU0lnEAE",
+      "author": "Adam C",
+      "rating": 1,
+      "text": "Servicen helt obefintlig. Ingen som kollade till oss på hela kvällen. Vi fick ropa för att få någon uppmärksamhet. När de serverade ny öl så plockades inte de gamla glasen och flaskorna av. Maten riktigt dålig. Du äter bättre på vilken kvartersindier som helst.\nLokalen fin och nyrenoverad men det räddar inte upp maten och servisen.",
+      "date": "5 months ago",
+      "helpful": 56
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VPcjc5dXVLLVlqXzVBRRAB",
+      "author": "Richa Thaper",
+      "rating": 4,
+      "text": "It’s a modern Indian restaurant. Loved the interiors and setting- very upscale. I love that unlike all Indian restaurants this is extra in terms of ambience and overall setting. And since it’s a fusion, menu is very interesting. For eg, there were lobster panipuri, asparagus samosa, tuna bhel etc. There is a limited menu, but it felt so nice with this fusion. Pani puri pipe felt a little less. We ordered butter chicken in the main course but it was too extra sweet, so beware of that if you have Indian palette. Or ask for extra hot. Prantha was very nice n crisp.\nI give 4 stars for overall setting and ambience and the upscale vibe. Haven’t gotten that feeling from any other Indian restaurant in Stockholm. And food wise interesting menu but it doesn’t have to be sweet otherwise all good.",
+      "date": "5 months ago",
+      "helpful": 463
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VPbmM1SlNGeWR2NFp3EAE",
+      "author": "sanya prasad",
+      "rating": 2,
+      "text": "If you’d have put half the effort in selecting your menu , that you did in the interiors of your restaurant- it would be still be ok.\n\nYou promise fine dining. Comeon - really? Your chef didn’t even get the naan right? Or the mango lassi.\n\nAtmosphere- except for the one wait staff ( the younger one who was really good) , the older guy ( the one who bartends) needs a course or training in service industry. Outright rude. No one wants a rude guy serving them food. No wonder your restaurant was empty at dinner. He got upset at my toddler eating her lunchbox even though we ordered dinner for her already. Btw there was nothing on the menu that was kid friendly.\n\nWe had a really bad time. Save your money, go somewhere else.Good Indian food or fine dining- this restaurant doesn’t have either.",
+      "date": "5 months ago",
+      "helpful": 5
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VKU1k4dEhieHAtUWt3RRAB",
+      "author": "Abhishek H N",
+      "rating": 5,
+      "text": "INDIA’S is a modern Indian restaurant located in central Stockholm at Birger Jarlsgatan 29. Created by chef Jonas Svensson, the restaurant pays tribute to Elite Hotels founder Bicky Chakraborty. It offers a fusion of traditional Indian cooking techniques with modern, innovative influences, bringing warmth, vibrant colors, and rich aromas of incense and spices into every dish.",
+      "date": "5 months ago",
+      "helpful": 105
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJZjN1UEdMOHVtZ2d3RRAB",
+      "author": "Magnus Mühlenbock",
+      "rating": 3,
+      "text": "The food served is very high quality. But the staff were not attentive and lacked insights to what they served. The atmosphere of the restaurant was not very cozy, it felt more like a place for corporate functions than a place for dinner with your partner.",
+      "date": "5 months ago",
+      "helpful": 54
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VOcWUwNmlSLVppMjdRRRAB",
+      "author": "P P",
+      "rating": 5,
+      "text": "Avnjutit ytterligare en fantastisk lunch på India’s. Det är alltid god och autentiskt. Detta är ett ställe som du kan komma till och njuta både själv, med familjen eller överraska en dejt med. Jag brukar dessvärre sällan bli mätt av en dagens på restaurang men det blir jag här! Ibland så överraskar de även med en lite förrätt som ingår. Priset är väldigt humant fast kvalitén är extremt hög! Hatten av nåde till kocken och servicepersonalen.",
+      "date": "5 months ago",
+      "helpful": 40
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTURveGFUVDFnRRAB",
+      "author": "Elina",
+      "rating": 5,
+      "text": "Jag & hela sällskapet blev så positivt överraskade över maten & den otroliga servicen. En riktig smakupplevelse! Rekommenderar verkligen",
+      "date": "6 months ago",
+      "helpful": 5
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnTURvaFptRlJnEAE",
+      "author": "Delannoy Louis",
+      "rating": 5,
+      "text": "Excellent food and amazing service. Will come back!",
+      "date": "6 months ago",
+      "helpful": 14
+    },
+    {
+      "id": "ChRDSUhNMG9nS0VJQ0FnTURJcXQ5dBAB",
+      "author": "Snehasis Biswas",
+      "rating": 5,
+      "text": "I celebrated my 36th birthday here, lovely presentation and service, kudos to the team for making it a special dinner date for me and my wife!",
+      "date": "6 months ago",
+      "helpful": 26
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTURJcUp6bTdnRRAB",
+      "author": "Foodi Food",
+      "rating": 4,
+      "text": "This establishment offers a contemporary departure from conventional Indian restaurants.  The location is excellent, and the restaurant's design is sophisticated.\n\nThe cocktails were exceptional (5/5).\nWe began with samosas (5/5) and an avocado appetizer (3/5).\nFor the main course, we selected lamb leg (3/5) and seekh kebab (4/5), accompanied by a lassi (5/5).\n\nDessert consisted of soufflé (5/5) and crème brûlée (5/5)😋😋.\nThe service was impeccable, resulting in a highly enjoyable evening. 👍👍",
+      "date": "6 months ago",
+      "helpful": 248
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTUNJbjVtcnBBRRAB",
+      "author": "Patrick Gollub",
+      "rating": 5,
+      "text": "Rundum perfekt. Indische Küche im Stockholm-Style. Sehr gute Auswahl und Cocktails (sehr gut, wenn man gleich im Hotel drüber schläft) und innovative Desserts (siehe Bild). Wir kommen definitiv wieder",
+      "date": "6 months ago",
+      "helpful": 6
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnTUR3cDhPbGZnEAE",
+      "author": "Chandra Sekhar Thumurothu",
+      "rating": 5,
+      "text": "Excellent and exceptional. Good presentation by the chef",
+      "date": "7 months ago",
+      "helpful": 33
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnTUR3X01Ya1BnEAE",
+      "author": "Amanpreet Sangha",
+      "rating": 2,
+      "text": "Okay enough can’t be said about western attempts to uplift and polish Indian kitchen. This place is packed yes but not because of the food - basic and bland at best. It packed not because of the service - because the staff will educate you on your own food culture. This place is packed yes because there is a lack of such ”upscale” places when it comes to Indian kitchen. Also the serving size is laughable.",
+      "date": "7 months ago",
+      "helpful": 41
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnTUN3dXNmTkx3EAE",
+      "author": "Staffan",
+      "rating": 4,
+      "text": "En \"indier\" visar på fina egenskaper, först och främst för service, när man som spontanist bara gör ett försök.Visar sig att det är 1 års jubileum, vilket innebar några erbjudanden som man inte kan säga nej till.\nHär visar man att nordiska råvaror gifter sig alldeles lysande i indisk kryddförpackning.",
+      "date": "7 months ago",
+      "helpful": 882
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTURRNDZYdWlnRRAB",
+      "author": "Jocke Hindersson",
+      "rating": 4,
+      "text": "Nice place, good service, just connected to the hotel so easy to get tasty food",
+      "date": "7 months ago",
+      "helpful": 87
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTURnMjRULXZ3RRAB",
+      "author": "Love Rönnelid",
+      "rating": 2,
+      "text": "I came here for lunch. Let’s start with the good stuff. This place is reasonably cozy and smells nice. The main problem was the price and the food. I ordered a lamb dish from the lunch menu I got a large shunk of meet what seemed to be a ketchup sauce with some chili. It was not inedible, but unpleasant. I was charged around 300 SEK for this (extra for sparkling water and the old naan breads). Cannot recommend!",
+      "date": "8 months ago",
+      "helpful": 70
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnTUNnMmVxRFBBEAE",
+      "author": "Peter Moberg",
+      "rating": 5,
+      "text": "Härlig indier i London stil",
+      "date": "8 months ago",
+      "helpful": 609
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTUNBMkpldHR3RRAB",
+      "author": "Magnus Svenningsson",
+      "rating": 5,
+      "text": "En modern och lyxigare indier med spännande rätter i indianfusion stil som flörtar med svenska råvaror. Fantastisk stämning och mysig lokal. Lite mer syra och sötma i rätten så hade den fått full pott. Rekommenderas.",
+      "date": "9 months ago",
+      "helpful": 42
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSURfaGYzeG53RRAB",
+      "author": "Akash Shrivastava",
+      "rating": 2,
+      "text": "Unfortunately, this is so far from fine dining or Indian food that I mostly see this as a facade that calls itself India.\n\nSo much seafood, with the fusion dishes really not doing just to either of the mixtures to call it fusion.\n\nFor the chef, I would resent the entire menu from the groud up and define an identity that's works, I can't imagine going here again.\n\nThe pani-puri lobster with mayo should be killed with fire.",
+      "date": "9 months ago",
+      "helpful": 113
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUR2aE9TU193RRAB",
+      "author": "Duang S.",
+      "rating": 5,
+      "text": "I went there with my beloved ones. The restaurant provides excellent service! The staff is attentive,friendly, and ensure a great dinning experience.",
+      "date": "10 months ago",
+      "helpful": 13
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUNQbzgzN3VBRRAB",
+      "author": "Mattias Clarensius",
+      "rating": 2,
+      "text": "Inte klassiskt indisk mat och extremt dyrt i förhållande till vad du du får.",
+      "date": "11 months ago",
+      "helpful": 2
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUQzeGZDYTRRRRAB",
+      "author": "Anitha N",
+      "rating": 5,
+      "text": "Fusion restaurant, inspired by Indian dishes, but customised with European ingredients, resulting in a very interesting menu. Loved the starters. The pani puri fusion with caviar was epic, and even the raitha with the prawn samosa was yum. main course was ok. Lamb with tamarind combo was something new, maybe tamarind could be toned down a bit, to make it perfect. Great ambience and excellent service, bit high priced.",
+      "date": "11 months ago",
+      "helpful": 251
+    },
+    {
+      "id": "ChRDSUhNMG9nS0VJQ0FnSURlb3BwTxAB",
+      "author": "Najla, a Proud Saudi",
+      "rating": 3,
+      "text": "The food was good in general but nothing special. The fries was disappointing. An average place. The Service was very friendly and welcoming.",
+      "date": "Edited 11 months ago",
+      "helpful": 192
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSURYLWVxNWxnRRAB",
+      "author": "P Nilsson",
+      "rating": 3,
+      "text": "Ok, Dock dominerar rökelsedoften  helt lokalen, vilket gör att det är lite svårt att rättvist bedöma matens smak.",
+      "date": "a year ago",
+      "helpful": 73
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUNYaHFpeXhnRRAB",
+      "author": "Paul Stephanouk",
+      "rating": 5,
+      "text": "private room for 8. outstanding food and service. will be a go-to choice for future events",
+      "date": "a year ago",
+      "helpful": 5
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUNuczdLZzJnRRAB",
+      "author": "Å G",
+      "rating": 5,
+      "text": "Perfekt kan rekommendera, maten var bra.  Synd att dricka tagit slut, som jag ville beställa... Men hoppas nästa gång blir inte slut på någonting man önskar ifrån Meny. Dessert var super bra.",
+      "date": "a year ago",
+      "helpful": 364
+    }
+  ],
+  "scrapedAt": "2025-10-29T19:40:13.461Z",
+  "source": "google_maps_scraper"
+}

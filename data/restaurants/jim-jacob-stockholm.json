@@ -1,0 +1,413 @@
+{
+  "restaurant": {
+    "id": "ChIJbZzeleadX0YRBj4AfY0uvMs",
+    "name": "Copine by Jim&Jacob",
+    "rating": 4.7,
+    "totalReviews": 353,
+    "address": "Kommendörsgatan 23, 114 48 Stockholm",
+    "category": "Restaurant",
+    "coordinates": {
+      "latitude": 59.3382947,
+      "longitude": 18.0819959
+    }
+  },
+  "ai": {
+    "summary": "Copine by Jim&Jacob keeps getting praised for fish dishes, chanterelle toast, risotto in recent reviews. Expect flavor‑forward dishes, warm, attentive staff, and a relaxed, stylish setting. Room feel: cozy, intimate room · classic, historic feel · expect a queue at peak. Heads‑up: queues or slower pacing at peak hours. Occasional feedback calls out doneness issues on some dishes. Best for sharing: order a couple of signatures and pass plates.",
+    "positiveKeywords": [
+      "great food",
+      "cozy, stylish atmosphere",
+      "warm, attentive service",
+      "standout signature dishes"
+    ],
+    "negativeKeywords": [
+      "some inconsistency in dishes",
+      "queues / slower service at peak"
+    ],
+    "negativeDetails": [
+      "doneness issues on some dishes"
+    ],
+    "keyLines": [
+      "We booked in advance and we were lucky to get one the quite nights in summer, so we had a full  support and great chat from is kind staff.",
+      "We enjoyed the relaxed atmosphere in this place and the food was incredible.",
+      "I asked for their recommendation and just said that I love strongly flavored food and the duck choice was spectacular!",
+      "Super professional and friendly service.",
+      "I expected a little bit more though, but overall the food is good.",
+      "Lovely place with so warm hearted staff.",
+      "Excellent service and great food - inspiring twist on classic Nordic Comfort Food dishes duch as beef tartare and \"Pannbiff\".",
+      "We ate Turbot and Cod, borh was amazing, best fish I have eaten ever!"
+    ],
+    "avgRatingFromReviews": 4.608695652173913
+  },
+  "reviews": [
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pjMFZIZG9lVTh3YzBkVWFEZ3dWMjFOYkhGTWJYYxAB",
+      "author": "Mina Sedaghat",
+      "rating": 4,
+      "text": "We had a lovely dinner at copine. We booked in advance and we were lucky to get one the quite nights in summer, so we had a full  support and great chat from is kind staff. The staff gave us great suggestions to  pair the dishes with wines.\n\nThe restaurant is cozy and comfortable.\nWe tried a few the small dishes, such as Agnolotti, duck liver, Cornbread. Anglotti was interesting, Duck liver was ok.\n\nFor the main we tried Grilled Duck Breast, vegeterian which was Chanterelles and green sparagus and Grilled Turbot. The food in general was beautiful. Our favorites were Fish and vegeterian dishes. Duck breast was also dellicious but nothing extra-ordinary.\n\nWe also tried Rum Raisin  for the dessert, which was too sweet for our taste.\n\nWe will definitely recommend the restaurant.",
+      "date": "3 months ago",
+      "helpful": 31
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2psRFpqQjVhbGxoTjNOcmMwcHZNek4zVWt3NVZHYxAB",
+      "author": "JJ",
+      "rating": 5,
+      "text": "We enjoyed the relaxed atmosphere in this place and the food was incredible.\nAs everyone says, you have to kick-off your meal with the corn bread. Lovely stuff!",
+      "date": "3 months ago",
+      "helpful": 31
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VNcWZsZVBkdll1ejNnRRAB",
+      "author": "Alia Alrashed",
+      "rating": 5,
+      "text": "Loved the food! I asked for their recommendation and just said that I love strongly flavored food and the duck choice was spectacular! BTW, the corn bread was amazing don’t miss it",
+      "date": "5 months ago",
+      "helpful": 16
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xaTFJWcDNVa1ZqUkhsZk5uY3lRM2MwU1ZwRFZYYxAB",
+      "author": "Evelina Caspersson",
+      "rating": 5,
+      "text": "Super professional and friendly service. The food was so delicious and fresh, very good place. Highly recommend!",
+      "date": "4 months ago",
+      "helpful": 2
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSURleS1uR3VnRRAB",
+      "author": "J F",
+      "rating": 3,
+      "text": "It's almost 4 stars. I expected a little bit more though, but overall the food is good. The desert though is not good at all, absolutely too large first of all, I got full just by looking at it. Too sweet. The wines though are really not in my taste, I don't like French wines, I prefer Italian or Spanish wines. Service good but the atmosphere is very much \"Stureplan\" and a lot of rich youngsters there. Not really my type of place.",
+      "date": "3 years ago",
+      "helpful": 239
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUNleDlQYV9BRRAB",
+      "author": "Sofia Lanefelt",
+      "rating": 4,
+      "text": "Lovely place with so warm hearted staff.\nI love this place and had a super nice experience with everything food, wine & service on point.\nI recommend taking some snacks, starters & 1 or 2 mains to share.\nMy favourite dishes was the Caviar pasta, Löjroms Tarte & the Amazing Coen Bread.\nNice Interior and the perfect date spot!",
+      "date": "3 years ago",
+      "helpful": 25
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUM2bjdmVDNnRRAB",
+      "author": "Frans Henrik Kockum",
+      "rating": 5,
+      "text": "Excellent service and great food - inspiring twist on classic Nordic Comfort Food dishes duch as beef tartare and \"Pannbiff\". Delicious fluffy focaccia and corn bread muffins!",
+      "date": "4 years ago",
+      "helpful": 36
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUN4d3VPQkhREAE",
+      "author": "Ildiko Ambrus",
+      "rating": 5,
+      "text": "Super nice service, very good food. We ate Turbot and Cod, borh was amazing, best fish I have eaten ever!",
+      "date": "2 years ago",
+      "helpful": 8
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25RemFEQXhRVWxXYUhaNVRFNUJVR0ZuY1daRWRrRRAB",
+      "author": "Christian Bjurstedt",
+      "rating": 3,
+      "text": "Besöket var lite av ett antiklimax efter att ha läst så många översvallande recensioner här. Torsken var förvisso av hög kvalitet men presentation och smaksättning lämnade inget större avtryck. Menyn är väldigt kort och jag hade svårt att hitta något som passade mig. Servicen var väldigt bra (och informell) i början men i takt med att restaurangen blev full glömdes mitt sällskap bort fullständigt.",
+      "date": "2 days ago",
+      "helpful": 64
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21SaVpHVmtaM0ZHVGtaVFNUUm9YemxtTms5TlQzYxAB",
+      "author": "Arre K",
+      "rating": 5,
+      "text": "Riktigt bra mat och service. Måste tillbaka och testa fler rätter.",
+      "date": "a month ago",
+      "helpful": 149
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2taeU9HNVlRVlpOUkRSb2IyOWFWWHBYZFZGNlZsRRAB",
+      "author": "Daniela H",
+      "rating": 5,
+      "text": "Für mich das Beste Essen auf meinem 3wöchigen Schwedentrip. Alles passte perfekt zusammen und war super rund im Geschmack. Einzig die Wartezeit von 1h Stunde bis der Hauptgang kam, empfand ich als etwas zu lange...",
+      "date": "a month ago",
+      "helpful": 82
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25ZelIzWTFiMUExTjBWd1MzZFhYMWMxVUhkU2RrRRAB",
+      "author": "David Hultgren",
+      "rating": 4,
+      "text": "Mycket gott och god service",
+      "date": "a month ago",
+      "helpful": 958
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pjMFZIZG9lVTh3YzBkVWFEZ3dWMjFOYkhGTWJYYxAB",
+      "author": "Mina Sedaghat",
+      "rating": 4,
+      "text": "We had a lovely dinner at copine. We booked in advance and we were lucky to get one the quite nights in summer, so we had a full  support and great chat from is kind staff. The staff gave us great suggestions to  pair the dishes with wines.\n\nThe restaurant is cozy and comfortable.\nWe tried a few the small dishes, such as Agnolotti, duck liver, Cornbread. Anglotti was interesting, Duck liver was ok.\n\nFor the main we tried Grilled Duck Breast, vegeterian which was Chanterelles and green sparagus and Grilled Turbot. The food in general was beautiful. Our favorites were Fish and vegeterian dishes. Duck breast was also dellicious but nothing extra-ordinary.\n\nWe also tried Rum Raisin  for the dessert, which was too sweet for our taste.\n\nWe will definitely recommend the restaurant.",
+      "date": "3 months ago",
+      "helpful": 31
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xkc2JWUXdWVlZtYUdvM01URTJPSGxNY2paaE5YYxAB",
+      "author": "Will Cronin",
+      "rating": 5,
+      "text": "The octopus is so amazing its crazy. The owner is also super friendly and walks around talking to guests",
+      "date": "3 months ago",
+      "helpful": 5
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2psRFpqQjVhbGxoTjNOcmMwcHZNek4zVWt3NVZHYxAB",
+      "author": "JJ",
+      "rating": 5,
+      "text": "We enjoyed the relaxed atmosphere in this place and the food was incredible.\nAs everyone says, you have to kick-off your meal with the corn bread. Lovely stuff!",
+      "date": "3 months ago",
+      "helpful": 31
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25GT04yMTRZMWhTTUZKNlZGWldOR1JSTTJOcWMxRRAB",
+      "author": "Dante Heraives",
+      "rating": 5,
+      "text": "Original et fin tout ce qu'on peut attendre d'un restaurant de ce niveau\nLa carte des vins semble très qualitative",
+      "date": "3 months ago",
+      "helpful": 59
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xaTFJWcDNVa1ZqUkhsZk5uY3lRM2MwU1ZwRFZYYxAB",
+      "author": "Evelina Caspersson",
+      "rating": 5,
+      "text": "Super professional and friendly service. The food was so delicious and fresh, very good place. Highly recommend!",
+      "date": "4 months ago",
+      "helpful": 2
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pOTGVYQkxZMjVsUW1VdFUxaE5TRXB6TVRCT2JGRRAB",
+      "author": "Jakob M",
+      "rating": 5,
+      "text": "Fantastisk mat, fantastisk service!",
+      "date": "4 months ago",
+      "helpful": 6
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pnNFVrMVNWbmR0ZDBJeFRWWkRObVpGVW1zNVNHYxAB",
+      "author": "Richard Sjölin",
+      "rating": 5,
+      "text": "Fantastiskt god mat och bra service. Ett stort urval och viner och som grädden på moset, allt är laktosfritt!\n\nHade kunna äta här varje dag! Var noga med att testa majsbrödet, magiskt!",
+      "date": "4 months ago",
+      "helpful": 1
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2kxQ1VUVTFWSHAxTlV0dmNuUkRaMUZrWWtaTVZGRRAB",
+      "author": "Hans Axel",
+      "rating": 4,
+      "text": "Splendid dinner, top service, intense happy atmosphere among the guests",
+      "date": "4 months ago",
+      "helpful": 53
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xsbFpuQk5iV1JZYzFoUVFXd3hSVEF0Um00M2RWRRAB",
+      "author": "Annalisa Billhamn Mejdahl",
+      "rating": 5,
+      "text": "Chambers separe vinkällaren var ett utmärkt val för en privat middag. Servicen var ypperlig, servitrisen var mycket proffsig och vänlig. Maten var god och vi är så nöjda att vi valde denna resturang. Stort tack! Vi kommer gärna tillbaka om tillfället dyker upp igen.",
+      "date": "4 months ago",
+      "helpful": 8
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VMV1k2LVdZakxpRXVBRRAB",
+      "author": "Will",
+      "rating": 5,
+      "text": "Fantastisk restaurang!",
+      "date": "5 months ago",
+      "helpful": 44
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VOSGFyNXZkblB1X1pREAE",
+      "author": "Philip Burenstam Linder",
+      "rating": 3,
+      "text": "Väldigt gott men en alldeles för liten portion",
+      "date": "5 months ago",
+      "helpful": 9
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VNcWZsZVBkdll1ejNnRRAB",
+      "author": "Alia Alrashed",
+      "rating": 5,
+      "text": "Loved the food! I asked for their recommendation and just said that I love strongly flavored food and the duck choice was spectacular! BTW, the corn bread was amazing don’t miss it",
+      "date": "5 months ago",
+      "helpful": 16
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTUNvbzVxZHZnRRAB",
+      "author": "Juliet Bond",
+      "rating": 5,
+      "text": "Amazing food and atmosphere 😊",
+      "date": "6 months ago",
+      "helpful": 32
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUR1eHNEUVhBEAE",
+      "author": "Erik",
+      "rating": 2,
+      "text": "Okej mat men dålig service. Missade på enkla saker som att komma ihåg att man beställt en öl. Detta under lunchtid med få gäster.\n\nUppdatering: varit här två gånger på middag nu. Service har varit värdelös varje gång. Trevlig personal men helt värdelösa på allt annat.",
+      "date": "Edited 6 months ago",
+      "helpful": 44
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnTUR3M0s2d1V3EAE",
+      "author": "Alva Bergström",
+      "rating": 5,
+      "text": "mysigt ställe, genomsnittliga portioner men allt är väldigt gott",
+      "date": "7 months ago",
+      "helpful": 1
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTUR3cElMazF3RRAB",
+      "author": "Matz Söderberg",
+      "rating": 4,
+      "text": "Vi tillbringar en trevlig kväll med utmärkt service. En trerätters står för intagande och sällskapet äter ett brett urval ir menyn.\nFörrätt\n- Råbiff - inte en topp rätt, osalt och saknar struktur (3*)\n- Löjrom - magisk med det smälta brynta smöret (5*)\n- Sparris - säsongsrätt som är jättegod (4*)\nVarmrätt\n- Skreitorsk - en klassiker (4*)\n- Hjortsadel - a la pepparstek, gott! (5*)\n- Kalvkotlett på ben - supertrevlig presentation (4*)\nDessert\n- Kaffeparfait (4*)\n- Lingon och saltlakrits (4*)\n- Praliner\nDryck\n- Vin & Vin\n- Öl\n- Avec",
+      "date": "7 months ago",
+      "helpful": 582
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTUN3d00yNW93RRAB",
+      "author": "Olivier G",
+      "rating": 5,
+      "text": "Excellent service and great food",
+      "date": "7 months ago",
+      "helpful": 2
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTURRajV5QWtBRRAB",
+      "author": "Instagram Shopaholicsblogg",
+      "rating": 5,
+      "text": "Otrolig service av kunnig personal, fantastisk mat (älskar deras majsbröd) och härlig atmosfär.",
+      "date": "7 months ago",
+      "helpful": 4
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnTUNBc2FHUlV3EAE",
+      "author": "Rolf Widström (Roffe)",
+      "rating": 4,
+      "text": "Mycket bra och kreativ mat. Tyvärr sänktes helhetsintrycket lite av en hovmästare som verkligen stank av cigarettrök när vi togs emot.",
+      "date": "8 months ago",
+      "helpful": 20
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUNfdmUyLUlREAE",
+      "author": "Besse Mattsson",
+      "rating": 5,
+      "text": "Var bjuden på lunch och vi åt en suverän Entrecote med Café de Paris-sås - perfekt stekt, frasiga pommes, god och fräsch sallad innan m valnötsdressing till samt deras goda kuvertbröd till. Vi drack en sval och perfekt torr Cava som fördrink. Perfekt service",
+      "date": "9 months ago",
+      "helpful": 88
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUR2MlpETUJnEAE",
+      "author": "Hanna",
+      "rating": 5,
+      "text": "Råbiffen och hjortsadeln var otroliga! Mycket mysig stämning och fint inrett med.",
+      "date": "10 months ago",
+      "helpful": 89
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUNGX3I2dk53EAE",
+      "author": "Anna R",
+      "rating": 5,
+      "text": "Magiskt god mat och supertrevlig personal, baserat på 5 besök, fler besök är redan bokade 👌",
+      "date": "Edited 10 months ago",
+      "helpful": 13
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSURQczhmdGxnRRAB",
+      "author": "Enrique Alfonso Ramos",
+      "rating": 5,
+      "text": "Un sitio muy agradable. El servicio espectacular y la comida muy buena. He salido muy contento.",
+      "date": "10 months ago",
+      "helpful": 11
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUNQeHF6anBBRRAB",
+      "author": "Natsu Gaara",
+      "rating": 5,
+      "text": "Fin lokal. Mysigt.\n\nEffektivt kök.\n\nJättetrevlig service!\n\nMaten var jättebra. Över förväntan. Fint upplagt och bra smaker.\n\nOxfilén beställdes medium rare, men lutade mer åt medium. Den hade också kunnat vara lite mörare.\n\nBortsett från det så var allt top notch!",
+      "date": "11 months ago",
+      "helpful": 476
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUQzcEluUlRnEAE",
+      "author": "Jonas Gidlund",
+      "rating": 5,
+      "text": "Gott!!",
+      "date": "11 months ago",
+      "helpful": 161
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUMzak9udDBnRRAB",
+      "author": "Anders Åhlin",
+      "rating": 5,
+      "text": "Toppbetyg till Copine. Mkt bra och trevlig service, med kunnig personal som var behjälplig i vinvalen. Sensationellt god varmrätt (hjortfile). Kan verkligen rekommenderas. Varit där tre gånger nu och restaurangen håller genomgående toppkvalitet, även över tid.",
+      "date": "11 months ago",
+      "helpful": 1
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSURYbVBYcDNRRRAB",
+      "author": "Rina Rosengren",
+      "rating": 5,
+      "text": "Super mysigt ställe med magisk mat. Vi valde att bara äta förätter till middag och blev verkligen positivt överaskade",
+      "date": "a year ago",
+      "helpful": 45
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUNubmFHTE1REAE",
+      "author": "evelina bergström",
+      "rating": 5,
+      "text": "Riktigt bra ställe! Grym service, härlig lokal och träffsäkra samt välbalanserade smaker. Besök!",
+      "date": "a year ago",
+      "helpful": 11
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSURId196em5nRRAB",
+      "author": "Niklas “Nioha” Johansson",
+      "rating": 4,
+      "text": "Väldigt god mat\nLite stimmigt och hög ljudnivå",
+      "date": "a year ago",
+      "helpful": 572
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUNIaV95ZDhnRRAB",
+      "author": "Helinä Keskiniva",
+      "rating": 5,
+      "text": "Excellent food, service and wine! Highly recommend.",
+      "date": "a year ago",
+      "helpful": 36
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUNIODVyQ0VREAE",
+      "author": "Niels Hintzen",
+      "rating": 4,
+      "text": "The food was absolutely incredible. Portions could have been just a bit bigger but the taste was excellent. Waiters seemed nervous / stressed which made interacting with them a little uncomfortable. The atmosphere in the restaurant was pleasant.",
+      "date": "a year ago",
+      "helpful": 135
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUNIMXNfN1BREAE",
+      "author": "Aviv Nahum",
+      "rating": 5,
+      "text": "Great service, excellent food",
+      "date": "a year ago",
+      "helpful": 6
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUNIcHRqTDZ3RRAB",
+      "author": "Łukasz Hajkowski",
+      "rating": 5,
+      "text": "Restauracja idealna na spotkanie biznesowe z kluczowym klientem jak i romantyczną kolację. Obsługa bardzo profesjonalna. Genialna i długa lista win. Potrawy bardzo ładnie podane i przygotowane z wysokiej jakości składników.",
+      "date": "a year ago",
+      "helpful": 217
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUQ3dzg2aVJBEAE",
+      "author": "Varun Mehta",
+      "rating": 5,
+      "text": "Fantastic restaurant, superb sea bass, fantastic lamb, a delicious mushroom risotto and lovely corn bread. Cocktails were also superb. Huge shout out to Emily for the warm service.",
+      "date": "a year ago",
+      "helpful": 10
+    }
+  ],
+  "scrapedAt": "2025-10-29T19:37:07.816Z",
+  "source": "google_maps_scraper"
+}

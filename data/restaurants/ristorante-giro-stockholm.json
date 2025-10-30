@@ -1,0 +1,451 @@
+{
+  "restaurant": {
+    "id": "ChIJP5KQvWedX0YR_q0tl0igws0",
+    "name": "Giro",
+    "rating": 4.3,
+    "totalReviews": 2151,
+    "address": "Sveavägen 46, 111 34 Stockholm",
+    "category": "Pizza restaurant",
+    "coordinates": {
+      "latitude": 59.337407999999996,
+      "longitude": 18.062087
+    }
+  },
+  "ai": {
+    "summary": "Giro earns repeat shout‑outs for signature plates regulars recommend. Expect flavor‑forward dishes, warm, attentive staff, and a relaxed, stylish setting. Room feel: loud acoustics · rooftop views · bustling energy. Guests point out: queues or slower pacing at peak hours; a busier, noisier room at times; prices that can feel high; generous portions that help value. A few reviews specifically mention loud room/acoustics and price can feel high for what you get. Best for sharing: order a couple of signatures and pass plates.",
+    "positiveKeywords": [
+      "great food",
+      "warm, attentive service",
+      "generous portions, good value",
+      "cozy, stylish atmosphere",
+      "standout signature dishes",
+      "good vegan/veggie options"
+    ],
+    "negativeKeywords": [
+      "busy and noisy at times",
+      "can feel pricey",
+      "queues / slower service at peak",
+      "some inconsistency in dishes"
+    ],
+    "negativeDetails": [
+      "loud room/acoustics",
+      "price can feel high for what you get",
+      "tight seating when busy"
+    ],
+    "keyLines": [
+      "A nice place for gatherings the menu contains a wide range of pizza and Italian dishes.",
+      "Based on the reviews, we decided to give it a try.",
+      "Hands down the best pizza I have had ever across countries in Europe and Asia!",
+      "The pizzeria was full, but the owner managed to get us a table.",
+      "We were looking forward to a lovely evening at Giro, a fairly well-reviewed Italian restaurant, and were very disappointed.",
+      "It is a bit pricey but it compensates the quality.",
+      "Super nice to be served by a first class waitress Giovanna.",
+      "The atmosphere is a little like a hotel restaurant which it is."
+    ],
+    "avgRatingFromReviews": 4.4
+  },
+  "reviews": [
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tkcE1sTnJjWEJ1UTJGclR6ZFdYMlExVEV4NlIxRRAB",
+      "author": "Amir Mehrpanah",
+      "rating": 4,
+      "text": "A nice place for gatherings the menu contains a wide range of pizza and Italian dishes.\nThe pizza was good and it was a crowded and moderately noisy during our visit.\nThe staff help you choose your pizza and wine. In general I recommend it for large gatherings.\nAlso I should mention that this place has a very large bar with a wide range of beverages.",
+      "date": "2 months ago",
+      "helpful": 266
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2trM1lsRm9aMEY0VkhwQ1QwSkRVa05aVlRaUlIxRRAB",
+      "author": "Monika Graj",
+      "rating": 4,
+      "text": "Based on the reviews, we decided to give it a try. The starters were excellent, fresh, and well-prepared, but overpriced. One extra tip: if there are four guests, you shouldn't just serve three slices of melon with prosciutto.\n\nI wouldn’t exactly say it's the best pizza in Stockholm, but it’s very good, soft, and light for the stomach. But there's always room for improvement. I was bothered by the taste of the sauce, which seemed a bit bitter and sour. + The prices are a little too high for such pizza.\n\nThe staff was very friendly and pleasant, but in my opinion, they weren’t trained on how to properly handle guests. There were wine glasses on the table that should have been removed if the guests aren’t drinking wine, we had to ask them to take them away so we had room for the starters. After we finished the starters, I wanted to return the dirty cutlery, but the waiter handed it back to me with his bare hands onto my clean napkin. Totally unprofessional.",
+      "date": "3 months ago",
+      "helpful": 157
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25odlNsQnhMVFZZZEU5RloycHNTVU5HVlRkeWJFRRAB",
+      "author": "Vishaka Chakrapani",
+      "rating": 5,
+      "text": "Hands down the best pizza I have had ever across countries in Europe and Asia! Crust as soft as cake. Ingredients delicious. So good I went there all 3 nights I was in Stockholm and will return and recommend!",
+      "date": "4 months ago",
+      "helpful": 34
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tsUWFEWkZSV3QxYjNnMU5IVk9SekF0WjBWVWNXYxAB",
+      "author": "JuRE GRILJC",
+      "rating": 5,
+      "text": "Definitely the best pizza in Stockholm.\n\nThe pizzeria was full, but the owner managed to get us a table.\n\nThe service was excellent.\n\nWe take Diavola and Prosciutto, both were perfect. The dough was light, and the toppings were rich. Truly delicious.\n\nI highly recommend it.",
+      "date": "4 months ago",
+      "helpful": 2
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21Od01YQTFXV3RVUzBkWlkxWjVZM1pRTlV0NVFuYxAB",
+      "author": "Scandi Scot",
+      "rating": 4,
+      "text": "Lovely experience. Friendly, helpful waiter. Excellent gluten-free pizza. Very tasty white wine.",
+      "date": "4 months ago",
+      "helpful": 4
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25sRFFraGtkek5KTkZCSFVtdFBhR1JxVTBselpXYxAB",
+      "author": "Birgit Wegner",
+      "rating": 2,
+      "text": "We were looking forward to a lovely evening at Giro, a fairly well-reviewed Italian restaurant, and were very disappointed. We waited almost an hour for our food. The noise level outside, on a busy street with idiotically revving motorcyclists, and inside with a multitude of loudly talking customers, made it impossible to understand each other or communicate. Unfortunately, the trip wasn't worth it because the pizza was both wobbly and burnt in too many places. If you don't mind acrylamide and a burnt taste, this is obviously irrelevant. Two stars for the friendly service. The food wasn't worth a tip for us.",
+      "date": "2 months ago",
+      "helpful": 14
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VNNmVwOE9JcU5QV09nEAE",
+      "author": "Agui Navarro",
+      "rating": 5,
+      "text": "The pizza was excellent. Great napoletana dough and fresh ingredients. I loved that they put good amount of parmigiano. It is a bit pricey but it compensates the quality.",
+      "date": "5 months ago",
+      "helpful": 19
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSURfbGEzbFN3EAE",
+      "author": "Ivan Ahlenblom",
+      "rating": 5,
+      "text": "One of the best pizza’s I’ve had in years.\nSuper nice to be served by a first class waitress Giovanna. I had the choice of G, Buffalo with ham.\nI would definitely go back!",
+      "date": "9 months ago",
+      "helpful": 13
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21OMk9HNWhhVEZSVXpaR1VuWTJYMHMzTUdGcllXYxAB",
+      "author": "Peter Grostøl",
+      "rating": 4,
+      "text": "Great pizza with a nice crust and delicious high quality toppings. The atmosphere is a little like a hotel restaurant which it is. But the staff is very friendly and helpful. The pizzas are large so consider sharing.",
+      "date": "a day ago",
+      "helpful": 299
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21sRFRIZGZNRE5xVEZaNWR6SXRVbU5LVW1SSU1uYxAB",
+      "author": "Isa Reichenberg",
+      "rating": 4,
+      "text": "Jättegoda pizzor och desserter. Men det tog minst 10 minuter att få ett bord, trots att det inte var fullt och vi hade reserverat. Tog också lång tid innan vi fick beställa. Mysig lokal.",
+      "date": "2 days ago",
+      "helpful": 0
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT205MVIzVlNXVTlWUWpCeFdYVXRSekpTU21OVlJGRRAB",
+      "author": "Din Mamma",
+      "rating": 5,
+      "text": "Pizzan va sjukt bra",
+      "date": "a week ago",
+      "helpful": 33
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21SdlFucGFSVXM0V0ZSeVEwVTFjMEoyWkVGcFNuYxAB",
+      "author": "Andres Gonzalez",
+      "rating": 5,
+      "text": "Excellent Pizza!!",
+      "date": "2 weeks ago",
+      "helpful": 3
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2sxTVFsbHdTbmQ1YkdzMFYzcFZjRFEyVDFKWFJrRRAB",
+      "author": "Anonim",
+      "rating": 5,
+      "text": "Top 🔝",
+      "date": "2 weeks ago",
+      "helpful": 186
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tsVVJHRlBhM1J1ZVZGU2ExZzRZMlpJT1UwMFUxRRAB",
+      "author": "Dániel Jánosi",
+      "rating": 5,
+      "text": "Musik war ein bisschen zu laut. Alles anders war perfekt",
+      "date": "3 weeks ago",
+      "helpful": 2
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2twNE5qUXhiekpHUjBrNFdsSm9NMW8zZW1zMGNVRRAB",
+      "author": "Antoinette van Dijk",
+      "rating": 5,
+      "text": "Echte Italiaanse menukaart. Lekkere wijn. Goede bediening",
+      "date": "3 weeks ago",
+      "helpful": 45
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25sMU0wRjNiMDA0YjBoeFFXSm5XbGRuV25aSVJsRRAB",
+      "author": "Niklas Starck Westerberg",
+      "rating": 5,
+      "text": "En av de godaste pizzorna jag har ätit.",
+      "date": "3 weeks ago",
+      "helpful": 3
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tkNmF6UlhhR0puUTBZMmFFbGFlRk5FYWpKQlJWRRAB",
+      "author": "Yves Gugelmann (FoodTraveller75)",
+      "rating": 4,
+      "text": "Very authentic and tasty pizzas! The right place for getting in a pizza frenzy.\nService was ok but not exceptional, the atmosphere as well, was ok a bit noisy though.\nQuite expensive for a family pizza dinner.",
+      "date": "3 weeks ago",
+      "helpful": 28
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xaVVMzUnZZbmc0Y0hGc01ETlRVV3BZVjB0TmRWRRAB",
+      "author": "Amad",
+      "rating": 5,
+      "text": "One of my fave pizza spot in Stockholm and must try one!",
+      "date": "Edited a month ago",
+      "helpful": 45
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2paelIwWTRZVFowU1hGWmQzTkxlbGxwYTFCNVdHYxAB",
+      "author": "Sarah Bell",
+      "rating": 4,
+      "text": "Brilliant pizza and service",
+      "date": "a month ago",
+      "helpful": 168
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pKTE9UUk1lalJ2YURNelFXaFJlRWgxYjJ4WFFXYxAB",
+      "author": "Selvinski",
+      "rating": 5,
+      "text": "Sehr gute Pizza&hausgemachtes Tiramisu - ich kann dieses Restaurant jedem empfehlen.",
+      "date": "Edited a month ago",
+      "helpful": 265
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pOSmRWQnBTbmwwYzBGMFpteHRZa2szWmxKSFFtYxAB",
+      "author": "Rene Offenthaler",
+      "rating": 5,
+      "text": "Sehr leckere Pizza zu (für Stockholm Verhältnisse) guten Preisen.\nKommen gerne wieder.\n\nAm Bild zu sehen eine Salami Pizza",
+      "date": "a month ago",
+      "helpful": 8
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21KVGJWSTRUbk40VEdKTlVtYzJheTFpUld4WU1HYxAB",
+      "author": "Mariarita Masciari",
+      "rating": 5,
+      "text": "Amazing pizza!\nI spent 220kr for a Margherita and a coke zero.",
+      "date": "a month ago",
+      "helpful": 26
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xKcFR6Z3ljMW80YVhweWRHSm9TbFF6VERGc2JFRRAB",
+      "author": "Lesya Zastavnaya",
+      "rating": 5,
+      "text": "bästa pizzan i Stockholm👌🏻😮‍💨",
+      "date": "a month ago",
+      "helpful": 4
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xWeVJ6VktlR0p1ZHpKVE9USnhlR1V0YVU0eGRsRRAB",
+      "author": "Francesco Vimercati",
+      "rating": 5,
+      "text": "Pizza veramente ottima, servizio veloce ed efficiente. Ambiente gradevole e non rumoroso.",
+      "date": "2 months ago",
+      "helpful": 2
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT200MVpuSjBUVGd6VTNGQ2RUbHZOa2hqYjBaaGVGRRAB",
+      "author": "Claudia Baldassi",
+      "rating": 5,
+      "text": "I was pleasantly surprised! This might very well be the best pizza in Stockholm.\nFluffiest, lightest dough I've seen in a long time.",
+      "date": "2 months ago",
+      "helpful": 22
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xBNWNVRkVNbm96VmxkUU9EWXlOakJ5TkVvNFJsRRAB",
+      "author": "Marcus Borst",
+      "rating": 5,
+      "text": "Die Pizza war super lecker!! Hat wirklich toll geschmeckt! Service war klasse! Ambiente ebenfalls super.\nVolle 5 Sterne! 🤩",
+      "date": "2 months ago",
+      "helpful": 13
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xCMmRYWnFiVXBEZDBWMGNIazBZbGxGY1VSMVJrRRAB",
+      "author": "Katia Noè",
+      "rating": 5,
+      "text": "Pizza napoletana buonissima\nIngredienti di prima scelta\nPersonale attento e professionale\nViva Giuseppe cordiale ed accogliente\nConsigliatissimo anche dall'italia",
+      "date": "2 months ago",
+      "helpful": 121
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2t0NWRqUnFTRXhZYlUxSGF6QlhRMm95T0dKeWVXYxAB",
+      "author": "Erik Ekström",
+      "rating": 5,
+      "text": "Topp",
+      "date": "2 months ago",
+      "helpful": 4
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xCeFRrUTNSVFkxY0RoNU1sRkpTVzE0U3pWdFkwRRAB",
+      "author": "Noah Ljungberg",
+      "rating": 4,
+      "text": "God pizza",
+      "date": "2 months ago",
+      "helpful": 6
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21RMWJtaDFRbmh2VFhwemNqUkZZbXBFU0ZWWVVrRRAB",
+      "author": "R. A. S.",
+      "rating": 5,
+      "text": "Rekommenderar",
+      "date": "Edited 2 months ago",
+      "helpful": 2
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pCZkxXYzFTVkZCTjI5R2RtdDRXa3BKWWpKd1UyYxAB",
+      "author": "Gustavo Dominguez Cedrun",
+      "rating": 4,
+      "text": "Restaurante de pizzas en Estocolmo, no muy caro para lo que es Estocolmo y las pizzas están sabrosas.",
+      "date": "2 months ago",
+      "helpful": 200
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21wRlZ6ZEROMlp5Tm05WFNWSmZVRzU2VVdSQlZXYxAB",
+      "author": "Michel Stanojković",
+      "rating": 3,
+      "text": "Ganska bra pizza",
+      "date": "2 months ago",
+      "helpful": 192
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tGbWQzTlZSakZTUWpoQk5HWnNSVTh5UnpsRVVrRRAB",
+      "author": "for travvel",
+      "rating": 1,
+      "text": "If you are a person of color or a tourist who looks different from locals, completely avoid this restaurant! The server/waitress was super condescending and making weird faces. Do not hire judgemental and rude waiters, hope you guys train them well in the future as I have read similiar racist past reviews for this restaurant. I do not want anyone else to have the same experience. It is unkind and inhumane. You spoiled our Stockholm experience.",
+      "date": "2 months ago",
+      "helpful": 1
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pCZmNHRk9NRlY0VTA1WllVYzBhV0ZaVEU4eVIzYxAB",
+      "author": "Minna Multis",
+      "rating": 5,
+      "text": "Parhaat pizzat ikinä. Paikka viihtyisä, palvelu hyvää. Ei mitään negatiivista, täydet pisteet 👌",
+      "date": "Edited 2 months ago",
+      "helpful": 32
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2s1RlkzZ3lTRnBLTFhaeFowNWxhVEpMUjFvNGRIYxAB",
+      "author": "Emily Clark",
+      "rating": 5,
+      "text": "great pizza will be coming every night",
+      "date": "2 months ago",
+      "helpful": 1
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tsRE0wTlZNREJLZGtSbFIxSnlObmcyU1dOUmEyYxAB",
+      "author": "fredhel",
+      "rating": 4,
+      "text": "Mycket goda pizzor som inte är ruggigt dyra. Lokalen är ganska spartanskt och uteserveringen ligger vid en genomfartsled.",
+      "date": "2 months ago",
+      "helpful": 50
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25sRFFraGtkek5KTkZCSFVtdFBhR1JxVTBselpXYxAB",
+      "author": "Birgit Wegner",
+      "rating": 2,
+      "text": "We were looking forward to a lovely evening at Giro, a fairly well-reviewed Italian restaurant, and were very disappointed. We waited almost an hour for our food. The noise level outside, on a busy street with idiotically revving motorcyclists, and inside with a multitude of loudly talking customers, made it impossible to understand each other or communicate. Unfortunately, the trip wasn't worth it because the pizza was both wobbly and burnt in too many places. If you don't mind acrylamide and a burnt taste, this is obviously irrelevant. Two stars for the friendly service. The food wasn't worth a tip for us.",
+      "date": "2 months ago",
+      "helpful": 14
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25Gb05WQkhaakZLVUVOb1h6VnpPVzlwWkRrMU1YYxAB",
+      "author": "Mikael B",
+      "rating": 5,
+      "text": "Åt en pizza som var god. Vi satt inne då det är ganska livligt med trafiken utanför.",
+      "date": "2 months ago",
+      "helpful": 173
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2swelV6aFJNM2MxYjFWNWVUVlJjVjkxZEZkNmEyYxAB",
+      "author": "Mikael Bilberg",
+      "rating": 4,
+      "text": "Trevlig personal och god pizza. Vi satt ute vid vägen och det fungerade men kanske inte var så trevlig atmosfär.",
+      "date": "2 months ago",
+      "helpful": 250
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21sdU1rTjZaMlZmU1U1Uk1tZFNOVk14Y0Y5cU5GRRAB",
+      "author": "elisa cannamela",
+      "rating": 5,
+      "text": "La pizza più buona di sempre!!\nImpasto leggerissimo e prodotti di ottima qualità. Ottimo rapporto qualità-prezzo\nOttimo servizio, veloce attento e simpatico. Un saluto al cameriere Siciliano dalle compaesane Siciliane",
+      "date": "2 months ago",
+      "helpful": 1
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tkcE1sTnJjWEJ1UTJGclR6ZFdYMlExVEV4NlIxRRAB",
+      "author": "Amir Mehrpanah",
+      "rating": 4,
+      "text": "A nice place for gatherings the menu contains a wide range of pizza and Italian dishes.\nThe pizza was good and it was a crowded and moderately noisy during our visit.\nThe staff help you choose your pizza and wine. In general I recommend it for large gatherings.\nAlso I should mention that this place has a very large bar with a wide range of beverages.",
+      "date": "2 months ago",
+      "helpful": 266
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2taRE0yVTVOMmxyWW1walV6ZEJSRTFCVkZwaFRHYxAB",
+      "author": "Vitor Costa",
+      "rating": 1,
+      "text": "Atendimento muito ruim, demoram muito para atender",
+      "date": "2 months ago",
+      "helpful": 20
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25oaFdEQk9kSFJMUmpCaVMzbFNWV1JpYkc1SlJHYxAB",
+      "author": "Therese Moström",
+      "rating": 5,
+      "text": "Sveriges godaste glutenfri pizza! En ren njutning i varje tugga.",
+      "date": "2 months ago",
+      "helpful": 6
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2w5VWFXeEpkRXg2UWtGc0xVUlVNVlJpTldWUWRrRRAB",
+      "author": "Juha N.",
+      "rating": 5,
+      "text": "Pizzat oli todella hyviä, palvelu oli ok ja vilkas katu ehkä hieman häiritsi, kun söi terassilla.",
+      "date": "3 months ago",
+      "helpful": 369
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25WT2NsRldaM1F3VVhSclVVOVhUVnBMUVZCTGNWRRAB",
+      "author": "Samy Cash",
+      "rating": 5,
+      "text": "Riktigt god pizza och service. Rekommenderar Breasolan.",
+      "date": "3 months ago",
+      "helpful": 10
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT204NGVWTnFlVTkwTFVsZlZWOUNXVlZYTUVWSVdIYxAB",
+      "author": "Elia æææ",
+      "rating": 5,
+      "text": "An amazing pizza place with incredible flavours. The prices were high but fully worth it. I have only eaten 1 pizza that has been better than this and that was in Naples. I recommend the Margharita pizza with extra Parma Ham on it.",
+      "date": "3 months ago",
+      "helpful": 2
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT20xSGNWZFNaR1JvZG1aNlVETnRTRjg1TWtkV1dtYxAB",
+      "author": "Stefania Carubelli",
+      "rating": 5,
+      "text": "La vera pizza napoletana, a Stoccolma!\nTutto perfetto. Consiglio",
+      "date": "3 months ago",
+      "helpful": 1
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25wQmREVnNXRzB4TWxZeGJtRnhibTEyVVZsaVgzYxAB",
+      "author": "lasse sandberg",
+      "rating": 4,
+      "text": "Kanon goda pizzor",
+      "date": "3 months ago",
+      "helpful": 51
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT20wdGVEWjVSbXhaUWs0M00xVjZkMHhmWXpkTFFWRRAB",
+      "author": "Elle",
+      "rating": 4,
+      "text": "The pizza was delicious and the staff very polite. The only bad thing was that ‘welcome dish’. Seriously, what kind of joke was that?”",
+      "date": "3 months ago",
+      "helpful": 331
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xCMmNFNUNVMUJTVEZCRGRHbE1SRVp6ZUZkV1kxRRAB",
+      "author": "Caroline Carlsson",
+      "rating": 5,
+      "text": "Godaste pizzan i Stockholm enligt oss - och tiramisun var gudomligt god 🤩\nSupertrevlig personal som verkligen bryr sig om sina gäster.",
+      "date": "3 months ago",
+      "helpful": 3
+    }
+  ],
+  "scrapedAt": "2025-10-29T19:37:24.207Z",
+  "source": "google_maps_scraper"
+}

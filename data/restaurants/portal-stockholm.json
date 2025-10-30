@@ -1,0 +1,288 @@
+{
+  "restaurant": {
+    "id": "ChIJVVXpr3udX0YR-qz-vKn0JmA",
+    "name": "Portal",
+    "rating": 4.5,
+    "totalReviews": 1007,
+    "address": "Sankt Eriksplan 1, 113 20 Stockholm",
+    "category": "Restaurant",
+    "coordinates": {
+      "latitude": 59.3389479,
+      "longitude": 18.0388435
+    }
+  },
+  "ai": {
+    "summary": "Portal keeps getting praised for fish dishes in recent reviews. Expect flavor‑forward dishes, warm, attentive staff, and a relaxed, stylish setting. Room feel: design‑forward interior · rooftop views. If there’s a rub: prices that can feel high; generous portions that help value. Occasional feedback calls out sauces can feel heavy and price can feel high for what you get. Best for sharing: order a couple of signatures and pass plates.",
+    "positiveKeywords": [
+      "warm, attentive service",
+      "great food",
+      "cozy, stylish atmosphere",
+      "generous portions, good value",
+      "good vegan/veggie options"
+    ],
+    "negativeKeywords": [
+      "can feel pricey",
+      "some inconsistency in dishes"
+    ],
+    "negativeDetails": [
+      "sauces can feel heavy",
+      "price can feel high for what you get",
+      "some dishes too salty"
+    ],
+    "keyLines": [
+      "The food has a Swedish simplicity yet with deep, comforting flavours.",
+      "Oskar is a fantastic chef and super service minded!",
+      "We ordered a set meal with 3 courses costs around 75USD per person without drinks.",
+      "We ordered a few dishes and everything is stellar.",
+      "The menu was poor but we all found something that we liked out of the 4 options they had.",
+      "The chef came out and took his time explaining each dish, you can tell the passion he has for the food he makes.",
+      "Service was just super nice and attentive!!!",
+      "This is a great place with outstanding, innovative food made with very, very, very carefully sourced ingredients."
+    ],
+    "avgRatingFromReviews": 4.466666666666667
+  },
+  "reviews": [
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tGWlpFRldaa2gxU2s1WE1XNTRhVlJQT1MxUE5IYxAB",
+      "author": "Erika",
+      "rating": 4,
+      "text": "I’ve been coming to Portal for years and it never disappoints. The food has a Swedish simplicity yet with deep, comforting flavours. The space is beautifully designed with plenty of natural light, and the service is always spot on. A place I’d recommend any time of year. And the final touch that always makes me smile: hearing Astrid Lindgren’s voice in the bathrooms… pure childhood magic.",
+      "date": "a month ago",
+      "helpful": 30
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25KVWJXbzNRakpOVTA1WU9XWlViRUV6WkU5cGVWRRAB",
+      "author": "Simon Walther",
+      "rating": 5,
+      "text": "Among the best food I've ever tasted! Oskar is a fantastic chef and super service minded! The entire party (retirement party with colleagues) had an amazing time.\n\nWill definitely be back.\nPhenomenal Vegan food WITH protein is a huge plus.",
+      "date": "a month ago",
+      "helpful": 39
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21WMldYUXdXbnBvZUROdVdqTndiV1IxU1U4M1EyYxAB",
+      "author": "Joyce L",
+      "rating": 5,
+      "text": "Fabulous food, drinks and service. We ordered a set meal with 3 courses costs around 75USD per person without drinks. It started with fish roe stew, followed by lamb and almond tart. Very nice taste and generous serving. Highly recommended if you are the neighborhood. We walked about half hour to be back to our hotel near Stockholm central station.",
+      "date": "2 months ago",
+      "helpful": 38
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21wMmFXZ3RSV2xFV0VOWE9XaHpka3AwUlRoU05FRRAB",
+      "author": "N X",
+      "rating": 5,
+      "text": "We came here because of good reviews. Came on weekday around 6pm and was able to secure a table. But it looked quite full with people. A reservation is needed if you come in rush hours.\n\nWe ordered a few dishes and everything is stellar. The fish is tender and with great flavor and the meat is savory and tasty.\n\nThe servers are friendly and we truly enjoyed the food.\n\nThe price is ok the higher end but it’s worth it",
+      "date": "2 months ago",
+      "helpful": 85
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2w5V1IyYzRVVWgzZHpOTVEwRnZaRTFRVUdoRlYyYxAB",
+      "author": "R V",
+      "rating": 1,
+      "text": "If you ever come near this place, run the other way. I’ve once accidentally swallowed a bug and even that tasted better than whatever we were served that day.\n\nAfter a long trip and walk around trying to find something eatable we came across this place, which looked nice enough. The menu was poor but we all found something that we liked out of the 4 options they had. We really should’ve left right after the passive aggressive waitress sat us down right next to the workers drilling the street.\n\nThe schnitzel wasn’t terrible but whatever sauce they drowned it in was too buttery, the potatoes were uncooked and the onions were burned. How did they manage to mix up so many horribly made ingredients to make one awful meal? Pure talent.\n\nThe rest of the group had the same luck with their meals. One ordered fish and it came as a sort of fried ball of mashed fish mixed with something else that we couldn’t decipher and it was too salty to even try to finish it.\n\nMaybe this is just the way Swedish people like their food, but if you’re a tourist who wants to actually eat whatever (expensive) dish you order: STAY AWAY.\n\nThe passive aggressive waitress also stood next to us watching us as we paid. Seems to be the way they press you to leave a tip for their bad service.",
+      "date": "a month ago",
+      "helpful": 181
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tkRVIyNWFOV0pRU0hOS1prbHNVSFJPVVV4eGNIYxAB",
+      "author": "Rena Samuels",
+      "rating": 5,
+      "text": "What a wonderful experience we had at Portal. The chef came out and took his time explaining each dish, you can tell the passion he has for the food he makes. The service was impeccable and the food exceptional. Highly reccommend going for a lovely evening",
+      "date": "4 months ago",
+      "helpful": 22
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xObmNXRmxkWFkzZVV4bloyaHdNMmxMZVdaWk5rRRAB",
+      "author": "Tracy Jacob",
+      "rating": 5,
+      "text": "Service was just super nice and attentive!!! Food was yummy am definitely going back! The Trout Tartar spectacular the sauce is what am going back for !!!!",
+      "date": "a week ago",
+      "helpful": 8
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnTUNRbThmckpBEAE",
+      "author": "Christian Stojkovic",
+      "rating": 5,
+      "text": "This is a great place with outstanding, innovative food made with very, very, very carefully sourced ingredients. The food is, stylewise, a great combination of 1,5 feet in local (Scandinavian) cuisine and 0,5 foot in  international influenced cooking. Great wine list and plenty of hand crafted beers to chose from. Great atmosphere and very friendly and knowledgeable staff.",
+      "date": "7 months ago",
+      "helpful": 54
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pKdmFHRjRYMkl3TmxSd2IzZFVOakJHUjJzdFNHYxAB",
+      "author": "Jonas H Andersson",
+      "rating": 5,
+      "text": "Umderbar mat och ypperlig service. Stort tack",
+      "date": "2 days ago",
+      "helpful": 138
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tWZmFESkZkVlp2VFdNMlVXaDRObEU0UlROVE4wRRAB",
+      "author": "Daniel Eriksson",
+      "rating": 5,
+      "text": "Mycket bra! Allt från välkomnandet till efterrätten var full pott! Snyggt fixat så vi fick plats med vår barnvagn också!",
+      "date": "3 days ago",
+      "helpful": 20
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT204eVMwbDRlakJrTTJwSUxTMWxYMGd6Tmw4MVZrRRAB",
+      "author": "Marcel C",
+      "rating": 4,
+      "text": "Blev matförgiftad av ostronen första gången jag var där. Utöver det var allt 10/10, jag har också varit där efter det (åt inga ostron) men då var allt också top notch.",
+      "date": "a week ago",
+      "helpful": 82
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xObmNXRmxkWFkzZVV4bloyaHdNMmxMZVdaWk5rRRAB",
+      "author": "Tracy Jacob",
+      "rating": 5,
+      "text": "Service was just super nice and attentive!!! Food was yummy am definitely going back! The Trout Tartar spectacular the sauce is what am going back for !!!!",
+      "date": "a week ago",
+      "helpful": 8
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2paVGVGSnJXVUUyV1dWNWEyMUVSMGRXWDNreVFVRRAB",
+      "author": "Lindsay M",
+      "rating": 5,
+      "text": "Wow, 10/10 food and experience. Service was supreme. From start to finish it’s just the best.\nCan’t wait to come back, do not miss out on the scallops.",
+      "date": "2 weeks ago",
+      "helpful": 115
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xsRWFUTmtZMUJxY0RWUllqbFhNMmxOUzJGcmNYYxAB",
+      "author": "Emma Andersson",
+      "rating": 5,
+      "text": "Gick hit efter jag läst recensionen i SVD. Och HERREGUD vilken god mat!!! Godaste schnitzeln jag ätit i mitt liv. Kommer tillbaka!",
+      "date": "3 weeks ago",
+      "helpful": 12
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25wcVpHSnBWR1phUzJJeVJGSkhXRWRuWmpkMlpWRRAB",
+      "author": "Fanny Carlsson",
+      "rating": 5,
+      "text": "Proffs. Punkt!",
+      "date": "a month ago",
+      "helpful": 7
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2w5V1IyYzRVVWgzZHpOTVEwRnZaRTFRVUdoRlYyYxAB",
+      "author": "R V",
+      "rating": 1,
+      "text": "If you ever come near this place, run the other way. I’ve once accidentally swallowed a bug and even that tasted better than whatever we were served that day.\n\nAfter a long trip and walk around trying to find something eatable we came across this place, which looked nice enough. The menu was poor but we all found something that we liked out of the 4 options they had. We really should’ve left right after the passive aggressive waitress sat us down right next to the workers drilling the street.\n\nThe schnitzel wasn’t terrible but whatever sauce they drowned it in was too buttery, the potatoes were uncooked and the onions were burned. How did they manage to mix up so many horribly made ingredients to make one awful meal? Pure talent.\n\nThe rest of the group had the same luck with their meals. One ordered fish and it came as a sort of fried ball of mashed fish mixed with something else that we couldn’t decipher and it was too salty to even try to finish it.\n\nMaybe this is just the way Swedish people like their food, but if you’re a tourist who wants to actually eat whatever (expensive) dish you order: STAY AWAY.\n\nThe passive aggressive waitress also stood next to us watching us as we paid. Seems to be the way they press you to leave a tip for their bad service.",
+      "date": "a month ago",
+      "helpful": 181
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25KVWJXbzNRakpOVTA1WU9XWlViRUV6WkU5cGVWRRAB",
+      "author": "Simon Walther",
+      "rating": 5,
+      "text": "Among the best food I've ever tasted! Oskar is a fantastic chef and super service minded! The entire party (retirement party with colleagues) had an amazing time.\n\nWill definitely be back.\nPhenomenal Vegan food WITH protein is a huge plus.",
+      "date": "a month ago",
+      "helpful": 39
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tGWlpFRldaa2gxU2s1WE1XNTRhVlJQT1MxUE5IYxAB",
+      "author": "Erika",
+      "rating": 4,
+      "text": "I’ve been coming to Portal for years and it never disappoints. The food has a Swedish simplicity yet with deep, comforting flavours. The space is beautifully designed with plenty of natural light, and the service is always spot on. A place I’d recommend any time of year. And the final touch that always makes me smile: hearing Astrid Lindgren’s voice in the bathrooms… pure childhood magic.",
+      "date": "a month ago",
+      "helpful": 30
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pKMFlWcHhNak5GTW10NWJUZFpWRzFrYmtZNFRFRRAB",
+      "author": "Geoffroy Laumet",
+      "rating": 4,
+      "text": "I greatly enjoyed my dinner here.",
+      "date": "a month ago",
+      "helpful": 361
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUQyeXB1WjNnRRAB",
+      "author": "Pia Österlund",
+      "rating": 5,
+      "text": "Mycket god mat och ypperlig service",
+      "date": "Edited 2 months ago",
+      "helpful": 78
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21WMldYUXdXbnBvZUROdVdqTndiV1IxU1U4M1EyYxAB",
+      "author": "Joyce L",
+      "rating": 5,
+      "text": "Fabulous food, drinks and service. We ordered a set meal with 3 courses costs around 75USD per person without drinks. It started with fish roe stew, followed by lamb and almond tart. Very nice taste and generous serving. Highly recommended if you are the neighborhood. We walked about half hour to be back to our hotel near Stockholm central station.",
+      "date": "2 months ago",
+      "helpful": 38
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2w5SE0xWnhjQzFaZDBGc2VuRXhVRVpIUkMxdk9WRRAB",
+      "author": "Gerrard Katz",
+      "rating": 3,
+      "text": "Disappointed to sit upstairs on the side of a function despite having made a reservation. Staff were very good and attentive. The food was well presented though a little pricey. An average tomato dish was as balanced by a v good crayfish dish.",
+      "date": "2 months ago",
+      "helpful": 9
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21wMmFXZ3RSV2xFV0VOWE9XaHpka3AwUlRoU05FRRAB",
+      "author": "N X",
+      "rating": 5,
+      "text": "We came here because of good reviews. Came on weekday around 6pm and was able to secure a table. But it looked quite full with people. A reservation is needed if you come in rush hours.\n\nWe ordered a few dishes and everything is stellar. The fish is tender and with great flavor and the meat is savory and tasty.\n\nThe servers are friendly and we truly enjoyed the food.\n\nThe price is ok the higher end but it’s worth it",
+      "date": "2 months ago",
+      "helpful": 85
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSURJbF9tWldnEAE",
+      "author": "David",
+      "rating": 4,
+      "text": "Very good meals and a good wine cellar.",
+      "date": "Edited 2 months ago",
+      "helpful": 60
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xVelprTjVNbmRaUWxKdE9WQTBZVWxJYW1Rd01sRRAB",
+      "author": "Sophie Sandberg",
+      "rating": 5,
+      "text": "Väldigt god mat och trevlig atmosfär!",
+      "date": "2 months ago",
+      "helpful": 12
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2s1WWNTMXNlR3B3TlRsVGVuSnVTbGRwVEhObWJIYxAB",
+      "author": "Maria Cedergren",
+      "rating": 5,
+      "text": "Vi firade våran bröllopsdag och blev mer än nöjda. Trevlig avslappnad service med mycket hög nivå. Maten var helt fantastisk, våran servitris sålde in så bra vårat val av mat. Vi blev inte besvikna över något tvärtom. Det var vårt första besök på restaurangen och definitivt inte den sista. Rekommenderas varmt.",
+      "date": "2 months ago",
+      "helpful": 79
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2paRVEySXpjREJaU2w4dFJFSndka1V5UTJKdlJFRRAB",
+      "author": "Rolf Stahre",
+      "rating": 5,
+      "text": "Vad mer kan man önska av en matupplevelse?",
+      "date": "3 months ago",
+      "helpful": 50
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21aUkxUTnJSRUZLWlRaQ1p6WlhXWFZQUjIxYWJrRRAB",
+      "author": "Hanna S",
+      "rating": 4,
+      "text": "Toppkvalitet och snygg servering på maten men saknar liksom  det lilla extra, något överraskande. Fantastisk personal och service. Lokalen ligger fint med utsikt över parken.",
+      "date": "3 months ago",
+      "helpful": 42
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tWb1RXVnpZemxQTW1sTmREaGZhRk54TW5sT1ZXYxAB",
+      "author": "Oscar Holtner",
+      "rating": 5,
+      "text": "Supergod och vällagad mat samt trevlig personal, rekommenderas verkligen",
+      "date": "4 months ago",
+      "helpful": 947
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tkRVIyNWFOV0pRU0hOS1prbHNVSFJPVVV4eGNIYxAB",
+      "author": "Rena Samuels",
+      "rating": 5,
+      "text": "What a wonderful experience we had at Portal. The chef came out and took his time explaining each dish, you can tell the passion he has for the food he makes. The service was impeccable and the food exceptional. Highly reccommend going for a lovely evening",
+      "date": "4 months ago",
+      "helpful": 22
+    }
+  ],
+  "scrapedAt": "2025-10-29T18:47:40.364Z",
+  "source": "google_maps_scraper"
+}

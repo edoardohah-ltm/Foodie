@@ -1,0 +1,320 @@
+{
+  "restaurant": {
+    "id": "ChIJo-jR6FCDX0YRyX4XLbig0yI",
+    "name": "AIRA",
+    "rating": 4.8,
+    "totalReviews": 333,
+    "address": "Biskopsvägen 9, 115 21 Stockholm",
+    "category": "Fine dining restaurant",
+    "coordinates": {
+      "latitude": 59.3208761,
+      "longitude": 18.1236407
+    }
+  },
+  "ai": {
+    "summary": "AIRA leans into a cozy, design‑forward space where people linger. Expect flavor‑forward dishes, warm, attentive staff, and a relaxed, stylish setting. Room feel: design‑forward interior · rooftop views · expect a queue at peak. If there’s a rub: queues or slower pacing at peak hours; prices that can feel high; generous portions that help value. Occasional feedback calls out doneness issues on some dishes and service pacing issues. Easy to recommend when you want relaxed but considered cooking.",
+    "positiveKeywords": [
+      "great food",
+      "cozy, stylish atmosphere",
+      "warm, attentive service",
+      "generous portions, good value"
+    ],
+    "negativeKeywords": [
+      "queues / slower service at peak",
+      "some inconsistency in dishes",
+      "can feel pricey"
+    ],
+    "negativeDetails": [
+      "doneness issues on some dishes",
+      "service pacing issues",
+      "price can feel high for what you get"
+    ],
+    "keyLines": [
+      "The fragrant smoke when you are closing in on the  entrance, professionalism from the staff when they greet you and take you through the hall and dining room.",
+      "The entire staff and chefs were amazing, the food was exquisite, and the atmosphere and hospitality were outstanding.",
+      "Desserts yet to come but I feel compelled to write this review.",
+      "We sat and ate for 6 hours but it felt like 10 minutes.",
+      "Every dish a story, each course part of a larger narrative.",
+      "The service here was exactly what you would expect from a two star restaurant.",
+      "The food is delicious especially the halibut dish.",
+      "The flavors are nothing short of extraordinary—every dish is a masterpiece of taste, precision, and creativity."
+    ],
+    "avgRatingFromReviews": 4.823529411764706
+  },
+  "reviews": [
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25GSmNXNWxSRVEwTlRWcGRsbDFWM3BvVTA1NU4wRRAB",
+      "author": "Jerry Zhou",
+      "rating": 5,
+      "text": "Everything was more or less perfect. The fragrant smoke when you are closing in on the  entrance, professionalism from the staff when they greet you and take you through the hall and dining room. Food was incredibly tasty, elevated and a beautiful sight. Great atmosphere and vibe, the interior design was a perfect balance between modern and embracing. Definitely recommend atleast one visit to AIRA!",
+      "date": "a month ago",
+      "helpful": 20
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT210cmQzaERkbXBvTkVOU1FXMWFjbFZRZEhKSU5tYxAB",
+      "author": "Hakan Tumer",
+      "rating": 5,
+      "text": "Last night, my spouse and I had a wonderful dinner at Aira Stockholm. The entire staff and chefs were amazing, the food was exquisite, and the atmosphere and hospitality were outstanding. We would like to thank the whole Aira team for this beautiful evening.",
+      "date": "Edited 2 months ago",
+      "helpful": 33
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tGVlJWUjZZMUV5YzBSWVRsWkJWRTQ1TTFsU05GRRAB",
+      "author": "Gerard Padilla",
+      "rating": 5,
+      "text": "Just finished the wagyu main course. Desserts yet to come but I feel compelled to write this review. This place is well deserving of its 2 stars. Service is amazing and everyone makes you feel welcome. Other than the amazing food, what sets AIRA apart from other Michelin restaurants I’ve been to is the warm and friendly service. It’s been almost 2 hours since sitting down for their Friday lunch prix fixe but it doesn’t feel 2 hours at all because food just keeps on coming. The pacing is perfect and each chef talks about each dish as they come. Highly recommend the combined pairing (wine + non alcoholic).",
+      "date": "2 months ago",
+      "helpful": 22
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25JNGJrWkpTRTFrZUhSdU9FUTViRGRpU0VneWFGRRAB",
+      "author": "Pranav Kosuri",
+      "rating": 5,
+      "text": "We sat and ate for 6 hours but it felt like 10 minutes. I just loved every minute, well done!",
+      "date": "2 months ago",
+      "helpful": 84
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xjeGRFbHJhRTF5VG5RelExQnVSM0JLYUdkV1lYYxAB",
+      "author": "Alex O.",
+      "rating": 5,
+      "text": "AIRA is one of the best restaurants I’ve ever visited.\n\nThe meal? Sensational. Every dish a story, each course part of a larger narrative. Flavors that surprise without trying too hard. Texture, temperature, aroma — all orchestrated with discipline and imagination.\n\nService? Absolutely flawless. Calm, attentive, synchronized like clockwork, yet human and warm. It’s what you’d expect from a three-star team. The non-alcoholic pairing — yes, it deserves all caps — was nothing short of a revelation. Carefully constructed, deeply flavorful, and never once feeling like a compromise.\n\nInterior and atmosphere? Elegant, modern, and just theatrical enough to feel like you’ve stepped onto a different stage — without losing the Scandinavian soul.\n\nI paid 3500 SEK for the menu (plus drinks and extras), and I can honestly say: worth it. If they do earn that third star, I’ll understand the price increase. And I’ll still go back.\n\nAIRA is the kind of restaurant that doesn’t just cook food — it makes memories. Bravo",
+      "date": "4 months ago",
+      "helpful": 26
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSURfby1lYnlBRRAB",
+      "author": "Derek Urbaniak",
+      "rating": 5,
+      "text": "Aira was quite the experience for my 50th birthday week.\n\nThe service here was exactly what you would expect from a two star restaurant.   We were pleasantly surprised with the surprise Lrug and a card a colleague of mine had worked with the restaurant to enable.\n\nOverall the dinner was lovely and well paced.  I was very happy with the broad selection of wines that came with the pairing.  Overall it was a great experience and I can see why it is a favorite of a few folks I know in the city.\n\nThe atmosphere was not stuffy at all and came across sort of chill and airy.\n\nManaged to find that bottle of Pappy at the end of the evening which topped off quite the memorable night.  I don’t think I’ve seen that wide of a selection of bourbon in Sweden.\n\nThanks for the night.",
+      "date": "9 months ago",
+      "helpful": 182
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUN2M2I3VmhRRRAB",
+      "author": "Kenneth Ho",
+      "rating": 5,
+      "text": "Aira is a 2 star and the experience reflects it. The food is delicious especially the halibut dish. The choices are safe, and you would expect what it taste like (lobster). The main was deer, it was cooked excellently in terms of texture, flavor is a bit blend. Desserts are also good, but what you would expect. The service was impeccable! Atmosphere is great!",
+      "date": "10 months ago",
+      "helpful": 4
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUNQLXBlZ25RRRAB",
+      "author": "Paula Januszkiewicz",
+      "rating": 5,
+      "text": "So tasty! Dining AIRA is truly an unforgettable experience! The flavors are nothing short of extraordinary—every dish is a masterpiece of taste, precision, and creativity. The attention to detail in every bite reflects the passion and artistry of the chefs. Pair that with an incredible location, and it becomes more than just a meal—it’s an indulgent escape. It’s the kind of place where excellence is felt in every moment, leaving you inspired and craving your next visit!",
+      "date": "11 months ago",
+      "helpful": 45
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2t3dGFYSjRRbTFOTlZkYVFXaFdNMkZ5YldkS2VVRRAB",
+      "author": "Sebastian Knop Reventlow",
+      "rating": 5,
+      "text": "En helt igennem fantastisk oplevelse. Perfekte rolige og forholdsvis uformelle rammer, men en helt usædvanlig god oplevelse. Fantastisk håndværk med maden, vidende og imødekommende tjenere, som ikke var for fine til at toppe glassene af hvis man havde været lidt for hurtig til at drikke op. En helt ekstraordinær oplevelse. Vi var der til frokost og det tog godt og vel 5 timer. Retterne var veldosserede så man blev ikke overmæt.\n\nI det hele taget var der tjek på alt og man blev mødt af håndtryk ved både velkomst og afsked. Det virkede rigtig godt.\n\nEn stor oplevelse, som vi vil huske. De er tættere på 3 stjerner end 2.",
+      "date": "3 days ago",
+      "helpful": 53
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT201S2RXcG1WRU5sWjNabVNGbE9OMWsyTVdkS1oyYxAB",
+      "author": "Fredrik Sölve",
+      "rating": 5,
+      "text": "En härlig totalupplevelse med gastronomiska och visuella uppleveler i en fantastisk inramning. Underbar personlig service av fullblodsproffs.",
+      "date": "a week ago",
+      "helpful": 43
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25CR1QwMXRPR05mZWt4ZlRFeGtXREIzYTB3NFZtYxAB",
+      "author": "Rakad",
+      "rating": 5,
+      "text": "A really pleasant experience, pricey of course but you get \"bang for the bucks\" Some dishes could have deeper flavours, but thats a personal opinion, everything is extremely well made, service is great and the wine pairing perfect, we will be back.",
+      "date": "2 weeks ago",
+      "helpful": 14
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pkcVRuaE1URTk0U2s5V2VYWllNblYwUTBoRWNVRRAB",
+      "author": "Christoffer Hultgren",
+      "rating": 5,
+      "text": "Vi var ett sällskap på fyra personer som kom hit för en middag. Väl bemötta och omhändertagana redan i dörren. Straxt därefter visades vi in till orangeriet för att avnjuta fördrink och kanapeer. Där inne blev det lätt lite stimmigt I ljudnivån men inget man märkte av väl ute i matsalen.\nRätterna fortsatte att komma i lagom tempo under kvällen som även avslutades i orangeriet, nu inte lika stimmigt då det var färre sällskap kvar. Deras signaturrätt i form av quenelle på pilgrimsmussla och krabba som var tillägg till menyn ångrar man inte att lägga till, otroligt bra var den. Sittningen i sin helhet tog i runda slängar drygt 5h.\nPersonligen hade jag nog föredragit att komma hit på långlunch en lördag då man även har möjlighet att sitta ute efteråt och njuta av mer god dryck i den härliga miljön vid vattnet.\nVar lite fundersam över att man inte sopade bort brödsmulor från duken förens i samband med att man dukade bort brödfatet, väntade mig nog mer kontinuerligt bortplock av smulor. Även ett par spill med vin på duken. I sig inget man som privatperson stör sig mycket på, kan möjligen dock vara sådant som gör skillnad på två och tre stjärnor... Bra upplevelse i sin helhet och väl värt ett besök.",
+      "date": "4 weeks ago",
+      "helpful": 182
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25KMWRrbElTMjFLWlc1aVptbE5iVXh2WDNWQ1RGRRAB",
+      "author": "kompis kompis",
+      "rating": 3,
+      "text": "Restaurangen känns ej välkomnande, väldigt stelt och  tråkig interiör. Portionerna ser väldigt små ut, vilket inte lockar. Tanken när man betalar 5000kr är att man ska få njuta av god mat, vilket man inte kan om portionen är så liten. Oftast får man gå hem hungrig vid fine dining så jag förstår inte konceptet med det. Några rabarberskivor med droppar av glass känns som oseriös verksamhet. Mycket klagomål på matens kvalitet och smaktillfredställelse i kommentarsfälten gör mig fundersam över om en fin utbildning verkligen är grunden till en god middag. Personalen är säkert helt fantastisk och gör sitt yttersta men själva konceptet med snålt med mat och höga priser är inget som lockar fler kunder utan tvärtom. Men restaurangen kanske inte vill ha besök eftersom fine dining restauranger inte bryr sig om kundernas upplevelse utan kör sitt eget race oavsett.\nSå fort en kock vinner ett fint pris så tror han säkert att den uppmärksamheten är tillräcklig för att driva en restaurang som folk vill gå till.",
+      "date": "4 weeks ago",
+      "helpful": 24
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25KeU1sVXpRa3BRUVRKR1VsOVhSelp2WW5aellXYxAB",
+      "author": "Stefan Erikson",
+      "rating": 5,
+      "text": "Thank you everything went great",
+      "date": "4 weeks ago",
+      "helpful": 5
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25GSmNXNWxSRVEwTlRWcGRsbDFWM3BvVTA1NU4wRRAB",
+      "author": "Jerry Zhou",
+      "rating": 5,
+      "text": "Everything was more or less perfect. The fragrant smoke when you are closing in on the  entrance, professionalism from the staff when they greet you and take you through the hall and dining room. Food was incredibly tasty, elevated and a beautiful sight. Great atmosphere and vibe, the interior design was a perfect balance between modern and embracing. Definitely recommend atleast one visit to AIRA!",
+      "date": "a month ago",
+      "helpful": 20
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tzNFRteGFjbmg1TUhaemJ6VnJWWGxhZG1WWFNGRRAB",
+      "author": "Aila Strub",
+      "rating": 5,
+      "text": "Absolutely fabulous. They really make you feel welcome",
+      "date": "a month ago",
+      "helpful": 2
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xGUlVITkZVM0IxTTFsVmFqVlhRbEZhTkdGR1lXYxAB",
+      "author": "Gustav Demmelmaier",
+      "rating": 5,
+      "text": "Bäst i stan",
+      "date": "a month ago",
+      "helpful": 12
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2kxUVJqbEVjMTh5TWpWZlRWUnVNR0l4TmxneFZtYxAB",
+      "author": "Ugo Rota",
+      "rating": 5,
+      "text": "Exquisite. The service is impeccable. The architecture is warm and bright. The food is perfect. Walk to the restaurant, it is worth it.",
+      "date": "a month ago",
+      "helpful": 14
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tGVlJWUjZZMUV5YzBSWVRsWkJWRTQ1TTFsU05GRRAB",
+      "author": "Gerard Padilla",
+      "rating": 5,
+      "text": "Just finished the wagyu main course. Desserts yet to come but I feel compelled to write this review. This place is well deserving of its 2 stars. Service is amazing and everyone makes you feel welcome. Other than the amazing food, what sets AIRA apart from other Michelin restaurants I’ve been to is the warm and friendly service. It’s been almost 2 hours since sitting down for their Friday lunch prix fixe but it doesn’t feel 2 hours at all because food just keeps on coming. The pacing is perfect and each chef talks about each dish as they come. Highly recommend the combined pairing (wine + non alcoholic).",
+      "date": "2 months ago",
+      "helpful": 22
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT210cmQzaERkbXBvTkVOU1FXMWFjbFZRZEhKSU5tYxAB",
+      "author": "Hakan Tumer",
+      "rating": 5,
+      "text": "Last night, my spouse and I had a wonderful dinner at Aira Stockholm. The entire staff and chefs were amazing, the food was exquisite, and the atmosphere and hospitality were outstanding. We would like to thank the whole Aira team for this beautiful evening.",
+      "date": "Edited 2 months ago",
+      "helpful": 33
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT20xQlEyODVRbXRLYlUxSFgyazNZMWhPZHpKRVRtYxAB",
+      "author": "Simon Pålsson",
+      "rating": 5,
+      "text": "Magiskt",
+      "date": "2 months ago",
+      "helpful": 24
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25JNGJrWkpTRTFrZUhSdU9FUTViRGRpU0VneWFGRRAB",
+      "author": "Pranav Kosuri",
+      "rating": 5,
+      "text": "We sat and ate for 6 hours but it felt like 10 minutes. I just loved every minute, well done!",
+      "date": "2 months ago",
+      "helpful": 84
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pkUk5sZDBiVVJwVGpSclIwZHpVVm95YjBZd05uYxAB",
+      "author": "Aïdid Elmi Djibril",
+      "rating": 5,
+      "text": "Amazing experience",
+      "date": "3 months ago",
+      "helpful": 242
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25NNGFGVnZYMWRtZW5kRWMxaFJUbEpGTUhsVmFFRRAB",
+      "author": "Kerstin björk",
+      "rating": 5,
+      "text": "Min dotter valde att fira sin födelsedag här. Fina smakupplevelser och  pigg service av mycket engagerad personal. Intressanta viner  som gifte sig med  smakerna i maten.",
+      "date": "3 months ago",
+      "helpful": 1
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tSU1pFZGFkVU5YYlRkbFpYRTRUa2hhUkhOQ00zYxAB",
+      "author": "Marina Lemos",
+      "rating": 3,
+      "text": "Första intrycket av Aira präglas av den natursköna miljön runt byggnaden och hur elegant restaurangens design samspelar med omgivningen. Personalen var mycket trevlig och bemötandet varmt. Kanapéerna, där kexbasen dominerade, hade tyvärr en något obalanserad smakprofil som gjorde att andra smaker kom i skymundan. Flera av kvällens rätter visade hög ambition och kreativitet, och deras signaturrätt höll en imponerande nivå och var en av kvällens höjdpunkter. Serveringstempot var något långsamt och en av servitriserna råkade tappa föremål vid två tillfällen, vilket påverkade helhetsintrycket. Jag upplevde dessutom magbesvär dagen efter besöket, något jag aldrig tidigare råkat ut för efter ett restaurangbesök på denna nivå. Sammantaget erbjuder Aira en vacker miljö och flera gastronomiska höjdpunkter, även om vissa moment kan förbättras för en bättre helhetsupplevelse.\nEtt tips till framtida besökare: Ta inte vägen längs vattnet tillbaka till spårvagnen på kvällen. Grindarna var stängda, vilket vi fick erfara trots rekommendation från managern.",
+      "date": "Edited 3 months ago",
+      "helpful": 63
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xjeGRFbHJhRTF5VG5RelExQnVSM0JLYUdkV1lYYxAB",
+      "author": "Alex O.",
+      "rating": 5,
+      "text": "AIRA is one of the best restaurants I’ve ever visited.\n\nThe meal? Sensational. Every dish a story, each course part of a larger narrative. Flavors that surprise without trying too hard. Texture, temperature, aroma — all orchestrated with discipline and imagination.\n\nService? Absolutely flawless. Calm, attentive, synchronized like clockwork, yet human and warm. It’s what you’d expect from a three-star team. The non-alcoholic pairing — yes, it deserves all caps — was nothing short of a revelation. Carefully constructed, deeply flavorful, and never once feeling like a compromise.\n\nInterior and atmosphere? Elegant, modern, and just theatrical enough to feel like you’ve stepped onto a different stage — without losing the Scandinavian soul.\n\nI paid 3500 SEK for the menu (plus drinks and extras), and I can honestly say: worth it. If they do earn that third star, I’ll understand the price increase. And I’ll still go back.\n\nAIRA is the kind of restaurant that doesn’t just cook food — it makes memories. Bravo",
+      "date": "4 months ago",
+      "helpful": 26
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25Sd2JHeFVZVlYzU0ZScFowNXlUa2huTkRCT2MwRRAB",
+      "author": "Peter Färm",
+      "rating": 5,
+      "text": "Tack Team Aira för en helt fantastisk upplevelse!",
+      "date": "4 months ago",
+      "helpful": 10
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VNMkEzNEhXeTltS2xnRRAB",
+      "author": "Nicolas Borla",
+      "rating": 5,
+      "text": "Amazing experience throughout the entire dinner.\nThe staff was absolutely gracious, professional, and genuinely welcoming.\nWe had the tasting menu for dinner, and each course was so exquisitely prepared that we found ourselves instinctively closing our eyes, savoring the flavors in silence, accompanied only by a quiet murmur of delight.\nThe whole evening felt like an incredible journey that left us as relaxed as after a day at the spa.\nDefinitely recommended — a must-try at least once!",
+      "date": "4 months ago",
+      "helpful": 2
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VPajAwWWVTd09ucnp3RRAB",
+      "author": "Tina Morina",
+      "rating": 5,
+      "text": "Where ist the 3rd * ?!",
+      "date": "4 months ago",
+      "helpful": 26
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VOaWtpT21JN2ZTc1pnEAE",
+      "author": "C A",
+      "rating": 5,
+      "text": "Only question remaining is, where is the third star?\n\nBest service in northern Europe.",
+      "date": "5 months ago",
+      "helpful": 66
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VLclJoZUdJN09ISVdnEAE",
+      "author": "Robert Lindroos",
+      "rating": 3,
+      "text": "Överlag exklusiva råvaror och bra hantverk men samtidigt förvånansvärt ojämn kvalitet. Någon rätt med för lite salt en annan med lite för mycket. Huvudråvaror som försvann i vissa rätter och andra rätter där kaviar låg och simmade i botten på en kastrull (slöseri). Utöver det var det även en del smutsiga glas och alkoholfria drycker som inte riktigt passade till maten. När man betalar lika mycket som en weekendresa för en lunch förväntar jag mig mer.",
+      "date": "5 months ago",
+      "helpful": 339
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTUNva1k2ejVBRRAB",
+      "author": "Phil Sandberg",
+      "rating": 5,
+      "text": "Well, 2 michelin stars and they were fully deserved. Top notch!",
+      "date": "6 months ago",
+      "helpful": 17
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnTUNvZ3NxNU93EAE",
+      "author": "Johan Bahrke",
+      "rating": 5,
+      "text": "Top class!",
+      "date": "6 months ago",
+      "helpful": 3
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTUNJbHA3cHdRRRAB",
+      "author": "magnus westberg",
+      "rating": 5,
+      "text": "Woow vilken kulinarisk upplevelse, såklart väldigt god mat men det absolut häftigaste var servicen på detta ställe alltså 😳 aldrig varit med om något liknande, väl värt ett besök 👌🏼",
+      "date": "6 months ago",
+      "helpful": 33
+    }
+  ],
+  "scrapedAt": "2025-10-29T19:25:22.952Z",
+  "source": "google_maps_scraper"
+}

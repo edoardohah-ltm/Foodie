@@ -1,0 +1,311 @@
+{
+  "restaurant": {
+    "id": "ChIJp9cZGmKdX0YRjT6rpP3zrR0",
+    "name": "Knut Upplandsgatan",
+    "rating": 4.5,
+    "totalReviews": 1657,
+    "address": "Upplandsgatan 17, 113 60 Stockholm",
+    "category": "Swedish restaurant",
+    "coordinates": {
+      "latitude": 59.338154599999996,
+      "longitude": 18.0528443
+    }
+  },
+  "ai": {
+    "summary": "Knut Upplandsgatan keeps getting praised for fish dishes, meatballs in recent reviews. Expect flavor‑forward dishes, warm, attentive staff, and a relaxed, stylish setting. Room feel: loud acoustics · classic, historic feel · cozy, intimate room. Worth noting: a busier, noisier room at times. Occasional feedback calls out tight seating when busy and loud room/acoustics. Gather a few friends and lean into the house favorites.",
+    "positiveKeywords": [
+      "great food",
+      "warm, attentive service",
+      "cozy, stylish atmosphere",
+      "standout signature dishes",
+      "good vegan/veggie options"
+    ],
+    "negativeKeywords": [
+      "busy and noisy at times"
+    ],
+    "negativeDetails": [
+      "tight seating when busy",
+      "loud room/acoustics",
+      "service can feel unfriendly"
+    ],
+    "keyLines": [
+      "Then came the beetroot tartare which was a piece of crunchy Swedish bread topped with a magical combination of beetroot, whey butter yogurt,  salted roasted pecans and goat cheese.",
+      "Central location, friendly staff, cosy atmosphere, creative traditional North Sweden food.",
+      "A little cramped inside but it is a great place to enjoy good food.",
+      "The cozy venue is protected by a moose head and sports a chandelier made of many antlers.",
+      "We came here for lunch - what an amazing experience: delicious food (great value for money), attentive and very kind service, beautiful and rustic interior and very cute outside seating opportunities.",
+      "Very interesting menu of wild game meat.",
+      "I live in Stockholm and have tried many restaurants in the city, but unfortunately this place had some of the rudest staff I’ve ever encountered.",
+      "First time trying traditional Swedish food and was recommended by a local."
+    ],
+    "avgRatingFromReviews": 4.363636363636363
+  },
+  "reviews": [
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25kWldsaElTV0ZOUldKeFFUaHFWbkpGVldOb2EyYxAB",
+      "author": "Luc Sam",
+      "rating": 5,
+      "text": "If you are ever in Stockholm, this nordic restaurant is an absolute must.  The evening began with a lingonberry negroni, so delicious and balanced.   Then came the beetroot tartare which was a piece of crunchy Swedish bread topped with a magical combination of beetroot, whey butter yogurt,  salted roasted pecans and goat cheese.   As if that wasn't enough,  the reindeer entry was perfectly cooked and accompanied with a wine game reduction,  stewed coleslaw, mushrooms,  truffle butter and cloudberries.  Finally, a sweet but almost sour lingonberry sorbet was perfection.   Service was outstanding and unrushed with a great explanation of dishes.   If I lived in Stockholm,  this would be my weekly dinner.   Thank you.",
+      "date": "2 weeks ago",
+      "helpful": 263
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tGUFpVRkZRaTAyVUhOdWRXOURXVVIwWkRoMFYwRRAB",
+      "author": "Popi Roukounaki",
+      "rating": 5,
+      "text": "Central location, friendly staff, cosy atmosphere, creative traditional North Sweden food. The food and drinks are delicious and different from the ones you'll have somewhere else. There are many restaurants in Stockholm, but this place is the obvious WINNER!",
+      "date": "3 weeks ago",
+      "helpful": 9
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25obFJXRlpjMGN6YkUxZlJETlpPRGd3VTBock1uYxAB",
+      "author": "Phoebe",
+      "rating": 4,
+      "text": "Authentic northern Swedish flavors! A little cramped inside but it is a great place to enjoy good food. I would recommend this place.",
+      "date": "a week ago",
+      "helpful": 153
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pOR1JVZzBXRGswU200MlpHWktiR0V6TnpKTlVGRRAB",
+      "author": "Toni Thompson",
+      "rating": 5,
+      "text": "We enjoyed a typical Northern Sweden dinner here near the train station. The cozy venue is protected by a moose head and sports a chandelier made of many antlers. Our appetizer is usually a northern meat like moose with mushroom rolled into meatballs and the chef prepared them by substituting vegetable and flour ingredients for a vegan in our group.    For mains, the vegan option centered on carrots, potatos and veggies. Others opted for the Arctic char fish complemented with mashed potatos and topped with Orange roe that perfectly prepared and presented.  Red currant juices fresh and flavorful. We also tried Pernod diluted with sparkling water\nFor desert, we chose the most Swedish option and a vegan choice of lingonberry sorbet with lingonberry sauce.  Absolutely delicious with a great blend of tart with a touch of sweetness.\nThe upscale ambiance manages to include antler chandelie, stuffed falcon and the protective Moose head\nExcellent personal attention through the meal. After we finished our meal we learned that they have a lower floor with fewer tables and quieter ambiance.\nOur area was quiet when we arrived about 615pm and noise picked up as the place filled due to friendly conversation. Menus are white carsick with dark letters and readable.\nFree WiFi with password\nExcellent dining with traditional Swedish food in contemporary comfort",
+      "date": "a month ago",
+      "helpful": 1433
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tkR05IQlZia3B5TTA1MVp6aFNWVWwwVjNsUlYyYxAB",
+      "author": "Amelie S",
+      "rating": 5,
+      "text": "We came here for lunch - what an amazing experience: delicious food (great value for money), attentive and very kind service, beautiful and rustic interior and very cute outside seating opportunities. Will for sure come back!",
+      "date": "2 months ago",
+      "helpful": 20
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tKMFowVmlaRGxsU0VwTFVVMXNVV2hKWVhwQlVtYxAB",
+      "author": "Leon Demchuk",
+      "rating": 5,
+      "text": "Very interesting menu of wild game meat. We were positively impressed by selection of dishes. 5/5 experience!!!",
+      "date": "3 months ago",
+      "helpful": 46
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT214NWVESmFUbGh1TVd3eFZFOTZkRFpMY0hWeGMxRRAB",
+      "author": "victoria niklasson",
+      "rating": 1,
+      "text": "Rude staff and will not go here again! I live in Stockholm and have tried many restaurants in the city, but unfortunately this place had some of the rudest staff I’ve ever encountered. It’s a shame, because the food is actually quite good and the location is nice. Still, with so many other great restaurants serving Swedish cuisine in Stockholm, I would choose those over this one.",
+      "date": "a month ago",
+      "helpful": 4
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUR2X1BtWlRREAE",
+      "author": "Tim Taylor",
+      "rating": 5,
+      "text": "First time trying traditional Swedish food and was recommended by a local.  Brilliant experience and the food and the service were excellent.  Really good price and would happily dine there again!",
+      "date": "10 months ago",
+      "helpful": 10
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25STlFVSlZSRXRCVVVaR2EyVTFOMnRVWVc1T1puYxAB",
+      "author": "Stephanie",
+      "rating": 5,
+      "text": "Es war ein grandios leckeres Essen mit einem tollen Wein, am ersten Abend unseres Urlaubes. ☺️\nSupernetter Service, absolut empfehlenswert! Vielen Dank für den schönen Abend !💖",
+      "date": "22 hours ago",
+      "helpful": 0
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25CaFpXb3lla2xOWlhOR1MwOVpiMFpSZFRkT1ZHYxAB",
+      "author": "ΟΛΓΑ ΦΟΥΝΤΟΥΛΑΚΗ",
+      "rating": 5,
+      "text": "Πολύ νόστιμο φαγητό. Πολυ καλή εξυπηρέτηση. Εξαιρετικό φιλέτο ταράνδου!!!!",
+      "date": "a day ago",
+      "helpful": 91
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25Cck5XcDBlRjg0ZGxOMFF6QnJRMkpZU1dKV2ExRRAB",
+      "author": "Kenneth Andersson",
+      "rating": 4,
+      "text": "Bra luxhusman",
+      "date": "4 days ago",
+      "helpful": 13
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25obFJXRlpjMGN6YkUxZlJETlpPRGd3VTBock1uYxAB",
+      "author": "Phoebe",
+      "rating": 4,
+      "text": "Authentic northern Swedish flavors! A little cramped inside but it is a great place to enjoy good food. I would recommend this place.",
+      "date": "a week ago",
+      "helpful": 153
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21OSFRVaDJhMFJ2WlZwa05WcHRiWEJKVm1nelNFRRAB",
+      "author": "Tom Stafford",
+      "rating": 5,
+      "text": "Really tasty food, moose, reindeer, arctic char etc. very talented kitchen, excellent service.",
+      "date": "2 weeks ago",
+      "helpful": 11
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25kWldsaElTV0ZOUldKeFFUaHFWbkpGVldOb2EyYxAB",
+      "author": "Luc Sam",
+      "rating": 5,
+      "text": "If you are ever in Stockholm, this nordic restaurant is an absolute must.  The evening began with a lingonberry negroni, so delicious and balanced.   Then came the beetroot tartare which was a piece of crunchy Swedish bread topped with a magical combination of beetroot, whey butter yogurt,  salted roasted pecans and goat cheese.   As if that wasn't enough,  the reindeer entry was perfectly cooked and accompanied with a wine game reduction,  stewed coleslaw, mushrooms,  truffle butter and cloudberries.  Finally, a sweet but almost sour lingonberry sorbet was perfection.   Service was outstanding and unrushed with a great explanation of dishes.   If I lived in Stockholm,  this would be my weekly dinner.   Thank you.",
+      "date": "2 weeks ago",
+      "helpful": 263
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2poS2JYQXhlWHBHVm1kWGJXRjBWV2xLWlZSaU9GRRAB",
+      "author": "Erik Thorén",
+      "rating": 1,
+      "text": "Varit på Knut flertalet gånger senaste året, har då antingen tagit med min egna hund, eller sett andra som haft hund med sig.\n\nKommer till min bokning och blir bortviftad och får höra \"den där får inte komma med\" och får sen höra att de inte har någon information att det skulle komma med en hund. Detta trots att jag i bokningen angivit detta och bett om att få sitta avsides.\n\nSå att det blir Allegrine framöver.",
+      "date": "2 weeks ago",
+      "helpful": 3
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tjNGRVdHBVMDltWjBnek1HeDNlSE54UlcwMmNtYxAB",
+      "author": "DM M",
+      "rating": 5,
+      "text": "스웨덴에서 먹은 미트볼 중엔 제일 맛있었어요. 크네케브레드는 그냥 주시는 것 같고, 미트볼은 자극적이지 않고 가정식같은 느낌이었습니다. 매쉬드포테이토도 맛있었고, 링곤베리도 많이 달지 않고 좋았어요.\n\n스웨덴식 만두(팔트)는 특별 메뉴라고 해서 주문해봤는데, 먹기에 조금 뻑뻑합니다. 그건 비추에요~",
+      "date": "2 weeks ago",
+      "helpful": 268
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2poVFkzTmhTMnRqT0U1MGVIUllhMkZWUWxGQ2VIYxAB",
+      "author": "Daniel Lindberg",
+      "rating": 4,
+      "text": "Härligt ställe, tydligt koncept med det Norrländska. Rustik och härlig lokal, trevlig och mycket personlig personal. Bra smaker. Det här låter ju petigt men minipaltens tillbehör var för intensiv i smakerna för min gom, väldigt sött. Jag är heller inget proffs på renkött men reninnanlåret kändes väldigt mycket sous vide. Mört och jättegott men liksom inte så mycket struktur i köttet. Ren kanske är så. Allt annat var kanon. Bettartaren var en riktig höjdare.",
+      "date": "3 weeks ago",
+      "helpful": 51
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tGUFpVRkZRaTAyVUhOdWRXOURXVVIwWkRoMFYwRRAB",
+      "author": "Popi Roukounaki",
+      "rating": 5,
+      "text": "Central location, friendly staff, cosy atmosphere, creative traditional North Sweden food. The food and drinks are delicious and different from the ones you'll have somewhere else. There are many restaurants in Stockholm, but this place is the obvious WINNER!",
+      "date": "3 weeks ago",
+      "helpful": 9
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25KNGNsTlphMHQyV2xSbmEwbDVlbVJqVGpnNFRGRRAB",
+      "author": "Fredrik Gustafsson",
+      "rating": 5,
+      "text": "Trevlig personal, mysigt och fantastisk mat!",
+      "date": "4 weeks ago",
+      "helpful": 3
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25SUFpsSk9TR3B0YlZseU5rOUZVa05UYVY5ak5uYxAB",
+      "author": "Sara Kabot",
+      "rating": 5,
+      "text": "Cozy atmosphere, delicious food, friendly and knowledgeable service. My favorite meal in Stockholm.",
+      "date": "a month ago",
+      "helpful": 19
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT214NWVESmFUbGh1TVd3eFZFOTZkRFpMY0hWeGMxRRAB",
+      "author": "victoria niklasson",
+      "rating": 1,
+      "text": "Rude staff and will not go here again! I live in Stockholm and have tried many restaurants in the city, but unfortunately this place had some of the rudest staff I’ve ever encountered. It’s a shame, because the food is actually quite good and the location is nice. Still, with so many other great restaurants serving Swedish cuisine in Stockholm, I would choose those over this one.",
+      "date": "a month ago",
+      "helpful": 4
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT20xSWRsVTBPWGRTTlU1eE9FMWpkMkpVTm5kbFZsRRAB",
+      "author": "Julia Ripa",
+      "rating": 4,
+      "text": "Väldigt gott och mysigt men ingen havremjölk till kaffet",
+      "date": "a month ago",
+      "helpful": 15
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2poTFZFRmFjVlZmWmxrM1RUSlhWM1psVG1aRllrRRAB",
+      "author": "Veronika",
+      "rating": 5,
+      "text": "Delicious, hearty dishes typical of northern Sweden. Friendly waiters. A great place. I highly recommend it.",
+      "date": "a month ago",
+      "helpful": 8
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tocWJtZ3hVR2hGT1d4VmVIZ3RURGx2TjNoU2FuYxAB",
+      "author": "roger sjöberg",
+      "rating": 4,
+      "text": "Bra personal, bra mat och bra atmosfär.",
+      "date": "a month ago",
+      "helpful": 288
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pOTU9GWTNObXA2TmpKalNtYzViVzFZTjJONVlYYxAB",
+      "author": "Sascha Baran",
+      "rating": 5,
+      "text": "Das Essen war exzellent, ungewöhnlich und sehr lecker.",
+      "date": "a month ago",
+      "helpful": 8
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pOR1JVZzBXRGswU200MlpHWktiR0V6TnpKTlVGRRAB",
+      "author": "Toni Thompson",
+      "rating": 5,
+      "text": "We enjoyed a typical Northern Sweden dinner here near the train station. The cozy venue is protected by a moose head and sports a chandelier made of many antlers. Our appetizer is usually a northern meat like moose with mushroom rolled into meatballs and the chef prepared them by substituting vegetable and flour ingredients for a vegan in our group.    For mains, the vegan option centered on carrots, potatos and veggies. Others opted for the Arctic char fish complemented with mashed potatos and topped with Orange roe that perfectly prepared and presented.  Red currant juices fresh and flavorful. We also tried Pernod diluted with sparkling water\nFor desert, we chose the most Swedish option and a vegan choice of lingonberry sorbet with lingonberry sauce.  Absolutely delicious with a great blend of tart with a touch of sweetness.\nThe upscale ambiance manages to include antler chandelie, stuffed falcon and the protective Moose head\nExcellent personal attention through the meal. After we finished our meal we learned that they have a lower floor with fewer tables and quieter ambiance.\nOur area was quiet when we arrived about 615pm and noise picked up as the place filled due to friendly conversation. Menus are white carsick with dark letters and readable.\nFree WiFi with password\nExcellent dining with traditional Swedish food in contemporary comfort",
+      "date": "a month ago",
+      "helpful": 1433
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21aRlIxaFBhREUwTFRFeE1GTXRPVkU1V2tkd1FYYxAB",
+      "author": "Carl Forsmark",
+      "rating": 5,
+      "text": "Utmärkt älgwallenbergare. Bra ställe att ta med utländska besökare, som vill pröva Svenska Smaker.",
+      "date": "a month ago",
+      "helpful": 11
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tGdWRGcE1NVkY1UjBWRFRXZFliRXBHTmtWSlgxRRAB",
+      "author": "Martin Donnerer",
+      "rating": 5,
+      "text": "Tolles Lokal mit schwedischen Spezialitäten\nFreundlicher Service, Preise etwas gehoben aber angemessen\nEmpfehlung wenn man Lust auf schwedische Küche hat",
+      "date": "a month ago",
+      "helpful": 27
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2poMlNpMUpWMDUxT1RReU9VNVNkWHBxVTNkaVdIYxAB",
+      "author": "Sabrina Koch",
+      "rating": 3,
+      "text": "Food was not the best, there are better husmanskost places with better prices. Fish was pretty oily. Cocktails were sugary, hard to drink, did not taste the alcohol at all. Not many options for dessert.",
+      "date": "a month ago",
+      "helpful": 228
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xrMlh6Qm5kVVV3WHpKMGEydFRUR1pYYmxaQ1FtYxAB",
+      "author": "Malin",
+      "rating": 5,
+      "text": "Mycket god mat! Tunnbrödspizza med Västerbottensost, rökt älg m.m Trevlig personal, skön, avslappnad atmosfär. Prisvärt och ett ställe som jag definitivt måste besöka igen!",
+      "date": "a month ago",
+      "helpful": 1
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21WaVptOUVNRWhNWkVwbExWSk9jRzlaVDJOVk9HYxAB",
+      "author": "Raquel Robredo",
+      "rating": 4,
+      "text": "La comida está rica en general pero sin más. El servicio es bueno. El ambiente no está mal pero las mesas están muy pegadas y hay bastante ruido. Te ofrecen un chupito sueco y te lo hacen pagar bien al final.",
+      "date": "2 months ago",
+      "helpful": 100
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21SM2EyNW1iM2xvTFc5WmVEbG1SWEZ6Y2tka05XYxAB",
+      "author": "Oriol Pérez",
+      "rating": 5,
+      "text": "Un lloc nolt recomanable a Estocolm per menjar plats suecs, sobretot de la zona del nord de Suècia. L'atenció és molt bona i es troba la vora de Drottninggatan, el carrer comercial principal.  Hi ha poca oferta de plats.",
+      "date": "2 months ago",
+      "helpful": 445
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xGMVRHbEZZblIxWHpoMWRVaHdZbGhXUlVSME4yYxAB",
+      "author": "Lars Olaf Andersen",
+      "rating": 5,
+      "text": "Greatest pizza I have tated for a Long time with smoke moose Meat You Have to try this very Nice restaurant and Good service",
+      "date": "2 months ago",
+      "helpful": 92
+    }
+  ],
+  "scrapedAt": "2025-10-29T19:28:22.394Z",
+  "source": "google_maps_scraper"
+}

@@ -1,0 +1,434 @@
+{
+  "restaurant": {
+    "id": "ChIJG2kmVmidX0YRSNg4ivFMQ7w",
+    "name": "Restaurang Farang",
+    "rating": 4.5,
+    "totalReviews": 2118,
+    "address": "Tulegatan 7, 113 53 Stockholm",
+    "category": "Thai restaurant",
+    "coordinates": {
+      "latitude": 59.341693899999996,
+      "longitude": 18.062544199999998
+    }
+  },
+  "ai": {
+    "summary": "Restaurang Farang keeps getting praised for oysters in recent reviews. Expect flavor‑forward dishes, warm, attentive staff, and a relaxed, stylish setting. Room feel: loud acoustics · cozy, intimate room · bustling energy. If there’s a rub: queues or slower pacing at peak hours; a busier, noisier room at times; prices that can feel high. A few reviews specifically mention doneness issues on some dishes and loud room/acoustics. Best for sharing: order a couple of signatures and pass plates.",
+    "positiveKeywords": [
+      "great food",
+      "warm, attentive service",
+      "cozy, stylish atmosphere",
+      "standout signature dishes",
+      "good vegan/veggie options"
+    ],
+    "negativeKeywords": [
+      "some inconsistency in dishes",
+      "busy and noisy at times",
+      "queues / slower service at peak",
+      "can feel pricey"
+    ],
+    "negativeDetails": [
+      "doneness issues on some dishes",
+      "loud room/acoustics",
+      "some dishes too salty"
+    ],
+    "keyLines": [
+      "The food was very good, and the cocktail were also good.",
+      "The overall flavour of the food was promising, but we may have set our expectations high, having been used to experiencing authentic Thai cuisine in Asia.",
+      "We started off with drinks in the bar before having dinner (Tasting menu).",
+      "Both dishes were full of flavor and well-balanced.",
+      "Both alcohol and non-alcohol drinks tasted sooo good!",
+      "Staff were attentive, friendly and professional.",
+      "While the prices are on the higher side, they are in line with Stockholm's typical pricing and with the quality of the food.",
+      "Ruggigt kul att dela olika rätter med hela sällskapet."
+    ],
+    "avgRatingFromReviews": 4.270833333333333
+  },
+  "reviews": [
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2t4WU0zaHZiVWxwWlV4dVIxQlFjSGRMYnpSWlltYxAB",
+      "author": "Cédric Skwar",
+      "rating": 5,
+      "text": "It was a bit loud especially in the front of the house. The lighting like in most Stockholm restaurants was a bit dim. The food was very good, and the cocktail were also good.",
+      "date": "2 weeks ago",
+      "helpful": 31
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2twMVNrcGlhR0ZmWjJwWlpGVnhZMnB6VkY5MFgwRRAB",
+      "author": "Jac",
+      "rating": 4,
+      "text": "The overall flavour of the food was promising, but we may have set our expectations high, having been used to experiencing authentic Thai cuisine in Asia. We found the fried rice and curry to be quite salty; we had to mix in some plain white rice to balance the saltiness of the fried rice, and ultimately decided to return the curry. It might be helpful to adjust the seasoning to make the dishes more enjoyable for guests.",
+      "date": "3 months ago",
+      "helpful": 43
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xJemIycDVSMWhmYnpabU0wSkNSRmMxT1RCTlRHYxAB",
+      "author": "Martin Sørensen",
+      "rating": 2,
+      "text": "We were a party of 16 visiting. We started off with drinks in the bar before having dinner (Tasting menu).\n\nThe cocktails were good. The food was okay, but not great. Mediocre I would say.\n\nThe service.. I was quite pleased with the service in the front bar. This changed when we moved to the dining hall.\nFirst, the wine. I inquired about a Riesling if it was dry. The waiter said it was semi-dry. He then brought the bottle and afsked if I wsnted to taste first. I did, and it was super sweet, so I told him and we ordered another bottle, that was good. 20 minutes later he comes back and tells me, that the first bottle was not sold by the glass, so I was obligated to buy it anyways. I tried reasoning with him, that he was the one who asked me to taste it first, and What the point was then. He just said \"it's polite\".\n\nThen, during dinner, they were super slow to actually serve the table. We waited ar least 45 minutes before the first dish was served. However they were too Quick to remove the dishes afterwards, after every serving. People weren't finished eating.\n\nLovely atmosphere and deco though. Cozy bar in front and vibrant dining hall behind it.\n\nI will not be coming back.",
+      "date": "a month ago",
+      "helpful": 41
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT214RlIwbzJVVFV3WVhRM1pFUXpPVjlmV25rMGJGRRAB",
+      "author": "Koosha Mehrdoost",
+      "rating": 5,
+      "text": "Soft Shell Crab\n\nCrispy and light, with a nice balance of sweet, sour, and spicy from the green mango, lime, and nam jim. Super fresh and tasty.\n\nRed Curry\n\nRich and creamy with tender pork belly. The pineapple adds a nice sweetness, and the Thai basil gives it a fresh kick. Very flavorful.\n\nBoth dishes were full of flavor and well-balanced. The soft shell crab was fresh and crispy, while the red curry was rich, creamy, and comforting. Great mix of textures and tastes!\ndefinitely worth trying.",
+      "date": "3 months ago",
+      "helpful": 154
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2s4elEyMVZkVUZuWVRWbVdXWTNTazFXZFhaalRXYxAB",
+      "author": "Sol Nguyen Vu",
+      "rating": 5,
+      "text": "A wonderful Asian fusion experience! The staff brought even vases for our flowers without us asking💗.Service was 10/10, they are really nice and give details about dishes every time they serve it✨.Scrumptious and beautifully presented foods, also flavorful💯. Both alcohol and non-alcohol drinks tasted sooo good! HIGHLY RECOMMEND AND would definitely comeback!",
+      "date": "4 months ago",
+      "helpful": 5
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21SWGRFZEdOMmRxYVZoQk16aFFRbm80UW1jdFpFRRAB",
+      "author": "Harumi Haruma",
+      "rating": 5,
+      "text": "Nice vegan dishes from vegetarian menu. Always friendly service. Thank you! :)",
+      "date": "2 months ago",
+      "helpful": 23
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUNmM1lpZmxnRRAB",
+      "author": "Anna J",
+      "rating": 5,
+      "text": "Had new year’s eve dinner here. 10 out of 10! Not a single dish disappointed. Cocktails were interesting and oysters refreshing. Food was served at a good tempo. Staff were attentive, friendly and professional. We spent 2.5 hours there without being bored for a single minute. Highly recommend!",
+      "date": "9 months ago",
+      "helpful": 64
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUQzdV8yQ2VREAE",
+      "author": "helin",
+      "rating": 4,
+      "text": "I thoroughly enjoyed every aspect of this restaurant, from the starters to the exceptional cocktails. Every item we ordered delicious. While the prices are on the higher side, they are in line with Stockholm's typical pricing and with the quality of the food.\n\nHowever, the seating was somewhat uncomfortable given the cost, and despite having made a reservation, we were seated quite close to other diners and it was a bit cold. So minus points on the romantic dinner experience as we had so many people who could see us dine. The fried chicken starter was horrible, it had hairs still on the chicken, not exactly great flavor but cucumbers were nice.\n\nOn a positive note, the service was outstanding and truly enhanced the experience.",
+      "date": "11 months ago",
+      "helpful": 25
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2s1TFRtRlpVelF3Um14aUxXTXlkVWgxZVVKS1MyYxAB",
+      "author": "Marcus Philip",
+      "rating": 5,
+      "text": "Mycket bra mat. Bra och många vegorätter.",
+      "date": "a day ago",
+      "helpful": 62
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25OcE9XaHliRlI1ZVVsaFYyeEpObUl0WmpWMFNFRRAB",
+      "author": "Anders Magnusson",
+      "rating": 4,
+      "text": "Ruggigt kul att dela olika rätter med hela sällskapet. Vi var sex personer och delade på 4 x 2 rätter. Mycket smakrikt med många olika smaker.",
+      "date": "3 days ago",
+      "helpful": 23
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tOcVUwVm1iVVpGY2w5NmIyNWliMnBvVUVocVUzYxAB",
+      "author": "Yvonne Mellander",
+      "rating": 2,
+      "text": "vi var 3 personer som alla åt signaturemenyn. Vi blev väldigt besvikna, ingen av rätterna var ngt speciellt. Det hade varit godare på en enkel asiatisk restaurang, rätterna var intetsägande och smaklösa. Den friterade krabban smakade gammal frityrolja. Rätterna kom dessutom in alldeles för tätt.\nInte värt ett besök.",
+      "date": "3 days ago",
+      "helpful": 2
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25ObWJsRTBORU5qUVhnMk1YaGpiVk40Ukd0RFdVRRAB",
+      "author": "Marcel C",
+      "rating": 4,
+      "text": "Tog avsmakningsmeny och mätt blev man absolut! Kunde absolut finjustera maten och vara lite mer vågat men utöver det var det ett trevligt besök.",
+      "date": "a week ago",
+      "helpful": 82
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT205SVUycFBaMjFKWWt4YVFVMW5hblpzY2pWTE1rRRAB",
+      "author": "A A",
+      "rating": 5,
+      "text": "Unsure why it's tagged as Thai.  Southeast Asian is more accurate.  Good food chocies, but flexibility is limited so it's a great once in a while option, not a regular option.  Good for intimate evenings or a business dinner.",
+      "date": "a week ago",
+      "helpful": 244
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2t4WU0zaHZiVWxwWlV4dVIxQlFjSGRMYnpSWlltYxAB",
+      "author": "Cédric Skwar",
+      "rating": 5,
+      "text": "It was a bit loud especially in the front of the house. The lighting like in most Stockholm restaurants was a bit dim. The food was very good, and the cocktail were also good.",
+      "date": "2 weeks ago",
+      "helpful": 31
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2sxV2JVczJVMmhoZVZOMFlubHNSMjVpWm5kYU4yYxAB",
+      "author": "Erik K. Brunnegård",
+      "rating": 5,
+      "text": "En gammal goding som jag återbesökte igår fredag kväll. En mycket personlig och trevlig upplevelse med trevlig och inkännande service, god mat som levereras tämligen snabbt och hög grad på fräschör på de färska ostronen. Den thailändska maten är fusion,  atmosfären kunde ha varit den i Thonglor i Bangkok och personalen är artig, personlig och omtänksam.  Det enda som jag noterade var faktiskt riset som inte var helt hundra; lite torrt. Man märker att de gillar att jobba ihop. Full pott här!",
+      "date": "2 weeks ago",
+      "helpful": 378
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21aaFJYSXpTa1JwVlZvM1NqUjNaWFZUVTBvelNFRRAB",
+      "author": "Björn Hennerdal",
+      "rating": 2,
+      "text": "Overhyped . The delivery unfortunately dot meet expectation.\nThe food is ok (had tasting menu) but missing that extra  touch you expect in this price range . The recommended wine packed didn't realy match the food .\nSo unfortunately not worth the money.",
+      "date": "3 weeks ago",
+      "helpful": 1250
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tSR1dtVnRja1JqTWtOVE4yOHRTRU5GV1c1bmRHYxAB",
+      "author": "Robin Lindblom",
+      "rating": 2,
+      "text": "Njah. Maten är enbart ok och i övrigt erbjuder restaurangen en upplevelse under förväntningarna. Vi körde tasting menyn, serveringspersonalen mer eller mindre smög fram maten från olika oförutsedda håll och ingen förklarade upplägget. Bullrig miljö och irriterande musik i bakgrunden som bidrog till en oskön stämning i matsalen. Lite för mycket image helt enkelt.",
+      "date": "3 weeks ago",
+      "helpful": 9
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xNdFpqZ3hUbXRIUkZocVlrOWpjbVpFTm1NNWNHYxAB",
+      "author": "Nina K",
+      "rating": 4,
+      "text": "Vi tog den vegetariska avsmakningsmenyn. Helt okej rätter, smakade gott men inte den wow-känslan.\nBra service och känsla av lyx i luften.",
+      "date": "3 weeks ago",
+      "helpful": 168
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25kR2JIcGthSFZaWDBWTVNWcHBXVXBaVVRBNU5FRRAB",
+      "author": "Lukas Robertsson",
+      "rating": 3,
+      "text": "Vi tog avsmakningsmenyn+dryckespaket och vi hade alldeles för höga förväntingar med tanke på ryktet och priset.\nMaten var medelbra och vinet för sött. Servicen var jättebra, speciellt med tanke på hur stor lokalen är.\nÄven fast lokalen var enorm och lite skolmatsalskänsla så har dom lyckats göra det ganska mysigt.\n\nMen inte tillräckigt bra för med tanke på priset.",
+      "date": "a month ago",
+      "helpful": 35
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2taM1MyTnplalpRYldSMFZHOVNkemN3UVZSelIyYxAB",
+      "author": "Hernz",
+      "rating": 4,
+      "text": "Goda rätter men hade upppläggningen varit bättre så hade man gett en hel femma!\n\nNybakad Roti kändes som en sides och inte en maträtt.\nÄven woken kändes även som tillbehör och inte en maträtt. Jättegod dock!\n\nGrispig gris och efterrätten var absolut den bästa!",
+      "date": "a month ago",
+      "helpful": 180
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pSSE9GQjBjMjF0VlZZM1pqSnpNbU5XVXpKd1QyYxAB",
+      "author": "Josef M",
+      "rating": 2,
+      "text": "Arrogant servis, jag frågade om man inte tar \"signature\" - vad rekommenderas?\nFick ett kort svar - \"Allt på a la carte är signature, välj vad du vill\" blev svaret.\nVi delade på olika rätter från a la carte samt drinkar. 2 personer. smakerna var bra.\nUnder vår stund på denna restaurang kom servis till bordet 3 gånger totalt på 1h 45min. serverar dryck 1 gång, serverat mat 1 gång, sedan fick vi tillkalla en servis som hade en annan station för att få vår nota. Vi fick inte frågan om hur maten smakade eller dylikt under vår upplevelse.\nDet kom snabbt en kortmaskin på bordet från en servis som sedan lämnade i rask takt..vi betalade och gick.\nFörståelse finns för rusningstid, men förväntningar finns på service. En av de sämre restaurangupplevelser på många år tyvärr.",
+      "date": "a month ago",
+      "helpful": 2
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2toTWFTMXNTSE0zY0dWUU0xUlJhRFo1Vlc4eGJGRRAB",
+      "author": "Anders Adegård",
+      "rating": 5,
+      "text": "Otroligt smakrik upplevelse!",
+      "date": "a month ago",
+      "helpful": 16
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xWcVNtZHJaR1JzVVRsNlFuZ3lOVUZqVDA1c1JGRRAB",
+      "author": "Benny",
+      "rating": 5,
+      "text": "Provade avsmakningsmeny signatur med dryckespaketet. Bra mat, bra service, men rätt högljutt svårt att föra ett vanligt samtal.",
+      "date": "a month ago",
+      "helpful": 168
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xJemIycDVSMWhmYnpabU0wSkNSRmMxT1RCTlRHYxAB",
+      "author": "Martin Sørensen",
+      "rating": 2,
+      "text": "We were a party of 16 visiting. We started off with drinks in the bar before having dinner (Tasting menu).\n\nThe cocktails were good. The food was okay, but not great. Mediocre I would say.\n\nThe service.. I was quite pleased with the service in the front bar. This changed when we moved to the dining hall.\nFirst, the wine. I inquired about a Riesling if it was dry. The waiter said it was semi-dry. He then brought the bottle and afsked if I wsnted to taste first. I did, and it was super sweet, so I told him and we ordered another bottle, that was good. 20 minutes later he comes back and tells me, that the first bottle was not sold by the glass, so I was obligated to buy it anyways. I tried reasoning with him, that he was the one who asked me to taste it first, and What the point was then. He just said \"it's polite\".\n\nThen, during dinner, they were super slow to actually serve the table. We waited ar least 45 minutes before the first dish was served. However they were too Quick to remove the dishes afterwards, after every serving. People weren't finished eating.\n\nLovely atmosphere and deco though. Cozy bar in front and vibrant dining hall behind it.\n\nI will not be coming back.",
+      "date": "a month ago",
+      "helpful": 41
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2taTE1IZFVYMTl1ZUZaQlVXZHBZbTQxWmpORWVHYxAB",
+      "author": "Hampus Arvidsson",
+      "rating": 5,
+      "text": "Helt fantastiskt avsmakningsmeny",
+      "date": "a month ago",
+      "helpful": 62
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25ReU5IZDZlamc0TXpRNVMxWlJiSFJKVlZGdVNtYxAB",
+      "author": "Mikkel Eikeri",
+      "rating": 5,
+      "text": "Very nice place, friendly staff and excellent food (we had the tasting menu). Highly recommended!",
+      "date": "a month ago",
+      "helpful": 14
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xWcmNFZHRkWFpoYkhSdlJtVXpjMmRzYUdKVVpGRRAB",
+      "author": "Ragavendran Krishnan",
+      "rating": 5,
+      "text": "Fantastic dining experience and outstanding service",
+      "date": "a month ago",
+      "helpful": 7
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21wQk5ERldNMk5ETjI1V1lXdDNiR2RJYXpGMFRHYxAB",
+      "author": "Karl Vaglund",
+      "rating": 5,
+      "text": "Bästa restaurangen i Stockholm",
+      "date": "a month ago",
+      "helpful": 4
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25wRk16UktTak4wYTJOUVl6SjJNRU5FVlhSV09GRRAB",
+      "author": "Per Sundberg",
+      "rating": 4,
+      "text": "It’s refreshing to see a Thai restaurant that dares to elevate the cuisine into fine dining. Farang takes Thai food out of the ordinary “Sawadee” mold and gives it a new stage – and that alone deserves praise.\n\nThe curry was outstandingly authentic, with a proper kick of spice that felt true to Thailand. However, some of the more traditional flavors didn’t fully come through in the papaya salad(cold) and the Chiang Mai sai oua sausage. Perhaps this is intentional – Farang  wants to craft its own interpretation?? But I found myself missing a little of that familiar edge, which keeps me from giving the food a perfect five.\n\nThat said, the setting, presentation, and service are impeccable – easily a five-star experience. The only true letdown was the fried rice with crab, which left room for improvement and felt out of step with the otherwise ambitious menu.\n\nAll in all, dining at Farang was a very positive experience. It’s exciting to see a Thai restaurant with this level of creativity and courage in Sweden.",
+      "date": "a month ago",
+      "helpful": 411
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tSWVozZDBPRkpPZFRWSE1USkhSMlpZV1hvNU1FRRAB",
+      "author": "Anu Garg",
+      "rating": 5,
+      "text": "Super super yummy food and good Ambience 👍",
+      "date": "a month ago",
+      "helpful": 73
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2w5SVkyMDJjV3M0YVdkcVgyeEhXa0ZVVnpoclVWRRAB",
+      "author": "Erika Nyström",
+      "rating": 3,
+      "text": "Vi var ett större sällskap på 11 personer och åt lunch här. De flesta i sällskapet var nöjda både med smak och portionsstorlek på sina rätter.\n\nJag beställde soft shell crab, som tyvärr kändes mer som en förrätt än en lunchrätt. Det hade varit bra om storleken framgick tydligare i menyn. Smakerna var ganska milda och inte så framträdande – jag hade förväntat mig lite mer då jag hört att denna rätt ska vara en signaturrätt.\n\nDäremot bidrog den fina inredningen och servicen mycket till helhetsupplevelsen och gjorde att besöket ändå kändes positivt, trots att maten inte riktigt levde upp till förväntningarna.",
+      "date": "2 months ago",
+      "helpful": 10
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tob05FSnZZa0pvVVZkb1ZEazRWRFpPUTI1a2VVRRAB",
+      "author": "Mats Edberg",
+      "rating": 5,
+      "text": "Skön atmosfär, bra service och god mat. Vi åt en fixed menue Farang Signature och den var generös.",
+      "date": "2 months ago",
+      "helpful": 39
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xONGRYUm1jM05vVDA1a1dFTnJlWGxCWm5OSmFHYxAB",
+      "author": "Merih Muminoglu",
+      "rating": 5,
+      "text": "All great !",
+      "date": "2 months ago",
+      "helpful": 77
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xCMk5WWldha1F5WVZwRE5FOU1Zalp6TTBGTFgxRRAB",
+      "author": "Malin Maria Söderlund",
+      "rating": 5,
+      "text": "Vi var ett sällskap på 3 som tog avsmakningsmenyn. Vi tyckte de bästa rätterna var röd curry och kokos glass. Det var god aloholfri drink med lyche skum. Rekomenderas.",
+      "date": "2 months ago",
+      "helpful": 374
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25KUWREWkVXbVpFWlY5V1QyVlBSbGR6WVc5S1RtYxAB",
+      "author": "Sarah Dickin",
+      "rating": 5,
+      "text": "Tried the tasting menu with wine pairing and all was excellent. Service was really top notch but not over the top.",
+      "date": "2 months ago",
+      "helpful": 9
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21jNWNVOXRXR0pCZFdVd2FUaEhkRmRNUlZOSU9IYxAB",
+      "author": "Kici",
+      "rating": 5,
+      "text": "One of the best places i’ve ever been to. We had their signature tasting menu with a wine pairing. You could tell everything had ben carefully thought out.\n\nThe wines had a wide range of flavour and complimented every dish perfectly.\nTheir crispy pork is no doubt one of the best things i’ve eaten, i teared up a bit 💞Their signature tea was so amazing, and we got free refills on it!🍵\n\nI recommend getting a reservation around the time it opens, since the place fills up and can get quite loud later in the evening.\n\nThe atmosphere felt fancy but also very cozy. The staff were very kind and attentive to the costumers! Amazing experience, its extremely high quality for it’s price. Cannot recommend enough.",
+      "date": "2 months ago",
+      "helpful": 2
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25kU2FHeENSV05RVFhwV1pVcHhOMmMxVkRSbGRVRRAB",
+      "author": "Anja Cox",
+      "rating": 4,
+      "text": "Heerlijk gegeten, mooi restaurant met een gezellige sfeer. Voor herhaling vatbaar!",
+      "date": "2 months ago",
+      "helpful": 3
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25KVlowMVBNbGh2UjIxalZUVk9NMUZXTlc5aWMyYxAB",
+      "author": "Gabriel",
+      "rating": 4,
+      "text": "Gott men inte överväldigande gott",
+      "date": "2 months ago",
+      "helpful": 60
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tKc2VrdzJhMDl0ZDNrNVpHOHdlVkpTU2kxclQzYxAB",
+      "author": "Mikael Berglund",
+      "rating": 5,
+      "text": "Mycket bra med avsmakning.",
+      "date": "2 months ago",
+      "helpful": 21
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21SNlVXUTVjR1ZaTkhweWFVc3RYMVJWYkdSQ1kxRRAB",
+      "author": "Tomas Bergqvist",
+      "rating": 5,
+      "text": "Mycket bra och prisvärt",
+      "date": "2 months ago",
+      "helpful": 51
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21SWGRFZEdOMmRxYVZoQk16aFFRbm80UW1jdFpFRRAB",
+      "author": "Harumi Haruma",
+      "rating": 5,
+      "text": "Nice vegan dishes from vegetarian menu. Always friendly service. Thank you! :)",
+      "date": "2 months ago",
+      "helpful": 23
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xkblFVcFpNVUo0VDFOSVdtUk9ibU56TVhaMGFtYxAB",
+      "author": "Espen A. Hagen",
+      "rating": 5,
+      "text": "For en fabelaktig mat!\nFerskt og friskt, utallige gode smaker.\nSatayen var hinsides, nydelig god.\nHit skal vi tilbake!",
+      "date": "2 months ago",
+      "helpful": 48
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pZeVVubGtaMW8zYjAxamVXazNkMmhQUzJSUVowRRAB",
+      "author": "Weng Salesale",
+      "rating": 3,
+      "text": "Mysig, lugn och fräsch miljö. Personalen var trevlig och hjälpsam, men något för snabba med att ta bort tallrikarna – det gav en lite stressande känsla istället för att man kunde njuta i lugn och ro. Portionerna var mindre än på andra restauranger jag har varit på, men fint presenterade. Tyvärr var maten lite för stark för min smak, så jag kunde bara äta lite. För den som gillar stark mat passar det säkert bättre.",
+      "date": "3 months ago",
+      "helpful": 122
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2prd1oyWm5Obk0yZEc1MmFUTmFSMWM1ZEZsSmVXYxAB",
+      "author": "Saga Bergman",
+      "rating": 4,
+      "text": "Riktigt bra och prisvärt. Älskade soft shell crab.",
+      "date": "3 months ago",
+      "helpful": 11
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2twMVNrcGlhR0ZmWjJwWlpGVnhZMnB6VkY5MFgwRRAB",
+      "author": "Jac",
+      "rating": 4,
+      "text": "The overall flavour of the food was promising, but we may have set our expectations high, having been used to experiencing authentic Thai cuisine in Asia. We found the fried rice and curry to be quite salty; we had to mix in some plain white rice to balance the saltiness of the fried rice, and ultimately decided to return the curry. It might be helpful to adjust the seasoning to make the dishes more enjoyable for guests.",
+      "date": "3 months ago",
+      "helpful": 43
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT214RlIwbzJVVFV3WVhRM1pFUXpPVjlmV25rMGJGRRAB",
+      "author": "Koosha Mehrdoost",
+      "rating": 5,
+      "text": "Soft Shell Crab\n\nCrispy and light, with a nice balance of sweet, sour, and spicy from the green mango, lime, and nam jim. Super fresh and tasty.\n\nRed Curry\n\nRich and creamy with tender pork belly. The pineapple adds a nice sweetness, and the Thai basil gives it a fresh kick. Very flavorful.\n\nBoth dishes were full of flavor and well-balanced. The soft shell crab was fresh and crispy, while the red curry was rich, creamy, and comforting. Great mix of textures and tastes!\ndefinitely worth trying.",
+      "date": "3 months ago",
+      "helpful": 154
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pONFNtSklkbVo1V0RGUE9HTmhVUzFxV0hwTVluYxAB",
+      "author": "Niclas Söderberg",
+      "rating": 5,
+      "text": "Väldigt god mat och ännu bättre service! Vi provade deras avsmakningsmeny och den är fantastik. Var försiktig så du inte äter för mycket ris för tidigt. Hungern är den bästa kryddan.",
+      "date": "3 months ago",
+      "helpful": 64
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xKdFZtVm5TV2RvUlZaM1pXdDJlREpaWjBKUFdtYxAB",
+      "author": "Love Eklund",
+      "rating": 5,
+      "text": "Helt fantastisk mat. Allt från aptitretare till dessert håller sjukt hög klass. Bra service. Lite dyrare dock, som man får räkna med.",
+      "date": "3 months ago",
+      "helpful": 135
+    }
+  ],
+  "scrapedAt": "2025-10-29T19:35:08.942Z",
+  "source": "google_maps_scraper"
+}

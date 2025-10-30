@@ -1,0 +1,369 @@
+{
+  "restaurant": {
+    "id": "ChIJATkVGVudX0YR8LcWPWBXFow",
+    "name": "Ciccio's",
+    "rating": 4.1,
+    "totalReviews": 276,
+    "address": "Nybrogatan 21, 114 39 Stockholm",
+    "category": "Italian restaurant",
+    "coordinates": {
+      "latitude": 59.335189899999996,
+      "longitude": 18.0775866
+    }
+  },
+  "ai": {
+    "summary": "Ciccio's keeps getting praised for meatballs, steak in recent reviews. Expect flavor‑forward dishes, warm, attentive staff, and a relaxed, stylish setting. Room feel: cozy, intimate room · loud acoustics · design‑forward interior. Worth noting: a busier, noisier room at times; prices that can feel high; generous portions that help value. A few reviews specifically mention doneness issues on some dishes and loud room/acoustics. Best for sharing: order a couple of signatures and pass plates.",
+    "positiveKeywords": [
+      "cozy, stylish atmosphere",
+      "warm, attentive service",
+      "standout signature dishes",
+      "great food",
+      "generous portions, good value"
+    ],
+    "negativeKeywords": [
+      "some inconsistency in dishes",
+      "busy and noisy at times",
+      "can feel pricey"
+    ],
+    "negativeDetails": [
+      "doneness issues on some dishes",
+      "loud room/acoustics",
+      "service can feel unfriendly"
+    ],
+    "keyLines": [
+      "The restaurant offers authentic Italian flavors, a cozy atmosphere, and excellent service.",
+      "Great atmosphere and especially very good service",
+      "Great service and great cocktails and food.",
+      "The food was good, not bad - but ok italian food.",
+      "Best Italien place in Stockholm if you compare what you get (amount of food), how it taste and the quality.",
+      "Well designed, nice staff, good wines and olives, but very boring food.",
+      "As an Italian American it is so nice to have a restaurant in the city that makes food that reminds me of my mom’s home cooking.",
+      "This place is not just a good restaurant,  it is a meeting point where to spend the all night , eating dancing and letting Toto take care of you...worth a visit."
+    ],
+    "avgRatingFromReviews": 4.175
+  },
+  "reviews": [
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tjMlRuazJkbGhaWTNCRkxXNHpjRmcwWlhRMllsRRAB",
+      "author": "Max Persson",
+      "rating": 4,
+      "text": "I just had a fantastic dinner at Ciccio’s in Stockholm! The restaurant offers authentic Italian flavors, a cozy atmosphere, and excellent service. The pasta was divine, and the tiramisu was the perfect way to finish the meal. It's truly an authentic taste of Italy right in the heart of Stockholm. I highly recommend it, although it can get a bit noisy at times.",
+      "date": "4 months ago",
+      "helpful": 163
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnTURRazZQVGF3EAE",
+      "author": "Cancan D",
+      "rating": 5,
+      "text": "The food was very good quality. I recommend the florentine steak which is ideal for 2 people. Order some potatoes on the side too. Great atmosphere and especially very good service",
+      "date": "7 months ago",
+      "helpful": 28
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25aQlEzVkxOMkV0WkVGc1FrY3Rla1JyY1hoQmJYYxAB",
+      "author": "Tony Brown",
+      "rating": 5,
+      "text": "Dinner with my family of five.  Great service and great cocktails and food.  We sat outside and had a very enjoyable time.",
+      "date": "4 months ago",
+      "helpful": 178
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUNSeWV6ZkVBEAE",
+      "author": "Sabina Ruma",
+      "rating": 3,
+      "text": "Nice restaurant and good service. Kinda hyped/posh, and overpriced. The food was good, not bad - but ok italian food. The place and name “bares” it.",
+      "date": "2 years ago",
+      "helpful": 11
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSURLXzhyYml3RRAB",
+      "author": "Edvard Oddfors",
+      "rating": 5,
+      "text": "Second visit to this restaurant.\n\nBest Italien place in Stockholm if you compare what you get (amount of food), how it taste and the quality. The service I give 10/10",
+      "date": "4 years ago",
+      "helpful": 67
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSURvX3Mzb1VREAE",
+      "author": "ariana tanha",
+      "rating": 2,
+      "text": "Well designed, nice staff, good wines and olives, but very boring food. For such price i was expecting a ”wow” taste but all i got was ”ok”. Not recommended until they increase the quality of their food.",
+      "date": "6 years ago",
+      "helpful": 70
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUNyejZiSXh3RRAB",
+      "author": "Justin Colavita",
+      "rating": 5,
+      "text": "I’ve been to Ciccio’s about 4 or 5 times now. As an Italian American it is so nice to have a restaurant in the city that makes food that reminds me of my mom’s home cooking.\n\nFew things you need to have.\nEggplant\nMeatballs\nFried shrimp\nArancini\n\nThey have great wines as well.\n\nAlso if you stay late or have a late dinner it becomes a bit of a party place some days.\n\nMy ONLY feedback is the staff can be a little stiff. Maybe that is by design - to have a premium service mind, but sometimes I feel a bit off with them. I can’t really put my finger on it. I don’t feel “welcomed” I guess?\n\nBut I don’t really care enough to have it impact the rating. The food is incredibly. I will keep coming.",
+      "date": "a year ago",
+      "helpful": 111
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnTUNRLXRtNFBBEAE",
+      "author": "Fosco Giulianelli",
+      "rating": 5,
+      "text": "This place is not just a good restaurant,  it is a meeting point where to spend the all night , eating dancing and letting Toto take care of you...worth a visit. Food? Just amazing",
+      "date": "7 months ago",
+      "helpful": 11
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21Sb2JHczNiVk5UU0VoWFdEVXlZemQ1UTE5UmMyYxAB",
+      "author": "Sarah Faas",
+      "rating": 5,
+      "text": "Das allerbeste Restaurant in Dortmund! Sowohl das Mittagsangebot ist toll, als auch das Abendessen. Top Qualität und die Mitarbeiter sind sehr sympathisch. Besondere Wünsche wurden berücksichtigt. Ich komme immer wieder gerne zu euch!",
+      "date": "a month ago",
+      "helpful": 1
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xKNWJVeEhNM1kxVUV4WFFWVjRlV3RtTW14UVFXYxAB",
+      "author": "J I",
+      "rating": 1,
+      "text": "Glas splitter I drinken, översaltad pasta, smutsiga glas, service med macho prägel.\nLokalen var fin dock.",
+      "date": "a month ago",
+      "helpful": 14
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xSd1kyWmhTMFZuVFZOQ1UwTkhWa1JOV1dGSFFsRRAB",
+      "author": "Erik Svensson",
+      "rating": 1,
+      "text": "Riktigt dryg personal. Kände inte smaken av maten pga deras arrogans. Aldrig mer.",
+      "date": "2 months ago",
+      "helpful": 47
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pkd09Hb3lXbDkyU25obFMyWkVhMTl1UTJjNE0wRRAB",
+      "author": "pauline Mine",
+      "rating": 4,
+      "text": "Nous avons bien mangé dans ce restaurant.\nLes prix sont quand même élevés mais les produits sont de qualités.\n\nLe bémol de la soirée étant la musique qui est beaucoup trop forte. Ce n est pas très agréable lorsque l on veut discuter lors de notre repas.\n\nIl a fallu du temps pour être assis. Les serveurs ne nous regardaient pas pendant un bon moment. Dommage",
+      "date": "2 months ago",
+      "helpful": 52
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25aQlEzVkxOMkV0WkVGc1FrY3Rla1JyY1hoQmJYYxAB",
+      "author": "Tony Brown",
+      "rating": 5,
+      "text": "Dinner with my family of five.  Great service and great cocktails and food.  We sat outside and had a very enjoyable time.",
+      "date": "4 months ago",
+      "helpful": 178
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tjMlRuazJkbGhaWTNCRkxXNHpjRmcwWlhRMllsRRAB",
+      "author": "Max Persson",
+      "rating": 4,
+      "text": "I just had a fantastic dinner at Ciccio’s in Stockholm! The restaurant offers authentic Italian flavors, a cozy atmosphere, and excellent service. The pasta was divine, and the tiramisu was the perfect way to finish the meal. It's truly an authentic taste of Italy right in the heart of Stockholm. I highly recommend it, although it can get a bit noisy at times.",
+      "date": "4 months ago",
+      "helpful": 163
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTUNZb3EtMnVBRRAB",
+      "author": "Per Nordlander",
+      "rating": 3,
+      "text": "Bra stämning, trevlig lokal men maten lämnar en del att önska.",
+      "date": "5 months ago",
+      "helpful": 3
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnTURRazZQVGF3EAE",
+      "author": "Cancan D",
+      "rating": 5,
+      "text": "The food was very good quality. I recommend the florentine steak which is ideal for 2 people. Order some potatoes on the side too. Great atmosphere and especially very good service",
+      "date": "7 months ago",
+      "helpful": 28
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnTUNRLXRtNFBBEAE",
+      "author": "Fosco Giulianelli",
+      "rating": 5,
+      "text": "This place is not just a good restaurant,  it is a meeting point where to spend the all night , eating dancing and letting Toto take care of you...worth a visit. Food? Just amazing",
+      "date": "7 months ago",
+      "helpful": 11
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnTUNneTlyTi1BRRAB",
+      "author": "Michael Holm",
+      "rating": 5,
+      "text": "Bästa syditalienska, och enda ? , restaurangen i stan. Mix av NYC style och mer autentisk Sicilianskt. Proffs som jobbar där rätt igenom men speciellt tack till Pierre!",
+      "date": "8 months ago",
+      "helpful": 7
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSURQOHJ6eThRRRAB",
+      "author": "Abbe Grichat",
+      "rating": 1,
+      "text": "Letar du eter en dyr, mycket dålig italiensk restaurang och en väldigt arrogant och ointresserad serveing personal då har du hamnat helt rätt.\nJag är ledsen och säga att dessa människor leker restaurang.Den sämsta italiensk restaurang vi har varit på. Ät inte här ,den här restaurang är enbart en turist fälla.\n//Grichat",
+      "date": "10 months ago",
+      "helpful": 5
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSURQOHFqRW1nRRAB",
+      "author": "Katarina Hellberg",
+      "rating": 2,
+      "text": "Dyrt, dåligt, kallt och nonchalant service. Gå nån annanstans.",
+      "date": "10 months ago",
+      "helpful": 7
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUQzaG9xVDFnRRAB",
+      "author": "Sten Persson",
+      "rating": 3,
+      "text": "Äntligen kom vi dit.. Tidig sittning i en nästan tom lokal. \"Allt\" är som man förväntar sig, tex personalen med oknutna flugor runt halsen... Bred menu. men missad ni brödet? (inte minst till såserna)  Vi tog Pasta Vongole - precis som man kan hoppas och mättande. Grillad tonfisk, nja skuren och staplad med en mild tomasås med kapris för 295:-... Inte värt det. Med tillbehör blev rättens pris ca 370 (sallad) def inte värt det. Men, ok, det är en partykrog - så om det blir fler ggr så blir det nog en pasta. I \"övrigt\" dryg Sthlms känsla på personalen, fräsch & rent.",
+      "date": "11 months ago",
+      "helpful": 51
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUMzMk9yRW1nRRAB",
+      "author": "Willy Löfström",
+      "rating": 1,
+      "text": "Otroligt usel service med otrevlig personal generellt och fick in en kall äcklig pasta långt efter alla andra i sällskapet.",
+      "date": "11 months ago",
+      "helpful": 35
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSURuX3EzdE9REAE",
+      "author": "maria-eleni blademi",
+      "rating": 5,
+      "text": "Καθίσαμε για ένα χαλαρό ποτό αλλά την επόμενη φορά θα δοκιμάσουμε και την κουζίνα σας. Ενδιαφέρον εστιατόριο με ωραία ατμόσφαιρα.",
+      "date": "Edited a year ago",
+      "helpful": 87
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUM3MXFpM19RRRAB",
+      "author": "Maya Zumstein-Shaha",
+      "rating": 5,
+      "text": "great restaurant in the middle of town 🌹. winderful wallpaper, great service amd wonderful food. we will visit again 🌹",
+      "date": "a year ago",
+      "helpful": 18
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUNyejZiSXh3RRAB",
+      "author": "Justin Colavita",
+      "rating": 5,
+      "text": "I’ve been to Ciccio’s about 4 or 5 times now. As an Italian American it is so nice to have a restaurant in the city that makes food that reminds me of my mom’s home cooking.\n\nFew things you need to have.\nEggplant\nMeatballs\nFried shrimp\nArancini\n\nThey have great wines as well.\n\nAlso if you stay late or have a late dinner it becomes a bit of a party place some days.\n\nMy ONLY feedback is the staff can be a little stiff. Maybe that is by design - to have a premium service mind, but sometimes I feel a bit off with them. I can’t really put my finger on it. I don’t feel “welcomed” I guess?\n\nBut I don’t really care enough to have it impact the rating. The food is incredibly. I will keep coming.",
+      "date": "a year ago",
+      "helpful": 111
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUNMdElQT0ZnEAE",
+      "author": "Beatrice Simion",
+      "rating": 5,
+      "text": "We are here since January and is the mooost lovely, lively, flavourful, italian restaurant we have been since! Worthy all the experience!",
+      "date": "a year ago",
+      "helpful": 7
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUN6cUo3X1JREAE",
+      "author": "Peder Sundberg",
+      "rating": 5,
+      "text": "Vilken härlig atmosfär! Trevlig och serviceminded personal! Mat och dryck i världsklass!",
+      "date": "a year ago",
+      "helpful": 27
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUNUeC1MM3VBRRAB",
+      "author": "Carla Geviti",
+      "rating": 5,
+      "text": "Pizza buonissima, personale gentilmente all'italiana, lo consiglio a tutti.\nSe torno in Svezia ritorno da voi !!!!\nComplimenti a Paola x la sua gentilezza e simpatia.",
+      "date": "a year ago",
+      "helpful": 1
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUNUd3RMZFZREAE",
+      "author": "Therese Håman",
+      "rating": 5,
+      "text": "Var förbi för en drink. God Negroni! Fin stämning och galet snygg inredning.",
+      "date": "a year ago",
+      "helpful": 4
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUNqaHRlX2tRRRAB",
+      "author": "Brynja Ströman",
+      "rating": 5,
+      "text": "Var bara där för lite dricka i baren. Stället är fantastiskt. Vinlistan imponerande och personalen magisk.",
+      "date": "a year ago",
+      "helpful": 9
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUNqak5qd1FnEAE",
+      "author": "Ganer christophe",
+      "rating": 5,
+      "text": "Un bar pour l'ambiance !....tous les cocktails sont proposés mais c'est surtout pour une ambiance littéralement festive et très que tous les soirs que ce bar est un must see ou must experience. Tout le monde parle avec tout le monde. Age: entre 25 et 40 ans. Un peut jet set sur les bords mais surtout grosse ambiance.",
+      "date": "a year ago",
+      "helpful": 153
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUQ5NFl1cERREAE",
+      "author": "Tartufi il Ghiro Italy",
+      "rating": 4,
+      "text": "Fantastico all'estero",
+      "date": "a year ago",
+      "helpful": 6
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUQxejRIU3pBRRAB",
+      "author": "Malin Widell",
+      "rating": 4,
+      "text": "Gott men tråkigt med stora portioner. Hade önskat mindre portioner när menyn  var traditionellt Italiensk.",
+      "date": "a year ago",
+      "helpful": 558
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSURWNllpLXBRRRAB",
+      "author": "Richard Calvert-Smith",
+      "rating": 5,
+      "text": "Great interior, simple but competent menu, genuine staff. More than just another standard italian. Good value for the fancy location and decor. Will come back.",
+      "date": "a year ago",
+      "helpful": 27
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSURscGFYdVpBEAE",
+      "author": "Berner Yngwe",
+      "rating": 5,
+      "text": "Trevlig personal och bra service, och på toppen riktigt god mat.",
+      "date": "a year ago",
+      "helpful": 3
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUNsaWJUU3pBRRAB",
+      "author": "Ann Edsen",
+      "rating": 5,
+      "text": "Wow! Vilken personal! Kände mig så välkommen och sedd🥳🙋🏼‍♀️",
+      "date": "a year ago",
+      "helpful": 9
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUNsdnBTb3FBRRAB",
+      "author": "Marc B",
+      "rating": 5,
+      "text": "Is this where the maple leafs went to eat?",
+      "date": "a year ago",
+      "helpful": 162
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSURGN183aC13RRAB",
+      "author": "Yuliya Tymochko",
+      "rating": 5,
+      "text": "Beautiful restaurant with the nice atmosphere! Service and food is fantastisk.",
+      "date": "a year ago",
+      "helpful": 39
+    },
+    {
+      "id": "ChdDSUhNMG9nS0VJQ0FnSURacE56X3FRRRAB",
+      "author": "Ingrid Weigel",
+      "rating": 5,
+      "text": "Great food and great service.",
+      "date": "2 years ago",
+      "helpful": 22
+    },
+    {
+      "id": "ChZDSUhNMG9nS0VJQ0FnSURKeXJiZlhREAE",
+      "author": "Roberto Privitera",
+      "rating": 5,
+      "text": "Bästa service.",
+      "date": "2 years ago",
+      "helpful": 47
+    }
+  ],
+  "scrapedAt": "2025-10-29T19:39:32.907Z",
+  "source": "google_maps_scraper"
+}
